@@ -1,7 +1,287 @@
 {
-  "updatedAt": "2026-12-20 04:13 JST",
-  "count": 297,
+  "updatedAt": "2026-12-20 07:25 JST",
+  "count": 332,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eppfslzpoh",
+      "title": "テレビ大阪 - 韓国ドラマ「悪魔判事」 - 第24話",
+      "link": "https://tver.jp/episodes/eppfslzpoh",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppfslzpoh.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epns4gnxlj",
+      "title": "TBS - バナナマンの早起きせっかくグルメ!! - 年末恒例！これぞな醤油ラーメンの頂点が決定！",
+      "link": "https://tver.jp/episodes/epns4gnxlj",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epns4gnxlj.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eppj44wko7",
+      "title": "日テレ - 日テレアップDate! - 「海の森を守ろう！日本列島ブルーカーボンプロジェクト」＆日本テレビが取り組む「手話放送」について",
+      "link": "https://tver.jp/episodes/eppj44wko7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppj44wko7.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqmkb7w1d",
+      "title": "MBS - 進撃の巨人 Season 3 - 第54話「勇者」",
+      "link": "https://tver.jp/episodes/epqmkb7w1d",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqmkb7w1d.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6e99lmjy",
+      "title": "カンテレ - EN-GINE ～時代を動かす者たち～ - #20 株式会社スペースマーケット",
+      "link": "https://tver.jp/episodes/ep6e99lmjy",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6e99lmjy.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epnw5ku2e4",
+      "title": "フジテレビ - アン・シャーリー - 第12話 あたしたちは自分を必要としてくれる人を好きになるんじゃないかしら",
+      "link": "https://tver.jp/episodes/epnw5ku2e4",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnw5ku2e4.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epfj3csuw7",
+      "title": "北海道文化放送 - Actually MARKET 知られざる食の世界 - 日本のクマ被害に何を学ぶ?フィンランドの専門家が語る共存の鍵",
+      "link": "https://tver.jp/episodes/epfj3csuw7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfj3csuw7.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epdd5p1qml",
+      "title": "テレ東 - 赤灯えれじい - 第7話 サトシ、プロポーズする",
+      "link": "https://tver.jp/episodes/epdd5p1qml",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdd5p1qml.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjf94kp8j",
+      "title": "テレ東 - 赤灯えれじい - 第6話 サトシとチーコ、就職する",
+      "link": "https://tver.jp/episodes/epjf94kp8j",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjf94kp8j.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3nn331ag",
+      "title": "テレ東 - 赤灯えれじい - 第5話 サトシとチーコ、就活する",
+      "link": "https://tver.jp/episodes/ep3nn331ag",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3nn331ag.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epwtx4wqs5",
+      "title": "テレビ朝日 - アイ＝ラブ！げーみんぐ ～〇〇さんがオンラインになりました～ - 「SONIC PICO PARK」でアイ＝ラブ！げーみんぐ!!",
+      "link": "https://tver.jp/episodes/epwtx4wqs5",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwtx4wqs5.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eple4n7t4h",
+      "title": "日テレ - ＆Hulu - 「キスマイ変態中！」デビュー15周年のKis-My-Ft2が挑むHulu初の冠バラエティー！",
+      "link": "https://tver.jp/episodes/eple4n7t4h",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eple4n7t4h.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep49e2zlno",
+      "title": "日テレ - ＆Hulu - 12月25日世界同時配信「ハリー・ポッター」新シリーズ",
+      "link": "https://tver.jp/episodes/ep49e2zlno",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep49e2zlno.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epgesh9f4o",
+      "title": "テレ東 - ヴィクトリーグ！ - 新曲ヒット祈願！アップデートチャレンジ",
+      "link": "https://tver.jp/episodes/epgesh9f4o",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgesh9f4o.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epc5ypmvb9",
+      "title": "テレビ朝日 - メダリスト - score12 白猫のレッスン",
+      "link": "https://tver.jp/episodes/epc5ypmvb9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc5ypmvb9.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep31gc9b5m",
+      "title": "テレビ朝日 - 上田ちゃんネル - 顔だけで笑わせろ！美女たちのプライドを賭けた顔芸決戦！",
+      "link": "https://tver.jp/episodes/ep31gc9b5m",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep31gc9b5m.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epj00k9h2a",
+      "title": "テレ東 - ゴッドタン - マジギライ1/5 ラランド・ニシダ",
+      "link": "https://tver.jp/episodes/epj00k9h2a",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj00k9h2a.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epfxr8f0tm",
+      "title": "ＡＢＳ秋田放送 - 生駒里奈のDEEPな世界に、浸ってみた - 音と振動が効くぅ～　いこま、”ボウル”でセラピー",
+      "link": "https://tver.jp/episodes/epfxr8f0tm",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfxr8f0tm.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epyxdlsts0",
+      "title": "カンテレ - オトノアソビバ ～新世代アーティストがはじける夜～ - 【12】クレイジーウォウウォ!!初登場！再生数1000万回超えのMV裏側",
+      "link": "https://tver.jp/episodes/epyxdlsts0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyxdlsts0.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep28pdi4es",
+      "title": "フジテレビ - スパドラ★クエスト - ダブルダッチショー本番！「STAR」披露も！",
+      "link": "https://tver.jp/episodes/ep28pdi4es",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep28pdi4es.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epdm4r5jpj",
+      "title": "日テレ - アニメ化55周年特別企画　ルパン三世傑作選 - ルパン三世 PART6『シャーロック・ホームズ登場』",
+      "link": "https://tver.jp/episodes/epdm4r5jpj",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdm4r5jpj.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epykjhea0f",
+      "title": "テレ東 - たべるししゃべるし / 長谷川あかり＆鎮西寿々歌（FRUITS ZIPPER） - 「え！あ！まって！反復横跳びしてる、マッコリ好きすぎて。これなんか有名なんだよね、おしゃれな人全員飲んでる。おしゃれなファッション誌のおしゃれな人に教えてもらった」なごはん",
+      "link": "https://tver.jp/episodes/epykjhea0f",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epykjhea0f.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2zqfhydt",
+      "title": "TBS - カバン持ちさせてください！ - 業界に革命を起こす企業",
+      "link": "https://tver.jp/episodes/ep2zqfhydt",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2zqfhydt.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epv0jduxa2",
+      "title": "テレビ岩手 - ぼくのケツは青い - 元NHKのフリーアナウンサーが作るクリスマスピンチョス",
+      "link": "https://tver.jp/episodes/epv0jduxa2",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv0jduxa2.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1w5gxw8c",
+      "title": "テレビ愛知 - ただ愛する仲 - 第23話",
+      "link": "https://tver.jp/episodes/ep1w5gxw8c",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1w5gxw8c.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epchzcst3l",
+      "title": "読売テレビ - あすリート - アメリカンフットボール応援企画＆関西スポーツニュース",
+      "link": "https://tver.jp/episodes/epchzcst3l",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epchzcst3l.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3hnlflnb",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました２ - 最終話　旅は続く",
+      "link": "https://tver.jp/episodes/ep3hnlflnb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3hnlflnb.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplluqf3az",
+      "title": "TBS - BREAK～一流が迫る、アスリートの真実～ - 三浦龍司×齋藤みう",
+      "link": "https://tver.jp/episodes/eplluqf3az",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplluqf3az.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1qjufx7z",
+      "title": "MBS - かまいたちの知らんけど - 牛角で過去イチ爆笑!?山内の大失敗！かまいたち飲食全CM降板!?",
+      "link": "https://tver.jp/episodes/ep1qjufx7z",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1qjufx7z.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epksxh69qd",
+      "title": "福島中央テレビ - 二畳半レコード - 中テレ祭り「福島のイケメンスター3人登場！」感動のフィナーレ「謝音祭」（#775）",
+      "link": "https://tver.jp/episodes/epksxh69qd",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epksxh69qd.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epipalh7i1",
+      "title": "テレ東 - 二軒目どうする？～ツマミのハナシ～ - 渡辺裕太と人形町で乾杯！",
+      "link": "https://tver.jp/episodes/epipalh7i1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epipalh7i1.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4ks24eif",
+      "title": "テレビ大阪 - あのとあーだこーだ - あのちゃん×岡田斗司夫…“新旧ご意見番”が「恋愛」「ルッキズム」で激論",
+      "link": "https://tver.jp/episodes/ep4ks24eif",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4ks24eif.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epg3attwiu",
+      "title": "さんいん中央テレビ - THE FROGMAN SHOW EVOLUTION - 第7話 中の人移植・前編",
+      "link": "https://tver.jp/episodes/epg3attwiu",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg3attwiu.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epztqhi1y7",
+      "title": "カンテレ - アンタッチャブルでやらせてもらってます - 【愛媛で放送開始記念ロケ④】超美味！ミシュラン掲載の鯛めし食べ比べ！",
+      "link": "https://tver.jp/episodes/epztqhi1y7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epztqhi1y7.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplwy7ddhc",
+      "title": "フジテレビ - いたジャン！ - 第126回 JUMP王決定戦～JUMPvsJUMP～（3）",
+      "link": "https://tver.jp/episodes/eplwy7ddhc",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplwy7ddhc.jpg?v=5",
+      "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/epg53yqcex",
       "title": "ABCテレビ - あっちこっちAぇ! - 末澤が炊飯器を背負い秋田自慢の米を食す！秋田県の旅第３弾",
