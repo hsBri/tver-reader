@@ -1,19 +1,24 @@
 import json
+import os
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 
 FEED_URL = "https://feeds.feedburner.com/srytk/XPdv"
 OUTPUT_FILE = "programs.json"
+KEEP_DAYS = 7
 JST = timezone(timedelta(hours=9))
 
 IMG_SRC_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.IGNORECASE)
 TVER_EP_RE = re.compile(r'tver\.jp/episodes/(ep[a-zA-Z0-9]+)')
 
+
 def get_text(parent, tag, namespaces=None):
     el = parent.find(tag, namespaces or {})
     return el.text.strip() if el is not None and el.text else ""
+
 
 def extract_thumbnail(item, link, guid, ns):
     # 1. media:thumbnail
@@ -53,7 +58,55 @@ def extract_thumbnail(item, link, guid, ns):
 
     return ""
 
+
+def parse_datetime_safe(date_str):
+    if not date_str:
+        return None
+    # RFC 2822 (RSS標準の pubDate)
+    try:
+        dt = parsedate_to_datetime(date_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=JST)
+        return dt.astimezone(JST)
+    except Exception:
+        pass
+    # ISO 8601 (dc:date や fetchedAt)
+    try:
+        dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=JST)
+        return dt.astimezone(JST)
+    except Exception:
+        return None
+
+
+def get_item_timestamp(item, fallback_dt):
+    dt = parse_datetime_safe(item.get("pubDate", ""))
+    if dt is not None:
+        return dt
+    dt = parse_datetime_safe(item.get("fetchedAt", ""))
+    if dt is not None:
+        return dt
+    return fallback_dt
+
+
+def load_existing_items():
+    if not os.path.exists(OUTPUT_FILE):
+        return []
+    try:
+        with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        items = data.get("items", [])
+        return items if isinstance(items, list) else []
+    except Exception:
+        return []
+
+
 def main():
+    now = datetime.now(JST)
+    now_iso = now.isoformat()
+    cutoff = now - timedelta(days=KEEP_DAYS)
+
     req = urllib.request.Request(FEED_URL, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as res:
         xml_data = res.read()
@@ -66,7 +119,7 @@ def main():
         "media": "http://search.yahoo.com/mrss/",
     }
 
-    items = []
+    fetched_items = []
     channel = root.find("channel")
     if channel is not None:
         for item in channel.findall("item"):
@@ -76,25 +129,47 @@ def main():
             pub_date = get_text(item, "pubDate") or get_text(item, "dc:date", ns)
             thumbnail = extract_thumbnail(item, link, guid, ns)
             if title:
-                items.append({
+                fetched_items.append({
                     "id": guid,
                     "title": title,
                     "link": link,
                     "pubDate": pub_date,
                     "thumbnail": thumbnail,
+                    "fetchedAt": now_iso,
                 })
 
-    if not items:
+    if not fetched_items:
         raise RuntimeError("No items found in RSS feed.")
 
+    # 既存データとマージ（同じIDは最新データで更新しつつ、初回取得日時を引き継ぐ）
+    merged = {}
+    for old_item in load_existing_items():
+        item_id = old_item.get("id")
+        if item_id:
+            merged[item_id] = old_item
+
+    for new_item in fetched_items:
+        item_id = new_item["id"]
+        if item_id in merged and merged[item_id].get("fetchedAt"):
+            new_item["fetchedAt"] = merged[item_id]["fetchedAt"]
+        merged[item_id] = new_item
+
+    # 直近7日以内の番組だけを残し、新しい順に並び替え
+    kept_items = [
+        item for item in merged.values()
+        if get_item_timestamp(item, now) >= cutoff
+    ]
+    kept_items.sort(key=lambda x: get_item_timestamp(x, now), reverse=True)
+
     output = {
-        "updatedAt": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"),
-        "count": len(items),
-        "items": items,
+        "updatedAt": now.strftime("%Y-%m-%d %H:%M JST"),
+        "count": len(kept_items),
+        "items": kept_items,
     }
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
+
 
 if __name__ == "__main__":
     main()
