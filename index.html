@@ -136,6 +136,22 @@
     }
     .item:hover { background: var(--surface-hover); }
     .item.read .title-link { color: var(--read-text); }
+    .item.read .thumb-img { opacity: 0.45; }
+    .thumb-link {
+      flex-shrink: 0;
+      display: block;
+      width: 128px;
+      height: 72px;
+      border-radius: 4px;
+      overflow: hidden;
+      background: #2a2a2a;
+    }
+    .thumb-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
     .item-main {
       min-width: 0;
       flex: 1;
@@ -233,8 +249,9 @@
       margin-left: auto;
     }
     @media (max-width: 600px) {
-      .item { flex-direction: column; align-items: stretch; gap: 8px; }
-      .item-actions { justify-content: flex-end; }
+      .item { flex-wrap: wrap; align-items: flex-start; gap: 10px; }
+      .thumb-link { width: 96px; height: 54px; }
+      .item-actions { width: 100%; justify-content: flex-end; }
     }
   </style>
 </head>
@@ -248,6 +265,7 @@
       <div class="controls">
         <input type="text" id="searchInput" class="search-box" placeholder="番組名を検索...">
         <button id="unreadOnlyBtn">未読のみ</button>
+        <button id="thumbToggleBtn">サムネ表示</button>
         <button id="markAllReadBtn">表示中をすべて既読</button>
         <button id="openNgListBtn">NGリスト管理</button>
         <button id="reloadBtn">再読み込み</button>
@@ -300,11 +318,13 @@
   <script>
     const STORAGE_NG_KEY = "tver_reader_ng_raw_v1";
     const STORAGE_READ_KEY = "tver_reader_read_ids_v1";
+    const STORAGE_THUMB_KEY = "tver_reader_show_thumb_v1";
     const MAX_READ_HISTORY = 2000;
 
     let allItems = [];
     let updatedAt = "";
     let unreadOnly = false;
+    let showThumb = localStorage.getItem(STORAGE_THUMB_KEY) !== "false";
     let currentOriginalTitle = "";
 
     function getNgRaw() {
@@ -356,7 +376,6 @@
       });
     }
 
-    // 話数やサブタイトルっぽい後ろの部分を軽く削って提案する
     function suggestNgWord(title) {
       let s = title.trim();
       s = s.replace(/\s+(第[0-9０-９一二三四五六七八九十]+話|#\s*[0-9０-９]+|EP\.?\s*[0-9]+|Episode\s*[0-9]+|前編|後編|最終話|最終回).*$/i, "");
@@ -386,6 +405,12 @@
       return { visible, ngCount, ngWordCount: ngWords.length };
     }
 
+    function updateThumbButtonState() {
+      const btn = document.getElementById("thumbToggleBtn");
+      btn.classList.toggle("active", showThumb);
+      btn.textContent = showThumb ? "サムネ: ON" : "サムネ: OFF";
+    }
+
     function render() {
       const listEl = document.getElementById("programList");
       const emptyEl = document.getElementById("emptyMsg");
@@ -404,18 +429,24 @@
       }
 
       emptyEl.style.display = "none";
-      listEl.innerHTML = visible.map(item => `
-        <li class="item ${item.isRead ? "read" : ""}" data-id="${escapeHtml(item.id)}">
-          <div class="item-main">
-            <a class="title-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
-            <div class="item-date">${escapeHtml(formatDate(item.pubDate))}</div>
-          </div>
-          <div class="item-actions">
-            <button class="read-toggle">${item.isRead ? "未読に戻す" : "既読"}</button>
-            <button class="ng-btn">NG</button>
-          </div>
-        </li>
-      `).join("");
+      listEl.innerHTML = visible.map(item => {
+        const thumbHtml = (showThumb && item.thumbnail)
+          ? `<a class="thumb-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer"><img class="thumb-img" src="${escapeHtml(item.thumbnail)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb-link').remove()"></a>`
+          : "";
+        return `
+          <li class="item ${item.isRead ? "read" : ""}" data-id="${escapeHtml(item.id)}">
+            ${thumbHtml}
+            <div class="item-main">
+              <a class="title-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
+              <div class="item-date">${escapeHtml(formatDate(item.pubDate))}</div>
+            </div>
+            <div class="item-actions">
+              <button class="read-toggle">${item.isRead ? "未読に戻す" : "既読"}</button>
+              <button class="ng-btn">NG</button>
+            </div>
+          </li>
+        `;
+      }).join("");
     }
 
     async function loadFeed() {
@@ -437,7 +468,6 @@
       }
     }
 
-    // NG追加モーダル制御
     function updateNgPreview() {
       const word = document.getElementById("ngWordInput").value.trim();
       const previewEl = document.getElementById("ngPreview");
@@ -486,7 +516,7 @@
       const item = allItems.find(x => x.id === id);
       if (!item) return;
 
-      if (e.target.closest(".title-link")) {
+      if (e.target.closest(".title-link") || e.target.closest(".thumb-link")) {
         const readSet = getReadSet();
         readSet.add(id);
         saveReadSet(readSet);
@@ -509,6 +539,13 @@
     document.getElementById("unreadOnlyBtn").addEventListener("click", (e) => {
       unreadOnly = !unreadOnly;
       e.target.classList.toggle("active", unreadOnly);
+      render();
+    });
+
+    document.getElementById("thumbToggleBtn").addEventListener("click", () => {
+      showThumb = !showThumb;
+      localStorage.setItem(STORAGE_THUMB_KEY, String(showThumb));
+      updateThumbButtonState();
       render();
     });
 
@@ -540,7 +577,6 @@
     document.getElementById("ngAddCancelBtn").addEventListener("click", closeNgAddModal);
     document.getElementById("ngAddConfirmBtn").addEventListener("click", confirmNgAdd);
 
-    // NGリスト管理モーダル
     document.getElementById("openNgListBtn").addEventListener("click", () => {
       document.getElementById("ngListTextarea").value = getNgRaw();
       document.getElementById("ngListModal").classList.add("open");
@@ -578,13 +614,13 @@
       e.target.value = "";
     });
 
-    // 背景クリックでモーダルを閉じる
     document.querySelectorAll(".modal-backdrop").forEach(backdrop => {
       backdrop.addEventListener("click", (e) => {
         if (e.target === backdrop) backdrop.classList.remove("open");
       });
     });
 
+    updateThumbButtonState();
     loadFeed();
   </script>
 </body>
