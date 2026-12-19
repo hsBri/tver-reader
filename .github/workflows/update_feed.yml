@@ -1,0 +1,32 @@
+name: Update TVer Feed Data
+
+on:
+  schedule:
+    # 毎時25分に自動実行（既存リポジトリと時間をずらしています）
+    - cron: '25 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch RSS to JSON
+        run: python fetch_rss.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add programs.json
+          git diff --staged --quiet || (git commit -m "Update programs.json" && git push)
