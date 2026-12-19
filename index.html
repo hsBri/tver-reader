@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TVer 新着リーダー</title>
+  <style>
+    :root {
+      --bg: #121212;
+      --surface: #1e1e1e;
+      --surface-hover: #282828;
+      --border: #333;
+      --text: #e8e8e8;
+      --text-muted: #9a9a9a;
+      --accent: #3ea6ff;
+      --danger: #ff5c5c;
+      --danger-bg: rgba(255, 92, 92, 0.14);
+      --read-text: #6e6e6e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(18, 18, 18, 0.95);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 1.15rem;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    input[type="text"], textarea {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 10px;
+      font-size: 0.92rem;
+      font-family: inherit;
+    }
+    input[type="text"]:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .search-box {
+      flex: 1;
+      min-width: 180px;
+    }
+    button {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 12px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    button:hover { background: var(--surface-hover); }
+    button.primary {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    button.primary:hover { opacity: 0.9; }
+    button.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    button.ng-btn {
+      color: var(--danger);
+      border-color: rgba(255, 92, 92, 0.4);
+      background: var(--danger-bg);
+      padding: 5px 10px;
+      font-size: 0.8rem;
+    }
+    button.ng-btn:hover {
+      background: var(--danger);
+      color: #fff;
+    }
+    main {
+      padding: 12px 16px 48px;
+    }
+    .list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+    }
+    .item:hover { background: var(--surface-hover); }
+    .item.read .title-link { color: var(--read-text); }
+    .item-main {
+      min-width: 0;
+      flex: 1;
+    }
+    .title-link {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.96rem;
+      font-weight: 500;
+      word-break: break-word;
+      display: block;
+    }
+    .title-link:hover { color: var(--accent); }
+    .item-date {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .item-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .read-toggle {
+      font-size: 0.78rem;
+      padding: 5px 8px;
+      color: var(--text-muted);
+    }
+    .empty {
+      text-align: center;
+      color: var(--text-muted);
+      padding: 40px 16px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #1a1a1a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      width: 100%;
+      max-width: 560px;
+      padding: 18px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+    }
+    .modal h2 {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+    }
+    .modal-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      word-break: break-word;
+    }
+    .modal input[type="text"], .modal textarea {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    .modal textarea {
+      height: 320px;
+      resize: vertical;
+      line-height: 1.45;
+    }
+    .preview-box {
+      font-size: 0.84rem;
+      margin-bottom: 12px;
+      padding: 8px 10px;
+      background: var(--surface);
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .preview-count { font-weight: bold; color: var(--danger); }
+    .modal-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .modal-footer-right {
+      display: flex;
+      gap: 8px;
+      margin-left: auto;
+    }
+    @media (max-width: 600px) {
+      .item { flex-direction: column; align-items: stretch; gap: 8px; }
+      .item-actions { justify-content: flex-end; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="top-row">
+        <h1>TVer 新着リーダー</h1>
+        <div class="meta" id="statusText">読み込み中...</div>
+      </div>
+      <div class="controls">
+        <input type="text" id="searchInput" class="search-box" placeholder="番組名を検索...">
+        <button id="unreadOnlyBtn">未読のみ</button>
+        <button id="markAllReadBtn">表示中をすべて既読</button>
+        <button id="openNgListBtn">NGリスト管理</button>
+        <button id="reloadBtn">再読み込み</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <ul class="list" id="programList"></ul>
+    <div class="empty" id="emptyMsg" style="display:none;"></div>
+  </main>
+
+  <!-- 半自動NG登録モーダル -->
+  <div class="modal-backdrop" id="ngAddModal">
+    <div class="modal">
+      <h2>NGワードを追加</h2>
+      <div class="modal-desc">元タイトル: <span id="ngOriginalTitle"></span></div>
+      <input type="text" id="ngWordInput" placeholder="除外したい文字列を入力">
+      <div class="preview-box" id="ngPreview"></div>
+      <div class="modal-footer">
+        <button id="ngUseFullBtn">元タイトル全文に戻す</button>
+        <div class="modal-footer-right">
+          <button id="ngAddCancelBtn">キャンセル</button>
+          <button class="primary" id="ngAddConfirmBtn">NG登録 (Enter)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NGリスト管理モーダル -->
+  <div class="modal-backdrop" id="ngListModal">
+    <div class="modal">
+      <h2>NGリスト管理（1行に1ワード / #でコメント）</h2>
+      <div class="modal-desc">既存の ng_words.txt をそのまま貼り付けて保存できます。データはこのブラウザに保存されます。</div>
+      <textarea id="ngListTextarea" placeholder="# ドラマ系&#10;中国ドラマ&#10;韓国ドラマ"></textarea>
+      <div class="modal-footer">
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button id="exportNgBtn">テキスト保存</button>
+          <button id="importNgBtn">ファイル読込</button>
+          <input type="file" id="importFileInput" accept=".txt,text/plain" style="display:none;">
+        </div>
+        <div class="modal-footer-right">
+          <button id="ngListCancelBtn">閉じる</button>
+          <button class="primary" id="ngListSaveBtn">保存する</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_NG_KEY = "tver_reader_ng_raw_v1";
+    const STORAGE_READ_KEY = "tver_reader_read_ids_v1";
+    const MAX_READ_HISTORY = 2000;
+
+    let allItems = [];
+    let updatedAt = "";
+    let unreadOnly = false;
+    let currentOriginalTitle = "";
+
+    function getNgRaw() {
+      return localStorage.getItem(STORAGE_NG_KEY) || "";
+    }
+
+    function setNgRaw(text) {
+      localStorage.setItem(STORAGE_NG_KEY, text);
+    }
+
+    function parseNgWords(rawText) {
+      return rawText
+        .split(/\r?\n/)
+        .map(line => line.trim())
+        .filter(line => line && !line.startsWith("#"));
+    }
+
+    function getReadSet() {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(STORAGE_READ_KEY) || "[]"));
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveReadSet(set) {
+      const arr = Array.from(set).slice(-MAX_READ_HISTORY);
+      localStorage.setItem(STORAGE_READ_KEY, JSON.stringify(arr));
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function formatDate(dateStr) {
+      if (!dateStr) return "";
+      const d = new Date(dateStr);
+      if (isNaN(d.getTime())) return dateStr;
+      return d.toLocaleString("ja-JP", {
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    }
+
+    // 話数やサブタイトルっぽい後ろの部分を軽く削って提案する
+    function suggestNgWord(title) {
+      let s = title.trim();
+      s = s.replace(/\s+(第[0-9０-９一二三四五六七八九十]+話|#\s*[0-9０-９]+|EP\.?\s*[0-9]+|Episode\s*[0-9]+|前編|後編|最終話|最終回).*$/i, "");
+      s = s.replace(/\s*[「『【《（(].*$/, "");
+      s = s.trim();
+      return s.length >= 2 ? s : title.trim();
+    }
+
+    function getVisibleItems() {
+      const ngWords = parseNgWords(getNgRaw());
+      const readSet = getReadSet();
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      let ngCount = 0;
+      const visible = [];
+
+      for (const item of allItems) {
+        if (ngWords.some(w => item.title.includes(w))) {
+          ngCount++;
+          continue;
+        }
+        const isRead = readSet.has(item.id);
+        if (unreadOnly && isRead) continue;
+        if (query && !item.title.toLowerCase().includes(query)) continue;
+        visible.push({ ...item, isRead });
+      }
+      return { visible, ngCount, ngWordCount: ngWords.length };
+    }
+
+    function render() {
+      const listEl = document.getElementById("programList");
+      const emptyEl = document.getElementById("emptyMsg");
+      const statusEl = document.getElementById("statusText");
+
+      const { visible, ngCount, ngWordCount } = getVisibleItems();
+      statusEl.textContent = `表示: ${visible.length}件 / NG除外: ${ngCount}件 (登録NG: ${ngWordCount}件) / 更新: ${updatedAt || "-"}`;
+
+      if (visible.length === 0) {
+        listEl.innerHTML = "";
+        emptyEl.style.display = "block";
+        emptyEl.textContent = allItems.length === 0
+          ? "番組データがまだありません。GitHub Actions を実行してください。"
+          : "表示できる番組はありません。";
+        return;
+      }
+
+      emptyEl.style.display = "none";
+      listEl.innerHTML = visible.map(item => `
+        <li class="item ${item.isRead ? "read" : ""}" data-id="${escapeHtml(item.id)}">
+          <div class="item-main">
+            <a class="title-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
+            <div class="item-date">${escapeHtml(formatDate(item.pubDate))}</div>
+          </div>
+          <div class="item-actions">
+            <button class="read-toggle">${item.isRead ? "未読に戻す" : "既読"}</button>
+            <button class="ng-btn">NG</button>
+          </div>
+        </li>
+      `).join("");
+    }
+
+    async function loadFeed() {
+      const statusEl = document.getElementById("statusText");
+      statusEl.textContent = "読み込み中...";
+      try {
+        const res = await fetch(`./programs.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        allItems = Array.isArray(data.items) ? data.items : [];
+        updatedAt = data.updatedAt || "";
+        render();
+      } catch (err) {
+        statusEl.textContent = "読み込みエラー";
+        document.getElementById("programList").innerHTML = "";
+        const emptyEl = document.getElementById("emptyMsg");
+        emptyEl.style.display = "block";
+        emptyEl.textContent = "programs.json を読み込めませんでした。初回は GitHub Actions を手動実行してデータを作成してください。";
+      }
+    }
+
+    // NG追加モーダル制御
+    function updateNgPreview() {
+      const word = document.getElementById("ngWordInput").value.trim();
+      const previewEl = document.getElementById("ngPreview");
+      if (!word) {
+        previewEl.textContent = "キーワードを入力してください。";
+        return;
+      }
+      const hits = allItems.filter(item => item.title.includes(word));
+      const sample = hits.slice(0, 3).map(h => `・${escapeHtml(h.title)}`).join("<br>");
+      previewEl.innerHTML = `現在の全番組のうち <span class="preview-count">${hits.length}件</span> が除外されます。` +
+        (sample ? `<div style="margin-top:6px; color:#aaa; font-size:0.78rem;">${sample}${hits.length > 3 ? "<br>..." : ""}</div>` : "");
+    }
+
+    function openNgAddModal(title) {
+      currentOriginalTitle = title;
+      document.getElementById("ngOriginalTitle").textContent = title;
+      const input = document.getElementById("ngWordInput");
+      input.value = suggestNgWord(title);
+      updateNgPreview();
+      document.getElementById("ngAddModal").classList.add("open");
+      input.focus();
+    }
+
+    function closeNgAddModal() {
+      document.getElementById("ngAddModal").classList.remove("open");
+    }
+
+    function confirmNgAdd() {
+      const word = document.getElementById("ngWordInput").value.trim();
+      if (!word) return;
+      const raw = getNgRaw();
+      const existing = parseNgWords(raw);
+      if (!existing.includes(word)) {
+        const prefix = raw && !raw.endsWith("\n") ? "\n" : "";
+        setNgRaw(raw + prefix + word + "\n");
+      }
+      closeNgAddModal();
+      render();
+    }
+
+    // イベント設定
+    document.getElementById("programList").addEventListener("click", (e) => {
+      const li = e.target.closest(".item");
+      if (!li) return;
+      const id = li.dataset.id;
+      const item = allItems.find(x => x.id === id);
+      if (!item) return;
+
+      if (e.target.closest(".title-link")) {
+        const readSet = getReadSet();
+        readSet.add(id);
+        saveReadSet(readSet);
+        li.classList.add("read");
+        li.querySelector(".read-toggle").textContent = "未読に戻す";
+        if (unreadOnly) render();
+      } else if (e.target.closest(".read-toggle")) {
+        const readSet = getReadSet();
+        if (readSet.has(id)) readSet.delete(id);
+        else readSet.add(id);
+        saveReadSet(readSet);
+        render();
+      } else if (e.target.closest(".ng-btn")) {
+        openNgAddModal(item.title);
+      }
+    });
+
+    document.getElementById("searchInput").addEventListener("input", render);
+
+    document.getElementById("unreadOnlyBtn").addEventListener("click", (e) => {
+      unreadOnly = !unreadOnly;
+      e.target.classList.toggle("active", unreadOnly);
+      render();
+    });
+
+    document.getElementById("markAllReadBtn").addEventListener("click", () => {
+      const { visible } = getVisibleItems();
+      const readSet = getReadSet();
+      visible.forEach(item => readSet.add(item.id));
+      saveReadSet(readSet);
+      render();
+    });
+
+    document.getElementById("reloadBtn").addEventListener("click", loadFeed);
+
+    document.getElementById("ngWordInput").addEventListener("input", updateNgPreview);
+    document.getElementById("ngWordInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        confirmNgAdd();
+      } else if (e.key === "Escape") {
+        closeNgAddModal();
+      }
+    });
+    document.getElementById("ngUseFullBtn").addEventListener("click", () => {
+      const input = document.getElementById("ngWordInput");
+      input.value = currentOriginalTitle;
+      updateNgPreview();
+      input.focus();
+    });
+    document.getElementById("ngAddCancelBtn").addEventListener("click", closeNgAddModal);
+    document.getElementById("ngAddConfirmBtn").addEventListener("click", confirmNgAdd);
+
+    // NGリスト管理モーダル
+    document.getElementById("openNgListBtn").addEventListener("click", () => {
+      document.getElementById("ngListTextarea").value = getNgRaw();
+      document.getElementById("ngListModal").classList.add("open");
+    });
+    document.getElementById("ngListCancelBtn").addEventListener("click", () => {
+      document.getElementById("ngListModal").classList.remove("open");
+    });
+    document.getElementById("ngListSaveBtn").addEventListener("click", () => {
+      setNgRaw(document.getElementById("ngListTextarea").value);
+      document.getElementById("ngListModal").classList.remove("open");
+      render();
+    });
+
+    document.getElementById("exportNgBtn").addEventListener("click", () => {
+      const blob = new Blob([document.getElementById("ngListTextarea").value], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "ng_words.txt";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById("importNgBtn").addEventListener("click", () => {
+      document.getElementById("importFileInput").click();
+    });
+    document.getElementById("importFileInput").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        document.getElementById("ngListTextarea").value = reader.result;
+      };
+      reader.readAsText(file, "utf-8");
+      e.target.value = "";
+    });
+
+    // 背景クリックでモーダルを閉じる
+    document.querySelectorAll(".modal-backdrop").forEach(backdrop => {
+      backdrop.addEventListener("click", (e) => {
+        if (e.target === backdrop) backdrop.classList.remove("open");
+      });
+    });
+
+    loadFeed();
+  </script>
+</body>
+</html>
