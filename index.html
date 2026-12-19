@@ -243,6 +243,11 @@
       align-items: center;
       gap: 8px;
     }
+    .modal-footer-left {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
     .modal-footer-right {
       display: flex;
       gap: 8px;
@@ -286,7 +291,10 @@
       <input type="text" id="ngWordInput" placeholder="除外したい文字列を入力">
       <div class="preview-box" id="ngPreview"></div>
       <div class="modal-footer">
-        <button id="ngUseFullBtn">元タイトル全文に戻す</button>
+        <div class="modal-footer-left">
+          <button id="ngWithStationBtn">局名も付ける</button>
+          <button id="ngUseFullBtn">元タイトル全文に戻す</button>
+        </div>
         <div class="modal-footer-right">
           <button id="ngAddCancelBtn">キャンセル</button>
           <button class="primary" id="ngAddConfirmBtn">NG登録 (Enter)</button>
@@ -326,6 +334,7 @@
     let unreadOnly = false;
     let showThumb = localStorage.getItem(STORAGE_THUMB_KEY) !== "false";
     let currentOriginalTitle = "";
+    let currentStationAndProgram = "";
 
     function getNgRaw() {
       return localStorage.getItem(STORAGE_NG_KEY) || "";
@@ -376,12 +385,27 @@
       });
     }
 
-    function suggestNgWord(title) {
-      let s = title.trim();
+    // 「局名 - 番組名 - サブタイトル」の法則を優先して抽出する
+    function parseTitleCandidates(title) {
+      const trimmed = title.trim();
+      const parts = trimmed.split(" - ").map(p => p.trim()).filter(Boolean);
+
+      if (parts.length >= 2) {
+        return {
+          suggested: parts[1],
+          withStation: `${parts[0]} - ${parts[1]}`
+        };
+      }
+
+      // 「 - 」がない場合のフォールバック（話数やカッコを削る）
+      let s = trimmed;
       s = s.replace(/\s+(第[0-9０-９一二三四五六七八九十]+話|#\s*[0-9０-９]+|EP\.?\s*[0-9]+|Episode\s*[0-9]+|前編|後編|最終話|最終回).*$/i, "");
       s = s.replace(/\s*[「『【《（(].*$/, "");
       s = s.trim();
-      return s.length >= 2 ? s : title.trim();
+      return {
+        suggested: s.length >= 2 ? s : trimmed,
+        withStation: ""
+      };
     }
 
     function getVisibleItems() {
@@ -483,9 +507,15 @@
 
     function openNgAddModal(title) {
       currentOriginalTitle = title;
+      const candidates = parseTitleCandidates(title);
+      currentStationAndProgram = candidates.withStation;
+
       document.getElementById("ngOriginalTitle").textContent = title;
+      const stationBtn = document.getElementById("ngWithStationBtn");
+      stationBtn.style.display = currentStationAndProgram ? "inline-block" : "none";
+
       const input = document.getElementById("ngWordInput");
-      input.value = suggestNgWord(title);
+      input.value = candidates.suggested;
       updateNgPreview();
       document.getElementById("ngAddModal").classList.add("open");
       input.focus();
@@ -567,6 +597,13 @@
       } else if (e.key === "Escape") {
         closeNgAddModal();
       }
+    });
+    document.getElementById("ngWithStationBtn").addEventListener("click", () => {
+      if (!currentStationAndProgram) return;
+      const input = document.getElementById("ngWordInput");
+      input.value = currentStationAndProgram;
+      updateNgPreview();
+      input.focus();
     });
     document.getElementById("ngUseFullBtn").addEventListener("click", () => {
       const input = document.getElementById("ngWordInput");
