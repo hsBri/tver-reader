@@ -16,6 +16,7 @@
       --danger: #ff5c5c;
       --danger-bg: rgba(255, 92, 92, 0.14);
       --read-text: #6e6e6e;
+      --thumb-w: 128px;
     }
     * { box-sizing: border-box; }
     body {
@@ -80,6 +81,29 @@
       flex: 1;
       min-width: 180px;
     }
+    .thumb-size-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .thumb-size-wrap input[type="range"] {
+      width: 90px;
+      accent-color: var(--accent);
+      cursor: pointer;
+      margin: 0;
+    }
+    .thumb-size-val {
+      min-width: 38px;
+      text-align: right;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
     button {
       background: var(--surface);
       color: var(--text);
@@ -140,8 +164,9 @@
     .thumb-link {
       flex-shrink: 0;
       display: block;
-      width: 128px;
-      height: 72px;
+      width: var(--thumb-w);
+      max-width: 100%;
+      aspect-ratio: 16 / 9;
       border-radius: 4px;
       overflow: hidden;
       background: #2a2a2a;
@@ -255,7 +280,6 @@
     }
     @media (max-width: 600px) {
       .item { flex-wrap: wrap; align-items: flex-start; gap: 10px; }
-      .thumb-link { width: 96px; height: 54px; }
       .item-actions { width: 100%; justify-content: flex-end; }
     }
   </style>
@@ -271,6 +295,11 @@
         <input type="text" id="searchInput" class="search-box" placeholder="番組名を検索...">
         <button id="unreadOnlyBtn">未読のみ</button>
         <button id="thumbToggleBtn">サムネ表示</button>
+        <label class="thumb-size-wrap" id="thumbSizeWrap" title="サムネイルの横幅を調整">
+          <span>サイズ</span>
+          <input type="range" id="thumbSizeSlider" min="64" max="320" step="8" value="128">
+          <span class="thumb-size-val" id="thumbSizeVal">128px</span>
+        </label>
         <button id="markAllReadBtn">表示中をすべて既読</button>
         <button id="openNgListBtn">NGリスト管理</button>
         <button id="reloadBtn">再読み込み</button>
@@ -327,12 +356,16 @@
     const STORAGE_NG_KEY = "tver_reader_ng_raw_v1";
     const STORAGE_READ_KEY = "tver_reader_read_ids_v1";
     const STORAGE_THUMB_KEY = "tver_reader_show_thumb_v1";
+    const STORAGE_THUMB_SIZE_KEY = "tver_reader_thumb_size_v1";
     const MAX_READ_HISTORY = 2000;
 
     let allItems = [];
     let updatedAt = "";
     let unreadOnly = false;
     let showThumb = localStorage.getItem(STORAGE_THUMB_KEY) !== "false";
+    let thumbSize = parseInt(localStorage.getItem(STORAGE_THUMB_SIZE_KEY) || "128", 10);
+    if (isNaN(thumbSize) || thumbSize < 64 || thumbSize > 320) thumbSize = 128;
+
     let currentOriginalTitle = "";
     let currentStationAndProgram = "";
 
@@ -385,7 +418,6 @@
       });
     }
 
-    // 「局名 - 番組名 - サブタイトル」の法則を優先して抽出する
     function parseTitleCandidates(title) {
       const trimmed = title.trim();
       const parts = trimmed.split(" - ").map(p => p.trim()).filter(Boolean);
@@ -397,7 +429,6 @@
         };
       }
 
-      // 「 - 」がない場合のフォールバック（話数やカッコを削る）
       let s = trimmed;
       s = s.replace(/\s+(第[0-9０-９一二三四五六七八九十]+話|#\s*[0-9０-９]+|EP\.?\s*[0-9]+|Episode\s*[0-9]+|前編|後編|最終話|最終回).*$/i, "");
       s = s.replace(/\s*[「『【《（(].*$/, "");
@@ -429,10 +460,18 @@
       return { visible, ngCount, ngWordCount: ngWords.length };
     }
 
+    function applyThumbSize(size) {
+      thumbSize = size;
+      document.documentElement.style.setProperty("--thumb-w", `${size}px`);
+      document.getElementById("thumbSizeSlider").value = String(size);
+      document.getElementById("thumbSizeVal").textContent = `${size}px`;
+    }
+
     function updateThumbButtonState() {
       const btn = document.getElementById("thumbToggleBtn");
       btn.classList.toggle("active", showThumb);
       btn.textContent = showThumb ? "サムネ: ON" : "サムネ: OFF";
+      document.getElementById("thumbSizeWrap").style.display = showThumb ? "inline-flex" : "none";
     }
 
     function render() {
@@ -579,6 +618,12 @@
       render();
     });
 
+    document.getElementById("thumbSizeSlider").addEventListener("input", (e) => {
+      const size = parseInt(e.target.value, 10);
+      applyThumbSize(size);
+      localStorage.setItem(STORAGE_THUMB_SIZE_KEY, String(size));
+    });
+
     document.getElementById("markAllReadBtn").addEventListener("click", () => {
       const { visible } = getVisibleItems();
       const readSet = getReadSet();
@@ -657,6 +702,7 @@
       });
     });
 
+    applyThumbSize(thumbSize);
     updateThumbButtonState();
     loadFeed();
   </script>
