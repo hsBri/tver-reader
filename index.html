@@ -355,13 +355,14 @@
   <script>
     const STORAGE_NG_KEY = "tver_reader_ng_raw_v1";
     const STORAGE_READ_KEY = "tver_reader_read_ids_v1";
+    const STORAGE_UNREAD_ONLY_KEY = "tver_reader_unread_only_v1";
     const STORAGE_THUMB_KEY = "tver_reader_show_thumb_v1";
     const STORAGE_THUMB_SIZE_KEY = "tver_reader_thumb_size_v1";
     const MAX_READ_HISTORY = 2000;
 
     let allItems = [];
     let updatedAt = "";
-    let unreadOnly = false;
+    let unreadOnly = localStorage.getItem(STORAGE_UNREAD_ONLY_KEY) !== "false";
     let showThumb = localStorage.getItem(STORAGE_THUMB_KEY) !== "false";
     let thumbSize = parseInt(localStorage.getItem(STORAGE_THUMB_SIZE_KEY) || "128", 10);
     if (isNaN(thumbSize) || thumbSize < 64 || thumbSize > 320) thumbSize = 128;
@@ -465,6 +466,11 @@
       document.documentElement.style.setProperty("--thumb-w", `${size}px`);
       document.getElementById("thumbSizeSlider").value = String(size);
       document.getElementById("thumbSizeVal").textContent = `${size}px`;
+    }
+
+    function updateUnreadButtonState() {
+      const btn = document.getElementById("unreadOnlyBtn");
+      btn.classList.toggle("active", unreadOnly);
     }
 
     function updateThumbButtonState() {
@@ -605,9 +611,10 @@
 
     document.getElementById("searchInput").addEventListener("input", render);
 
-    document.getElementById("unreadOnlyBtn").addEventListener("click", (e) => {
+    document.getElementById("unreadOnlyBtn").addEventListener("click", () => {
       unreadOnly = !unreadOnly;
-      e.target.classList.toggle("active", unreadOnly);
+      localStorage.setItem(STORAGE_UNREAD_ONLY_KEY, String(unreadOnly));
+      updateUnreadButtonState();
       render();
     });
 
@@ -703,6 +710,7 @@
     });
 
     applyThumbSize(thumbSize);
+    updateUnreadButtonState();
     updateThumbButtonState();
     loadFeed();
   </script>
