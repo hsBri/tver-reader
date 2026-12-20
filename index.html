@@ -223,6 +223,7 @@
       justify-content: center;
       padding: 16px;
       z-index: 100;
+      overflow-y: auto;
     }
     .modal-backdrop.open { display: flex; }
     .modal {
@@ -255,7 +256,7 @@
     }
     .preview-box {
       font-size: 0.84rem;
-      margin-bottom: 12px;
+      margin-top: 12px;
       padding: 8px 10px;
       background: var(--surface);
       border-radius: 6px;
@@ -282,6 +283,7 @@
     @media (max-width: 600px) {
       .item { flex-wrap: wrap; align-items: flex-start; gap: 10px; }
       .item-actions { width: 100%; justify-content: flex-end; }
+      .modal-backdrop { align-items: flex-start; padding-top: 16px; }
     }
   </style>
 </head>
@@ -319,7 +321,6 @@
       <h2>NGワードを追加</h2>
       <div class="modal-desc">元タイトル: <span id="ngOriginalTitle"></span></div>
       <input type="text" id="ngWordInput" placeholder="除外したい文字列を入力">
-      <div class="preview-box" id="ngPreview"></div>
       <div class="modal-footer">
         <div class="modal-footer-left">
           <button id="ngWithStationBtn">局名も付ける</button>
@@ -330,6 +331,7 @@
           <button class="primary" id="ngAddConfirmBtn">NG登録 (Enter)</button>
         </div>
       </div>
+      <div class="preview-box" id="ngPreview"></div>
     </div>
   </div>
 
@@ -564,7 +566,12 @@
       input.value = candidates.suggested;
       updateNgPreview();
       document.getElementById("ngAddModal").classList.add("open");
-      input.focus();
+
+      // スマホ等のタッチ端末ではキーボードが勝手に開かないようにする
+      const isTouchDevice = window.matchMedia("(pointer: coarse)").matches;
+      if (!isTouchDevice) {
+        input.focus();
+      }
     }
 
     function closeNgAddModal() {
@@ -656,13 +663,11 @@
       const input = document.getElementById("ngWordInput");
       input.value = currentStationAndProgram;
       updateNgPreview();
-      input.focus();
     });
     document.getElementById("ngUseFullBtn").addEventListener("click", () => {
       const input = document.getElementById("ngWordInput");
       input.value = currentOriginalTitle;
       updateNgPreview();
-      input.focus();
     });
     document.getElementById("ngAddCancelBtn").addEventListener("click", closeNgAddModal);
     document.getElementById("ngAddConfirmBtn").addEventListener("click", confirmNgAdd);
