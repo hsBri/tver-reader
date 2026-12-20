@@ -338,9 +338,9 @@
   <!-- NGリスト管理モーダル -->
   <div class="modal-backdrop" id="ngListModal">
     <div class="modal">
-      <h2>NGリスト管理（1行に1ワード / #でコメント）</h2>
-      <div class="modal-desc">既存の ng_words.txt をそのまま貼り付けて保存できます。データはこのブラウザに保存されます。</div>
-      <textarea id="ngListTextarea" placeholder="# ドラマ系&#10;中国ドラマ&#10;韓国ドラマ"></textarea>
+      <h2>NGリスト管理（1行に1ワード）</h2>
+      <div class="modal-desc">1行につき1つのNGワードを入力します。データはこのブラウザに保存されます。</div>
+      <textarea id="ngListTextarea" placeholder="中国ドラマ&#10;韓国ドラマ"></textarea>
       <div class="modal-footer">
         <div style="display:flex; gap:6px; flex-wrap:wrap;">
           <button id="exportNgBtn">テキスト保存</button>
@@ -385,7 +385,7 @@
       return rawText
         .split(/\r?\n/)
         .map(line => line.trim())
-        .filter(line => line && !line.startsWith("#"));
+        .filter(Boolean);
     }
 
     function getReadSet() {
@@ -567,7 +567,6 @@
       updateNgPreview();
       document.getElementById("ngAddModal").classList.add("open");
 
-      // スマホ等のタッチ端末ではキーボードが勝手に開かないようにする
       const isTouchDevice = window.matchMedia("(pointer: coarse)").matches;
       if (!isTouchDevice) {
         input.focus();
@@ -670,55 +669,4 @@
       updateNgPreview();
     });
     document.getElementById("ngAddCancelBtn").addEventListener("click", closeNgAddModal);
-    document.getElementById("ngAddConfirmBtn").addEventListener("click", confirmNgAdd);
-
-    document.getElementById("openNgListBtn").addEventListener("click", () => {
-      document.getElementById("ngListTextarea").value = getNgRaw();
-      document.getElementById("ngListModal").classList.add("open");
-    });
-    document.getElementById("ngListCancelBtn").addEventListener("click", () => {
-      document.getElementById("ngListModal").classList.remove("open");
-    });
-    document.getElementById("ngListSaveBtn").addEventListener("click", () => {
-      setNgRaw(document.getElementById("ngListTextarea").value);
-      document.getElementById("ngListModal").classList.remove("open");
-      render();
-    });
-
-    document.getElementById("exportNgBtn").addEventListener("click", () => {
-      const blob = new Blob([document.getElementById("ngListTextarea").value], { type: "text/plain;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "ng_words.txt";
-      a.click();
-      URL.revokeObjectURL(url);
-    });
-
-    document.getElementById("importNgBtn").addEventListener("click", () => {
-      document.getElementById("importFileInput").click();
-    });
-    document.getElementById("importFileInput").addEventListener("change", (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = () => {
-        document.getElementById("ngListTextarea").value = reader.result;
-      };
-      reader.readAsText(file, "utf-8");
-      e.target.value = "";
-    });
-
-    document.querySelectorAll(".modal-backdrop").forEach(backdrop => {
-      backdrop.addEventListener("click", (e) => {
-        if (e.target === backdrop) backdrop.classList.remove("open");
-      });
-    });
-
-    applyThumbSize(thumbSize);
-    updateUnreadButtonState();
-    updateThumbButtonState();
-    loadFeed();
-  </script>
-</body>
-</html>
+    document.getElementById("ngAddConfirmBtn").addEventListener("click", confirmNg
