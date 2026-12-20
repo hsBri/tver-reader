@@ -1,7 +1,807 @@
 {
-  "updatedAt": "2026-12-20 11:06 JST",
-  "count": 363,
+  "updatedAt": "2026-12-20 17:32 JST",
+  "count": 463,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epny714akn",
+      "title": "TOKYO MX - スケバン刑事Ⅱ少女鉄仮面伝説 - 第30話「第二部激動編！帰って来た影の総統」",
+      "link": "https://tver.jp/episodes/epny714akn",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epny714akn.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3ng2a189",
+      "title": "フジテレビ - 全日本フィギュア2026特別編『ミライ、覚醒。』 - ミライ女子編 -Golden Pride-",
+      "link": "https://tver.jp/episodes/ep3ng2a189",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3ng2a189.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epvymjr9lu",
+      "title": "テレビ大阪 - やすとものどこいこ！？ - すっちー＆千葉公平の新喜劇コンビとお買い物！",
+      "link": "https://tver.jp/episodes/epvymjr9lu",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvymjr9lu.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epm4o4ahbi",
+      "title": "ABCテレビ - M-1グランプリ 2026 - M-1グランプリ開幕直前SP～敗者復活戦会場から徹底考察＆生リポート～",
+      "link": "https://tver.jp/episodes/epm4o4ahbi",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm4o4ahbi.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epfoogfq82",
+      "title": "BS12 トゥエルビ - 中国ドラマ「愛しているのに」 - 第４話　引き止めたい友達",
+      "link": "https://tver.jp/episodes/epfoogfq82",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfoogfq82.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8xwfjouu",
+      "title": "BS12 トゥエルビ - 中国ドラマ「愛しているのに」 - 第３話　僕らはただの友達？",
+      "link": "https://tver.jp/episodes/ep8xwfjouu",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8xwfjouu.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eppzhnplki",
+      "title": "BSフジ - プライムニュース - 河野太郎氏が陸自隊員死亡事件そして高市外交を本音で語る",
+      "link": "https://tver.jp/episodes/eppzhnplki",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppzhnplki.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epe5riekac",
+      "title": "テレビ大阪 - 関西リーダー列伝　～キーパーソンの成功秘話～ - 鮮度がごちそう！関西限定回転寿司「大起水産」独自戦略と舞台裏",
+      "link": "https://tver.jp/episodes/epe5riekac",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe5riekac.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epzfgkqw3a",
+      "title": "仙台放送 - とろサーモン村田とソラシド本坊のアウトドア日和 - 第149回 新企画「ありもの飯」キャンプ場にあるもので料理「キムチちくわチーズサンド」＜大衡村編 Part2＞",
+      "link": "https://tver.jp/episodes/epzfgkqw3a",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzfgkqw3a.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3dgr16w0",
+      "title": "フジテレビ - ザ・ノンフィクション - 人生を生き直す占い師 後編～消えた母を捜して",
+      "link": "https://tver.jp/episodes/ep3dgr16w0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3dgr16w0.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epck9xbqb0",
+      "title": "カンテレ - マルコポロリ！ - 【2週連続！後編】第4回マルコポロリ-1グランプリ!! ランジャタイ国崎推薦の男が大暴れ！あの“特別ユニット”も緊急参戦！",
+      "link": "https://tver.jp/episodes/epck9xbqb0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epck9xbqb0.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9dva7upl",
+      "title": "カンテレ - 居残りポロリ - 【TVer限定】収録の裏話やこぼれ話をほぼノーカットでお届け！ウエストランド井口&黒帯大西&口笛なるお",
+      "link": "https://tver.jp/episodes/ep9dva7upl",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9dva7upl.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epr55i5v92",
+      "title": "MBS - サントリー１万人の第九2026～1万人でフロイデを贈る日～ - サントリー１万人の第九2026～1万人でフロイデを贈る日～",
+      "link": "https://tver.jp/episodes/epr55i5v92",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr55i5v92.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep23kxnu8b",
+      "title": "TVQ九州放送 - ブルーリバーの望むところだ！ - 今年のスベり納め！駆け抜けろS-1グランプリ",
+      "link": "https://tver.jp/episodes/ep23kxnu8b",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep23kxnu8b.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epkd89p2u7",
+      "title": "日テレ - 俺たちの箱根駅伝 - 【解説放送版】#10 最終話 たすきを繋げ!!涙のラストラン　池井戸潤原作",
+      "link": "https://tver.jp/episodes/epkd89p2u7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkd89p2u7.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epfcsilq7s",
+      "title": "フジテレビ - なりゆき街道旅 - かたせ梨乃と冬の味覚食べ尽くしの秋田の旅",
+      "link": "https://tver.jp/episodes/epfcsilq7s",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfcsilq7s.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep51gd2krp",
+      "title": "日テレ - メシドラ　～兼近＆真之介のグルメドライブ～ - モデル出身俳優・谷原章介 情報番組のMCを始めた時の(秘)話&子育て論も",
+      "link": "https://tver.jp/episodes/ep51gd2krp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep51gd2krp.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ept2hwhzny",
+      "title": "ABCテレビ - 華丸丼と大吉麺 - 東京屈指の「安くてうまい」グルメタウン・亀戸編第2回！「アルコールに寛容」（by大吉）な街が酒飲みおじさんを誘惑する！？",
+      "link": "https://tver.jp/episodes/ept2hwhzny",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept2hwhzny.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epg5781h7s",
+      "title": "Daiichi-TV - 日曜もペコリーノ - ★浜松市天竜区をのんびり散歩～驚き！テントやシートが便利小物に変身！？",
+      "link": "https://tver.jp/episodes/epg5781h7s",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg5781h7s.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eper9lnnjr",
+      "title": "KKTくまもと県民テレビ - 高橋愛の韓国よくばりトリップ！～釜山＆安東グルメ大満喫～ - 高橋愛の韓国よくばりトリップ～釜山＆安東グルメ大満喫～",
+      "link": "https://tver.jp/episodes/eper9lnnjr",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eper9lnnjr.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2st69a9r",
+      "title": "読売テレビ - 草彅やすともの うさぎとかめ - 完結編ニューヨーク＆ボストンSP",
+      "link": "https://tver.jp/episodes/ep2st69a9r",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2st69a9r.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep41w0znmz",
+      "title": "TBS - 週刊さんまとマツコ - 翔工務店 第7弾 後半戦",
+      "link": "https://tver.jp/episodes/ep41w0znmz",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep41w0znmz.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epiof8fpbw",
+      "title": "BS10 - マネして踊って！DANCE TRAIN - #41 EXILE TETSUYA&岩谷翔吾が番組史上最高齢！90歳超えシニアと名曲ダンス！",
+      "link": "https://tver.jp/episodes/epiof8fpbw",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiof8fpbw.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epdtbqkkmh",
+      "title": "南海放送 - ミズタのレシピ！ - #126　お望みクッキングin韓国のレシピ",
+      "link": "https://tver.jp/episodes/epdtbqkkmh",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdtbqkkmh.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7xl99aye",
+      "title": "ABCテレビ - 新婚さんいらっしゃい！ - 2週連続放送！美術教師の夫と結婚した元教え子の妻　先生への尊敬が恋心に…心を射止めた詩的なメッセージ！",
+      "link": "https://tver.jp/episodes/ep7xl99aye",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7xl99aye.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3m5winj2",
+      "title": "BSフジ - いつまでも郁恵ちゃんと呼ばせて - ～夏のお嬢さん デビュー50周年記念スペシャル～",
+      "link": "https://tver.jp/episodes/ep3m5winj2",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3m5winj2.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep929g3h67",
+      "title": "KBCテレビ - ぼる部屋 - 船の上で夜ご飯！ 屋形船で中洲の夜景を眺めながら水たきを！",
+      "link": "https://tver.jp/episodes/ep929g3h67",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep929g3h67.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epib1b0pvb",
+      "title": "テレビ大阪 - 発見!!食遺産 ＃あなたのレシピ残させてください - 【高島市・赤かぶ】ほくほく甘い！冬にぴったり本格キーマカレー",
+      "link": "https://tver.jp/episodes/epib1b0pvb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epib1b0pvb.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epdy2w1cxs",
+      "title": "日テレ - スクール革命！ - なぜそうなった?身近なモノの「由来」クイズ",
+      "link": "https://tver.jp/episodes/epdy2w1cxs",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdy2w1cxs.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqk6qs8yr",
+      "title": "読売テレビ - 上沼・高田のクギズケ！ - 上沼熱唱！クリスマス定番名曲▽年末年始の帰省事情",
+      "link": "https://tver.jp/episodes/epqk6qs8yr",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqk6qs8yr.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epz01qjm0o",
+      "title": "読売テレビ - FOGDOG - 第５話「狐狗狸（こっくり）さんと愛の七不思義」",
+      "link": "https://tver.jp/episodes/epz01qjm0o",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz01qjm0o.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eppkbdg2pq",
+      "title": "読売テレビ - シークレット同盟 - #5 仕組まれたデート…絶叫と永遠の決別",
+      "link": "https://tver.jp/episodes/eppkbdg2pq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppkbdg2pq.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0sg62dl9",
+      "title": "読売テレビ - 彼女がそれも愛と呼ぶなら - #8【愛の正解】",
+      "link": "https://tver.jp/episodes/ep0sg62dl9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0sg62dl9.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epyljc2c5w",
+      "title": "日テレ - 最後の弁護人 - 第6話　予告された殺人／私は殺される…裁判中に消えた証人の謎",
+      "link": "https://tver.jp/episodes/epyljc2c5w",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyljc2c5w.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epykzgwsog",
+      "title": "日テレ - サバイバル・ウェディング - 第6話",
+      "link": "https://tver.jp/episodes/epykzgwsog",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epykzgwsog.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epya8w5ybm",
+      "title": "tbc - サンドのぼんやり～ぬTV - マエケンがぼんやり～ぬにやってきた！！",
+      "link": "https://tver.jp/episodes/epya8w5ybm",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epya8w5ybm.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxs579y41",
+      "title": "RBC - ブラマヨ小杉の沖縄ゲンセキMAP - ハンドボール界のゲンセキ",
+      "link": "https://tver.jp/episodes/epxs579y41",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxs579y41.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxriruieh",
+      "title": "日テレ - 肝臓を奪われた妻 - #08　ついに…ラスボスが動き出す！！",
+      "link": "https://tver.jp/episodes/epxriruieh",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxriruieh.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxjvqngjg",
+      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第13節ダイジェスト",
+      "link": "https://tver.jp/episodes/epxjvqngjg",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxjvqngjg.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxi43bwfz",
+      "title": "CBCテレビ - トガリビト　熱量に、ふれる - 第11回「ジビエ×豊田市足助町」",
+      "link": "https://tver.jp/episodes/epxi43bwfz",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxi43bwfz.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epx8go09ei",
+      "title": "日テレ - 世界一難しい恋 - 第6話",
+      "link": "https://tver.jp/episodes/epx8go09ei",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx8go09ei.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epww8rw9o9",
+      "title": "TBS - 夜行観覧車 - 第２話 美しい街に隠された秘密…謎の失踪",
+      "link": "https://tver.jp/episodes/epww8rw9o9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epww8rw9o9.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epwcelp7ck",
+      "title": "日テレ - 35歳の少女 - 第6話",
+      "link": "https://tver.jp/episodes/epwcelp7ck",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwcelp7ck.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epw5lbjku8",
+      "title": "日テレ - 完全不倫 ― 隠す美学、暴く覚悟 ― - #6 新章突入！離婚の決断を委ねられた夫。決断を待つ妻の覚悟—迫り来る新たなワナ",
+      "link": "https://tver.jp/episodes/epw5lbjku8",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw5lbjku8.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epw497wa4n",
+      "title": "日テレ - 家庭教師のトラコ - #6 人は愛で動くのか、お金で動くのか？",
+      "link": "https://tver.jp/episodes/epw497wa4n",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw497wa4n.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epvsxmeri7",
+      "title": "TBS - フェルマーの料理 - ＃７ 完璧を、トラウマを、神を超えろ",
+      "link": "https://tver.jp/episodes/epvsxmeri7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvsxmeri7.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epusqdvvkn",
+      "title": "CBCテレビ - ともだちたまご - 大ブレイクひょうろく！唯一自宅に招いた女性は三上悠亜！？",
+      "link": "https://tver.jp/episodes/epusqdvvkn",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epusqdvvkn.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epum5fvoq4",
+      "title": "日テレ - 肝臓を奪われた妻 - #06　復讐が、連鎖していく！",
+      "link": "https://tver.jp/episodes/epum5fvoq4",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epum5fvoq4.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epuhgspvv4",
+      "title": "日テレ - 恋です！〜ヤンキー君と白杖ガール〜 - 【解説放送版】第6話　キズナ",
+      "link": "https://tver.jp/episodes/epuhgspvv4",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuhgspvv4.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eptruk68fw",
+      "title": "BS-TBS - 関口宏の一番新しい近現代史 - ベトナム戦争",
+      "link": "https://tver.jp/episodes/eptruk68fw",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptruk68fw.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ept71exnla",
+      "title": "BS-TBS - ラーメンを食べる。 - 絶品！トリプルスープの旨味ソバ×財木琢磨",
+      "link": "https://tver.jp/episodes/ept71exnla",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept71exnla.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epszv40e2t",
+      "title": "TSCテレビせとうち - スタートアップテラス特別編　これが地方発スタートアップ　３つの壁の壊し方 - スタートアップテラス特別編　これが地方発スタートアップ　３つの壁の壊し方",
+      "link": "https://tver.jp/episodes/epszv40e2t",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epszv40e2t.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eprcdidf4jr",
+      "title": "日テレ - 学校じゃ教えられない！ - 第6話",
+      "link": "https://tver.jp/episodes/eprcdidf4jr",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprcdidf4jr.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epr7a0y1nl",
+      "title": "日テレ - 雲の階段 - 第6話",
+      "link": "https://tver.jp/episodes/epr7a0y1nl",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr7a0y1nl.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqr1rrqniu",
+      "title": "日テレ - HUNTER×HUNTER - 第35話　セイカク×ナ×ゴウカク",
+      "link": "https://tver.jp/episodes/epqr1rrqniu",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqr1rrqniu.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqqfsycw4",
+      "title": "日テレ - お迎えデス。 - #6",
+      "link": "https://tver.jp/episodes/epqqfsycw4",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqqfsycw4.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqo1grkrf",
+      "title": "tysテレビ山口 - あとはスターにお任せします。 - じゅんいちダビッドソンの先祖は毛利元就の家臣！？",
+      "link": "https://tver.jp/episodes/epqo1grkrf",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqo1grkrf.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqb83sxyv",
+      "title": "日テレ - D×D - Crisis:6 悪霊は姿を変えて天使を襲う！",
+      "link": "https://tver.jp/episodes/epqb83sxyv",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqb83sxyv.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epq2mw7a4g",
+      "title": "日テレ - Q10 - 第6話",
+      "link": "https://tver.jp/episodes/epq2mw7a4g",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq2mw7a4g.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epq21t32vy",
+      "title": "RCCテレビ - ファ～！時々バーディ！！今日イチだしちゃお！ - キラ星輝く福山③ゲストチーム2打リード…ショートの攻防",
+      "link": "https://tver.jp/episodes/epq21t32vy",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq21t32vy.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epptq0qocq",
+      "title": "日テレ - 貧乏男子　ボンビーメン - 第6話「ボンビーメン借金返済!?」",
+      "link": "https://tver.jp/episodes/epptq0qocq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epptq0qocq.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epp4qs4o9a",
+      "title": "RCCテレビ - レンタルクロちゃん シーズン２５ - 親友・松浦選手とＧⅠを盛り上げるしん！",
+      "link": "https://tver.jp/episodes/epp4qs4o9a",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp4qs4o9a.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epp3du5k41",
+      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第15節ダイジェスト",
+      "link": "https://tver.jp/episodes/epp3du5k41",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp3du5k41.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epokdxb8ib",
+      "title": "HBC - キタコイ - 浅倉樹々、まるでチョコ！？未体験の発酵飲料で食事体験を豊かに",
+      "link": "https://tver.jp/episodes/epokdxb8ib",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epokdxb8ib.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epn1w53zdt",
+      "title": "TBS - 報道特集 - “私的訓練”で陸上自衛官が死亡　実態は？",
+      "link": "https://tver.jp/episodes/epn1w53zdt",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn1w53zdt.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epmhdd2c2s",
+      "title": "日テレ - 潜入兄妹 特殊詐欺特命捜査官 - 第6話「兄妹、逢う。」",
+      "link": "https://tver.jp/episodes/epmhdd2c2s",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmhdd2c2s.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epmdemo9th",
+      "title": "ABCテレビ - dreamland - 10話「バーニング・マン」",
+      "link": "https://tver.jp/episodes/epmdemo9th",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmdemo9th.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epmc12n1nj",
+      "title": "日テレ - コントが始まる - #6",
+      "link": "https://tver.jp/episodes/epmc12n1nj",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmc12n1nj.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplx3nm102",
+      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第14節ダイジェスト",
+      "link": "https://tver.jp/episodes/eplx3nm102",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplx3nm102.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplp3sy6ek",
+      "title": "RCCテレビ - アインシュタインの出没！ひな壇団 - こんなの初めてグルメを堪能しタインじゃ！",
+      "link": "https://tver.jp/episodes/eplp3sy6ek",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplp3sy6ek.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplj9cvwc6",
+      "title": "日テレ - 闘牌伝説アカギ 闇に舞い降りた天才 - 第4話 本物の無頼",
+      "link": "https://tver.jp/episodes/eplj9cvwc6",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplj9cvwc6.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjuyeqz6u",
+      "title": "MBS - 京都知新 - ＃535「北出金作商店・北出幸裕／Cafeギアデ 店長・若林咲希」",
+      "link": "https://tver.jp/episodes/epjuyeqz6u",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjuyeqz6u.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjhhtaevd",
+      "title": "日テレ - ぼくたちん家 - #6「両想いってことで、いいですか?」",
+      "link": "https://tver.jp/episodes/epjhhtaevd",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjhhtaevd.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epixdrx2f7",
+      "title": "BSよしもと - 若手創作落語の会～よしもと若手噺家による創作落語バトル！～ - 【上方若手の爆笑創作落語】桂三実「早口言葉が邪魔をする」／林家愛染「噺家オリンピック」#12",
+      "link": "https://tver.jp/episodes/epixdrx2f7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epixdrx2f7.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epgkq0aj47",
+      "title": "テレ東 - 種から植えるTV - 第241回 2026年振り返り！雨ニモ負ケズ頑張った！「思い出はいつの日も雨SP」",
+      "link": "https://tver.jp/episodes/epgkq0aj47",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgkq0aj47.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epgasvbtlk",
+      "title": "日テレ - 完全不倫 ― 隠す美学、暴く覚悟 ― - #8 やり直すことを決意した夫婦―“友情の崩壊”と結ばれた“不倫同盟”",
+      "link": "https://tver.jp/episodes/epgasvbtlk",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgasvbtlk.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epekjuifii",
+      "title": "日テレ - ど根性ガエル - #6",
+      "link": "https://tver.jp/episodes/epekjuifii",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epekjuifii.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epdrda8i83",
+      "title": "日テレ - リバーサルオーケストラ - #6　恋が動き出す！情熱のカルメン本番！！",
+      "link": "https://tver.jp/episodes/epdrda8i83",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdrda8i83.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epddnwo2x8",
+      "title": "TBS - ライオンの隠れ家 - 第８話 姉の覚悟…そして別れのとき",
+      "link": "https://tver.jp/episodes/epddnwo2x8",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epddnwo2x8.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epcm1h2pcn",
+      "title": "日テレ - ダンダリン 労働基準監督官 - 第6話",
+      "link": "https://tver.jp/episodes/epcm1h2pcn",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcm1h2pcn.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epbt2osrbp",
+      "title": "日テレ - 初恋の悪魔 - ＃6",
+      "link": "https://tver.jp/episodes/epbt2osrbp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbt2osrbp.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epb2kroqlp",
+      "title": "TBS - 名もなき毒 - 第２話「蘇る28年前の記憶ー誘拐犯の正体」",
+      "link": "https://tver.jp/episodes/epb2kroqlp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb2kroqlp.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epa8ixormp",
+      "title": "日テレ - 愛してたって、秘密はある。 - 第6話",
+      "link": "https://tver.jp/episodes/epa8ixormp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa8ixormp.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9zyrqv8g",
+      "title": "日テレ - 親バカ青春白書 - 第6話",
+      "link": "https://tver.jp/episodes/ep9zyrqv8g",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9zyrqv8g.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep907imwd7",
+      "title": "日テレ - 完全不倫 ― 隠す美学、暴く覚悟 ― - #7 ついに夫が離婚を決意!?不倫をした妻の真意――突然の危険な訪問者とは?",
+      "link": "https://tver.jp/episodes/ep907imwd7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep907imwd7.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8dzxm0fs",
+      "title": "BS-TBS - おんな酒場放浪記 - 関内「たらふくちゃん」",
+      "link": "https://tver.jp/episodes/ep8dzxm0fs",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8dzxm0fs.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep891v3i9f",
+      "title": "日テレ - 闘牌伝説アカギ 闇に舞い降りた天才 - 第3話 異端の策略",
+      "link": "https://tver.jp/episodes/ep891v3i9f",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep891v3i9f.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep84pc4pwd",
+      "title": "MRT宮崎放送 - はなわ＆JOYの宮崎・勝負メシ！世界を制したスターも通う絶品グルメ - あのレジェンドも愛したグルメをご紹介！",
+      "link": "https://tver.jp/episodes/ep84pc4pwd",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep84pc4pwd.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep78xogotu",
+      "title": "TBS - 下剋上受験 - 第７話 遺伝するのは魂だ！娘の反抗期対処法！",
+      "link": "https://tver.jp/episodes/ep78xogotu",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep78xogotu.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6y3u30vv",
+      "title": "日テレ - 恋です！〜ヤンキー君と白杖ガール〜 - 第6話　キズナ",
+      "link": "https://tver.jp/episodes/ep6y3u30vv",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6y3u30vv.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6laslvs0",
+      "title": "日テレ - 肝臓を奪われた妻 - #07　醜悪な女のバトル！",
+      "link": "https://tver.jp/episodes/ep6laslvs0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6laslvs0.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep68cnxeba",
+      "title": "日テレ - 美味しんぼ - 第24話 鮎のふるさと",
+      "link": "https://tver.jp/episodes/ep68cnxeba",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep68cnxeba.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5v242w4t",
+      "title": "tbc - ヒーローインタビュー - 合気道師範　白川竜次",
+      "link": "https://tver.jp/episodes/ep5v242w4t",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5v242w4t.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4io42358",
+      "title": "日テレ - ムチャブリ！わたしが社長になるなんて - 第6話",
+      "link": "https://tver.jp/episodes/ep4io42358",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4io42358.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep48tmzge1",
+      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第15節ダイジェスト",
+      "link": "https://tver.jp/episodes/ep48tmzge1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep48tmzge1.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep41d63nkq",
+      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第14節ダイジェスト",
+      "link": "https://tver.jp/episodes/ep41d63nkq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep41d63nkq.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2x9nveje",
+      "title": "日テレ - ザ・ファブル - 第19話　ウソと嘘…。",
+      "link": "https://tver.jp/episodes/ep2x9nveje",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2x9nveje.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2uegm4hv4",
+      "title": "日テレ - HUNTER×HUNTER - 第34話　ジツリョク×デ×セツジョク",
+      "link": "https://tver.jp/episodes/ep2uegm4hv4",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2uegm4hv4.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2qd374h9",
+      "title": "日テレ - 視覚探偵 日暮旅人 - 第6話",
+      "link": "https://tver.jp/episodes/ep2qd374h9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2qd374h9.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2psyf0q7",
+      "title": "RKB毎日放送 - 華丸の「先生！染まりんしゃったね...。」 - ムー改造計画",
+      "link": "https://tver.jp/episodes/ep2psyf0q7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2psyf0q7.jpg?v=5",
+      "fetchedAt": "2026-12-20T17:32:36.552071+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/epjmsjr8vx",
       "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【ゴルフバッグ】≪2打縮まる！≫砲台…急斜面…激ムズアプローチ攻略法！＆つま先あがり対策再び！(♯153）",
