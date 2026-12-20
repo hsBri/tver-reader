@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>使い方 - TVer 新着リーダー</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      --bg: #121212;
+      --surface: #1e1e1e;
+      --surface-hover: #282828;
+      --border: #333;
+      --text: #e8e8e8;
+      --text-muted: #a0a0a0;
+      --accent: #3ea6ff;
+      --danger: #ff5c5c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(18, 18, 18, 0.95);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    h1 {
+      font-size: 1.15rem;
+      margin: 0;
+    }
+    .back-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .back-btn:hover { opacity: 0.9; }
+    main {
+      padding: 20px 16px 56px;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 1.05rem;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+    }
+    p {
+      margin: 0 0 10px;
+      font-size: 0.93rem;
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 0.93rem;
+    }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    .badge {
+      display: inline-block;
+      background: #2a2a2a;
+      border: 1px solid #444;
+      border-radius: 4px;
+      padding: 1px 7px;
+      font-size: 0.82rem;
+      color: var(--text);
+      margin: 0 2px;
+    }
+    .badge-ng {
+      color: var(--danger);
+      border-color: rgba(255, 92, 92, 0.45);
+      background: rgba(255, 92, 92, 0.14);
+    }
+    .note {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      background: #161616;
+      border-left: 3px solid var(--accent);
+      padding: 10px 12px;
+      border-radius: 0 6px 6px 0;
+      margin-top: 10px;
+    }
+    .footer-nav {
+      text-align: center;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>TVer 新着リーダー の使い方</h1>
+      <a class="back-btn" href="./">リーダーに戻る</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>このリーダーについて</h2>
+      <p>TVerの新着配信番組を一覧でチェックし、見ない番組をNGワードでどんどん非表示にしていける非公式リーダーです。</p>
+      <ul>
+        <li><strong>会員登録・ログイン不要：</strong>開くだけですぐに使えます。</li>
+        <li><strong>直近7日分を自動蓄積：</strong>番組データは約1時間ごとに自動更新され、過去7日以内の新着が一覧に残ります（混雑状況により更新間隔が前後する場合があります）。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>基本的な見方・操作</h2>
+      <ul>
+        <li><strong>番組を見る：</strong>番組タイトルまたはサムネイルをクリックすると、TVerの視聴ページが新しいタブで開き、その番組は自動で「既読」になります。</li>
+        <li><span class="badge">未読のみ</span>：未読の番組だけを表示します（初期設定はON）。チェック済みの番組を見返したいときにOFFにしてください。</li>
+        <li><span class="badge">既読</span> / <span class="badge">表示中をすべて既読</span>：見ないけれどNGにはしない番組を既読にして一覧から片付けられます。</li>
+        <li><span class="badge">サムネ: ON</span> と <strong>サイズスライダー</strong>：サムネイルの表示切り替えと、横幅（64px〜320px）の調整ができます。</li>
+        <li><strong>番組名を検索：</strong>表示中の未除外番組からキーワードで絞り込めます。</li>
+        <li><span class="badge">再読み込み</span>：最新の番組データを再取得します。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>NGワード機能の使い方</h2>
+      <p>興味のない番組やジャンルを登録しておくと、今後の新着も含めて自動で非表示になります。</p>
+      <ul>
+        <li><strong>番組からワンタッチ登録：</strong>各番組の横にある <span class="badge badge-ng">NG</span> ボタンを押すと、タイトルから<strong>番組名部分だけを自動抽出</strong>した状態で登録画面が開きます。</li>
+        <li><strong>巻き込みチェック：</strong>登録画面の下に「現在の全番組のうち何件が除外されるか」が表示されるため、短い単語で関係ない番組まで消してしまわないか確認できます。</li>
+        <li><span class="badge">局名も付ける</span>：短い番組名で他の番組を巻き込みそうなときは、このボタンで「放送局 - 番組名」の形に切り替えられます。</li>
+        <li><span class="badge">元タイトル全文に戻す</span>：特定の回だけ除外したいときや、自動抽出をやり直したいときに使います。</li>
+        <li><strong>PCでの高速登録：</strong>PCでは <span class="badge badge-ng">NG</span> ボタンのあと <strong>Enterキー</strong> を押すだけで即座に登録できます。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>NGリストの管理・バックアップ</h2>
+      <ul>
+        <li><span class="badge">NGリスト管理</span> を開くと、登録済みのNGワードを一覧で直接編集できます（<strong>1行につき1ワード</strong>、部分一致で除外されます）。</li>
+        <li><span class="badge">テキスト保存</span>：現在のNGリストを <code>ng_words.txt</code> として保存します。バックアップや別端末への引っ越しに使えます。</li>
+        <li><span class="badge">ファイル読込</span>：保存したテキストファイルを読み込んで反映します。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>データの保存先と注意点</h2>
+      <ul>
+        <li><strong>ブラウザ内に保存されます：</strong>NGリスト・既読状態・表示設定は、すべてお使いのブラウザ内（localStorage）に保存されます。他の利用者には見えません。</li>
+        <li><strong>端末間の自動同期はありません：</strong>PCとスマホなど別々の端末で使う場合、それぞれのブラウザごとに保存されます。NGリストを移したい場合は <span class="badge">テキスト保存</span> → <span class="badge">ファイル読込</span> をご利用ください。</li>
+        <li><strong>データ消失に注意：</strong>ブラウザのサイトデータ（キャッシュ・Cookie等）を削除したり、シークレットモードで使ったりするとNGリストや既読履歴が消えます。NGリストが増えてきたら定期的に <span class="badge">テキスト保存</span> で控えておくと安心です。</li>
+      </ul>
+      <div class="note">
+        <strong>画面が「読み込み中...」のまま動かないとき：</strong>アップデート直後などにブラウザの古いキャッシュが残ることがあります。PCなら <code>Ctrl + Shift + R</code>（Macは <code>Cmd + Shift + R</code>）、スマホならタブを開き直すか再読み込みをお試しください。
+      </div>
+    </section>
+
+    <div class="footer-nav">
+      <a class="back-btn" href="./">リーダーに戻る</a>
+    </div>
+  </main>
+</body>
+</html>
