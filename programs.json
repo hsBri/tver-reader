@@ -1,7 +1,807 @@
 {
-  "updatedAt": "2026-12-21 00:23 JST",
-  "count": 548,
+  "updatedAt": "2026-12-21 04:28 JST",
+  "count": 648,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epu38o3dfu",
+      "title": "ABCテレビ - M-1グランプリ 2026 - 優勝者記者会見",
+      "link": "https://tver.jp/episodes/epu38o3dfu",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu38o3dfu.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eprx94u11u",
+      "title": "フジテレビ - エンタメサーチバラエティ プレミアの巣窟 - 俳優・大野拓朗が海外公演で困ったこととは！？",
+      "link": "https://tver.jp/episodes/eprx94u11u",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprx94u11u.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epn4h9n7m2",
+      "title": "フジテレビ - LYKN ワールドツアー大阪公演 ライブ＆舞台裏 - これがT-POPの最前線！",
+      "link": "https://tver.jp/episodes/epn4h9n7m2",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn4h9n7m2.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epuk5d4zme",
+      "title": "フジテレビ - ファントムシータの違和館 - 一流芸能人の証「番宣稼働」を学ぶ！",
+      "link": "https://tver.jp/episodes/epuk5d4zme",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuk5d4zme.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6ffohure",
+      "title": "テレビ朝日 - 有吉クイズ - 本日開店！益子庵…熊プロ＆赤木＆森香澄と年越しそば！",
+      "link": "https://tver.jp/episodes/ep6ffohure",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6ffohure.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxpfzl7zb",
+      "title": "広島テレビ - NNNドキュメント - NNNドキュメント'26「20才の自分へ～大切な命を守る～」",
+      "link": "https://tver.jp/episodes/epxpfzl7zb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxpfzl7zb.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epostcgzgo",
+      "title": "フジテレビ - 突然ですが占ってもいいですか？ - 住む家で運気が激変！最強の日本金運神社とは？",
+      "link": "https://tver.jp/episodes/epostcgzgo",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epostcgzgo.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9ze6q42v",
+      "title": "テレビ愛知 - #らぶこん番外編 - vol.2",
+      "link": "https://tver.jp/episodes/ep9ze6q42v",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9ze6q42v.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epbma7pinp",
+      "title": "BSよしもと - ジュニア、伺う - ジュニア、伺う#12",
+      "link": "https://tver.jp/episodes/epbma7pinp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbma7pinp.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epbawy4px0",
+      "title": "TOKYO MX - てつりょー！meet with 鉄道むすめ - 第11話　やっぱり、カッコいいですね。",
+      "link": "https://tver.jp/episodes/epbawy4px0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbawy4px0.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epfkp5otg6",
+      "title": "MBS - 追放された転生重騎士はゲーム知識で無双する - 第25話「悪夢の怪馬」",
+      "link": "https://tver.jp/episodes/epfkp5otg6",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfkp5otg6.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epysozf0fp",
+      "title": "MBS - KICK OFF! KANSAI - 「関西チャレンジカップ ＃50」",
+      "link": "https://tver.jp/episodes/epysozf0fp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epysozf0fp.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep35x1a2yb",
+      "title": "CBCテレビ - 「風を継ぐもの」魅力大放出スペシャル - 「風を継ぐもの」魅力大放出スペシャル",
+      "link": "https://tver.jp/episodes/ep35x1a2yb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep35x1a2yb.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep05w6u1n6",
+      "title": "テレビ朝日 - EIGHT-JAM - 川谷絵音、宅見将典、もふくちゃん、ヨコタシンノスケが2026年の音楽ニュースを徹底解説！",
+      "link": "https://tver.jp/episodes/ep05w6u1n6",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep05w6u1n6.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epztsldwpu",
+      "title": "MBS - いびってこない義母と義姉 - 第8話「犬のお姉さん」",
+      "link": "https://tver.jp/episodes/epztsldwpu",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epztsldwpu.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epytk5k1t1",
+      "title": "フジテレビ - ミス・パイロット - 第6話 アメリカ訓練佳境へ まさかの一人脱落・・・",
+      "link": "https://tver.jp/episodes/epytk5k1t1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epytk5k1t1.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epyqf7an45",
+      "title": "MBS - 偽物語 - 第九話「つきひフェニックス 其ノ貳」",
+      "link": "https://tver.jp/episodes/epyqf7an45",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyqf7an45.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epyqad6dt8",
+      "title": "テレビ朝日 - 相棒 season3 - 第16話「書き直す女」",
+      "link": "https://tver.jp/episodes/epyqad6dt8",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyqad6dt8.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epyphb7kji",
+      "title": "テレビ朝日 - 相棒 season3 - 第15話「人間爆弾」",
+      "link": "https://tver.jp/episodes/epyphb7kji",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyphb7kji.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epyl518m2r",
+      "title": "MBS - 彼女、お借りします Season5 - 第6話「久しぶりの彼女」　―ヒサカノ―",
+      "link": "https://tver.jp/episodes/epyl518m2r",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyl518m2r.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxx8vs6k4",
+      "title": "MBS - いびってこない義母と義姉 - 第3話「名家の娘たち」",
+      "link": "https://tver.jp/episodes/epxx8vs6k4",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxx8vs6k4.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxqkkqve9",
+      "title": "MBS - 彼女、お借りします Season5 - 第4話「クライマックスと彼女」　―クラカノ―",
+      "link": "https://tver.jp/episodes/epxqkkqve9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxqkkqve9.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxkwkpadj",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - ＃４【日本にコアラ何頭？】【倍倍ＦＩＧＨＴ！「倍」何回言ってる？】誤差を減らして賞金を守り抜け！番組史上初の最低な展開に劇団ひとり激怒！？",
+      "link": "https://tver.jp/episodes/epxkwkpadj",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxkwkpadj.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxktdtn7w",
+      "title": "BS日テレ - 韓国ドラマ 三姉弟が勇敢に～恋するオトナたち～ - 第６３話",
+      "link": "https://tver.jp/episodes/epxktdtn7w",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxktdtn7w.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxjpy2x31",
+      "title": "MBS - デュラララ!! - #18「死生有命」",
+      "link": "https://tver.jp/episodes/epxjpy2x31",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxjpy2x31.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxbhnafyf",
+      "title": "MBS - 彼女、お借りします Season5 - 第3話「終わりの彼女」　―オワカノ―",
+      "link": "https://tver.jp/episodes/epxbhnafyf",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxbhnafyf.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epwt8pknmt",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第５話「～酷悪王女と剣～」",
+      "link": "https://tver.jp/episodes/epwt8pknmt",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwt8pknmt.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epwgj081r2",
+      "title": "テレビ朝日 - ザ・トラベルナース （2022） - #1 医者を脅す!?最強ナースコンビ誕生！",
+      "link": "https://tver.jp/episodes/epwgj081r2",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwgj081r2.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epw8w9aa2y",
+      "title": "MBS - いびってこない義母と義姉 - 第5話「初めての友達」",
+      "link": "https://tver.jp/episodes/epw8w9aa2y",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw8w9aa2y.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epuyfhhsel",
+      "title": "MBS - 偽物語 - 第五話「かれんビー 其ノ伍」",
+      "link": "https://tver.jp/episodes/epuyfhhsel",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuyfhhsel.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epuq0uyai6",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第７話「～冷酷王女とヤメルヒト～」",
+      "link": "https://tver.jp/episodes/epuq0uyai6",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuq0uyai6.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eptvnp142r",
+      "title": "TOSテレビ大分 - 中島知子のおんせんさんぽ - 道の駅　童話の里くす(2)（大分県玖珠町）",
+      "link": "https://tver.jp/episodes/eptvnp142r",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptvnp142r.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eptpspxbkh",
+      "title": "MBS - いびってこない義母と義姉 - 第6話「稲荷家のご息女」",
+      "link": "https://tver.jp/episodes/eptpspxbkh",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptpspxbkh.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eptjjqj4c5",
+      "title": "MBS - 偽物語 - 第四話「かれんビー 其ノ肆」",
+      "link": "https://tver.jp/episodes/eptjjqj4c5",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptjjqj4c5.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ept6xz3h6t",
+      "title": "MBS - 偽物語 - 第十話「つきひフェニックス 其ノ參」",
+      "link": "https://tver.jp/episodes/ept6xz3h6t",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept6xz3h6t.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epstvk83q9",
+      "title": "テレビ朝日 - ザ・トラベルナース （2022） - #2 資産家狙い!?嘘つきナースの企み！",
+      "link": "https://tver.jp/episodes/epstvk83q9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epstvk83q9.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epsdmt55i0",
+      "title": "MBS - デュラララ!! - #23「千錯万綜」",
+      "link": "https://tver.jp/episodes/epsdmt55i0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsdmt55i0.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epsarmk0m5",
+      "title": "テレビ朝日 - 愛しい嘘～優しい闇～ - 第1話",
+      "link": "https://tver.jp/episodes/epsarmk0m5",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsarmk0m5.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eps10cce0x",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第12話「～悪虐王女は未来に向かう～」",
+      "link": "https://tver.jp/episodes/eps10cce0x",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps10cce0x.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eprovtcaa9",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - ＃３０ 伊集院ＶＳダウ９００００蓮見！？【カラオケ歌唱履歴歌った人は何歳？】【ご当地ラーメンがある都道府県はいくつ？】今宵新たな歴史が刻まれる！",
+      "link": "https://tver.jp/episodes/eprovtcaa9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprovtcaa9.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epreckepd3",
+      "title": "MBS - 彼女、お借りします Season5 - 第2話「レンタルの彼女」　―カリカノ―",
+      "link": "https://tver.jp/episodes/epreckepd3",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epreckepd3.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqsca88xp",
+      "title": "MBS - 彼女、お借りします Season5 - 第1話「元カノ、七海麻美」　―マエカノ―",
+      "link": "https://tver.jp/episodes/epqsca88xp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqsca88xp.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqkazr5si",
+      "title": "MBS - デュラララ!! - #24「則天去私」",
+      "link": "https://tver.jp/episodes/epqkazr5si",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqkazr5si.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqcvpqalk",
+      "title": "MBS - 偽物語 - 第七話「かれんビー 其ノ漆」",
+      "link": "https://tver.jp/episodes/epqcvpqalk",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqcvpqalk.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epq5nfx3ji",
+      "title": "フジテレビ - ドビュッシーが弾けるまで - 聖夜に響く涙の旋律！人生を奏で直す奇跡の物語",
+      "link": "https://tver.jp/episodes/epq5nfx3ji",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq5nfx3ji.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eppgg77myb",
+      "title": "フジテレビ - 嘘解きレトリック - 第6話 少女探偵団結成！手鏡に隠された秘密とは…！？",
+      "link": "https://tver.jp/episodes/eppgg77myb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppgg77myb.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epp4dzjf4t",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第９話「～残酷王女と罪人～」",
+      "link": "https://tver.jp/episodes/epp4dzjf4t",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp4dzjf4t.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epp03jqgjy",
+      "title": "フジテレビ - ショムニ - 第8話 命がけ！！の社内恋愛",
+      "link": "https://tver.jp/episodes/epp03jqgjy",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp03jqgjy.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epop3y1ms7",
+      "title": "MBS - ぐらんぶる Season 3 - 第12話「沖縄再上陸（裏）」",
+      "link": "https://tver.jp/episodes/epop3y1ms7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epop3y1ms7.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epoo0wogfq",
+      "title": "フジテレビ - 僕のいた時間 - 第8話 俺のこと認めてよ、本当は叫んでたんだ！お母さん！",
+      "link": "https://tver.jp/episodes/epoo0wogfq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoo0wogfq.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eponmmr85o",
+      "title": "MBS - いびってこない義母と義姉 - 第2話「鴻蔵の護衛」",
+      "link": "https://tver.jp/episodes/eponmmr85o",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eponmmr85o.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epoknyyr89",
+      "title": "テレ玉 - それゆけ！大宮セブン - 三島＆安部の同期釧路旅！ついにお酒解禁、楽しすぎて天国が見えた!?",
+      "link": "https://tver.jp/episodes/epoknyyr89",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoknyyr89.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epofxxfzt6",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - ＃６【大相撲の懸賞金１袋の金額は？】【ゲスト４人の財布に入ってるお札合わせて何枚？】番組初！賞金をかけた熾烈な心理戦を勝ち抜く者は現れるのか！？",
+      "link": "https://tver.jp/episodes/epofxxfzt6",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epofxxfzt6.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epnyd2djsr",
+      "title": "テレビ朝日 - ハヤブサ消防団 - 第八話　聖母の帰還",
+      "link": "https://tver.jp/episodes/epnyd2djsr",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnyd2djsr.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epnvult0jw",
+      "title": "フジテレビ - 大奥 - 第6話 第二章開幕！側室に子が誕生・・・激化する世継ぎ争い",
+      "link": "https://tver.jp/episodes/epnvult0jw",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnvult0jw.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epnt9neoii",
+      "title": "MBS - デュラララ!! - #20「黄天當立」",
+      "link": "https://tver.jp/episodes/epnt9neoii",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnt9neoii.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epno7y29rc",
+      "title": "フジテレビ - ビブリア古書堂の事件手帖 - 第8話 真犯人はビブリアにいる",
+      "link": "https://tver.jp/episodes/epno7y29rc",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epno7y29rc.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epn4oc9y8x",
+      "title": "BS11 - 千歳くんはラムネ瓶のなか（第2クール） - 第23話「熱よ、届け」",
+      "link": "https://tver.jp/episodes/epn4oc9y8x",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn4oc9y8x.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epmp1jnfvt",
+      "title": "MBS - ぐらんぶる Season 3 - 第6話「アシスト」",
+      "link": "https://tver.jp/episodes/epmp1jnfvt",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmp1jnfvt.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epm8gn2e5n",
+      "title": "テレビ朝日 - ハヤブサ消防団 - 第七話　最後の晩餐",
+      "link": "https://tver.jp/episodes/epm8gn2e5n",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm8gn2e5n.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplspqhx83",
+      "title": "TBS - この初恋はフィクションです - EP.22",
+      "link": "https://tver.jp/episodes/eplspqhx83",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplspqhx83.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplnesqx6f",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第２話「～極悪王女は義弟に願う～」",
+      "link": "https://tver.jp/episodes/eplnesqx6f",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplnesqx6f.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epld4fzkr0",
+      "title": "MBS - いびってこない義母と義姉 - 第4話「美冶の恩返し」",
+      "link": "https://tver.jp/episodes/epld4fzkr0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epld4fzkr0.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epl92imt09",
+      "title": "TBS - まっしろ - 第３話 「師長退陣!?看護師全面戦争！患者と禁断の恋」",
+      "link": "https://tver.jp/episodes/epl92imt09",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl92imt09.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epl435w8re",
+      "title": "MBS - デュラララ!! - #17「有為転変」",
+      "link": "https://tver.jp/episodes/epl435w8re",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl435w8re.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epl3v0vh5v",
+      "title": "MBS - 彼女、お借りします Season5 - 第8話「調査と彼女」　―ウサカノ―",
+      "link": "https://tver.jp/episodes/epl3v0vh5v",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl3v0vh5v.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epkmpa1oce",
+      "title": "MBS - ぐらんぶる Season 3 - 第4話「パラオの海」",
+      "link": "https://tver.jp/episodes/epkmpa1oce",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkmpa1oce.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epkkvpp782",
+      "title": "テレ玉 - ゆいなーんだそれ！探検隊 - 【第６回】浦和のスイーツについて調査します！",
+      "link": "https://tver.jp/episodes/epkkvpp782",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkkvpp782.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epkba3pggq",
+      "title": "フジテレビ - プロポーズ大作戦 - 第11話 涙の告白は奇跡を呼びますか",
+      "link": "https://tver.jp/episodes/epkba3pggq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkba3pggq.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epk1cvjw97",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第１話「～我儘王女は目を覚ます～」",
+      "link": "https://tver.jp/episodes/epk1cvjw97",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk1cvjw97.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjtpkna5o",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第４話「～最低王女と誓いの青年～」",
+      "link": "https://tver.jp/episodes/epjtpkna5o",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjtpkna5o.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjr8uj0de",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - ＃５ Snow Man宮舘参戦SP！１対１で１００万円を守り切れ！【日本で一番長いこいのぼり全長何ｍ？？】【人が一生のうちトイレで過ごす日数は？】舘様に奇跡は起きるのか？",
+      "link": "https://tver.jp/episodes/epjr8uj0de",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjr8uj0de.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjkxsdhwp",
+      "title": "MBS - 偽物語 - 第二話「かれんビー 其ノ貳」",
+      "link": "https://tver.jp/episodes/epjkxsdhwp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjkxsdhwp.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjhrgvnms",
+      "title": "MBS - デュラララ!! - #21「五里霧中」",
+      "link": "https://tver.jp/episodes/epjhrgvnms",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjhrgvnms.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjd2zgif0",
+      "title": "MBS - 彼女、お借りします Season5 - 第7話「バレンタインと彼女」　―バレカノ―",
+      "link": "https://tver.jp/episodes/epjd2zgif0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjd2zgif0.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epiowom2dp",
+      "title": "フジテレビ - 元彼の遺言状 - 第6話 開始1分で犯人が分かる！？遂に明かされる篠田の正体は…",
+      "link": "https://tver.jp/episodes/epiowom2dp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiowom2dp.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epibfkgrgp",
+      "title": "広島テレビ - テレビ派増刊号 - 第7回　関西ジュニアのBoys be 角 紳太郎さんが驚きの身体能力を発揮！",
+      "link": "https://tver.jp/episodes/epibfkgrgp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epibfkgrgp.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epi70f3jxn",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - ＃３【たべっ子どうぶつの動物何種類？】【「卍」全部で何画？】誤差を減らして賞金を守り抜け！挑戦者同士は仲間か敵か…瀬戸際の戦いで喧嘩勃発？",
+      "link": "https://tver.jp/episodes/epi70f3jxn",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi70f3jxn.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epi6ygiav3",
+      "title": "テレビ朝日 - 愛しい嘘～優しい闇～ - 第3話",
+      "link": "https://tver.jp/episodes/epi6ygiav3",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi6ygiav3.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ephq7lg6ol",
+      "title": "MBS - ぐらんぶる Season 3 - 第9話「受難」",
+      "link": "https://tver.jp/episodes/ephq7lg6ol",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephq7lg6ol.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ephkd9ypa9",
+      "title": "MBS - デュラララ!! - #16「相思相愛」",
+      "link": "https://tver.jp/episodes/ephkd9ypa9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephkd9ypa9.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ephg8hajnk",
+      "title": "MBS - 彼女、お借りします Season5 - 第9話「ブラと彼女」　―ブラカノ―",
+      "link": "https://tver.jp/episodes/ephg8hajnk",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephg8hajnk.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ephbcyfwya",
+      "title": "MBS - 彼女、お借りします Season5 - 第10話「育った家と彼女」　―イクカノ―",
+      "link": "https://tver.jp/episodes/ephbcyfwya",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephbcyfwya.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eph94uuq85",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - ＃１５【解答者４人全員の年齢足したら何歳？】【キリンの首の骨は何本？】今宵は心理戦！騙し合いが勃発する中…嘘を見破り賞金獲得する者が現れる！？",
+      "link": "https://tver.jp/episodes/eph94uuq85",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph94uuq85.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eph4khp5zm",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第３話「～外道王女と騎士団～」",
+      "link": "https://tver.jp/episodes/eph4khp5zm",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph4khp5zm.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epgwb5u74r",
+      "title": "フジテレビ - 親愛なる僕へ殺意をこめて - 第4話 新章スタート！また一人、誰かが消える・・・！",
+      "link": "https://tver.jp/episodes/epgwb5u74r",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgwb5u74r.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epgsh5ekyb",
+      "title": "テレビ朝日 - 相棒 season3 - 第18話「異形の寺」",
+      "link": "https://tver.jp/episodes/epgsh5ekyb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgsh5ekyb.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epgj0e3pwo",
+      "title": "MBS - 悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 - 第６話「～自己中王女は裁く～」",
+      "link": "https://tver.jp/episodes/epgj0e3pwo",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgj0e3pwo.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epg9n97cje",
+      "title": "MBS - ぐらんぶる Season 3 - 第11話「沖縄再上陸（表）」",
+      "link": "https://tver.jp/episodes/epg9n97cje",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg9n97cje.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epg6asd2v5",
+      "title": "MBS - いびってこない義母と義姉 - 第12話「拝啓、お母さん」",
+      "link": "https://tver.jp/episodes/epg6asd2v5",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg6asd2v5.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eperavi11l",
+      "title": "MBS - デュラララ!! - #19「蒼天已死」",
+      "link": "https://tver.jp/episodes/eperavi11l",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eperavi11l.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epd49dbwfw",
+      "title": "フジテレビ - 新東京水上警察 - 第11話 生きて帰れ。嵐の海へ、最後の出航",
+      "link": "https://tver.jp/episodes/epd49dbwfw",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd49dbwfw.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epd2rvrz5p",
+      "title": "BS日テレ - 韓国ドラマ 三姉弟が勇敢に～恋するオトナたち～ - 第６２話",
+      "link": "https://tver.jp/episodes/epd2rvrz5p",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd2rvrz5p.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epcvp6sok2",
+      "title": "BS日テレ - 韓国ドラマ 三姉弟が勇敢に～恋するオトナたち～ - 第６１話",
+      "link": "https://tver.jp/episodes/epcvp6sok2",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcvp6sok2.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epcsykmnsm",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - ＃２【プロ野球に大谷選手何人？】【コナンが毛利小五郎を眠らせたのは何回？】誤差を減らして賞金を守り抜け！今宵ＳＡＶＥ ＭＯＮＥＹ成功者が…",
+      "link": "https://tver.jp/episodes/epcsykmnsm",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcsykmnsm.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epbpg6ra26",
+      "title": "テレビ朝日 - 愛しい嘘～優しい闇～ - 第2話",
+      "link": "https://tver.jp/episodes/epbpg6ra26",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbpg6ra26.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epbjxwwz50",
+      "title": "MBS - ぐらんぶる Season 3 - 第5話「TV取材」",
+      "link": "https://tver.jp/episodes/epbjxwwz50",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbjxwwz50.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epb1ho5ctc",
+      "title": "中京テレビ - パパベガス - 父親の信頼度が試される⁉世界一無慈悲な“家族カジノ”",
+      "link": "https://tver.jp/episodes/epb1ho5ctc",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb1ho5ctc.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epb0lbfml5",
+      "title": "MBS - いびってこない義母と義姉 - 第11話「夏の思い出」",
+      "link": "https://tver.jp/episodes/epb0lbfml5",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb0lbfml5.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epaf6iojim",
+      "title": "MBS - いびってこない義母と義姉 - 第10話「乙女たちの戦」",
+      "link": "https://tver.jp/episodes/epaf6iojim",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaf6iojim.jpg?v=5",
+      "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/epqlw2xbzj",
       "title": "TBS - むしめがね ～真の価値をのぞく～ - 「たわし」を覗く",
