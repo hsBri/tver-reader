@@ -1,7 +1,271 @@
 {
-  "updatedAt": "2026-12-22 04:03 JST",
-  "count": 946,
+  "updatedAt": "2026-12-22 04:33 JST",
+  "count": 979,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep7kn0hawu",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Monday #35",
+      "link": "https://tver.jp/episodes/ep7kn0hawu",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7kn0hawu.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epckrfnnjq",
+      "title": "読売テレビ - 真・侍伝 YAIBA - #24「月からの侵略者」",
+      "link": "https://tver.jp/episodes/epckrfnnjq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epckrfnnjq.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9lza9y1o",
+      "title": "フジテレビ - スケートボードストリートリーグ 年間王者決定戦 スーパークラウン - 世界最高峰ツアーのクライマックス！",
+      "link": "https://tver.jp/episodes/ep9lza9y1o",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9lza9y1o.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6lwzhwws",
+      "title": "テレビ大阪 - 韓国ドラマ「サム、マイウェイ」 - 第7話",
+      "link": "https://tver.jp/episodes/ep6lwzhwws",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6lwzhwws.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8nrnxxhn",
+      "title": "ABCテレビ - 韓国ドラマ「イブの罠」 - 第１７話",
+      "link": "https://tver.jp/episodes/ep8nrnxxhn",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8nrnxxhn.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epbff7h9yj",
+      "title": "日テレ - 東野・岡村の旅猿29 ～プライベートでごめんなさい… - 「相席スタート・山添さんと行くジビエ満喫の旅」第1話",
+      "link": "https://tver.jp/episodes/epbff7h9yj",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbff7h9yj.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epham2x6s3",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Monday #34",
+      "link": "https://tver.jp/episodes/epham2x6s3",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epham2x6s3.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epzeuxu6gf",
+      "title": "日テレ - PLAYERS - 三宅香帆×アニメ映画監督門脇康平。カンヌに出品された『我々は宇宙人』はどのようにして生まれたのか。夢にも音があるという監督の頭の中と、休日の素顔に迫る。",
+      "link": "https://tver.jp/episodes/epzeuxu6gf",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzeuxu6gf.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epogupnvmk",
+      "title": "MBS - 西乃風ブラン堂 - ＃219「MC２人がガチ厳選！来年こそ行きたいイチ推し地域BEST3＆滋賀クイズ対決！」",
+      "link": "https://tver.jp/episodes/epogupnvmk",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epogupnvmk.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eph0g1oi4e",
+      "title": "TOKYO MX - 尾形春水のHarunation TV - 尾形春水のHarunation TV",
+      "link": "https://tver.jp/episodes/eph0g1oi4e",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph0g1oi4e.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epewulk35i",
+      "title": "STV札幌テレビ放送 - どさんこクッキング - 寒い季節に作りたい　アツアツいも料理",
+      "link": "https://tver.jp/episodes/epewulk35i",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epewulk35i.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1mozp5eg",
+      "title": "テレ玉 - おとばん!!! - #57 謎に包まれた整体を体験リポート！日本を代表する世界的有名人も絶賛！",
+      "link": "https://tver.jp/episodes/ep1mozp5eg",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1mozp5eg.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4bgwodfp",
+      "title": "読売テレビ - 韓国ドラマ「雷雲と雨風」 - 第9話　追いかける理由",
+      "link": "https://tver.jp/episodes/ep4bgwodfp",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4bgwodfp.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epq49e4dgf",
+      "title": "TBS - クレイジージャーニー - 12月28日夜11時はゴンザレス・エクアドル旅！直前SP",
+      "link": "https://tver.jp/episodes/epq49e4dgf",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq49e4dgf.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4eln402d",
+      "title": "フジテレビ - 女優失格 - 第1話 転落",
+      "link": "https://tver.jp/episodes/ep4eln402d",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4eln402d.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8e8lalq9",
+      "title": "鹿児島読売テレビ - 安村さん、安心してください。もう穿かなくていいですよ。 - 安村さん、安心してください。もう穿かなくていいですよ。＃４",
+      "link": "https://tver.jp/episodes/ep8e8lalq9",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8e8lalq9.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epl1gs7qe1",
+      "title": "読売テレビ - 川島・山内のマンガ沼 - 「マンガ沼大賞２０２６」後編",
+      "link": "https://tver.jp/episodes/epl1gs7qe1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl1gs7qe1.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epcjkyv2xf",
+      "title": "日テレ - VS.超特急 - ゲッターズ飯田と2027年の運勢ランキングでフィーバー★",
+      "link": "https://tver.jp/episodes/epcjkyv2xf",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcjkyv2xf.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epr3rxornh",
+      "title": "BSよしもと - Y-Tube大賞 - Y-Tube大賞#1076",
+      "link": "https://tver.jp/episodes/epr3rxornh",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr3rxornh.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epd27z9fh5",
+      "title": "テレビ朝日 - さまぁ～ず×さまぁ～ず - さまぁ～ず×さまぁ～ず BSさまぁ～ず　今年も一夜限りの地上波SP",
+      "link": "https://tver.jp/episodes/epd27z9fh5",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd27z9fh5.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjo3wa2pr",
+      "title": "テレビ大阪 - オリックス、ちょっといいですか？ - 26シーズン名場面ランキング",
+      "link": "https://tver.jp/episodes/epjo3wa2pr",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjo3wa2pr.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplkj9ium1",
+      "title": "テレビ大阪 - 初耳怪談 - 廃ラブホでスタッフの実母が自殺…／恐怖！呪われたドラマ衣装【ゲスト：夏目大一朗】",
+      "link": "https://tver.jp/episodes/eplkj9ium1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplkj9ium1.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplk1g1k22",
+      "title": "TBS - CDTV ライブ! ライブ! - 【Part.4】M!LK★EBiDAN★Snow Man★King & Prince★ILLIT★＝LOVE★Number_i★INI★BoA",
+      "link": "https://tver.jp/episodes/eplk1g1k22",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplk1g1k22.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6ok6hi3q",
+      "title": "テレ東 - キテレツキテル！ - 【未公開付き】休養中の佐々木大光へ！メンバーが贈るクリスマスプレゼントとは！？",
+      "link": "https://tver.jp/episodes/ep6ok6hi3q",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6ok6hi3q.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epgmdwfozr",
+      "title": "フジテレビ - 女優失格 - 【予告】毎週火曜深夜放送予定（15秒版）",
+      "link": "https://tver.jp/episodes/epgmdwfozr",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgmdwfozr.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep45k7l84t",
+      "title": "フジテレビ - 女優失格 - 【予告】毎週火曜深夜放送予定（150秒版）",
+      "link": "https://tver.jp/episodes/ep45k7l84t",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep45k7l84t.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep06w8zdkh",
+      "title": "フジテレビ - 女優失格 - 【予告】毎週火曜深夜放送予定（30秒版）",
+      "link": "https://tver.jp/episodes/ep06w8zdkh",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep06w8zdkh.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1wdq1quk",
+      "title": "日テレ - 十六夜膳房 -いざよいぜんぼう- - #11(最終回)「ヤムカイダオ-目玉焼きサラダ」",
+      "link": "https://tver.jp/episodes/ep1wdq1quk",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1wdq1quk.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epp4ifyu9l",
+      "title": "ABCテレビ - ミッドナイトライブハウス - Arakezuri ライブ密着【Ep3】吃音症がきっかけで生まれた新曲と楽曲制作について",
+      "link": "https://tver.jp/episodes/epp4ifyu9l",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp4ifyu9l.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4mp488mz",
+      "title": "ABCテレビ - 今田耕司芸歴40周年記念番組　こんな写真あったっけ？～人生のスキマ回収します～ - 今田耕司芸歴40周年記念番組　こんな写真あったっけ？～人生のスキマ回収します～",
+      "link": "https://tver.jp/episodes/ep4mp488mz",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4mp488mz.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epo0tlg8vb",
+      "title": "フジテレビ - フレンチ オン アイス～聖夜のLevel4～ - 第1話 憧れを力に",
+      "link": "https://tver.jp/episodes/epo0tlg8vb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo0tlg8vb.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epzltv3no6",
+      "title": "日テレ - 大悟の芸人領収書 - 【M-1優勝の先には何がある？】ウエストランドら主要賞レース王者たちが明かす優勝後の厳しい現実",
+      "link": "https://tver.jp/episodes/epzltv3no6",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzltv3no6.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epfidg7c3v",
+      "title": "TBS - CDTV ライブ! ライブ! - 【Part.3】Snow Man★M!LK★SixTONES★＝LOVE★BE:FIRST★櫻坂46★なにわ男子★INI★FRUITS ZIPPER★CUTIE STREET★乃木坂46★JO1",
+      "link": "https://tver.jp/episodes/epfidg7c3v",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfidg7c3v.jpg?v=5",
+      "fetchedAt": "2026-12-22T04:33:46.746581+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/ep8u6g3nfn",
       "title": "テレ東 - 黒岩メダカに私の可愛いが通じない - 第6話 アイツを看病",
