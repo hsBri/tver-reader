@@ -1,9 +1,7 @@
 name: Update TVer Feed Data
 
 on:
-  schedule:
-    # 毎時5分・25分・45分（20分おき）に自動実行
-    - cron: '5,25,45 * * * *'
+
   workflow_dispatch:
 
 permissions:
