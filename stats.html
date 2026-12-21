@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>配信統計 - TVer 新着リーダー</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      --bg: #121212;
+      --surface: #1e1e1e;
+      --surface-2: #252525;
+      --border: #333;
+      --text: #e8e8e8;
+      --text-muted: #9a9a9a;
+      --accent: #3ea6ff;
+      --peak: #ff7b54;
+      --sat: #5aa9ff;
+      --sun: #ff6b6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(18, 18, 18, 0.95);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h1 {
+      font-size: 1.15rem;
+      margin: 0;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-btn {
+      display: inline-block;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.82rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 5px 11px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .nav-btn:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .nav-btn.primary {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .nav-btn.primary:hover {
+      opacity: 0.9;
+      color: #000;
+    }
+    main {
+      padding: 18px 16px 56px;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .toggle-group {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .toggle-group button {
+      background: transparent;
+      color: var(--text-muted);
+      border: none;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .toggle-group button.active {
+      background: var(--accent);
+      color: #000;
+      font-weight: 600;
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .stat-value {
+      font-size: 1.25rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .stat-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 1rem;
+      margin: 0;
+    }
+    .section-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .day-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .day-tab {
+      background: var(--surface-2);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .day-tab:hover { color: var(--text); }
+    .day-tab.active {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .chart-scroll {
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    /* 時間帯別棒グラフ */
+    .hourly-chart {
+      min-width: 560px;
+      display: grid;
+      grid-template-columns: repeat(24, minmax(0, 1fr));
+      gap: 4px;
+      padding-top: 26px;
+      align-items: end;
+    }
+    .bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .bar-track {
+      width: 100%;
+      height: 190px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1px;
+    }
+    .bar-fill {
+      position: relative;
+      width: 78%;
+      background: var(--accent);
+      border-radius: 4px 4px 0 0;
+      transition: height 0.25s ease, opacity 0.15s ease;
+    }
+    .bar-fill.peak {
+      background: var(--peak);
+    }
+    .bar-fill.zero {
+      background: transparent;
+    }
+    .bar-val {
+      position: absolute;
+      bottom: calc(100% + 4px);
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.7rem;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .bar-fill.zero .bar-val {
+      color: #555;
+    }
+    .bar-label {
+      margin-top: 6px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 曜日別棒グラフ */
+    .weekday-chart {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 10px;
+      padding-top: 26px;
+      align-items: end;
+    }
+    .weekday-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      padding: 4px 2px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+    .weekday-col:hover {
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .weekday-col.selected {
+      background: rgba(62, 166, 255, 0.12);
+    }
+    .weekday-col .bar-track {
+      height: 160px;
+    }
+    .weekday-col .bar-fill {
+      width: 56%;
+      max-width: 52px;
+    }
+    .weekday-col .bar-val {
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .weekday-name {
+      margin-top: 7px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .weekday-name.sat { color: var(--sat); }
+    .weekday-name.sun { color: var(--sun); }
+    .weekday-dates {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+      text-align: center;
+      min-height: 1.1em;
+    }
+
+    /* ヒートマップ */
+    .heatmap-table {
+      width: 100%;
+      min-width: 580px;
+      border-collapse: separate;
+      border-spacing: 3px;
+      font-variant-numeric: tabular-nums;
+    }
+    .heatmap-table th {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      padding: 2px 0 6px;
+      text-align: center;
+    }
+    .heatmap-table td.day-cell {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding-right: 6px;
+      white-space: nowrap;
+      width: 28px;
+      text-align: center;
+    }
+    .heatmap-table td.day-cell.sat { color: var(--sat); }
+    .heatmap-table td.day-cell.sun { color: var(--sun); }
+    .heat-cell {
+      height: 28px;
+      border-radius: 4px;
+      text-align: center;
+      font-size: 0.7rem;
+      color: rgba(255, 255, 255, 0.9);
+      cursor: pointer;
+      transition: transform 0.1s ease;
+    }
+    .heat-cell:hover {
+      outline: 1px solid #fff;
+    }
+    .heat-cell.empty {
+      color: #444;
+    }
+    .heat-detail {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      min-height: 1.4em;
+    }
+    .heat-detail strong {
+      color: var(--text);
+    }
+    .error-box {
+      text-align: center;
+      color: var(--text-muted);
+      padding: 40px 16px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="title-group">
+        <h1>TVer 配信統計</h1>
+      </div>
+      <div class="nav-links">
+        <a class="nav-btn" href="help.html">使い方</a>
+        <a class="nav-btn primary" href="./">リーダーに戻る</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="meta" id="statusText">読み込み中...</div>
+      <div class="toggle-group" role="group" aria-label="集計対象の切り替え">
+        <button id="modeAllBtn" class="active">全番組（TVer全体）</button>
+        <button id="modeFilteredBtn">自分のNG除外後</button>
+      </div>
+    </div>
+
+    <div id="contentArea" style="display:none;">
+      <div class="summary-grid" id="summaryGrid"></div>
+
+      <section>
+        <div class="section-head">
+          <div>
+            <h2 id="hourlyTitle">時間帯別の番組数（0時〜23時・全曜日合計）</h2>
+            <div class="section-note">JST（日本時間）基準。オレンジ色が最も多いピーク時間帯です。</div>
+          </div>
+          <div class="day-tabs" id="dayTabs"></div>
+        </div>
+        <div class="chart-scroll">
+          <div class="hourly-chart" id="hourlyChart"></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>曜日別の番組数（月〜日）</h2>
+            <div class="section-note">棒をクリックすると、上の時間帯別グラフをその曜日に絞り込めます。</div>
+          </div>
+        </div>
+        <div class="weekday-chart" id="weekdayChart"></div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>曜日 × 時間帯 ヒートマップ</h2>
+            <div class="section-note">セルをクリックすると詳細を表示し、上の時間帯グラフにその曜日を反映します。</div>
+          </div>
+        </div>
+        <div class="chart-scroll">
+          <table class="heatmap-table" id="heatmapTable"></table>
+        </div>
+        <div class="heat-detail" id="heatDetail">セルにカーソルを合わせるかタップすると件数を表示します。</div>
+      </section>
+    </div>
+
+    <div class="error-box" id="errorBox" style="display:none;"></div>
+  </main>
+
+  <script>
+    const STORAGE_NG_KEY = "tver_reader_ng_raw_v1";
+    const DAYS = [
+      { key: "Mon", label: "月", cls: "" },
+      { key: "Tue", label: "火", cls: "" },
+      { key: "Wed", label: "水", cls: "" },
+      { key: "Thu", label: "木", cls: "" },
+      { key: "Fri", label: "金", cls: "" },
+      { key: "Sat", label: "土", cls: "sat" },
+      { key: "Sun", label: "日", cls: "sun" }
+    ];
+    const DAY_KEY_TO_IDX = Object.fromEntries(DAYS.map((d, i) => [d.key, i]));
+
+    const jstFormatter = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Tokyo",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      weekday: "short",
+      hourCycle: "h23"
+    });
+
+    let allItems = [];
+    let updatedAt = "";
+    let excludeNg = false;
+    let selectedDayIdx = -1; // -1 = 全曜日
+
+    function parseNgWords() {
+      const raw = localStorage.getItem(STORAGE_NG_KEY) || "";
+      return raw.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+    }
+
+    function parseJstParts(dateStr) {
+      if (!dateStr) return null;
+      const d = new Date(dateStr);
+      if (isNaN(d.getTime())) return null;
+      const parts = {};
+      for (const p of jstFormatter.formatToParts(d)) {
+        parts[p.type] = p.value;
+      }
+      const dayIdx = DAY_KEY_TO_IDX[parts.weekday];
+      let hour = parseInt(parts.hour, 10);
+      if (hour === 24) hour = 0;
+      if (dayIdx === undefined || isNaN(hour)) return null;
+      return {
+        ts: d.getTime(),
+        dayIdx,
+        hour,
+        md: `${parts.month}/${parts.day}`,
+        full: `${parts.month}/${parts.day} ${String(hour).padStart(2, "0")}:${parts.minute}`
+      };
+    }
+
+    function getTargetItems() {
+      if (!excludeNg) return allItems;
+      const ngWords = parseNgWords();
+      if (ngWords.length === 0) return allItems;
+      return allItems.filter(item => !ngWords.some(w => item.title.includes(w)));
+    }
+
+    function buildStats(items) {
+      const matrix = Array.from({ length: 7 }, () => Array(24).fill(0));
+      const dayTotals = Array(7).fill(0);
+      const dayDates = Array.from({ length: 7 }, () => new Set());
+      let validCount = 0;
+      let minItem = null;
+      let maxItem = null;
+
+      for (const item of items) {
+        const p = parseJstParts(item.pubDate);
+        if (!p) continue;
+        validCount++;
+        matrix[p.dayIdx][p.hour]++;
+        dayTotals[p.dayIdx]++;
+        dayDates[p.dayIdx].add(p.md);
+        if (!minItem || p.ts < minItem.ts) minItem = p;
+        if (!maxItem || p.ts > maxItem.ts) maxItem = p;
+      }
+
+      const hourlyAll = Array(24).fill(0);
+      for (let d = 0; d < 7; d++) {
+        for (let h = 0; h < 24; h++) {
+          hourlyAll[h] += matrix[d][h];
+        }
+      }
+
+      return { matrix, dayTotals, dayDates, hourlyAll, validCount, minItem, maxItem };
+    }
+
+    function renderAll() {
+      const targetItems = getTargetItems();
+      const stats = buildStats(targetItems);
+
+      const ngWordCount = parseNgWords().length;
+      const modeText = excludeNg ? `NG除外後（登録NG: ${ngWordCount}件）` : "全番組（NG込み）";
+      const rangeText = (stats.minItem && stats.maxItem)
+        ? `${stats.minItem.full} 〜 ${stats.maxItem.full}`
+        : "-";
+      document.getElementById("statusText").textContent =
+        `対象: ${modeText} / 期間: ${rangeText} / 更新: ${updatedAt || "-"}`;
+
+      renderSummary(stats);
+      renderDayTabs();
+      renderHourlyChart(stats);
+      renderWeekdayChart(stats);
+      renderHeatmap(stats);
+    }
+
+    function renderSummary(stats) {
+      const maxHourVal = Math.max(...stats.hourlyAll);
+      const peakHours = stats.hourlyAll
+        .map((v, h) => ({ v, h }))
+        .filter(x => x.v === maxHourVal && x.v > 0)
+        .map(x => `${x.h}時台`);
+
+      const maxDayVal = Math.max(...stats.dayTotals);
+      const peakDays = stats.dayTotals
+        .map((v, d) => ({ v, d }))
+        .filter(x => x.v === maxDayVal && x.v > 0)
+        .map(x => `${DAYS[x.d].label}曜`);
+
+      const activeDayCount = stats.dayDates.reduce((acc, s) => acc + s.size, 0);
+      const avgPerDay = activeDayCount > 0 ? (stats.validCount / activeDayCount).toFixed(1) : "0.0";
+
+      document.getElementById("summaryGrid").innerHTML = `
+        <div class="stat-card">
+          <div class="stat-label">集計対象 番組数</div>
+          <div class="stat-value">${stats.validCount.toLocaleString()} 件</div>
+          <div class="stat-sub">収録日数: ${activeDayCount}日分（1日平均 ${avgPerDay}件）</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">最頻出の時間帯（全体）</div>
+          <div class="stat-value">${peakHours.length ? peakHours.join("・") : "-"}</div>
+          <div class="stat-sub">${maxHourVal > 0 ? `合計 ${maxHourVal}件` : "データなし"}</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">最も多い曜日</div>
+          <div class="stat-value">${peakDays.length ? peakDays.join("・") : "-"}</div>
+          <div class="stat-sub">${maxDayVal > 0 ? `${maxDayVal}件` : "データなし"}</div>
+        </div>
+      `;
+    }
+
+    function renderDayTabs() {
+      const tabsEl = document.getElementById("dayTabs");
+      const buttons = [
+        `<button class="day-tab ${selectedDayIdx === -1 ? "active" : ""}" data-day="-1">全曜日</button>`,
+        ...DAYS.map((d, i) =>
+          `<button class="day-tab ${selectedDayIdx === i ? "active" : ""}" data-day="${i}">${d.label}</button>`
+        )
+      ];
+      tabsEl.innerHTML = buttons.join("");
+    }
+
+    function renderHourlyChart(stats) {
+      const counts = selectedDayIdx === -1 ? stats.hourlyAll : stats.matrix[selectedDayIdx];
+      const maxVal = Math.max(...counts, 0);
+      const dayTitle = selectedDayIdx === -1 ? "全曜日合計" : `${DAYS[selectedDayIdx].label}曜日`;
+      const daySum = counts.reduce((a, b) => a + b, 0);
+      document.getElementById("hourlyTitle").textContent =
+        `時間帯別の番組数（0時〜23時・${dayTitle}：${daySum}件）`;
+
+      const chartEl = document.getElementById("hourlyChart");
+      chartEl.innerHTML = counts.map((count, h) => {
+        const pct = maxVal > 0 ? (count / maxVal) * 100 : 0;
+        const heightStyle = count > 0 ? `height: max(3px, ${pct.toFixed(1)}%);` : "height: 0;";
+        const isPeak = maxVal > 0 && count === maxVal;
+        const cls = count === 0 ? "zero" : (isPeak ? "peak" : "");
+        return `
+          <div class="bar-col" title="${dayTitle} ${h}時台: ${count}件">
+            <div class="bar-track">
+              <div class="bar-fill ${cls}" style="${heightStyle}">
+                <span class="bar-val">${count}</span>
+              </div>
+            </div>
+            <div class="bar-label">${h}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderWeekdayChart(stats) {
+      const maxVal = Math.max(...stats.dayTotals, 0);
+      const chartEl = document.getElementById("weekdayChart");
+
+      chartEl.innerHTML = DAYS.map((d, i) => {
+        const count = stats.dayTotals[i];
+        const pct = maxVal > 0 ? (count / maxVal) * 100 : 0;
+        const heightStyle = count > 0 ? `height: max(3px, ${pct.toFixed(1)}%);` : "height: 0;";
+        const isPeak = maxVal > 0 && count === maxVal;
+        const cls = count === 0 ? "zero" : (isPeak ? "peak" : "");
+        const dateList = Array.from(stats.dayDates[i]).sort().join(", ");
+        const selectedCls = selectedDayIdx === i ? "selected" : "";
+        return `
+          <div class="weekday-col ${selectedCls}" data-day="${i}" title="${d.label}曜日: ${count}件（クリックで時間帯を絞り込み）">
+            <div class="bar-track">
+              <div class="bar-fill ${cls}" style="${heightStyle}">
+                <span class="bar-val">${count}</span>
+              </div>
+            </div>
+            <div class="weekday-name ${d.cls}">${d.label}</div>
+            <div class="weekday-dates">${dateList || "-"}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderHeatmap(stats) {
+      let cellMax = 0;
+      for (let d = 0; d < 7; d++) {
+        for (let h = 0; h < 24; h++) {
+          if (stats.matrix[d][h] > cellMax) cellMax = stats.matrix[d][h];
+        }
+      }
+
+      const headerRow = `<tr><th></th>${Array.from({ length: 24 }, (_, h) => `<th>${h}</th>`).join("")}</tr>`;
+      const bodyRows = DAYS.map((d, di) => {
+        const cells = Array.from({ length: 24 }, (_, h) => {
+          const v = stats.matrix[di][h];
+          const ratio = cellMax > 0 ? v / cellMax : 0;
+          const bg = v === 0
+            ? "#181818"
+            : `rgba(62, 166, 255, ${(0.18 + ratio * 0.82).toFixed(2)})`;
+          const textColor = ratio > 0.55 ? "#000" : (v === 0 ? "#444" : "#e8e8e8");
+          return `<td class="heat-cell ${v === 0 ? "empty" : ""}" data-day="${di}" data-hour="${h}" data-val="${v}" style="background:${bg}; color:${textColor};" title="${d.label}曜 ${h}時台: ${v}件">${v > 0 ? v : "·"}</td>`;
+        }).join("");
+        return `<tr><td class="day-cell ${d.cls}">${d.label}</td>${cells}</tr>`;
+      }).join("");
+
+      document.getElementById("heatmapTable").innerHTML = `<thead>${headerRow}</thead><tbody>${bodyRows}</tbody>`;
+    }
+
+    // イベント設定
+    document.getElementById("modeAllBtn").addEventListener("click", () => {
+      excludeNg = false;
+      document.getElementById("modeAllBtn").classList.add("active");
+      document.getElementById("modeFilteredBtn").classList.remove("active");
+      renderAll();
+    });
+
+    document.getElementById("modeFilteredBtn").addEventListener("click", () => {
+      excludeNg = true;
+      document.getElementById("modeFilteredBtn").classList.add("active");
+      document.getElementById("modeAllBtn").classList.remove("active");
+      renderAll();
+    });
+
+    document.getElementById("dayTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".day-tab");
+      if (!btn) return;
+      selectedDayIdx = parseInt(btn.dataset.day, 10);
+      renderAll();
+    });
+
+    document.getElementById("weekdayChart").addEventListener("click", (e) => {
+      const col = e.target.closest(".weekday-col");
+      if (!col) return;
+      const idx = parseInt(col.dataset.day, 10);
+      selectedDayIdx = (selectedDayIdx === idx) ? -1 : idx;
+      renderAll();
+    });
+
+    document.getElementById("heatmapTable").addEventListener("mouseover", (e) => {
+      const cell = e.target.closest(".heat-cell");
+      if (!cell) return;
+      const d = DAYS[parseInt(cell.dataset.day, 10)].label;
+      document.getElementById("heatDetail").innerHTML =
+        `<strong>${d}曜日 ${cell.dataset.hour}時台：${cell.dataset.val}件</strong>`;
+    });
+
+    document.getElementById("heatmapTable").addEventListener("click", (e) => {
+      const cell = e.target.closest(".heat-cell");
+      if (!cell) return;
+      const di = parseInt(cell.dataset.day, 10);
+      const d = DAYS[di].label;
+      document.getElementById("heatDetail").innerHTML =
+        `<strong>${d}曜日 ${cell.dataset.hour}時台：${cell.dataset.val}件</strong>（上の時間帯グラフを${d}曜日に切り替えました）`;
+      selectedDayIdx = di;
+      renderAll();
+    });
+
+    async function init() {
+      try {
+        const res = await fetch(`./programs.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        allItems = Array.isArray(data.items) ? data.items : [];
+        updatedAt = data.updatedAt || "";
+        document.getElementById("contentArea").style.display = "block";
+        renderAll();
+      } catch (err) {
+        document.getElementById("statusText").textContent = "読み込みエラー";
+        const errBox = document.getElementById("errorBox");
+        errBox.style.display = "block";
+        errBox.textContent = "programs.json を読み込めませんでした。";
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
