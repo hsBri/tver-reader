@@ -2,8 +2,8 @@ name: Update TVer Feed Data
 
 on:
   schedule:
-    # 毎時25分に自動実行（既存リポジトリと時間をずらしています）
-    - cron: '25 * * * *'
+    # 毎時5分・25分・45分（20分おき）に自動実行
+    - cron: '5,25,45 * * * *'
   workflow_dispatch:
 
 permissions:
