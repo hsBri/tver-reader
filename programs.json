@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-22 09:03 JST",
-  "count": 993,
+  "updatedAt": "2026-12-22 09:33 JST",
+  "count": 1002,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epv60mopq5",
+      "title": "テレ玉 - 時代劇シリーズ　必殺仕事人Ⅴ - 第２５話　主水、源氏と平家に泣かされる",
+      "link": "https://tver.jp/episodes/epv60mopq5",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv60mopq5.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9839wmrc",
+      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第23話",
+      "link": "https://tver.jp/episodes/ep9839wmrc",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9839wmrc.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7np9ks4f",
+      "title": "テレビ大阪 - 韓国ドラマ「太宗　イ・バンウォン～龍の国～」 - 第23話",
+      "link": "https://tver.jp/episodes/ep7np9ks4f",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7np9ks4f.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6zavg8cq",
+      "title": "BS11 - 報道ライブ インサイドOUT - 何歳からもらえばいい？賢い年金の受け取り方と老後のお金",
+      "link": "https://tver.jp/episodes/ep6zavg8cq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6zavg8cq.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1ps3qms6",
+      "title": "TOKYO MX - アイドル伝説えり子 - 第25話　時迫る運命の助奏（オブリガード）",
+      "link": "https://tver.jp/episodes/ep1ps3qms6",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1ps3qms6.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epmmldplqt",
+      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第４話　姉と妹",
+      "link": "https://tver.jp/episodes/epmmldplqt",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmmldplqt.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epi53aj8z1",
+      "title": "フジテレビ - ちいかわ - 第144話 パジャマパーティーズ(1)",
+      "link": "https://tver.jp/episodes/epi53aj8z1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi53aj8z1.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epdhzuwdtb",
+      "title": "テレ東 - シナぷしゅ - シナぷしゅ公式26/12/22",
+      "link": "https://tver.jp/episodes/epdhzuwdtb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdhzuwdtb.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep85ix0169",
+      "title": "テレ東 - プレミアMelodiX! - 年末総集編☆EBiDAN/モナキ/AKB48/MAZZEL/のん/平手友梨奈/KO1KEYZほか",
+      "link": "https://tver.jp/episodes/ep85ix0169",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep85ix0169.jpg?v=5",
+      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/epsq5obfb9",
       "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第１話",
