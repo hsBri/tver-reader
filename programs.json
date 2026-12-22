@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-23 05:03 JST",
-  "count": 1320,
+  "updatedAt": "2026-12-23 05:33 JST",
+  "count": 1322,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epj64xkjd1",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第２話",
+      "link": "https://tver.jp/episodes/epj64xkjd1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj64xkjd1.jpg?v=5",
+      "fetchedAt": "2026-12-23T05:33:47.281779+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ephbei71jd",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Tuesday #36",
+      "link": "https://tver.jp/episodes/ephbei71jd",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephbei71jd.jpg?v=5",
+      "fetchedAt": "2026-12-23T05:33:47.281779+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/ep7wm3k9f9",
       "title": "TBS - アカデミーナイトG - 映画『VIVANT』重要キャラの名場面を紹介",
