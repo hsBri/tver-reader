@@ -1,7 +1,159 @@
 {
-  "updatedAt": "2026-12-22 16:33 JST",
-  "count": 1087,
+  "updatedAt": "2026-12-22 17:03 JST",
+  "count": 1106,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epxr5hklcr",
+      "title": "BSよしもと - 発信Live ジモトノチカラ！ - 発信Live ジモトノチカラ！#508",
+      "link": "https://tver.jp/episodes/epxr5hklcr",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxr5hklcr.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epx20b1hcv",
+      "title": "テレ東 - ＷＢＳ（ワールドビジネスサテライト） - ▼都心マンション下落局面▼多死社会で相続ビジネス拡大",
+      "link": "https://tver.jp/episodes/epx20b1hcv",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx20b1hcv.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4pewt0u7",
+      "title": "TOKYO MX - 新五捕物帳 - 第４話：さらば大江戸八百八町",
+      "link": "https://tver.jp/episodes/ep4pewt0u7",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4pewt0u7.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epkphzwodd",
+      "title": "BS朝日 - イ・サン - 第57話「揺らぐ忠誠心」",
+      "link": "https://tver.jp/episodes/epkphzwodd",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkphzwodd.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epvxef9u71",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 橋下徹氏「『格闘技イベントで死んだ』と聞いた瞬間『どういうこと？』と普通は思う。まるで戦前」陸自隊員が“私的訓練”で死亡　当初“格闘技イベント”と小泉大臣に報告",
+      "link": "https://tver.jp/episodes/epvxef9u71",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvxef9u71.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epof05ulr5",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 「スーパー感覚で毎日来てます」来年大ヒット!?　クレーンゲーム最前線を調査　キャベツに冷凍お肉…“生鮮食品”が景品に　全長約3mメガクレーンに人間クレーンも",
+      "link": "https://tver.jp/episodes/epof05ulr5",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epof05ulr5.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epniqq7khb",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 【解説】古市憲寿氏「『大臣辞める辞めない』レベルの話じゃない」と危機感　小泉防衛大臣「3回の報告はメール」陸自隊員“私的訓練”死亡で隊員ら5人逮捕",
+      "link": "https://tver.jp/episodes/epniqq7khb",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epniqq7khb.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjt65zpu1",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 踏切廃止で住民の生活は？6本の線路が並ぶ“開かずの踏切”　自転車は遠回りで移動時間が倍以上に　廃止後は人道橋で遠回り　自転車が通れる橋の完成は7年後",
+      "link": "https://tver.jp/episodes/epjt65zpu1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjt65zpu1.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epjkz0pnho",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 【福岡県議会】「公文書改ざんは認識していた。（進言する）勇気がなかった」議会事務局の元トップが百条委で証言　「逆らえば部屋への出入り禁止」“ドン”の影響力とは",
+      "link": "https://tver.jp/episodes/epjkz0pnho",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjkz0pnho.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epdbvvodxe",
+      "title": "カンテレ - 旬感LIVE とれたてっ！忖度無用！坂上・哲夫のNEWS一刀両断 - 【坂上忍が“子役の後輩”吉岡秀隆の演技に“嫉妬”!?】「一生俺が呼ばれないところで仕事してる」名作への思いを告白！",
+      "link": "https://tver.jp/episodes/epdbvvodxe",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdbvvodxe.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epczex6ihe",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - “今年の漢字”は「嵐」国民的アイドルグループ活動終了　豪雨や台風が各地で猛威など　2位「高」　3位「雨」　4位「漏」　去年は「熊」",
+      "link": "https://tver.jp/episodes/epczex6ihe",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epczex6ihe.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epccjyv1kk",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 【福岡県議会】「とにかく福岡はやりたい放題だった」“県議会のドン”ハワイ視察で“ゴルフ三昧”か　政治ジャーナリスト青山氏が指摘　ベトナム視察の実態を議員が激白",
+      "link": "https://tver.jp/episodes/epccjyv1kk",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epccjyv1kk.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epcayv3kt1",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - パンチくん、1歳4カ月で天国へ「生きがいだった」ファンが涙　寄生虫病で容体悪化　千葉・市川市動植物園に献花台　休園日でも多くの花が手向けられる",
+      "link": "https://tver.jp/episodes/epcayv3kt1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcayv3kt1.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8acrqvot",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 【解説】「警察も“私的訓練”聞いたことない」陸自隊員死亡事件で陸自OB・隊員ら5人逮捕　捜査の最新情報や今後のポイントは？　元警視庁刑事が読み解く",
+      "link": "https://tver.jp/episodes/ep8acrqvot",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8acrqvot.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep50nvy5rh",
+      "title": "BS11 - 韓国ドラマ「復讐の化身 ヨン・スジョン」 - 第49話",
+      "link": "https://tver.jp/episodes/ep50nvy5rh",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep50nvy5rh.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ept9slbj15",
+      "title": "ABCテレビ - マンデーナイトセレッソ - 新感覚中華BLADEで前半戦振り返り",
+      "link": "https://tver.jp/episodes/ept9slbj15",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept9slbj15.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epfa4s7jof",
+      "title": "ＢＳテレ東 - 日経モープラFT - 2027年　株式相場10の大胆予測",
+      "link": "https://tver.jp/episodes/epfa4s7jof",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfa4s7jof.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epcoo3g8uf",
+      "title": "テレビ朝日 - 徹子の部屋 - 〈中村橋之助　能條愛未〉今年 結婚を発表！仲良し夫婦の新婚生活は…",
+      "link": "https://tver.jp/episodes/epcoo3g8uf",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcoo3g8uf.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eprwkxqnvs",
+      "title": "テレ玉 - 韓国ドラマ　黒の旋律 - 第３話　思わぬ再会",
+      "link": "https://tver.jp/episodes/eprwkxqnvs",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprwkxqnvs.jpg?v=5",
+      "fetchedAt": "2026-12-22T17:03:25.874274+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/epthf6favb",
       "title": "BS日テレ - 韓国時代劇「客主」 - 第１７話",
