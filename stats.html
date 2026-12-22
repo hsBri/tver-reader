@@ -406,6 +406,7 @@
 
   <script>
     const STORAGE_NG_KEY = "tver_reader_ng_raw_v1";
+    const STATS_START_TS = new Date("2026-12-21T21:00:00+09:00").getTime();
     const DAYS = [
       { key: "Mon", label: "月", cls: "" },
       { key: "Tue", label: "火", cls: "" },
@@ -529,6 +530,7 @@
       for (const item of items) {
         const extracted = extractItemDate(item);
         if (!extracted) continue;
+        if (STATS_START_TS && extracted.date.getTime() < STATS_START_TS) continue;
         const p = parseJstParts(extracted.date);
         if (!p) continue;
         validCount++;
@@ -571,7 +573,7 @@
         const sample = allItems[0];
         diagEl.style.display = "block";
         diagEl.textContent =
-          `programs.json に番組は ${allItems.length} 件ありますが、日時として読み取れる項目がありませんでした。先頭データの項目: ${JSON.stringify(sample)}`;
+          `programs.json に番組は ${allItems.length} 件ありますが、集計期間内の有効な日時データがありませんでした。先頭データの項目: ${JSON.stringify(sample)}`;
       } else {
         diagEl.style.display = "none";
       }
