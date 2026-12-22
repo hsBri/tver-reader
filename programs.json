@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-23 07:33 JST",
-  "count": 1322,
+  "updatedAt": "2026-12-23 08:03 JST",
+  "count": 1329,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epz3gx8nbl",
+      "title": "フジテレビ - M!LKしようぜ！ - M!LKしようぜ！ティザーフルバージョン",
+      "link": "https://tver.jp/episodes/epz3gx8nbl",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz3gx8nbl.jpg?v=5",
+      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epuzti83uc",
+      "title": "テレ東 - ちびゴジラの逆襲 - 第124話「ちびバトラのクリパ」",
+      "link": "https://tver.jp/episodes/epuzti83uc",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuzti83uc.jpg?v=5",
+      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epyc9kq4h3",
+      "title": "テレ玉 - 情報番組マチコミ - 【料理のおけいこ】もやしのハンバーグ",
+      "link": "https://tver.jp/episodes/epyc9kq4h3",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyc9kq4h3.jpg?v=5",
+      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eptrl7j5h0",
+      "title": "中京テレビ - 昭和だったら私だって結婚できるわ！ - 【予告】昭和だったら結婚できるわ！1月6日スタート[１話PR公開！]",
+      "link": "https://tver.jp/episodes/eptrl7j5h0",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptrl7j5h0.jpg?v=5",
+      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epz6agrd98",
+      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第２話",
+      "link": "https://tver.jp/episodes/epz6agrd98",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz6agrd98.jpg?v=5",
+      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6la7wikw",
+      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第５６話　母娘の絆",
+      "link": "https://tver.jp/episodes/ep6la7wikw",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6la7wikw.jpg?v=5",
+      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5uanpoyq",
+      "title": "MBS - 進撃の巨人 Season 3 - 第57話「あの日」",
+      "link": "https://tver.jp/episodes/ep5uanpoyq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5uanpoyq.jpg?v=5",
+      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/epj64xkjd1",
       "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第２話",
