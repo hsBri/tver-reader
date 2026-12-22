@@ -1,7 +1,103 @@
 {
-  "updatedAt": "2026-12-22 11:33 JST",
-  "count": 1002,
+  "updatedAt": "2026-12-22 12:03 JST",
+  "count": 1014,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epb6tmtyc1",
+      "title": "BSフジ - 【韓国ドラマ】天国の階段 - 第5話",
+      "link": "https://tver.jp/episodes/epb6tmtyc1",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb6tmtyc1.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0jj76tex",
+      "title": "BS11 - 中国時代劇「月に咲く花の如く」 - 第45話「真心を捧げて」",
+      "link": "https://tver.jp/episodes/ep0jj76tex",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0jj76tex.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epxs122hdq",
+      "title": "テレビ大阪 - 韓国ドラマ「カーテンコール」 - 第4話",
+      "link": "https://tver.jp/episodes/epxs122hdq",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxs122hdq.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epinygjjcf",
+      "title": "TBS - 滝沢カレン＆和田明日香のフィーリンきっちん - 和田明日香が師匠のニラ醤油で食べる蒸し鶏を作る",
+      "link": "https://tver.jp/episodes/epinygjjcf",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epinygjjcf.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epbc3zhr2z",
+      "title": "テレビ朝日 - 有働由美子の健康案内人！ - 「鍵しめた？」日常行動の物忘れ",
+      "link": "https://tver.jp/episodes/epbc3zhr2z",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbc3zhr2z.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eptgdnswdx",
+      "title": "テレビ朝日 - くりぃむナンタラ - 「櫻坂インストール」後半戦 プロレスクイズ無双！レジェンド＆現役も圧倒!!",
+      "link": "https://tver.jp/episodes/eptgdnswdx",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptgdnswdx.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eplrmwcqop",
+      "title": "長崎国際テレビ - Ｖタイムズ - 長崎ヴェルカ 滋賀＆千葉＆富山戦振り返り！／V・ファーレン長崎 生ヤスのイチオシ！ラベリング",
+      "link": "https://tver.jp/episodes/eplrmwcqop",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplrmwcqop.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ephcu687l3",
+      "title": "東海テレビ - ダイアン津田のバーディーチャンす～ - 豪華アスリート＆芸人集結！桃プロの超絶レッスン！",
+      "link": "https://tver.jp/episodes/ephcu687l3",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephcu687l3.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epfc5u4999",
+      "title": "TOKYO MX - 中国ドラマ「惜花芷（せきかし）～星が照らす道～」 - 第３７話「潰えた希望」",
+      "link": "https://tver.jp/episodes/epfc5u4999",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfc5u4999.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epevmq997x",
+      "title": "テレビ朝日 - かまいガチ - 山内とエバース町田が“刈り上げバトル”「真の刈り上げは俺やねん！」",
+      "link": "https://tver.jp/episodes/epevmq997x",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epevmq997x.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3ilqal2s",
+      "title": "テレ玉 - LIONS CHANNEL - ◇西口 文也監督インタビュー",
+      "link": "https://tver.jp/episodes/ep3ilqal2s",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3ilqal2s.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0s2jhd83",
+      "title": "テレビ朝日 - 見取り図じゃん - 【千鳥ノブ参戦で欲望解放（小声）】森香澄vs福留も「小声なら言える会」豪華1時間SP",
+      "link": "https://tver.jp/episodes/ep0s2jhd83",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0s2jhd83.jpg?v=5",
+      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/epv60mopq5",
       "title": "テレ玉 - 時代劇シリーズ　必殺仕事人Ⅴ - 第２５話　主水、源氏と平家に泣かされる",
