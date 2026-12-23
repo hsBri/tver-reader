@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-24 07:03 JST",
-  "count": 1645,
+  "updatedAt": "2026-12-24 07:33 JST",
+  "count": 1648,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ephprst455",
+      "title": "テレ玉 - 埼玉ビジネスウオッチ - 特集「手仕事で生み出す価値～こまむぐ～」",
+      "link": "https://tver.jp/episodes/ephprst455",
+      "pubDate": "2026-12-24T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephprst455.jpg?v=5",
+      "fetchedAt": "2026-12-24T07:33:26.117648+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqq9zx9l9",
+      "title": "テレ玉 - 情報番組マチコミ - 年末特別企画　北海道物産展　12月30日まで",
+      "link": "https://tver.jp/episodes/epqq9zx9l9",
+      "pubDate": "2026-12-24T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqq9zx9l9.jpg?v=5",
+      "fetchedAt": "2026-12-24T07:33:26.117648+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epucrhhu60",
+      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第３話",
+      "link": "https://tver.jp/episodes/epucrhhu60",
+      "pubDate": "2026-12-24T06:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epucrhhu60.jpg?v=5",
+      "fetchedAt": "2026-12-24T07:33:26.117648+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epvjbvvsry",
       "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 佐々木麟太郎　マーリンズ驚きの秋季キャンプ　MLB挑戦への道",
