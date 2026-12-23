@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-24 08:03 JST",
-  "count": 1648,
+  "updatedAt": "2026-12-24 08:33 JST",
+  "count": 1650,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epmotyquzl",
+      "title": "西日本放送 - 愛される花 - 第28話 私心",
+      "link": "https://tver.jp/episodes/epmotyquzl",
+      "pubDate": "2026-12-24T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmotyquzl.jpg?v=5",
+      "fetchedAt": "2026-12-24T08:33:26.613499+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsz72kayy",
+      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第６話　初夜の密会",
+      "link": "https://tver.jp/episodes/epsz72kayy",
+      "pubDate": "2026-12-24T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsz72kayy.jpg?v=5",
+      "fetchedAt": "2026-12-24T08:33:26.613499+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ephprst455",
       "title": "テレ玉 - 埼玉ビジネスウオッチ - 特集「手仕事で生み出す価値～こまむぐ～」",
