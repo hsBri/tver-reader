@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24 05:33 JST",
-  "count": 1641,
+  "updatedAt": "2026-12-24 06:03 JST",
+  "count": 1642,
   "items": [
     {
       "id": "https://tver.jp/episodes/epl1ya5zun",
@@ -11,6 +11,17 @@
       "fetchedAt": "2026-12-24T05:03:28.034429+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsx6t8y6t",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第３話",
+      "link": "https://tver.jp/episodes/epsx6t8y6t",
+      "pubDate": "2026-12-24T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsx6t8y6t.jpg?v=5",
+      "fetchedAt": "2026-12-24T06:03:26.523253+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
