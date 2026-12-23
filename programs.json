@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-23 10:03 JST",
-  "count": 1337,
+  "updatedAt": "2026-12-23 10:33 JST",
+  "count": 1341,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep9wuf258g",
+      "title": "テレビ朝日 - 有働由美子の健康案内人！ - 「何を買うんだっけ？」家や買い物の物忘れ",
+      "link": "https://tver.jp/episodes/ep9wuf258g",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9wuf258g.jpg?v=5",
+      "fetchedAt": "2026-12-23T10:33:25.211061+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epoqt7u341",
+      "title": "TOKYO MX - 中国ドラマ「惜花芷（せきかし）～星が照らす道～」 - 第３８話「一目会うため」",
+      "link": "https://tver.jp/episodes/epoqt7u341",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoqt7u341.jpg?v=5",
+      "fetchedAt": "2026-12-23T10:33:25.211061+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep74s85f38",
+      "title": "テレビ朝日 - くりぃむナンタラ - さや香・新山と石井が差し入れで大激論！「全日本喧嘩選手権!!」",
+      "link": "https://tver.jp/episodes/ep74s85f38",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep74s85f38.jpg?v=5",
+      "fetchedAt": "2026-12-23T10:33:25.211061+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2poykay3",
+      "title": "カンテレ - 幻想水滸伝 - 第12話 究極のレシピ！激烈料理対決！！",
+      "link": "https://tver.jp/episodes/ep2poykay3",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2poykay3.jpg?v=5",
+      "fetchedAt": "2026-12-23T10:33:25.211061+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/eppx0zbgq6",
       "title": "日テレ - カフネ - 【予告】60秒PR解禁！1月9日(土)放送スタート！",
