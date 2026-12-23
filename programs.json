@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-24 03:33 JST",
-  "count": 1637,
+  "updatedAt": "2026-12-24 04:03 JST",
+  "count": 1640,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epkw3xgfnp",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Wednesday #35",
+      "link": "https://tver.jp/episodes/epkw3xgfnp",
+      "pubDate": "2026-12-24T03:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkw3xgfnp.jpg?v=5",
+      "fetchedAt": "2026-12-24T04:03:26.847933+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2tew2p8d",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Wednesday #34",
+      "link": "https://tver.jp/episodes/ep2tew2p8d",
+      "pubDate": "2026-12-24T02:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2tew2p8d.jpg?v=5",
+      "fetchedAt": "2026-12-24T04:03:26.847933+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgrk0q3ms",
+      "title": "TBS - ふるさとの未来 - 話題の個室型ベビーケアルーム「mamaro」",
+      "link": "https://tver.jp/episodes/epgrk0q3ms",
+      "pubDate": "2026-12-24T02:28:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgrk0q3ms.jpg?v=5",
+      "fetchedAt": "2026-12-24T04:03:26.847933+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epe774o6lb",
       "title": "日テレ - e推し！いつかはナイスゥ！ - 人気サッカーゲーム&桃鉄!ハロプロ最新アイドルvs芸人",
