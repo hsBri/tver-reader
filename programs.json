@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-24 06:03 JST",
-  "count": 1642,
+  "updatedAt": "2026-12-24 06:33 JST",
+  "count": 1645,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epvjbvvsry",
+      "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 佐々木麟太郎　マーリンズ驚きの秋季キャンプ　MLB挑戦への道",
+      "link": "https://tver.jp/episodes/epvjbvvsry",
+      "pubDate": "2026-12-24T06:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvjbvvsry.jpg?v=5",
+      "fetchedAt": "2026-12-24T06:33:45.378033+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprqplaq0d",
+      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第５７話　二つに一つ",
+      "link": "https://tver.jp/episodes/eprqplaq0d",
+      "pubDate": "2026-12-24T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprqplaq0d.jpg?v=5",
+      "fetchedAt": "2026-12-24T06:33:45.378033+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epya24jbbw",
+      "title": "MBS - 進撃の巨人 Season 3 - 第58話「進撃の巨人」",
+      "link": "https://tver.jp/episodes/epya24jbbw",
+      "pubDate": "2026-12-24T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epya24jbbw.jpg?v=5",
+      "fetchedAt": "2026-12-24T06:33:45.378033+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epl1ya5zun",
       "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Wednesday #36",
