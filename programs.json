@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-23 22:03 JST",
-  "count": 1567,
+  "updatedAt": "2026-12-23 22:33 JST",
+  "count": 1570,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ephorcb5ep",
+      "title": "BS12 トゥエルビ - 城島茂 昭和の名曲！〜あの年あの歌あの記憶〜 - ハイライト/特別編",
+      "link": "https://tver.jp/episodes/ephorcb5ep",
+      "pubDate": "2026-12-23T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephorcb5ep.jpg?v=5",
+      "fetchedAt": "2026-12-23T22:33:25.543315+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephnj1rw2o",
+      "title": "テレ東 - 一流が目撃！スポーツ衝撃の瞬間ランキング - 【配信オリジナル】女子バレー28年ぶりの銅メダル！木村沙織・竹下佳江ら5人がロンドン五輪準々決勝・中国との死闘を見直したら新発見27連発！",
+      "link": "https://tver.jp/episodes/ephnj1rw2o",
+      "pubDate": "2026-12-23T21:54:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephnj1rw2o.jpg?v=5",
+      "fetchedAt": "2026-12-23T22:33:25.543315+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephjtr8vp8",
+      "title": "テレ東 - 一流が目撃！スポーツ衝撃の瞬間ランキング - 【配信オリジナル】内村航平 リオ五輪で0.901点差から大逆転金メダル！加藤浩次と体操男子個人総合決勝を見直したら新発見30連発！",
+      "link": "https://tver.jp/episodes/ephjtr8vp8",
+      "pubDate": "2026-12-23T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephjtr8vp8.jpg?v=5",
+      "fetchedAt": "2026-12-23T22:33:25.543315+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eptb7wzzri",
       "title": "テレ東 - 世の中お金で見てみよう～火曜ヨルの学べる経済～ - 林先生が【来年どうなるか気になるモノ】6連発SP",
