@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-23 23:33 JST",
-  "count": 1576,
+  "updatedAt": "2026-12-24 00:03 JST",
+  "count": 1581,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epbyplce5u",
+      "title": "カンテレ - 小麦とバターと復讐と - 最終話 決断の時！2人の愛の行方は",
+      "link": "https://tver.jp/episodes/epbyplce5u",
+      "pubDate": "2026-12-23T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbyplce5u.jpg?v=5",
+      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2rxcrkhr",
+      "title": "tvk - Appare!かながわ大冒険 ～みんなで目指せ！横浜アリーナ～ - #17 タコベル ノースポート・モール店でアルバイト体験",
+      "link": "https://tver.jp/episodes/ep2rxcrkhr",
+      "pubDate": "2026-12-23T23:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2rxcrkhr.jpg?v=5",
+      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep4fdgtuh9",
       "title": "ABCテレビ - マリマリマリーのマリマリうまリー - 「有馬記念の最中に気になる話題ぶっ込むやつ」",
@@ -11,6 +33,39 @@
       "fetchedAt": "2026-12-23T23:33:26.757017+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvg8uo7ak",
+      "title": "フジテレビ - 波うららかに、めおと日和 - 最終話＜みどころ＞",
+      "link": "https://tver.jp/episodes/epvg8uo7ak",
+      "pubDate": "2026-12-23T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvg8uo7ak.jpg?v=5",
+      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epft8ce66b",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - クリスマススペシャル！番組史上最高額！先渡し賞金４,０００万円！わずかな誤差が命運を左右する予測不能の数字クイズサバイバル！",
+      "link": "https://tver.jp/episodes/epft8ce66b",
+      "pubDate": "2026-12-23T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epft8ce66b.jpg?v=5",
+      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwfn75l43",
+      "title": "フジテレビ - ニッポン 今だ！ラボ - 賃上げにつなげる第一歩！価格転嫁",
+      "link": "https://tver.jp/episodes/epwfn75l43",
+      "pubDate": "2026-12-23T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwfn75l43.jpg?v=5",
+      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
