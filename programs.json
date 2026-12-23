@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-23 23:03 JST",
-  "count": 1571,
+  "updatedAt": "2026-12-23 23:33 JST",
+  "count": 1576,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep4fdgtuh9",
+      "title": "ABCテレビ - マリマリマリーのマリマリうまリー - 「有馬記念の最中に気になる話題ぶっ込むやつ」",
+      "link": "https://tver.jp/episodes/ep4fdgtuh9",
+      "pubDate": "2026-12-23T23:17:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4fdgtuh9.jpg?v=5",
+      "fetchedAt": "2026-12-23T23:33:26.757017+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgp2mhuu8",
+      "title": "フジテレビ - ホンマでっか！？TV - 初紅白モナキで1番好かれる男は誰？好感度診断2時間SP",
+      "link": "https://tver.jp/episodes/epgp2mhuu8",
+      "pubDate": "2026-12-23T22:48:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgp2mhuu8.jpg?v=5",
+      "fetchedAt": "2026-12-23T23:33:26.757017+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ephorcb5ep",
       "title": "BS12 トゥエルビ - 城島茂 昭和の名曲！〜あの年あの歌あの記憶〜 - ハイライト/特別編",
@@ -11,6 +33,28 @@
       "fetchedAt": "2026-12-23T22:33:25.543315+09:00",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3yntpizu",
+      "title": "テレ玉 - 縁結び士 結太朗の縁むすびまっせ！シーズン６ - Episode12　2026年の忘年会しまっせ",
+      "link": "https://tver.jp/episodes/ep3yntpizu",
+      "pubDate": "2026-12-23T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3yntpizu.jpg?v=5",
+      "fetchedAt": "2026-12-23T23:33:26.757017+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsyer4whh",
+      "title": "TBS - SASUKE2026～第44回大会～ - 【DAY1】伝説の二夜連続決戦",
+      "link": "https://tver.jp/episodes/epsyer4whh",
+      "pubDate": "2026-12-23T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsyer4whh.jpg?v=5",
+      "fetchedAt": "2026-12-23T23:33:26.757017+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -44,6 +88,17 @@
       "fetchedAt": "2026-12-23T22:33:25.543315+09:00",
       "categories": [
         "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyyt96gc4",
+      "title": "ABCテレビ - キラスマ - サンタが街に？サンタプロデューサーのお仕事とは？",
+      "link": "https://tver.jp/episodes/epyyt96gc4",
+      "pubDate": "2026-12-23T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyyt96gc4.jpg?v=5",
+      "fetchedAt": "2026-12-23T23:33:26.757017+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
