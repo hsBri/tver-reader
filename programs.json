@@ -1,7 +1,71 @@
 {
-  "updatedAt": "2026-12-23 09:03 JST",
-  "count": 1329,
+  "updatedAt": "2026-12-23 09:33 JST",
+  "count": 1337,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eppx0zbgq6",
+      "title": "日テレ - カフネ - 【予告】60秒PR解禁！1月9日(土)放送スタート！",
+      "link": "https://tver.jp/episodes/eppx0zbgq6",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppx0zbgq6.jpg?v=5",
+      "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epnvefnu2w",
+      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第24話",
+      "link": "https://tver.jp/episodes/epnvefnu2w",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnvefnu2w.jpg?v=5",
+      "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9mt9xe2b",
+      "title": "テレビ大阪 - 韓国ドラマ「太宗　イ・バンウォン～龍の国～」 - 第24話",
+      "link": "https://tver.jp/episodes/ep9mt9xe2b",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9mt9xe2b.jpg?v=5",
+      "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7ycu860p",
+      "title": "BS11 - 報道ライブ インサイドOUT - いまそこにある危機①AIの脅威とリスク“国産”の必要性",
+      "link": "https://tver.jp/episodes/ep7ycu860p",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7ycu860p.jpg?v=5",
+      "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/ep39mmopxg",
+      "title": "テレ玉 - 時代劇シリーズ　必殺仕事人Ⅴ - 最終話　主水、下町の玉三郎と出会う",
+      "link": "https://tver.jp/episodes/ep39mmopxg",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep39mmopxg.jpg?v=5",
+      "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epqsi69di2",
+      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第５話　人生の門出に",
+      "link": "https://tver.jp/episodes/epqsi69di2",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqsi69di2.jpg?v=5",
+      "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/epnz07cb9b",
+      "title": "フジテレビ - パペットスンスン - 第74話 プレゼント",
+      "link": "https://tver.jp/episodes/epnz07cb9b",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnz07cb9b.jpg?v=5",
+      "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
+    },
+    {
+      "id": "https://tver.jp/episodes/eprauvwx0r",
+      "title": "テレ東 - シナぷしゅ - シナぷしゅ公式26/12/23",
+      "link": "https://tver.jp/episodes/eprauvwx0r",
+      "pubDate": "",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprauvwx0r.jpg?v=5",
+      "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
+    },
     {
       "id": "https://tver.jp/episodes/epz3gx8nbl",
       "title": "フジテレビ - M!LKしようぜ！ - M!LKしようぜ！ティザーフルバージョン",
