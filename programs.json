@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-24 02:03 JST",
-  "count": 1634,
+  "updatedAt": "2026-12-24 02:33 JST",
+  "count": 1637,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epe774o6lb",
+      "title": "日テレ - e推し！いつかはナイスゥ！ - 人気サッカーゲーム&桃鉄!ハロプロ最新アイドルvs芸人",
+      "link": "https://tver.jp/episodes/epe774o6lb",
+      "pubDate": "2026-12-24T02:19:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe774o6lb.jpg?v=5",
+      "fetchedAt": "2026-12-24T02:33:24.913930+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnp7c7e97",
+      "title": "ABCテレビ - Travis JapanノJUST！シン日本遺産 - 広島県に６つのJUST！＃２０",
+      "link": "https://tver.jp/episodes/epnp7c7e97",
+      "pubDate": "2026-12-24T02:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnp7c7e97.jpg?v=5",
+      "fetchedAt": "2026-12-24T02:33:24.913930+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx5onrcat",
+      "title": "テレビ朝日 - BooSTAR -スタートアップ応援します- - あのスタートアップ、その先へ～新しい選択肢が、人と地域の未来を変える～",
+      "link": "https://tver.jp/episodes/epx5onrcat",
+      "pubDate": "2026-12-24T02:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx5onrcat.jpg?v=5",
+      "fetchedAt": "2026-12-24T02:33:24.913930+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epsdn7387n",
       "title": "テレビ西日本 - 音音音 Music Chips - ライブ裏側へ初潜入▽チッチ×松隈対談【福岡の思い出の味はもつ鍋風ちゃんぽん】",
