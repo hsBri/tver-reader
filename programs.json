@@ -1,7 +1,139 @@
 {
-  "updatedAt": "2026-12-24 18:03 JST",
-  "count": 1774,
+  "updatedAt": "2026-12-24 18:33 JST",
+  "count": 1786,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ept17g9xbm",
+      "title": "テレビ大阪 - 村長さんに聞いてみた！ウチの村は日本一 - 村長さんに聞いてみた！ウチの村は日本一6",
+      "link": "https://tver.jp/episodes/ept17g9xbm",
+      "pubDate": "2026-12-24T18:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept17g9xbm.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkyz2rh3o",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「メンコン 史上最高の私！」 - 第113話",
+      "link": "https://tver.jp/episodes/epkyz2rh3o",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkyz2rh3o.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplxlwfgmd",
+      "title": "TBS - Mr.MYSTERY? - 【予告】30秒スポット解禁！柳楽優弥vs大泉洋！1月17日(日)21時スタート！日曜劇場『Mr.MYSTERY?』",
+      "link": "https://tver.jp/episodes/eplxlwfgmd",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplxlwfgmd.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptilsfsgj",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「メンコン 史上最高の私！」 - 第112話",
+      "link": "https://tver.jp/episodes/eptilsfsgj",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptilsfsgj.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwlucfxmz",
+      "title": "フジテレビ - 波うららかに、めおと日和 - スペシャル・タイトルバック",
+      "link": "https://tver.jp/episodes/epwlucfxmz",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwlucfxmz.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1d4b1lvn",
+      "title": "TeNY - おかわり！新潟一番サンデープラス - 2026年総決算SP",
+      "link": "https://tver.jp/episodes/ep1d4b1lvn",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1d4b1lvn.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl8bf3xjf",
+      "title": "フジテレビ - ぽかぽか - 木曜（1）でんじろう大実験！キテレツ白刃取り",
+      "link": "https://tver.jp/episodes/epl8bf3xjf",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl8bf3xjf.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4ti06jlg",
+      "title": "テレビ朝日 - 熱冬！高校バスケ デイリーハイライト～SoftBank ウインターカップ2026～ - 大会第1日",
+      "link": "https://tver.jp/episodes/ep4ti06jlg",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4ti06jlg.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epecy5tsp0",
+      "title": "読売テレビ - 厳選！ytvニュース特集 - 【タカオカ解説　その２】自衛隊の私的訓練問題　逮捕5人は殺人罪まで問えるのか　小泉防衛大臣の進退と今後の焦点",
+      "link": "https://tver.jp/episodes/epecy5tsp0",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epecy5tsp0.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfl4u2hsw",
+      "title": "読売テレビ - テッパン朝ライブ じゅーっと！ - 水卜麻美アナ＆SUPER EIGHT安田章大も参加！ディズニー絵本の読み聞かせが関西初開催",
+      "link": "https://tver.jp/episodes/epfl4u2hsw",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfl4u2hsw.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephp0twgs3",
+      "title": "読売テレビ - 厳選！ytvニュース特集 - 【タカオカ解説 その１】小泉防衛相への3通の報告メール　\"特別速報\"の重み　大臣への報告は適切だったのか　自衛隊組織の課題とは",
+      "link": "https://tver.jp/episodes/ephp0twgs3",
+      "pubDate": "2026-12-24T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephp0twgs3.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgi8jyf9e",
+      "title": "TOKYO MX - ミステリアス・ニッポン - クリスマスの起源は？超古代遺跡・神社との奇妙な共通点！",
+      "link": "https://tver.jp/episodes/epgi8jyf9e",
+      "pubDate": "2026-12-24T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgi8jyf9e.jpg?v=5",
+      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eph1fwt50p",
       "title": "読売テレビ - 猫と竜 - 第4話「黒猫と王子」",
