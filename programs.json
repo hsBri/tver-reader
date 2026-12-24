@@ -1,7 +1,172 @@
 {
-  "updatedAt": "2026-12-24 23:33 JST",
-  "count": 1807,
+  "updatedAt": "2026-12-25 00:03 JST",
+  "count": 1822,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epp32el4uq",
+      "title": "テレ玉 - りーまる社長のセレブ研究室ＤＸ - セレブは知ってる？庶民のことばクイズ",
+      "link": "https://tver.jp/episodes/epp32el4uq",
+      "pubDate": "2026-12-24T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp32el4uq.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnbmpot28",
+      "title": "フジテレビ - くりぃむトーク！超体験！？グランプリ - 嵐のラストステージで浮所が大野から受けた一言",
+      "link": "https://tver.jp/episodes/epnbmpot28",
+      "pubDate": "2026-12-24T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnbmpot28.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7b3xbxrh",
+      "title": "テレビ朝日 - And One - 川崎ブレイブサンダース「気軽に異文化交流」",
+      "link": "https://tver.jp/episodes/ep7b3xbxrh",
+      "pubDate": "2026-12-24T23:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7b3xbxrh.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo1x0201n",
+      "title": "テレ東 - カンブリア宮殿 - アロンアルフアだけじゃない！知られざる化学企業の全貌",
+      "link": "https://tver.jp/episodes/epo1x0201n",
+      "pubDate": "2026-12-24T23:06:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo1x0201n.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnitivxvi",
+      "title": "TSCテレビせとうち - おかやまＳＨＩＦＴ　ｐｒｅｓｅｎｔｅｄ　ｂｙ　ＯＬＩＶＥ - 工業化学用品で社会を支える（ナガオ　岡山県岡山市）",
+      "link": "https://tver.jp/episodes/epnitivxvi",
+      "pubDate": "2026-12-24T23:06:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnitivxvi.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep178vpm3g",
+      "title": "フジテレビ - この世は戦う価値がある - 【予告】主題歌アジカン！「この世は戦う価値がある」1月7日（木）22時～放送（30秒メイン予告）",
+      "link": "https://tver.jp/episodes/ep178vpm3g",
+      "pubDate": "2026-12-24T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep178vpm3g.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7s45nu29",
+      "title": "カンテレ - ウェルチル〜私と誰かに、ちょっといいこと～ - vol.34 WOLF HOWL HARMONYの幸せルーティーン",
+      "link": "https://tver.jp/episodes/ep7s45nu29",
+      "pubDate": "2026-12-24T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7s45nu29.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeifqawtk",
+      "title": "フジテレビ - 未来CHO人図鑑 - 大相撲見切れ有名人愛好家 末廣邦世志（1）",
+      "link": "https://tver.jp/episodes/epeifqawtk",
+      "pubDate": "2026-12-24T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeifqawtk.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epml2pj92m",
+      "title": "鹿児島読売テレビ - かごしまソロ活 - 格安居酒屋で乾杯！豚の角煮＆名物オムソバ",
+      "link": "https://tver.jp/episodes/epml2pj92m",
+      "pubDate": "2026-12-24T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epml2pj92m.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsrvl4xqk",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - 「茂造の、トゥルー・ラブとフェイク・ラブ」#64",
+      "link": "https://tver.jp/episodes/epsrvl4xqk",
+      "pubDate": "2026-12-24T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsrvl4xqk.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxkp107ym",
+      "title": "チバテレ - 東京オズワルドランド - 滝音とのトーク延長戦！互いのトリセツ＆今後の目標は？",
+      "link": "https://tver.jp/episodes/epxkp107ym",
+      "pubDate": "2026-12-24T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxkp107ym.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqlrskffh",
+      "title": "BSフジ - 飯島直子の今夜一杯いっちゃう？ - 松本明子／東京 高円寺編",
+      "link": "https://tver.jp/episodes/epqlrskffh",
+      "pubDate": "2026-12-24T22:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqlrskffh.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcuhuh2sc",
+      "title": "ＢＳテレ東 - あの本、読みました？ - なぜ『ガリレオ』は愛され続けるのか？伊与原新が語る東野圭吾とシリーズの魅力",
+      "link": "https://tver.jp/episodes/epcuhuh2sc",
+      "pubDate": "2026-12-24T22:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcuhuh2sc.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0plevif9",
+      "title": "フジテレビ - 波うららかに、めおと日和 - 第11話 この日々に、幸あれ",
+      "link": "https://tver.jp/episodes/ep0plevif9",
+      "pubDate": "2026-12-24T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0plevif9.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2068zuwj",
+      "title": "BS日テレ - 有田・泰造のサウラーな人生 - サウナ・ラーメンを極めた偏愛家の人生に密着",
+      "link": "https://tver.jp/episodes/ep2068zuwj",
+      "pubDate": "2026-12-24T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2068zuwj.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0uev89bg",
       "title": "TBS - SASUKE2026～第44回大会～ - 【SASUKE】DAY2 伝説回ついに完全決着",
