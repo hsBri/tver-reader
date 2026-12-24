@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-24 10:03 JST",
-  "count": 1657,
+  "updatedAt": "2026-12-24 10:33 JST",
+  "count": 1658,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep5tjlyqrf",
+      "title": "TOKYO MX - 中国ドラマ「惜花芷（せきかし）～星が照らす道～」 - 第３９話「復讐の火花」",
+      "link": "https://tver.jp/episodes/ep5tjlyqrf",
+      "pubDate": "2026-12-24T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5tjlyqrf.jpg?v=5",
+      "fetchedAt": "2026-12-24T10:33:26.863739+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epgmsa9w59",
       "title": "テレビ大阪 - 韓国ドラマ「太宗　イ・バンウォン～龍の国～」 - 第25話",
