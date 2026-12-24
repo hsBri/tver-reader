@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-25 06:33 JST",
-  "count": 2024,
+  "updatedAt": "2026-12-25 07:03 JST",
+  "count": 2028,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epp5j3edt2",
+      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第４話",
+      "link": "https://tver.jp/episodes/epp5j3edt2",
+      "pubDate": "2026-12-25T06:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp5j3edt2.jpg?v=5",
+      "fetchedAt": "2026-12-25T07:03:30.946814+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2850jk9e",
+      "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 県議会の“ドン”蔵内前議長「絶大な影響力」　地方議会で権力者が生まれるワケ",
+      "link": "https://tver.jp/episodes/ep2850jk9e",
+      "pubDate": "2026-12-25T06:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2850jk9e.jpg?v=5",
+      "fetchedAt": "2026-12-25T07:03:30.946814+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfxnvqg7j",
+      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第５８話　内部監査",
+      "link": "https://tver.jp/episodes/epfxnvqg7j",
+      "pubDate": "2026-12-25T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfxnvqg7j.jpg?v=5",
+      "fetchedAt": "2026-12-25T07:03:30.946814+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvustkonc",
+      "title": "MBS - 進撃の巨人 Season 3 - 第59話「壁の向こう側」",
+      "link": "https://tver.jp/episodes/epvustkonc",
+      "pubDate": "2026-12-25T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvustkonc.jpg?v=5",
+      "fetchedAt": "2026-12-25T07:03:30.946814+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epmzt0ekzi",
       "title": "フジテレビ - 明石家サンタの史上最大のクリスマスプレゼントショー2026 - 幸運だったSPゲストや豪華プレゼントが続々！",
