@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-24 09:33 JST",
-  "count": 1652,
+  "updatedAt": "2026-12-24 10:03 JST",
+  "count": 1657,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epgmsa9w59",
+      "title": "テレビ大阪 - 韓国ドラマ「太宗　イ・バンウォン～龍の国～」 - 第25話",
+      "link": "https://tver.jp/episodes/epgmsa9w59",
+      "pubDate": "2026-12-24T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgmsa9w59.jpg?v=5",
+      "fetchedAt": "2026-12-24T10:03:28.321603+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqgqkobvr",
+      "title": "テレ玉 - 時代劇シリーズ　必殺橋掛人 - 第１話　江戸絵図の謎を探ります",
+      "link": "https://tver.jp/episodes/epqgqkobvr",
+      "pubDate": "2026-12-24T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqgqkobvr.jpg?v=5",
+      "fetchedAt": "2026-12-24T10:03:28.321603+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzgtk10sn",
+      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第25話",
+      "link": "https://tver.jp/episodes/epzgtk10sn",
+      "pubDate": "2026-12-24T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzgtk10sn.jpg?v=5",
+      "fetchedAt": "2026-12-24T10:03:28.321603+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyd64fs3x",
+      "title": "サンテレビ - セカンドショット！〜未来へのページprologue～ - #12 元プロ野球審判員が語る「グリーン戦略」▽「ゴルフ界のエジソン」による数々の発明",
+      "link": "https://tver.jp/episodes/epyd64fs3x",
+      "pubDate": "2026-12-24T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyd64fs3x.jpg?v=5",
+      "fetchedAt": "2026-12-24T10:03:28.321603+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep64shlsk9",
+      "title": "BS11 - 報道ライブ インサイドOUT - いまそこにある危機②科学の進歩が危うくする？人類の未来",
+      "link": "https://tver.jp/episodes/ep64shlsk9",
+      "pubDate": "2026-12-24T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep64shlsk9.jpg?v=5",
+      "fetchedAt": "2026-12-24T10:03:28.321603+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epkyd42vlg",
       "title": "TOKYO MX - 魔法のエンジェル スイートミント - 第18話　タクトの探偵大作戦!?",
