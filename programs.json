@@ -1,7 +1,183 @@
 {
-  "updatedAt": "2026-12-24 16:03 JST",
-  "count": 1711,
+  "updatedAt": "2026-12-24 16:33 JST",
+  "count": 1726,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epft8ce66b",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - クリスマススペシャル！番組史上最高額！先渡し賞金４,０００万円！わずかな誤差が命運を左右する予測不能の数字クイズサバイバル！",
+      "link": "https://tver.jp/episodes/epft8ce66b",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epft8ce66b.jpg?v=5",
+      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7hxpu2rm",
+      "title": "KBS京都 - 太陽、京都で麺食らう。 - #21「“天然塩らーめん” と “昆布らぁめん”」",
+      "link": "https://tver.jp/episodes/ep7hxpu2rm",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7hxpu2rm.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epaadvfpmj",
+      "title": "KBS京都 - 太陽、京都で麺食らう。 - #22「“トロうまラーメン” と “熟成塩鶏そば”」",
+      "link": "https://tver.jp/episodes/epaadvfpmj",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaadvfpmj.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epao1ttow9",
+      "title": "KBS京都 - 太陽、京都で麺食らう。 - #20「“特製中華そば” と “スペシャルたまご落とし”」",
+      "link": "https://tver.jp/episodes/epao1ttow9",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epao1ttow9.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp3ouaj73",
+      "title": "BSよしもと - 発信Live ジモトノチカラ！ - 発信Live ジモトノチカラ！#509",
+      "link": "https://tver.jp/episodes/epp3ouaj73",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp3ouaj73.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptxt1k4g5",
+      "title": "KBS京都 - 太陽、京都で麺食らう。 - #23「“ラーメン” と “汁なし担々麺”」",
+      "link": "https://tver.jp/episodes/eptxt1k4g5",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptxt1k4g5.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep126dvcnq",
+      "title": "KBS京都 - 京都ふるさとDays - #04　福知山市　/　舞鶴市　/　京丹後市",
+      "link": "https://tver.jp/episodes/ep126dvcnq",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep126dvcnq.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1gnakhh5",
+      "title": "テレ東 - ＷＢＳ（ワールドビジネスサテライト） - 新卒より中途重視?人材争奪戦が激化▼昼忘年会のメリット▼防衛ドローン",
+      "link": "https://tver.jp/episodes/ep1gnakhh5",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1gnakhh5.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiu7ewxax",
+      "title": "KBS京都 - 京都ふるさとDays - #03　伊根町　/　大山崎町　/　宇治田原町",
+      "link": "https://tver.jp/episodes/epiu7ewxax",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiu7ewxax.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjo9uppom",
+      "title": "KBS京都 - 京都ふるさとDays - #02　久御山町　/　綾部市　/　与謝野町",
+      "link": "https://tver.jp/episodes/epjo9uppom",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjo9uppom.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz71epgqf",
+      "title": "KBS京都 - 京都ふるさとDays - #01　京都市　/　南丹市　/　長岡京市",
+      "link": "https://tver.jp/episodes/epz71epgqf",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz71epgqf.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcdd9a9ey",
+      "title": "BS11 - 韓国ドラマ「復讐の化身 ヨン・スジョン」 - 第51話",
+      "link": "https://tver.jp/episodes/epcdd9a9ey",
+      "pubDate": "2026-12-24T15:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcdd9a9ey.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfvvw8na9",
+      "title": "テレビ朝日 - 徹子の部屋 - 〈伊東ゆかり〉来年80歳！演歌の大御所“あの人”と急接近!?",
+      "link": "https://tver.jp/episodes/epfvvw8na9",
+      "pubDate": "2026-12-24T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfvvw8na9.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep13jaw4ii",
+      "title": "ＢＳテレ東 - 日経モープラFT - 「宇宙水道局」ってなんだ？　衛星データで問題解決",
+      "link": "https://tver.jp/episodes/ep13jaw4ii",
+      "pubDate": "2026-12-24T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep13jaw4ii.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3mnhj7bh",
+      "title": "BSフジ - プライムニュース - 福岡県議会“ドン”蔵内氏が新証言…取材班トップに問う真相",
+      "link": "https://tver.jp/episodes/ep3mnhj7bh",
+      "pubDate": "2026-12-24T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3mnhj7bh.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eputj029i8",
+      "title": "テレビ朝日 - あかね噺 第2期 - 【予告】1月9日（土）23時30分よりテレ朝系列ほかにて放送スタート！",
+      "link": "https://tver.jp/episodes/eputj029i8",
+      "pubDate": "2026-12-24T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eputj029i8.jpg?v=5",
+      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epe9l9pqt6",
       "title": "BS日テレ - 韓国時代劇「客主」 - 第１９話",
@@ -1474,17 +1650,6 @@
       "fetchedAt": "2026-12-24T01:03:50.584595+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epft8ce66b",
-      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - クリスマススペシャル！番組史上最高額！先渡し賞金４,０００万円！わずかな誤差が命運を左右する予測不能の数字クイズサバイバル！",
-      "link": "https://tver.jp/episodes/epft8ce66b",
-      "pubDate": "2026-12-23T22:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epft8ce66b.jpg?v=5",
-      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
-      "categories": [
-        "variety"
       ]
     },
     {
