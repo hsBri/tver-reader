@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-24 12:03 JST",
-  "count": 1664,
+  "updatedAt": "2026-12-24 12:33 JST",
+  "count": 1672,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep08wpzdwd",
+      "title": "テレ東 - ブラッククローバー 2nd Season - 第12話（ページ182）『悪魔の王と魔力無き少年』",
+      "link": "https://tver.jp/episodes/ep08wpzdwd",
+      "pubDate": "2026-12-24T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep08wpzdwd.jpg?v=5",
+      "fetchedAt": "2026-12-24T12:33:24.891184+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep14g5769z",
+      "title": "日テレ - ザ・ファブル - 第23話　クラクション",
+      "link": "https://tver.jp/episodes/ep14g5769z",
+      "pubDate": "2026-12-24T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep14g5769z.jpg?v=5",
+      "fetchedAt": "2026-12-24T12:33:24.891184+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1dsbwiol",
+      "title": "TOKYO MX - コボちゃん - 第30話　父の日に接待ゴルフ／大森竹男の災難",
+      "link": "https://tver.jp/episodes/ep1dsbwiol",
+      "pubDate": "2026-12-24T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1dsbwiol.jpg?v=5",
+      "fetchedAt": "2026-12-24T12:33:24.891184+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1opt9mt8",
+      "title": "MBS - ヒストリエ - 【予告】1月8日(金)25時23分 ~ 放送予定",
+      "link": "https://tver.jp/episodes/ep1opt9mt8",
+      "pubDate": "2026-12-24T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1opt9mt8.jpg?v=5",
+      "fetchedAt": "2026-12-24T12:33:24.891184+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4sq2g057o",
+      "title": "日テレ - HUNTER×HUNTER - 第42話　マモル×ト×セメル",
+      "link": "https://tver.jp/episodes/ep4sq2g057o",
+      "pubDate": "2026-12-24T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4sq2g057o.jpg?v=5",
+      "fetchedAt": "2026-12-24T12:33:24.891184+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcfp6d4yyj",
+      "title": "日テレ - HUNTER×HUNTER - 第43話　ショウゲキ×ノ×サンゲキ",
+      "link": "https://tver.jp/episodes/epcfp6d4yyj",
+      "pubDate": "2026-12-24T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcfp6d4yyj.jpg?v=5",
+      "fetchedAt": "2026-12-24T12:33:24.891184+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epomdcohix",
+      "title": "フジテレビ - 百妖譜 第3期京師篇 - 第12話 けいのう(下)",
+      "link": "https://tver.jp/episodes/epomdcohix",
+      "pubDate": "2026-12-24T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epomdcohix.jpg?v=5",
+      "fetchedAt": "2026-12-24T12:33:24.891184+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptjwx51ss",
+      "title": "日テレ - 美味しんぼ - 第28話 トンカツ慕情",
+      "link": "https://tver.jp/episodes/eptjwx51ss",
+      "pubDate": "2026-12-24T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptjwx51ss.jpg?v=5",
+      "fetchedAt": "2026-12-24T12:33:24.891184+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epef96f6mg",
       "title": "BSフジ - 【韓国ドラマ】天国の階段 - 第7話",
