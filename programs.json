@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-25 08:03 JST",
-  "count": 2030,
+  "updatedAt": "2026-12-25 08:33 JST",
+  "count": 2035,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep53zwos5i",
+      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第７話　同郷の再会",
+      "link": "https://tver.jp/episodes/ep53zwos5i",
+      "pubDate": "2026-12-25T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep53zwos5i.jpg?v=5",
+      "fetchedAt": "2026-12-25T08:33:24.972116+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwthbro2h",
+      "title": "ABCテレビ - ノイジールームメイト - 【W主演SPインタビュー】山本龍人＆小方蒼介",
+      "link": "https://tver.jp/episodes/epwthbro2h",
+      "pubDate": "2026-12-25T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwthbro2h.jpg?v=5",
+      "fetchedAt": "2026-12-25T08:33:24.972116+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6vuqlxk7",
+      "title": "フジテレビ - ちいかわ - 第144話～第155話 「パジャマパーティーズ」編",
+      "link": "https://tver.jp/episodes/ep6vuqlxk7",
+      "pubDate": "2026-12-25T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6vuqlxk7.jpg?v=5",
+      "fetchedAt": "2026-12-25T08:33:24.972116+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiib5s16i",
+      "title": "フジテレビ - ちいかわ - 第145話 パジャマパーティーズ(2)",
+      "link": "https://tver.jp/episodes/epiib5s16i",
+      "pubDate": "2026-12-25T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiib5s16i.jpg?v=5",
+      "fetchedAt": "2026-12-25T08:33:24.972116+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0k6cu45i",
+      "title": "テレ東 - シナぷしゅ - シナぷしゅ公式26/12/25",
+      "link": "https://tver.jp/episodes/ep0k6cu45i",
+      "pubDate": "2026-12-25T07:57:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0k6cu45i.jpg?v=5",
+      "fetchedAt": "2026-12-25T08:33:24.972116+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epp3w5ggup",
       "title": "読売テレビ - 奇妙な家 ～【報告】とある未解決事件について～ - 【予告】PR第2弾！60秒予告　1月7日(木)23時59分スタート",
