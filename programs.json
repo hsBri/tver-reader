@@ -1,7 +1,513 @@
 {
-  "updatedAt": "2026-12-24 17:03 JST",
-  "count": 1726,
+  "updatedAt": "2026-12-24 17:33 JST",
+  "count": 1774,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eph1fwt50p",
+      "title": "読売テレビ - 猫と竜 - 第4話「黒猫と王子」",
+      "link": "https://tver.jp/episodes/eph1fwt50p",
+      "pubDate": "2026-12-24T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph1fwt50p.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnwuwbg4d",
+      "title": "読売テレビ - 名探偵コナン - 黒の組織から来た女　大学教授殺人事件",
+      "link": "https://tver.jp/episodes/epnwuwbg4d",
+      "pubDate": "2026-12-24T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnwuwbg4d.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv2ttyl7g",
+      "title": "読売テレビ - 結界師 - 第42話 夜行の面々",
+      "link": "https://tver.jp/episodes/epv2ttyl7g",
+      "pubDate": "2026-12-24T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv2ttyl7g.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep379k64kj",
+      "title": "ＢＳテレ東 - 和田明日香とゆる宅飲み - 室井滋と手軽に味しみおでん＆日本酒の出汁割り！",
+      "link": "https://tver.jp/episodes/ep379k64kj",
+      "pubDate": "2026-12-24T17:00:33+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep379k64kj.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx6sij822",
+      "title": "テレ東 - ブラックポストマン - 最終話 全ての謎が解けた時…大逆転の最終決戦",
+      "link": "https://tver.jp/episodes/epx6sij822",
+      "pubDate": "2026-12-24T17:00:32+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx6sij822.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6eds9h3m",
+      "title": "テレ東 - ブラックポストマン - 第6話 偽装死の真相 元相棒は敵か味方か",
+      "link": "https://tver.jp/episodes/ep6eds9h3m",
+      "pubDate": "2026-12-24T17:00:31+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6eds9h3m.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epib2eyh9k",
+      "title": "テレ東 - ブラックポストマン - 第5話 拉致監禁!?力也に危機…衝撃展開でクライマックス突入!!",
+      "link": "https://tver.jp/episodes/epib2eyh9k",
+      "pubDate": "2026-12-24T17:00:30+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epib2eyh9k.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbr1hmcah",
+      "title": "ＢＳテレ東 - ワカコ酒 Season9 - 第4夜 北塩原村で女子旅",
+      "link": "https://tver.jp/episodes/epbr1hmcah",
+      "pubDate": "2026-12-24T17:00:29+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbr1hmcah.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epruz5dhqm",
+      "title": "ＢＳテレ東 - ワカコ酒 Season9 - 第3夜 呑める魚屋で一杯",
+      "link": "https://tver.jp/episodes/epruz5dhqm",
+      "pubDate": "2026-12-24T17:00:28+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epruz5dhqm.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv6tyfp4t",
+      "title": "ＢＳテレ東 - ワカコ酒 Season9 - 第2夜 町中華と野菜炒め",
+      "link": "https://tver.jp/episodes/epv6tyfp4t",
+      "pubDate": "2026-12-24T17:00:27+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv6tyfp4t.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwy75p3qd",
+      "title": "ＢＳテレ東 - ワカコ酒 Season9 - 第1夜 たまらない鉄板焼き",
+      "link": "https://tver.jp/episodes/epwy75p3qd",
+      "pubDate": "2026-12-24T17:00:26+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwy75p3qd.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo47krsnx",
+      "title": "ＢＳテレ東 - ワカコ酒 Season8 - 第8夜 「朝活でぷしゅー♪」",
+      "link": "https://tver.jp/episodes/epo47krsnx",
+      "pubDate": "2026-12-24T17:00:25+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo47krsnx.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8w3p8r28",
+      "title": "ＢＳテレ東 - ワカコ酒 Season8 - 第7夜 「大将と大将の味」",
+      "link": "https://tver.jp/episodes/ep8w3p8r28",
+      "pubDate": "2026-12-24T17:00:24+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8w3p8r28.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epditn2sro",
+      "title": "ＢＳテレ東 - ワカコ酒 Season8 - 第6夜 「炎のカマンベール」",
+      "link": "https://tver.jp/episodes/epditn2sro",
+      "pubDate": "2026-12-24T17:00:23+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epditn2sro.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmyh96tiy",
+      "title": "ＢＳテレ東 - ワカコ酒 Season8 - 第5夜 「けむりの旨み」",
+      "link": "https://tver.jp/episodes/epmyh96tiy",
+      "pubDate": "2026-12-24T17:00:22+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmyh96tiy.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2ffomq6c",
+      "title": "ＢＳテレ東 - ワカコ酒 Season7 - 第12夜（最終回） 外飲みの幸せ",
+      "link": "https://tver.jp/episodes/ep2ffomq6c",
+      "pubDate": "2026-12-24T17:00:21+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2ffomq6c.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epljyd32uc",
+      "title": "ＢＳテレ東 - ワカコ酒 Season7 - 第11夜 幸せループのマリアージュ",
+      "link": "https://tver.jp/episodes/epljyd32uc",
+      "pubDate": "2026-12-24T17:00:20+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epljyd32uc.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppckhopvc",
+      "title": "ＢＳテレ東 - ワカコ酒 Season7 - 第10夜 母と南房総の旅へ",
+      "link": "https://tver.jp/episodes/eppckhopvc",
+      "pubDate": "2026-12-24T17:00:19+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppckhopvc.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptifh6vqa",
+      "title": "ＢＳテレ東 - ワカコ酒 Season7 - 第9夜 有休の散歩酒",
+      "link": "https://tver.jp/episodes/eptifh6vqa",
+      "pubDate": "2026-12-24T17:00:18+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptifh6vqa.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqvo45viq",
+      "title": "テレ東 - シナントロープ - #8 何が嘘で何が本当か…「月が綺麗ですね」",
+      "link": "https://tver.jp/episodes/epqvo45viq",
+      "pubDate": "2026-12-24T17:00:17+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqvo45viq.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw94vimkl",
+      "title": "テレ東 - シナントロープ - #7 脳裏に蘇る記憶…「お待たせ、お嬢ちゃん」",
+      "link": "https://tver.jp/episodes/epw94vimkl",
+      "pubDate": "2026-12-24T17:00:16+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw94vimkl.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epswxymsm9",
+      "title": "テレ東 - シナントロープ - #6 繋がりだす、点と点。「心配すんな、お前はひとりだ。」",
+      "link": "https://tver.jp/episodes/epswxymsm9",
+      "pubDate": "2026-12-24T17:00:15+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epswxymsm9.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf523hem9",
+      "title": "テレ東 - シナントロープ - #5 明かされる衝撃の過去…「空を飛べたらいいのに」",
+      "link": "https://tver.jp/episodes/epf523hem9",
+      "pubDate": "2026-12-24T17:00:14+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf523hem9.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7ym2lxwl",
+      "title": "テレ東 - 昼のセント酒 - 第八湯 銀座 金春湯からのシロ・カシラ（タレ）",
+      "link": "https://tver.jp/episodes/ep7ym2lxwl",
+      "pubDate": "2026-12-24T17:00:13+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7ym2lxwl.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0l8txsl9",
+      "title": "テレ東 - 昼のセント酒 - 第七湯 練馬桜台 久松湯からの唐辛子餃子",
+      "link": "https://tver.jp/episodes/ep0l8txsl9",
+      "pubDate": "2026-12-24T17:00:12+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0l8txsl9.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0yiylm2e",
+      "title": "テレ東 - 昼のセント酒 - 第六湯 北千住 タカラ湯からの特撰チャーハン",
+      "link": "https://tver.jp/episodes/ep0yiylm2e",
+      "pubDate": "2026-12-24T17:00:11+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0yiylm2e.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzl4lv3a8",
+      "title": "テレ東 - 昼のセント酒 - 第五湯 上野御徒町 燕湯からのお好み焼き串",
+      "link": "https://tver.jp/episodes/epzl4lv3a8",
+      "pubDate": "2026-12-24T17:00:10+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzl4lv3a8.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsx8t5du6",
+      "title": "テレ東 - カンブリア宮殿 - マンションだけじゃない！野村不動産 驚きの戦略",
+      "link": "https://tver.jp/episodes/epsx8t5du6",
+      "pubDate": "2026-12-24T17:00:09+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsx8t5du6.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3x9egbco",
+      "title": "テレ東 - カンブリア宮殿 - マンション高騰でも「プラウド」成功の秘密“営業赤字”を乗り越えたトップの組織改革～野村不動産 松尾大作 社長～【カンブリア宮殿／未公開インタビュー】",
+      "link": "https://tver.jp/episodes/ep3x9egbco",
+      "pubDate": "2026-12-24T17:00:08+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3x9egbco.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep27kymef2",
+      "title": "テレ東 - カンブリア宮殿 - 「物件が売れない！」社員も“疑心暗鬼”の改革…船やグルメタワーも！売上高最高のワケ 未放送のスタジオトークをイッキ見！【カンブリア宮殿／スタジオ完全版】",
+      "link": "https://tver.jp/episodes/ep27kymef2",
+      "pubDate": "2026-12-24T17:00:07+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep27kymef2.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi8z204kn",
+      "title": "テレ東 - カンブリア宮殿 - 江戸時代から伝わる伝統食…ノリや玉露を令和風にアレンジ",
+      "link": "https://tver.jp/episodes/epi8z204kn",
+      "pubDate": "2026-12-24T17:00:06+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi8z204kn.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epktkoko8x",
+      "title": "テレ東 - カンブリア宮殿 - 創業208年の老舗和菓子店 どう生き残る？【カンブリア宮殿／未公開インタビュー】",
+      "link": "https://tver.jp/episodes/epktkoko8x",
+      "pubDate": "2026-12-24T17:00:05+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epktkoko8x.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd7m7l1ii",
+      "title": "テレ東 - カンブリア宮殿 - 創業327年 鰹節の老舗はどう生き残るのか【カンブリア宮殿／未公開インタビュー】",
+      "link": "https://tver.jp/episodes/epd7m7l1ii",
+      "pubDate": "2026-12-24T17:00:04+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd7m7l1ii.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk6rjynvk",
+      "title": "テレ東 - カンブリア宮殿 - 元禄創業の「山本山」女性当主が挑むサバイバル戦略【カンブリア宮殿／未公開インタビュー】",
+      "link": "https://tver.jp/episodes/epk6rjynvk",
+      "pubDate": "2026-12-24T17:00:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk6rjynvk.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcomcaon0",
+      "title": "テレ東 - カンブリア宮殿 - 『上から読んでも下から読んでも』で知られる山本山。初の女性当主が受け継ぐ「伝統」とは？未放送のスタジオトークをイッキ見！【カンブリア宮殿／スタジオ完全版】",
+      "link": "https://tver.jp/episodes/epcomcaon0",
+      "pubDate": "2026-12-24T17:00:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcomcaon0.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0y96y8ov",
+      "title": "テレ東 - チャンスのチワワ - ラブレターズの謎クリスマスプレゼントに21人の美女たち困惑!?",
+      "link": "https://tver.jp/episodes/ep0y96y8ov",
+      "pubDate": "2026-12-24T17:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0y96y8ov.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep172grxdh",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「黄金の私の人生」 - 第47話",
+      "link": "https://tver.jp/episodes/ep172grxdh",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep172grxdh.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9kcef8qr",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「黄金の私の人生」 - 第48話",
+      "link": "https://tver.jp/episodes/ep9kcef8qr",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9kcef8qr.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept9xgn3pt",
+      "title": "BSフジ - 恋の花が咲きました～2人はパトロール中～（放送版） - 第17話",
+      "link": "https://tver.jp/episodes/ept9xgn3pt",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept9xgn3pt.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1iu1sem0",
+      "title": "ABCテレビ - 教えて！ニュースライブ　正義のミカタ - ホワイトハッカーとは？サイバー攻撃の今後は？政治記者・今野忍先生　ホワイトハッカー・辻知希先生　２０２６年１２月１９日収録",
+      "link": "https://tver.jp/episodes/ep1iu1sem0",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1iu1sem0.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb5v0335q",
+      "title": "テレ東 - おはスタ - コロコロクリスマス開催＆逆転バリバリバース＆星のカービィがホビーに",
+      "link": "https://tver.jp/episodes/epb5v0335q",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb5v0335q.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg5kysykh",
+      "title": "読売テレビ - かんさい情報ネットten.「街かど☆トレジャー」 - 2026年に出会った素敵な方々を一挙放送！",
+      "link": "https://tver.jp/episodes/epg5kysykh",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg5kysykh.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgfq8ed7w",
+      "title": "四国放送 - シャベルズのいってみよ!! - 鳴門市撫養町・後編",
+      "link": "https://tver.jp/episodes/epgfq8ed7w",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgfq8ed7w.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi1ewgxbz",
+      "title": "四国放送 - デニスのAWAトレジャーハント - デニス松下の縁の地を鬼越・金ちゃんと巡る！編",
+      "link": "https://tver.jp/episodes/epi1ewgxbz",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi1ewgxbz.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi3hrdlb1",
+      "title": "ABCテレビ - 教えて！ニュースライブ　正義のミカタ - 自律型AIが暴走する？AI規制の行方は？政治記者・今野忍先生　ホワイトハッカー・辻知希先生　２０２６年１２月１９日収録",
+      "link": "https://tver.jp/episodes/epi3hrdlb1",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi3hrdlb1.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptdmedfpf",
+      "title": "MBS - MBSニュース特集 - 【カツめし】創業65年　行列みそ焼き肉×うどん　三重・亀山市「川森食堂」",
+      "link": "https://tver.jp/episodes/eptdmedfpf",
+      "pubDate": "2026-12-24T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptdmedfpf.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epft8ce66b",
       "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - クリスマススペシャル！番組史上最高額！先渡し賞金４,０００万円！わずかな誤差が命運を左右する予測不能の数字クイズサバイバル！",
@@ -121,6 +627,28 @@
       "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
       "categories": [
         "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep25l8ca7f",
+      "title": "TOKYO MX - 新五捕物帳 - 第６話：ドジ野郎！いちばん手柄",
+      "link": "https://tver.jp/episodes/ep25l8ca7f",
+      "pubDate": "2026-12-24T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep25l8ca7f.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3rl882ed",
+      "title": "BS朝日 - イ・サン - 第59話「悲しみの行方」",
+      "link": "https://tver.jp/episodes/ep3rl882ed",
+      "pubDate": "2026-12-24T15:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3rl882ed.jpg?v=5",
+      "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
