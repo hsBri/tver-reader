@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-24 13:03 JST",
-  "count": 1703,
+  "updatedAt": "2026-12-24 13:33 JST",
+  "count": 1705,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0c1wdtd0",
+      "title": "BS日テレ - 中国時代劇「如懿伝～紫禁城に散る宿命の王妃～」 - 第２７話　冷宮を出る日",
+      "link": "https://tver.jp/episodes/ep0c1wdtd0",
+      "pubDate": "2026-12-24T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0c1wdtd0.jpg?v=5",
+      "fetchedAt": "2026-12-24T13:33:25.782657+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy60vvj0l",
+      "title": "ＢＳテレ東 - NIKKEI NEWS NEXT - 日産がトヨタとエンジン提携交渉▼来年の原油価格は？",
+      "link": "https://tver.jp/episodes/epy60vvj0l",
+      "pubDate": "2026-12-24T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy60vvj0l.jpg?v=5",
+      "fetchedAt": "2026-12-24T13:33:25.782657+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epf3oe3ld6",
       "title": "読売テレビ - FOGDOG - 第７話「触らぬカッパに祟りなし」",
@@ -1445,7 +1467,7 @@
     },
     {
       "id": "https://tver.jp/episodes/epsyer4whh",
-      "title": "TBS - SASUKE2026～第44回大会～ - 【DAY1】伝説の二夜連続決戦",
+      "title": "TBS - SASUKE2026～第44回大会～ - 【SASUKE】DAY1 伝説の2夜連続決戦",
       "link": "https://tver.jp/episodes/epsyer4whh",
       "pubDate": "2026-12-23T22:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsyer4whh.jpg?v=5",
