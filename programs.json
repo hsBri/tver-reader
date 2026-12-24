@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-25 07:33 JST",
-  "count": 2028,
+  "updatedAt": "2026-12-25 08:03 JST",
+  "count": 2030,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epp3w5ggup",
+      "title": "読売テレビ - 奇妙な家 ～【報告】とある未解決事件について～ - 【予告】PR第2弾！60秒予告　1月7日(木)23時59分スタート",
+      "link": "https://tver.jp/episodes/epp3w5ggup",
+      "pubDate": "2026-12-25T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp3w5ggup.jpg?v=5",
+      "fetchedAt": "2026-12-25T08:03:26.423012+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6n4enp19",
+      "title": "テレ玉 - 情報番組マチコミ - 【オトコミ】ゲスト： 佐々木李子",
+      "link": "https://tver.jp/episodes/ep6n4enp19",
+      "pubDate": "2026-12-25T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6n4enp19.jpg?v=5",
+      "fetchedAt": "2026-12-25T08:03:26.423012+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epp5j3edt2",
       "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第４話",
