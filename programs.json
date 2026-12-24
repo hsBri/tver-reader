@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-24 22:03 JST",
-  "count": 1799,
+  "updatedAt": "2026-12-24 22:33 JST",
+  "count": 1807,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0uev89bg",
+      "title": "TBS - SASUKE2026～第44回大会～ - 【SASUKE】DAY2 伝説回ついに完全決着",
+      "link": "https://tver.jp/episodes/ep0uev89bg",
+      "pubDate": "2026-12-24T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0uev89bg.jpg?v=5",
+      "fetchedAt": "2026-12-24T22:33:26.650330+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgewyhxcc",
+      "title": "フジテレビ - ご馳走ファンファーレ - 中山競馬場で満足度抜群ラーメンをいただきます",
+      "link": "https://tver.jp/episodes/epgewyhxcc",
+      "pubDate": "2026-12-24T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgewyhxcc.jpg?v=5",
+      "fetchedAt": "2026-12-24T22:33:26.650330+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epihw2nvlm",
+      "title": "TOKYO MX - チュパカブラ轢いちゃった - 第2話　日常の皮、剥けちゃった",
+      "link": "https://tver.jp/episodes/epihw2nvlm",
+      "pubDate": "2026-12-24T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epihw2nvlm.jpg?v=5",
+      "fetchedAt": "2026-12-24T22:33:26.650330+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2nmh0avy",
+      "title": "フジテレビ - 池上彰×加藤浩次 心震える決定映像史～重大ニュースでつながる昭和・平成・令和～ - 1万人が選んだ時代を揺るがす決定的映像を解禁（2）",
+      "link": "https://tver.jp/episodes/ep2nmh0avy",
+      "pubDate": "2026-12-24T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2nmh0avy.jpg?v=5",
+      "fetchedAt": "2026-12-24T22:33:26.650330+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7jnoqczv",
+      "title": "フジテレビ - 池上彰×加藤浩次 心震える決定映像史～重大ニュースでつながる昭和・平成・令和～ - 1万人が選んだ時代を揺るがす決定的映像を解禁（1）",
+      "link": "https://tver.jp/episodes/ep7jnoqczv",
+      "pubDate": "2026-12-24T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7jnoqczv.jpg?v=5",
+      "fetchedAt": "2026-12-24T22:33:26.650330+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvaraqnmc",
+      "title": "フジテレビ - 池上彰×加藤浩次 心震える決定映像史～重大ニュースでつながる昭和・平成・令和～ - 1万人が選んだ時代を揺るがす決定的映像を解禁（3）",
+      "link": "https://tver.jp/episodes/epvaraqnmc",
+      "pubDate": "2026-12-24T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvaraqnmc.jpg?v=5",
+      "fetchedAt": "2026-12-24T22:33:26.650330+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfqmcbcsi",
+      "title": "テレ東 - ウソかホントかわからない やりすぎ都市伝説 - やりすぎ都市伝説 2026冬",
+      "link": "https://tver.jp/episodes/epfqmcbcsi",
+      "pubDate": "2026-12-24T21:50:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfqmcbcsi.jpg?v=5",
+      "fetchedAt": "2026-12-24T22:33:26.650330+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6u5yoit9",
+      "title": "テレ東 - ウソかホントかわからない やりすぎ都市伝説 - やりすぎ都市伝説 配信限定版 外国出身テラー 海外都市伝説",
+      "link": "https://tver.jp/episodes/ep6u5yoit9",
+      "pubDate": "2026-12-24T21:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6u5yoit9.jpg?v=5",
+      "fetchedAt": "2026-12-24T22:33:26.650330+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epexp69t53",
       "title": "BS11 - TOKYO FM 少年合唱団 コンサート ～ 天使のハーモニーが紡ぐ クリスマス2026 ～ - TOKYO FM 少年合唱団 コンサート ～ 天使のハーモニーが紡ぐ クリスマス2026 ～",
