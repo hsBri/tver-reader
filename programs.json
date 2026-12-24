@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-25 02:33 JST",
-  "count": 2010,
+  "updatedAt": "2026-12-25 03:03 JST",
+  "count": 2014,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epm3raacmh",
+      "title": "テレ東 - Creators' Anthem〜明明と南が誓う　その夢に舞台を〜 - 「クリエイターズアンセム in 大阪」開幕！カラフルスクリーム、Qu♡Aly、スキトオルアオ…13組のアイドルのライブに熱狂。Idol Valentine Fes 2027に選ばれるグループは？",
+      "link": "https://tver.jp/episodes/epm3raacmh",
+      "pubDate": "2026-12-25T02:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm3raacmh.jpg?v=5",
+      "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2dkd24uv",
+      "title": "テレ東 - 魔法少女育成計画restart - 第12話 アンドエトセトラ",
+      "link": "https://tver.jp/episodes/ep2dkd24uv",
+      "pubDate": "2026-12-25T02:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2dkd24uv.jpg?v=5",
+      "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqrx0lary",
+      "title": "BS12 トゥエルビ - サンタ・カンパニー - サンタ・カンパニー",
+      "link": "https://tver.jp/episodes/epqrx0lary",
+      "pubDate": "2026-12-25T02:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqrx0lary.jpg?v=5",
+      "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8psnkgkf",
+      "title": "MBS - 極道上司に愛されたら season2 - 第2話「忍び寄る悪意」《ドラマ特区》",
+      "link": "https://tver.jp/episodes/ep8psnkgkf",
+      "pubDate": "2026-12-25T02:29:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8psnkgkf.jpg?v=5",
+      "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epu10isbjo",
       "title": "南海放送 - もぎたてテレビ - 冬の西条 黄金のカニを求めて",
