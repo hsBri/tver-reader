@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-24 14:03 JST",
-  "count": 1705,
+  "updatedAt": "2026-12-24 14:33 JST",
+  "count": 1711,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epe9l9pqt6",
+      "title": "BS日テレ - 韓国時代劇「客主」 - 第１９話",
+      "link": "https://tver.jp/episodes/epe9l9pqt6",
+      "pubDate": "2026-12-24T14:02:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe9l9pqt6.jpg?v=5",
+      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjldlvso3",
+      "title": "TOKYO MX - 韓国ドラマ「朝鮮心医ユ・セプン」 - 第１話",
+      "link": "https://tver.jp/episodes/epjldlvso3",
+      "pubDate": "2026-12-24T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjldlvso3.jpg?v=5",
+      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epojc45ucu",
+      "title": "BS11 - 中国時代劇　明蘭～才媛の春～ - 第6話「恩人の帰還」",
+      "link": "https://tver.jp/episodes/epojc45ucu",
+      "pubDate": "2026-12-24T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epojc45ucu.jpg?v=5",
+      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3ofniph6",
+      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - 簡単でちょっとおしゃれなおつまみ",
+      "link": "https://tver.jp/episodes/ep3ofniph6",
+      "pubDate": "2026-12-24T13:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3ofniph6.jpg?v=5",
+      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep87dpinnx",
+      "title": "チバテレ - 双燕秘抄 乱世を舞う二羽の絆 - 第13話",
+      "link": "https://tver.jp/episodes/ep87dpinnx",
+      "pubDate": "2026-12-24T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep87dpinnx.jpg?v=5",
+      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi3h36z2b",
+      "title": "テレ玉 - 中国ドラマ　星河長明 運命の妃と不滅の帝 - 第17話",
+      "link": "https://tver.jp/episodes/epi3h36z2b",
+      "pubDate": "2026-12-24T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi3h36z2b.jpg?v=5",
+      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0c1wdtd0",
       "title": "BS日テレ - 中国時代劇「如懿伝～紫禁城に散る宿命の王妃～」 - 第２７話　冷宮を出る日",
@@ -1467,7 +1533,7 @@
     },
     {
       "id": "https://tver.jp/episodes/epsyer4whh",
-      "title": "TBS - SASUKE2026～第44回大会～ - 【DAY1】伝説の二夜連続決戦",
+      "title": "TBS - SASUKE2026～第44回大会～ - 【SASUKE】DAY1 伝説の2夜連続決戦",
       "link": "https://tver.jp/episodes/epsyer4whh",
       "pubDate": "2026-12-23T22:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsyer4whh.jpg?v=5",
