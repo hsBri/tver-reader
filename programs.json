@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-24 21:03 JST",
-  "count": 1798,
+  "updatedAt": "2026-12-24 21:33 JST",
+  "count": 1799,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epexp69t53",
+      "title": "BS11 - TOKYO FM 少年合唱団 コンサート ～ 天使のハーモニーが紡ぐ クリスマス2026 ～ - TOKYO FM 少年合唱団 コンサート ～ 天使のハーモニーが紡ぐ クリスマス2026 ～",
+      "link": "https://tver.jp/episodes/epexp69t53",
+      "pubDate": "2026-12-24T20:57:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epexp69t53.jpg?v=5",
+      "fetchedAt": "2026-12-24T21:33:26.141317+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epgrk8oxvn",
       "title": "BSフジ - 旅する地球レストラン！ Traveling The Earth Restaurant - 三重県",
