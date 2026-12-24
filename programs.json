@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-25 03:33 JST",
-  "count": 2013,
+  "updatedAt": "2026-12-25 04:03 JST",
+  "count": 2020,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epk61w8wpb",
+      "title": "TOKYO MX - AI EYES -AIクリエイティブの現在地- - AIEYE’s MERRY CHRISTMAS 　ーかわいいの贈り物ー",
+      "link": "https://tver.jp/episodes/epk61w8wpb",
+      "pubDate": "2026-12-25T03:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk61w8wpb.jpg?v=5",
+      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmku5ji5i",
+      "title": "テレビ朝日 - 探偵はＢＡＲにいる３ - 探偵はＢＡＲにいる３",
+      "link": "https://tver.jp/episodes/epmku5ji5i",
+      "pubDate": "2026-12-25T03:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmku5ji5i.jpg?v=5",
+      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmvgd4f1u",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Thursday #35",
+      "link": "https://tver.jp/episodes/epmvgd4f1u",
+      "pubDate": "2026-12-25T03:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmvgd4f1u.jpg?v=5",
+      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz6nooizt",
+      "title": "フジテレビ - アニメダマ - 第10回 レジェンド声優＆アニメSP！声優・関智一＆東野幸治が初共演！IMP.横原悠毅も大興奮",
+      "link": "https://tver.jp/episodes/epz6nooizt",
+      "pubDate": "2026-12-25T03:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz6nooizt.jpg?v=5",
+      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6v7beat4",
+      "title": "MBS - ワンフォーオール・オールフォーマーダー - 第4話「隠し金庫と、浮かび上がる“X”」《ドラマフィル》",
+      "link": "https://tver.jp/episodes/ep6v7beat4",
+      "pubDate": "2026-12-25T02:59:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6v7beat4.jpg?v=5",
+      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epm3raacmh",
       "title": "テレ東 - Creators' Anthem〜明明と南が誓う　その夢に舞台を〜 - 「クリエイターズアンセム in 大阪」開幕！カラフルスクリーム、Qu♡Aly、スキトオルアオ…13組のアイドルのライブに熱狂。Idol Valentine Fes 2027に選ばれるグループは？",
@@ -36,6 +91,17 @@
       ]
     },
     {
+      "id": "https://tver.jp/episodes/ep1hhk2250",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Thursday #34",
+      "link": "https://tver.jp/episodes/ep1hhk2250",
+      "pubDate": "2026-12-25T02:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1hhk2250.jpg?v=5",
+      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
       "id": "https://tver.jp/episodes/ep8psnkgkf",
       "title": "MBS - 極道上司に愛されたら season2 - 第2話「忍び寄る悪意」《ドラマ特区》",
       "link": "https://tver.jp/episodes/ep8psnkgkf",
@@ -44,6 +110,17 @@
       "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
       "categories": [
         "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5cyi10p4",
+      "title": "TBS - ONE N' ONLYのフルアウトTV - SASUKE初出場でフルアウト完結編",
+      "link": "https://tver.jp/episodes/ep5cyi10p4",
+      "pubDate": "2026-12-25T02:28:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5cyi10p4.jpg?v=5",
+      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
