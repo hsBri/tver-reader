@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-25 04:33 JST",
-  "count": 2021,
+  "updatedAt": "2026-12-25 05:03 JST",
+  "count": 2024,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epmzt0ekzi",
+      "title": "フジテレビ - 明石家サンタの史上最大のクリスマスプレゼントショー2026 - 幸運だったSPゲストや豪華プレゼントが続々！",
+      "link": "https://tver.jp/episodes/epmzt0ekzi",
+      "pubDate": "2026-12-25T04:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmzt0ekzi.jpg?v=5",
+      "fetchedAt": "2026-12-25T05:03:30.416579+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epllrgjh1k",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第４話",
+      "link": "https://tver.jp/episodes/epllrgjh1k",
+      "pubDate": "2026-12-25T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epllrgjh1k.jpg?v=5",
+      "fetchedAt": "2026-12-25T05:03:30.416579+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5mhys3nr",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Thursday #36",
+      "link": "https://tver.jp/episodes/ep5mhys3nr",
+      "pubDate": "2026-12-25T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5mhys3nr.jpg?v=5",
+      "fetchedAt": "2026-12-25T05:03:30.416579+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep9e9a7noi",
       "title": "フジテレビ - Tune - 注目の9人組アイドルグループが登場！3週にわたってお届けしてきたメンバー特集もいよいよラスト！",
