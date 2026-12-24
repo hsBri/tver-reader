@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-25 04:03 JST",
-  "count": 2020,
+  "updatedAt": "2026-12-25 04:33 JST",
+  "count": 2021,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep9e9a7noi",
+      "title": "フジテレビ - Tune - 注目の9人組アイドルグループが登場！3週にわたってお届けしてきたメンバー特集もいよいよラスト！",
+      "link": "https://tver.jp/episodes/ep9e9a7noi",
+      "pubDate": "2026-12-25T03:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9e9a7noi.jpg?v=5",
+      "fetchedAt": "2026-12-25T04:33:25.193761+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epk61w8wpb",
       "title": "TOKYO MX - AI EYES -AIクリエイティブの現在地- - AIEYE’s MERRY CHRISTMAS 　ーかわいいの贈り物ー",
