@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-24 08:33 JST",
-  "count": 1650,
+  "updatedAt": "2026-12-24 09:03 JST",
+  "count": 1652,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epkyd42vlg",
+      "title": "TOKYO MX - 魔法のエンジェル スイートミント - 第18話　タクトの探偵大作戦!?",
+      "link": "https://tver.jp/episodes/epkyd42vlg",
+      "pubDate": "2026-12-24T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkyd42vlg.jpg?v=5",
+      "fetchedAt": "2026-12-24T09:03:26.317282+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epmotyquzl",
       "title": "西日本放送 - 愛される花 - 第28話 私心",
@@ -22,6 +33,17 @@
       "fetchedAt": "2026-12-24T08:33:26.613499+09:00",
       "categories": [
         "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi0mthn8r",
+      "title": "テレ東 - シナぷしゅ - シナぷしゅ公式26/12/24",
+      "link": "https://tver.jp/episodes/epi0mthn8r",
+      "pubDate": "2026-12-24T07:57:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi0mthn8r.jpg?v=5",
+      "fetchedAt": "2026-12-24T09:03:26.317282+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
