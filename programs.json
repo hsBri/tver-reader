@@ -1,7 +1,117 @@
 {
-  "updatedAt": "2026-12-24 19:03 JST",
-  "count": 1786,
+  "updatedAt": "2026-12-24 19:34 JST",
+  "count": 1795,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep3c5klkho",
+      "title": "日テレ - 1周回って知らない話 - 岡田准一＆高嶋家 芸能人の裏側全部見せます!クリスマスSP",
+      "link": "https://tver.jp/episodes/ep3c5klkho",
+      "pubDate": "2026-12-24T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3c5klkho.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5wwovn8j",
+      "title": "TBS - ラヴィット！ - 【12/24 後半】モナキ＆シェネル超超名曲は30選手権挑戦",
+      "link": "https://tver.jp/episodes/ep5wwovn8j",
+      "pubDate": "2026-12-24T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5wwovn8j.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epevh3b3tx",
+      "title": "TBS - ラヴィット！ - 【12/24 前半】紅白初出場のモナキが4人全員で初出演！",
+      "link": "https://tver.jp/episodes/epevh3b3tx",
+      "pubDate": "2026-12-24T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epevh3b3tx.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epexgpsqh1",
+      "title": "日テレ - 1周回って知らない話 - 高嶋ちさ子のスイス家族旅に独占密着!!",
+      "link": "https://tver.jp/episodes/epexgpsqh1",
+      "pubDate": "2026-12-24T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epexgpsqh1.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptwbqlf50",
+      "title": "MBS - 月イチ水曜LIVE 渋谷凪咲がスポーツキャスター!? - ＃９「クリスマスと全国高校ラグビー大会がやってくる！」",
+      "link": "https://tver.jp/episodes/eptwbqlf50",
+      "pubDate": "2026-12-24T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptwbqlf50.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5804tyty",
+      "title": "TBS - TBS NEWS DIG Powered by JNN - なぜ売れる？年末年始の冷凍保存術【Nスタ】",
+      "link": "https://tver.jp/episodes/ep5804tyty",
+      "pubDate": "2026-12-24T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5804tyty.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjpvjcwx5",
+      "title": "フジテレビ - 【しらべてみたら】Live News イット！特集 - 年の瀬に急増！繁華街トラブル",
+      "link": "https://tver.jp/episodes/epjpvjcwx5",
+      "pubDate": "2026-12-24T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjpvjcwx5.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuwe025h6",
+      "title": "BS日テレ - 深層NEWS - 高市政権1年あまり　亀井静香氏 政界に物申す",
+      "link": "https://tver.jp/episodes/epuwe025h6",
+      "pubDate": "2026-12-24T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuwe025h6.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epctjtxbt6",
+      "title": "TOKYO MX - BabyBus －ベビーバス－ - #169",
+      "link": "https://tver.jp/episodes/epctjtxbt6",
+      "pubDate": "2026-12-24T18:53:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epctjtxbt6.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa3nkxetr",
+      "title": "テレ東 - 孤独のグルメ Season6 - 第12話（最終回） 東京都品川区五反田の揚げトウモロコシと牛ご飯",
+      "link": "https://tver.jp/episodes/epa3nkxetr",
+      "pubDate": "2026-12-24T18:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa3nkxetr.jpg?v=5",
+      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ept17g9xbm",
       "title": "テレビ大阪 - 村長さんに聞いてみた！ウチの村は日本一 - 村長さんに聞いてみた！ウチの村は日本一6",
@@ -2215,7 +2325,7 @@
     },
     {
       "id": "https://tver.jp/episodes/epz373lbq0",
-      "title": "BSよしもと - 囲碁将棋・ダイタクの「マジでこんなん見るやついねぇって～言うな～」 - ダイタク考案！チンチロナイズドスイミング#12",
+      "title": "BSよしもと - 囲碁将棋・ダイタクの「こんなん見るやついねぇって！～言うな～」 - ダイタク考案！チンチロナイズドスイミング#12",
       "link": "https://tver.jp/episodes/epz373lbq0",
       "pubDate": "2026-12-24T00:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz373lbq0.jpg?v=5",
@@ -16569,17 +16679,6 @@
       "link": "https://tver.jp/episodes/epkqji7f13",
       "pubDate": "2026-12-17T20:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkqji7f13.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcbk7gdc1",
-      "title": "BS11 - 黒谷友香、お庭つくります - 第90回「パルダリウム上級編&蝶を呼ぶ庭作り！バタフライガーデンに挑戦！」",
-      "link": "https://tver.jp/episodes/epcbk7gdc1",
-      "pubDate": "2026-12-17T19:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcbk7gdc1.jpg?v=5",
       "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "other"
