@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-24 10:33 JST",
-  "count": 1658,
+  "updatedAt": "2026-12-24 11:03 JST",
+  "count": 1660,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep8kzzhd8v",
+      "title": "テレビ朝日 - 有働由美子の健康案内人！ - 「薬飲んだ？」約束や予定の物忘れ",
+      "link": "https://tver.jp/episodes/ep8kzzhd8v",
+      "pubDate": "2026-12-24T10:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8kzzhd8v.jpg?v=5",
+      "fetchedAt": "2026-12-24T11:03:25.120506+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5tjlyqrf",
       "title": "TOKYO MX - 中国ドラマ「惜花芷（せきかし）～星が照らす道～」 - 第３９話「復讐の火花」",
@@ -11,6 +22,17 @@
       "fetchedAt": "2026-12-24T10:33:26.863739+09:00",
       "categories": [
         "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephmu75dyh",
+      "title": "カンテレ - 水曜はＪ！ - ありがとう2026 ジョックロックの大反省会SP",
+      "link": "https://tver.jp/episodes/ephmu75dyh",
+      "pubDate": "2026-12-24T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephmu75dyh.jpg?v=5",
+      "fetchedAt": "2026-12-24T11:03:25.120506+09:00",
+      "categories": [
+        "sports"
       ]
     },
     {
