@@ -1,7 +1,1107 @@
 {
-  "updatedAt": "2026-12-25 00:03 JST",
-  "count": 1822,
+  "updatedAt": "2026-12-25 00:33 JST",
+  "count": 1922,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep46lcagfk",
+      "title": "カンテレ - 姫騎士は蛮族の嫁 - 第一話 姫騎士は敗北の虜",
+      "link": "https://tver.jp/episodes/ep46lcagfk",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep46lcagfk.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4qxsu8oo",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第3話 吸血鬼ちゃんと球技祭／吸血鬼ちゃんと部活探訪",
+      "link": "https://tver.jp/episodes/ep4qxsu8oo",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4qxsu8oo.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5nc1j5a9",
+      "title": "MBS - 91Days - Day4「敗けて勝って、その後で」",
+      "link": "https://tver.jp/episodes/ep5nc1j5a9",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5nc1j5a9.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6bo9ogr1",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第2話 柏田さんと太田君とプール",
+      "link": "https://tver.jp/episodes/ep6bo9ogr1",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6bo9ogr1.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6jog9rew",
+      "title": "MBS - 91Days - Day12「汚れた空をかいくぐり」",
+      "link": "https://tver.jp/episodes/ep6jog9rew",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6jog9rew.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6kkf91pk",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第11話 柏田さんと太田君と海",
+      "link": "https://tver.jp/episodes/ep6kkf91pk",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6kkf91pk.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6lo39cwb",
+      "title": "カンテレ - 姫騎士は蛮族の嫁 - 第三話 偽善は騎士の華",
+      "link": "https://tver.jp/episodes/ep6lo39cwb",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6lo39cwb.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6nmpa39m",
+      "title": "カンテレ - 神の雫 - 第4話 人の造りしもの",
+      "link": "https://tver.jp/episodes/ep6nmpa39m",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6nmpa39m.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6otpvk8c",
+      "title": "カンテレ - 神の雫 - 第14話 失踪した女神たち",
+      "link": "https://tver.jp/episodes/ep6otpvk8c",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6otpvk8c.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep75te1at3",
+      "title": "カンテレ - 神の雫 - 第1話 すべての闘いのはじまりに",
+      "link": "https://tver.jp/episodes/ep75te1at3",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep75te1at3.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7pmbl9ro",
+      "title": "カンテレ - 神の雫 - 第15話 ワインにミステリーを添えて",
+      "link": "https://tver.jp/episodes/ep7pmbl9ro",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7pmbl9ro.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8zkele6f",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #07 刑罰：港湾都市ヨーフ休暇偽装",
+      "link": "https://tver.jp/episodes/ep8zkele6f",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8zkele6f.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9203m3uj",
+      "title": "MBS - 91Days - Day2「いつわりの幻影」",
+      "link": "https://tver.jp/episodes/ep9203m3uj",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9203m3uj.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9oc9vw1v",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第12話 柏田さんと太田君と夏祭り",
+      "link": "https://tver.jp/episodes/ep9oc9vw1v",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9oc9vw1v.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9ukgzr72",
+      "title": "MBS - デュラララ!!×２ 転 - #15「縁は異なもの、味なもの」",
+      "link": "https://tver.jp/episodes/ep9ukgzr72",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9ukgzr72.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa0zl6uz6",
+      "title": "カンテレ - 神の雫 - 第11話 郷愁の場所で出会った大きな手",
+      "link": "https://tver.jp/episodes/epa0zl6uz6",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa0zl6uz6.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa5edtwic",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第05話「私をさらって」",
+      "link": "https://tver.jp/episodes/epa5edtwic",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa5edtwic.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa5z552tq",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #04 待機指令：ミューリッド要塞",
+      "link": "https://tver.jp/episodes/epa5z552tq",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa5z552tq.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epag4o8viy",
+      "title": "MBS - 91Days - Day8「帳の陰」",
+      "link": "https://tver.jp/episodes/epag4o8viy",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epag4o8viy.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epal6vu2no",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #10 刑罰：ヨーフ・チェグ港湾避難救助 1",
+      "link": "https://tver.jp/episodes/epal6vu2no",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epal6vu2no.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb2ub0c01",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #11 刑罰：ヨーフ・チェグ港湾避難救助 2",
+      "link": "https://tver.jp/episodes/epb2ub0c01",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb2ub0c01.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbwhhhrx2",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第8話 吸血鬼ちゃんと海",
+      "link": "https://tver.jp/episodes/epbwhhhrx2",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbwhhhrx2.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbx3n4sry",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第9話 吸血鬼ちゃんと夏休み開始",
+      "link": "https://tver.jp/episodes/epbx3n4sry",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbx3n4sry.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc1h58s2q",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第12話 吸血鬼ちゃんのプレゼント",
+      "link": "https://tver.jp/episodes/epc1h58s2q",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc1h58s2q.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcf1idie0",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第8話 柏田さんと太田君と嘘",
+      "link": "https://tver.jp/episodes/epcf1idie0",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcf1idie0.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcqyymd0c",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第5話 柏田さんと太田君と冬休み",
+      "link": "https://tver.jp/episodes/epcqyymd0c",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcqyymd0c.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe6hude7i",
+      "title": "カンテレ - 神の雫 - 第2話 豊穣なる大地への祈り",
+      "link": "https://tver.jp/episodes/epe6hude7i",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe6hude7i.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe8kospv0",
+      "title": "カンテレ - 神の雫 - 第3話 遺言状はかく語りき",
+      "link": "https://tver.jp/episodes/epe8kospv0",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe8kospv0.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeayqr7y3",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第10話 柏田さんと太田くんと雨",
+      "link": "https://tver.jp/episodes/epeayqr7y3",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeayqr7y3.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epefd2yxu7",
+      "title": "MBS - デュラララ!!×２ 転 - #23「同じ穴の狢」",
+      "link": "https://tver.jp/episodes/epefd2yxu7",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epefd2yxu7.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epexsixxj9",
+      "title": "MBS - デュラララ!!×２ 転 - #13「汝の敵を愛せよ」",
+      "link": "https://tver.jp/episodes/epexsixxj9",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epexsixxj9.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf21rysp5",
+      "title": "MBS - デュラララ!!×２ 転 - #14「邯鄲の夢」",
+      "link": "https://tver.jp/episodes/epf21rysp5",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf21rysp5.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfjysh4j0",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第2話 吸血鬼ちゃんと佐久間さん",
+      "link": "https://tver.jp/episodes/epfjysh4j0",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfjysh4j0.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgajbp5nf",
+      "title": "カンテレ - 神の雫 - 第5話 ワイン事業部の怪人",
+      "link": "https://tver.jp/episodes/epgajbp5nf",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgajbp5nf.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgf2mfp9u",
+      "title": "MBS - 91Days - Day5「血は血を呼ぶ」",
+      "link": "https://tver.jp/episodes/epgf2mfp9u",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgf2mfp9u.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgkd60bt7",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第06話「天王寺美麗のご提案」",
+      "link": "https://tver.jp/episodes/epgkd60bt7",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgkd60bt7.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgracb09j",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第12話「高嶺の花だらけ」",
+      "link": "https://tver.jp/episodes/epgracb09j",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgracb09j.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph6ppz8cs",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第1話 吸血鬼ちゃんはめっちゃ下手",
+      "link": "https://tver.jp/episodes/eph6ppz8cs",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph6ppz8cs.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephrmtfehc",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第1話 まったく顔に出ない柏田さんとめちゃくちゃ顔に出る太田君",
+      "link": "https://tver.jp/episodes/ephrmtfehc",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephrmtfehc.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi4xl6yop",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第08話「嘘はなし」",
+      "link": "https://tver.jp/episodes/epi4xl6yop",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi4xl6yop.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi5mop48j",
+      "title": "カンテレ - 神の雫 - 第24話 長久の旅路に燈る火",
+      "link": "https://tver.jp/episodes/epi5mop48j",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi5mop48j.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi9yrobib",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第11話「お嬢様の対決」",
+      "link": "https://tver.jp/episodes/epi9yrobib",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi9yrobib.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiqqaszlv",
+      "title": "カンテレ - 姫騎士は蛮族の嫁 - 第二話 未知は狼狽の素",
+      "link": "https://tver.jp/episodes/epiqqaszlv",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiqqaszlv.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj0o8zbud",
+      "title": "MBS - 91Days - Day6「豚を殺しに」",
+      "link": "https://tver.jp/episodes/epj0o8zbud",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj0o8zbud.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj3bm1hj1",
+      "title": "MBS - デュラララ!!×２ 転 - #22「愚か者に福あり」",
+      "link": "https://tver.jp/episodes/epj3bm1hj1",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj3bm1hj1.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjb7ioupa",
+      "title": "カンテレ - 神の雫 - 第21話 祈りと叡智は絶えることなく",
+      "link": "https://tver.jp/episodes/epjb7ioupa",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjb7ioupa.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjcuzalrl",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #03 刑罰：ゼワン＝ガン坑道制圧先導 2",
+      "link": "https://tver.jp/episodes/epjcuzalrl",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjcuzalrl.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk3j7xs3v",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第04話「嘘と秘密」",
+      "link": "https://tver.jp/episodes/epk3j7xs3v",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk3j7xs3v.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk8en8d73",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第01話「完璧なお嬢様」",
+      "link": "https://tver.jp/episodes/epk8en8d73",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk8en8d73.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkdfhnso0",
+      "title": "カンテレ - 神の雫 - 第8話 微笑みはミステリアス",
+      "link": "https://tver.jp/episodes/epkdfhnso0",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkdfhnso0.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkryozazb",
+      "title": "カンテレ - 姫騎士は蛮族の嫁 - 第七話 流るるは澱みの祓",
+      "link": "https://tver.jp/episodes/epkryozazb",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkryozazb.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkubwnf59",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第5話 吸血鬼ちゃんと楠木さん／吸血鬼ちゃんの誕生日",
+      "link": "https://tver.jp/episodes/epkubwnf59",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkubwnf59.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkv08ppua",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第7話 柏田さんと太田君とチョコレート",
+      "link": "https://tver.jp/episodes/epkv08ppua",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkv08ppua.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl5x0sev7",
+      "title": "カンテレ - 神の雫 - 第19話 蒼月は遠く輝き",
+      "link": "https://tver.jp/episodes/epl5x0sev7",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl5x0sev7.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl6o6qjtu",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #02 刑罰：ゼワン＝ガン坑道制圧先導 1",
+      "link": "https://tver.jp/episodes/epl6o6qjtu",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl6o6qjtu.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eple362hdb",
+      "title": "カンテレ - 神の雫 - 第13話 初恋の人に似し君は",
+      "link": "https://tver.jp/episodes/eple362hdb",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eple362hdb.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplexfpkjd",
+      "title": "カンテレ - 神の雫 - 第20話 新しき手はベールに包まれて",
+      "link": "https://tver.jp/episodes/eplexfpkjd",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplexfpkjd.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplu32agpw",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第9話 柏田さんと太田君と新学期",
+      "link": "https://tver.jp/episodes/eplu32agpw",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplu32agpw.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmcbkfzv1",
+      "title": "MBS - 91Days - Day1「殺人の夜」",
+      "link": "https://tver.jp/episodes/epmcbkfzv1",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmcbkfzv1.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epml4we1n6",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第4話 吸血鬼ちゃんと調理実習／吸血鬼ちゃんとおでかけ",
+      "link": "https://tver.jp/episodes/epml4we1n6",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epml4we1n6.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmwq9bygf",
+      "title": "MBS - デュラララ!!×２ 転 - #16「人の噂も七十五日」",
+      "link": "https://tver.jp/episodes/epmwq9bygf",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmwq9bygf.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epn8ap0489",
+      "title": "カンテレ - 神の雫 - 第12話 遥かなる道を往け",
+      "link": "https://tver.jp/episodes/epn8ap0489",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn8ap0489.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnc5v9zz8",
+      "title": "MBS - デュラララ!!×２ 転 - #21「口八丁手八丁」",
+      "link": "https://tver.jp/episodes/epnc5v9zz8",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnc5v9zz8.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnry7pjds",
+      "title": "MBS - 91Days - Day7「あわれな役者」",
+      "link": "https://tver.jp/episodes/epnry7pjds",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnry7pjds.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epofttoilw",
+      "title": "カンテレ - 神の雫 - 第22話 遠き日の優しき香り",
+      "link": "https://tver.jp/episodes/epofttoilw",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epofttoilw.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoj8u5f29",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第03話「再会」",
+      "link": "https://tver.jp/episodes/epoj8u5f29",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoj8u5f29.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epojk4ocbx",
+      "title": "カンテレ - 姫騎士は蛮族の嫁 - 第十二話 紅蓮きは強者の威風",
+      "link": "https://tver.jp/episodes/epojk4ocbx",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epojk4ocbx.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epok7y2p6m",
+      "title": "カンテレ - 神の雫 - 第6話 あの日の笑顔をもう一度",
+      "link": "https://tver.jp/episodes/epok7y2p6m",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epok7y2p6m.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epozt8tse7",
+      "title": "カンテレ - 姫騎士は蛮族の嫁 - 第十話 湯煙は麓下の帳",
+      "link": "https://tver.jp/episodes/epozt8tse7",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epozt8tse7.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppe6inoti",
+      "title": "カンテレ - 姫騎士は蛮族の嫁 - 第十一話 探求は鉱人の起源",
+      "link": "https://tver.jp/episodes/eppe6inoti",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppe6inoti.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppm1wswh4",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #06 刑罰：ミューリッド要塞防衛汚染 2",
+      "link": "https://tver.jp/episodes/eppm1wswh4",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppm1wswh4.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epppchesjc",
+      "title": "MBS - 91Days - Day10「誠実の証」",
+      "link": "https://tver.jp/episodes/epppchesjc",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epppchesjc.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq4qmgdgi",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第02話「お世話係 第一日」",
+      "link": "https://tver.jp/episodes/epq4qmgdgi",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq4qmgdgi.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq9zh0yh2",
+      "title": "カンテレ - 神の雫 - 第10話 大いなる時の流れを",
+      "link": "https://tver.jp/episodes/epq9zh0yh2",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq9zh0yh2.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqfnc4c00",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第6話 吸血鬼ちゃんと取材／吸血鬼ちゃんと大鳥くん家",
+      "link": "https://tver.jp/episodes/epqfnc4c00",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqfnc4c00.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqr3e25qo",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第11話「地下神殿めざしてます」",
+      "link": "https://tver.jp/episodes/epqr3e25qo",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqr3e25qo.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr9gtwyzf",
+      "title": "MBS - 91Days - Day9「黒ずんだ野望」",
+      "link": "https://tver.jp/episodes/epr9gtwyzf",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr9gtwyzf.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps47ru64u",
+      "title": "テレ東 - ケロロ軍曹☆ - 第12話 愛、愛ってなんだ/星に棲むもの",
+      "link": "https://tver.jp/episodes/eps47ru64u",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps47ru64u.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsgj6t1fa",
+      "title": "カンテレ - 姫騎士は蛮族の嫁 - 第八話 約定は首環の像",
+      "link": "https://tver.jp/episodes/epsgj6t1fa",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsgj6t1fa.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epshti5kd4",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第7話 吸血鬼ちゃんと水着",
+      "link": "https://tver.jp/episodes/epshti5kd4",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epshti5kd4.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsk3gw24k",
+      "title": "MBS - 91Days - Day11「すべてがむだごと」",
+      "link": "https://tver.jp/episodes/epsk3gw24k",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsk3gw24k.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epstpnzyeb",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第11話 吸血鬼ちゃんと反省会／吸血鬼ちゃんのサプライズ計画",
+      "link": "https://tver.jp/episodes/epstpnzyeb",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epstpnzyeb.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epth0aibjf",
+      "title": "カンテレ - 神の雫 - 第17話 厳しくも優しきその声は",
+      "link": "https://tver.jp/episodes/epth0aibjf",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epth0aibjf.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epts8gsyo6",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第3話 柏田さんと太田君と体育倉庫",
+      "link": "https://tver.jp/episodes/epts8gsyo6",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epts8gsyo6.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu7annsf9",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第4話 柏田さんと太田君とデート",
+      "link": "https://tver.jp/episodes/epu7annsf9",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu7annsf9.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epurimyyvg",
+      "title": "カンテレ - 神の雫 - 第23話 幼き者よ",
+      "link": "https://tver.jp/episodes/epurimyyvg",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epurimyyvg.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvjhlj14m",
+      "title": "MBS - デュラララ!!×２ 転 - #17「寝ても覚めても」",
+      "link": "https://tver.jp/episodes/epvjhlj14m",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvjhlj14m.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvtvkv92p",
+      "title": "カンテレ - 神の雫 - 第7話 時を駆ける天馬",
+      "link": "https://tver.jp/episodes/epvtvkv92p",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvtvkv92p.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwqi9627i",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #08 刑罰：ソドリック街区潜入調査 1",
+      "link": "https://tver.jp/episodes/epwqi9627i",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwqi9627i.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwskwqpo8",
+      "title": "MBS - デュラララ!!×２ 転 - #18「花に嵐」",
+      "link": "https://tver.jp/episodes/epwskwqpo8",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwskwqpo8.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxg1qhf9i",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第09話「お嬢様の休日」",
+      "link": "https://tver.jp/episodes/epxg1qhf9i",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxg1qhf9i.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxvcn1vvy",
+      "title": "カンテレ - ちゃんと吸えない吸血鬼ちゃん - 第10話 吸血鬼ちゃんと文化祭",
+      "link": "https://tver.jp/episodes/epxvcn1vvy",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxvcn1vvy.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy1584pza",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #09 刑罰：ソドリック街区潜入調査 2",
+      "link": "https://tver.jp/episodes/epy1584pza",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy1584pza.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy75v1ug1",
+      "title": "MBS - 才女のお世話 高嶺の花だらけな名門校で、学院一のお嬢様(生活能力皆無)を陰ながらお世話することになりました - 第07話「お嬢様の悩み」",
+      "link": "https://tver.jp/episodes/epy75v1ug1",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy75v1ug1.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyco0h9rh",
+      "title": "カンテレ - 神の雫 - 第18話 永遠なる宇宙に抱(いだ)かれて",
+      "link": "https://tver.jp/episodes/epyco0h9rh",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyco0h9rh.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzfguzxtc",
+      "title": "カンテレ - 神の雫 - 第9話 潤いと癒しの微笑みに",
+      "link": "https://tver.jp/episodes/epzfguzxtc",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzfguzxtc.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzmyi8iqk",
+      "title": "MBS - デュラララ!!×２ 転 - #24「蛇の道は蛇」",
+      "link": "https://tver.jp/episodes/epzmyi8iqk",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzmyi8iqk.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epznpdj017",
+      "title": "カンテレ - 顔に出ない柏田さんと顔に出る太田君 - 第6話 柏田さんと太田君と思い出",
+      "link": "https://tver.jp/episodes/epznpdj017",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epznpdj017.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzq1imdye",
+      "title": "カンテレ - 勇者刑に処す 懲罰勇者9004隊刑務記録 - #05 刑罰：ミューリッド要塞防衛汚染 1",
+      "link": "https://tver.jp/episodes/epzq1imdye",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzq1imdye.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epztf5uyvj",
+      "title": "MBS - 91Days - Day3「足音の行先」",
+      "link": "https://tver.jp/episodes/epztf5uyvj",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epztf5uyvj.jpg?v=5",
+      "fetchedAt": "2026-12-25T00:33:27.694531+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epp32el4uq",
       "title": "テレ玉 - りーまる社長のセレブ研究室ＤＸ - セレブは知ってる？庶民のことばクイズ",
