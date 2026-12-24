@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-25 02:03 JST",
-  "count": 2007,
+  "updatedAt": "2026-12-25 02:33 JST",
+  "count": 2010,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epu10isbjo",
+      "title": "南海放送 - もぎたてテレビ - 冬の西条 黄金のカニを求めて",
+      "link": "https://tver.jp/episodes/epu10isbjo",
+      "pubDate": "2026-12-25T02:04:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu10isbjo.jpg?v=5",
+      "fetchedAt": "2026-12-25T02:33:24.664227+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1kiurotz",
+      "title": "TOKYO MX - 一杯だけ、付き合って - 第四話「黄昏に注ぐ、決意の一杯」",
+      "link": "https://tver.jp/episodes/ep1kiurotz",
+      "pubDate": "2026-12-25T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1kiurotz.jpg?v=5",
+      "fetchedAt": "2026-12-25T02:33:24.664227+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6dpx6jst",
+      "title": "テレビ朝日 - 貸した魔力は【リボ払い】で強制徴収 - 第12話【信頼】",
+      "link": "https://tver.jp/episodes/ep6dpx6jst",
+      "pubDate": "2026-12-25T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6dpx6jst.jpg?v=5",
+      "fetchedAt": "2026-12-25T02:33:24.664227+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eprrk8amwh",
       "title": "TOKYO MX - 一杯だけ、付き合って - 第三話「爽やかな一杯、伊豆にて薫る」",
