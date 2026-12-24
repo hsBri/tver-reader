@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-24 20:33 JST",
-  "count": 1792,
+  "updatedAt": "2026-12-24 21:03 JST",
+  "count": 1798,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epgrk8oxvn",
+      "title": "BSフジ - 旅する地球レストラン！ Traveling The Earth Restaurant - 三重県",
+      "link": "https://tver.jp/episodes/epgrk8oxvn",
+      "pubDate": "2026-12-24T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgrk8oxvn.jpg?v=5",
+      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz1rf193m",
+      "title": "フジテレビ - ぽかぽか - 木曜（3）でんじろう紙吹雪爆弾に全員ハラハラ",
+      "link": "https://tver.jp/episodes/epz1rf193m",
+      "pubDate": "2026-12-24T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz1rf193m.jpg?v=5",
+      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz78qwsb7",
+      "title": "フジテレビ - ぽかぽか - 木曜（2）キテレツでんじろう静電気の餌食に？",
+      "link": "https://tver.jp/episodes/epz78qwsb7",
+      "pubDate": "2026-12-24T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz78qwsb7.jpg?v=5",
+      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplhp64nu8",
+      "title": "ＢＳテレ東 - いまからサイエンス - 【痛みコントロール！？】世界初撮影「痛みセンサー」医療に革命！？ 佐々木裕次（東京大学大学院・教授）",
+      "link": "https://tver.jp/episodes/eplhp64nu8",
+      "pubDate": "2026-12-24T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplhp64nu8.jpg?v=5",
+      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi3hiyl77",
+      "title": "TOKYO MX - シルバニアファミリー フレアのカラフル・エブリデイ - ひかりの音楽祭",
+      "link": "https://tver.jp/episodes/epi3hiyl77",
+      "pubDate": "2026-12-24T19:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi3hiyl77.jpg?v=5",
+      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epffr5x0dg",
+      "title": "とちぎテレビ - U字工事の旅！発見 - かなさ笑楽校　～茨城県・常陸太田市～",
+      "link": "https://tver.jp/episodes/epffr5x0dg",
+      "pubDate": "2026-12-24T19:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epffr5x0dg.jpg?v=5",
+      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplj6lgbsy",
+      "title": "BS11 - 黒谷友香、お庭つくります - 第91回「緑あふれるシンガポールへ！空港に広がる植物の楽園を探訪」",
+      "link": "https://tver.jp/episodes/eplj6lgbsy",
+      "pubDate": "2026-12-24T19:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplj6lgbsy.jpg?v=5",
+      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep3c5klkho",
       "title": "日テレ - 1周回って知らない話 - 岡田准一＆高嶋家 芸能人の裏側全部見せます!クリスマスSP",
@@ -748,17 +825,6 @@
       "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epft8ce66b",
-      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - クリスマススペシャル！番組史上最高額！先渡し賞金４,０００万円！わずかな誤差が命運を左右する予測不能の数字クイズサバイバル！",
-      "link": "https://tver.jp/episodes/epft8ce66b",
-      "pubDate": "2026-12-24T16:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epft8ce66b.jpg?v=5",
-      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
-      "categories": [
-        "variety"
       ]
     },
     {
@@ -2420,6 +2486,17 @@
       "fetchedAt": "2026-12-24T01:03:50.584595+09:00",
       "categories": [
         "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epft8ce66b",
+      "title": "中京テレビ - 賞金先渡しクイズ SAVE MONEY - クリスマススペシャル！番組史上最高額！先渡し賞金４,０００万円！わずかな誤差が命運を左右する予測不能の数字クイズサバイバル！",
+      "link": "https://tver.jp/episodes/epft8ce66b",
+      "pubDate": "2026-12-23T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epft8ce66b.jpg?v=5",
+      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -16635,17 +16712,6 @@
       "link": "https://tver.jp/episodes/epdxvialqn",
       "pubDate": "2026-12-18T03:15:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdxvialqn.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep16km70m2",
-      "title": "BS11 - 太田和彦のふらり旅 新・居酒屋百選 - 第124回「師走の浅草で絶賛の創作料理を堪能」",
-      "link": "https://tver.jp/episodes/ep16km70m2",
-      "pubDate": "2026-12-17T20:57:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep16km70m2.jpg?v=5",
       "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "other"
