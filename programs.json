@@ -1,7 +1,304 @@
 {
-  "updatedAt": "2026-12-25 16:03 JST",
-  "count": 2193,
+  "updatedAt": "2026-12-25 16:33 JST",
+  "count": 2220,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep38k44a9z",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第５５話",
+      "link": "https://tver.jp/episodes/ep38k44a9z",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep38k44a9z.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6mgk5lqk",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第５６話",
+      "link": "https://tver.jp/episodes/ep6mgk5lqk",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6mgk5lqk.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa3hz8lav",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第５３話",
+      "link": "https://tver.jp/episodes/epa3hz8lav",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa3hz8lav.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephcxa8ss7",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第５２話",
+      "link": "https://tver.jp/episodes/ephcxa8ss7",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephcxa8ss7.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epplp6o3l2",
+      "title": "TOKYO MX - 新五捕物帳 - 第７話：虹をかけた送り船",
+      "link": "https://tver.jp/episodes/epplp6o3l2",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epplp6o3l2.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsiu4znp1",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第５４話",
+      "link": "https://tver.jp/episodes/epsiu4znp1",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsiu4znp1.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0xohah96",
+      "title": "KBS京都 - 太陽、京都で麺食らう。 - #24「“魚だし醤油らぁ麺” と “特上貝出汁そば”」",
+      "link": "https://tver.jp/episodes/ep0xohah96",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0xohah96.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3eq0zu7s",
+      "title": "KBS京都 - 太陽、京都で麺食らう。 - #25「“鶏中華そば” と “蘭州牛肉麺”」",
+      "link": "https://tver.jp/episodes/ep3eq0zu7s",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3eq0zu7s.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep44j4p0bu",
+      "title": "KBS京都 - 太陽、京都で麺食らう。 - #26「“つけそば醤油” と “ゆずラーメン”」",
+      "link": "https://tver.jp/episodes/ep44j4p0bu",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep44j4p0bu.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8e3svhi2",
+      "title": "BSよしもと - 発信Live ジモトノチカラ！ - 発信Live ジモトノチカラ！#510",
+      "link": "https://tver.jp/episodes/ep8e3svhi2",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8e3svhi2.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeiw80tqm",
+      "title": "KBS京都 - 京都ふるさとDays - #05　木津川市　/　京丹波町　/　宇治市",
+      "link": "https://tver.jp/episodes/epeiw80tqm",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeiw80tqm.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwv5pd0r2",
+      "title": "テレ東 - ＷＢＳ（ワールドビジネスサテライト） - 自動車業界に再編の波!?日産にトヨタ・ホンダが提携打診",
+      "link": "https://tver.jp/episodes/epwv5pd0r2",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwv5pd0r2.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1uohjfqa",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第10話 いーこいーこ",
+      "link": "https://tver.jp/episodes/ep1uohjfqa",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1uohjfqa.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3jpdryou",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第13話 まんがかきのおしごと",
+      "link": "https://tver.jp/episodes/ep3jpdryou",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3jpdryou.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5xp3s20p",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第12話 はちの観察",
+      "link": "https://tver.jp/episodes/ep5xp3s20p",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5xp3s20p.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7a03i0rv",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第9話 しょぐう改善",
+      "link": "https://tver.jp/episodes/ep7a03i0rv",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7a03i0rv.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep86z0d3ir",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第17話 はちみつ",
+      "link": "https://tver.jp/episodes/ep86z0d3ir",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep86z0d3ir.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8yonieyy",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第21話 夕立ち",
+      "link": "https://tver.jp/episodes/ep8yonieyy",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8yonieyy.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epacbexdxi",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第20話 リーマンと 帰宅するおしごと",
+      "link": "https://tver.jp/episodes/epacbexdxi",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epacbexdxi.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb0jg1ktr",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第18話 冬の駄菓子屋",
+      "link": "https://tver.jp/episodes/epb0jg1ktr",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb0jg1ktr.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfxzmg4pk",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第15話 さかなとノラネコ",
+      "link": "https://tver.jp/episodes/epfxzmg4pk",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfxzmg4pk.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgi21pykm",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第24話 クリスマス",
+      "link": "https://tver.jp/episodes/epgi21pykm",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgi21pykm.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgj11rqge",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第11話 虫バトル",
+      "link": "https://tver.jp/episodes/epgj11rqge",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgj11rqge.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmsxdcvn8",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第19話 リーマンと 出勤するおしごと",
+      "link": "https://tver.jp/episodes/epmsxdcvn8",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmsxdcvn8.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptjsq6oil",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第14話 はんぶんこ",
+      "link": "https://tver.jp/episodes/eptjsq6oil",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptjsq6oil.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epztjbd049",
+      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第16話 無抵抗主義",
+      "link": "https://tver.jp/episodes/epztjbd049",
+      "pubDate": "2026-12-25T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epztjbd049.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa51gmqfa",
+      "title": "BS朝日 - イ・サン - 第60話「姉と弟」",
+      "link": "https://tver.jp/episodes/epa51gmqfa",
+      "pubDate": "2026-12-25T15:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa51gmqfa.jpg?v=5",
+      "fetchedAt": "2026-12-25T16:33:25.079582+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epcb4axuxv",
       "title": "BS11 - 韓国ドラマ「復讐の化身 ヨン・スジョン」 - 第52話",
