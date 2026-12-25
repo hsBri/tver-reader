@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-26 01:33 JST",
-  "count": 2555,
+  "updatedAt": "2026-12-26 02:03 JST",
+  "count": 2563,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epfe4i9rwz",
+      "title": "フジテレビ - ルパンの娘（シーズン1） - 第3話 泥棒の嫁VS鑑識の姑バトル！！秘宝を巡る争奪戦！！",
+      "link": "https://tver.jp/episodes/epfe4i9rwz",
+      "pubDate": "2026-12-26T01:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfe4i9rwz.jpg?v=5",
+      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep677jla13",
+      "title": "カンテレ - 千原ジュニアの座王 - 精鋭16名集結！年末1時間SP【M-1ファイナリスト】しんみ永田が初参戦【M-1敗者復活組】ダブルヒガシ大東&大王&キュウぴろ【THE SECOND王者】トット桑原",
+      "link": "https://tver.jp/episodes/ep677jla13",
+      "pubDate": "2026-12-26T01:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep677jla13.jpg?v=5",
+      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph16nvt1s",
+      "title": "テレビ大阪 - よゐこ有野 この街、攻略しとく？ - 十三をぶーらぶら！～ファミマの新作スイーツ＆話題の屋台グルメを攻略の巻～",
+      "link": "https://tver.jp/episodes/eph16nvt1s",
+      "pubDate": "2026-12-26T01:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph16nvt1s.jpg?v=5",
+      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0wgqzpek",
+      "title": "テレビ朝日 - 61人大集合！熱狂ジュニア - 東西ジュニア61人が集結！真剣勝負から豪華パフォーマンスまで見どころ満載の1時間！",
+      "link": "https://tver.jp/episodes/ep0wgqzpek",
+      "pubDate": "2026-12-26T01:37:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0wgqzpek.jpg?v=5",
+      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv3z2rt29",
+      "title": "TBS - アリタチャンピオン² - くりぃむ有田主催のネタ番組▼番組初の女性芸人バトル",
+      "link": "https://tver.jp/episodes/epv3z2rt29",
+      "pubDate": "2026-12-26T01:28:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv3z2rt29.jpg?v=5",
+      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjb4pan4l",
+      "title": "BSよしもと - Y-Tube大賞 - Y-Tube大賞#1080",
+      "link": "https://tver.jp/episodes/epjb4pan4l",
+      "pubDate": "2026-12-26T01:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjb4pan4l.jpg?v=5",
+      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4hgv1w0z",
+      "title": "読売テレビ - 音道楽√ - 松村北斗なにわ男子FANTASTICS！名シーン一挙大公開",
+      "link": "https://tver.jp/episodes/ep4hgv1w0z",
+      "pubDate": "2026-12-26T01:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4hgv1w0z.jpg?v=5",
+      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epy6xaglut",
       "title": "テレビ熊本 - ＮＥＳ－ＦＥＳ． - 八代復興祈願公開収録「さるこうよ」を熱唱！マンウィズ・GPP も",
@@ -11,6 +88,17 @@
       "fetchedAt": "2026-12-26T01:33:23.828116+09:00",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep14nkodam",
+      "title": "日テレ - 恋の怪答学級 - 恋愛リアリティーショー×学園ホラー 閉じ込められた女子を男子が救出",
+      "link": "https://tver.jp/episodes/ep14nkodam",
+      "pubDate": "2026-12-26T01:09:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep14nkodam.jpg?v=5",
+      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
