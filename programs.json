@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-25 13:33 JST",
-  "count": 2166,
+  "updatedAt": "2026-12-25 14:03 JST",
+  "count": 2169,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epyzd0ujkg",
+      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - ゲストは大泉洋！鶏きのこ炊き込みご飯",
+      "link": "https://tver.jp/episodes/epyzd0ujkg",
+      "pubDate": "2026-12-25T13:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyzd0ujkg.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:03:23.346358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprrl2yvhk",
+      "title": "チバテレ - 追撃者～逆局～ - 第22話　特技",
+      "link": "https://tver.jp/episodes/eprrl2yvhk",
+      "pubDate": "2026-12-25T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprrl2yvhk.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:03:23.346358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy4a3uder",
+      "title": "テレ玉 - 中国ドラマ　星河長明 運命の妃と不滅の帝 - 第18話",
+      "link": "https://tver.jp/episodes/epy4a3uder",
+      "pubDate": "2026-12-25T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy4a3uder.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:03:23.346358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0iah1jjb",
       "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第20話",
