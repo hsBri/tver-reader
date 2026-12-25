@@ -1,7 +1,348 @@
 {
-  "updatedAt": "2026-12-25 18:03 JST",
-  "count": 2308,
+  "updatedAt": "2026-12-25 18:33 JST",
+  "count": 2339,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epbgqail4d",
+      "title": "読売テレビ - 復讐相手がすでに不幸のどん底なんですが！ - #5「パンドラの箱」POV：アイ",
+      "link": "https://tver.jp/episodes/epbgqail4d",
+      "pubDate": "2026-12-25T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbgqail4d.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epevuo8rbn",
+      "title": "読売テレビ - DQNの星に嫁ぎました - 【スマホ用】#14",
+      "link": "https://tver.jp/episodes/epevuo8rbn",
+      "pubDate": "2026-12-25T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epevuo8rbn.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwyza8201",
+      "title": "読売テレビ - DQNの星に嫁ぎました - #14",
+      "link": "https://tver.jp/episodes/epwyza8201",
+      "pubDate": "2026-12-25T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwyza8201.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx15mvxlp",
+      "title": "読売テレビ - 復讐相手がすでに不幸のどん底なんですが！ - 【スマホ用】#5「パンドラの箱」POV：アイ",
+      "link": "https://tver.jp/episodes/epx15mvxlp",
+      "pubDate": "2026-12-25T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx15mvxlp.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5kndjzc2",
+      "title": "MBS - DYS CASCADE -連鎖する猟奇殺人- - 【予告】特別予告映像-1　１月５日（火）スタート",
+      "link": "https://tver.jp/episodes/ep5kndjzc2",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5kndjzc2.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvnsis2ch",
+      "title": "読売テレビ - フレネミーゲーム～アナと秘密の症状～ - スペシャルトーク",
+      "link": "https://tver.jp/episodes/epvnsis2ch",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvnsis2ch.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvojb95fp",
+      "title": "MBS - DYS CASCADE -連鎖する猟奇殺人- - 【予告】特別予告映像-2　１月５日（火）スタート",
+      "link": "https://tver.jp/episodes/epvojb95fp",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvojb95fp.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep86yvzjwy",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国老舗の味　中部編　伝統の和菓子＆コラボグルメ",
+      "link": "https://tver.jp/episodes/ep86yvzjwy",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep86yvzjwy.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbmrc6u5w",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国老舗の味　関西編",
+      "link": "https://tver.jp/episodes/epbmrc6u5w",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbmrc6u5w.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epewr4upem",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国老舗の味　中国四国編",
+      "link": "https://tver.jp/episodes/epewr4upem",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epewr4upem.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephwz1nu9r",
+      "title": "テレビ朝日 - 夫が寝たあとに - TVerオリジナル！ミキティ＆夏子の日常を覗き見 ◯◯でママくらべ",
+      "link": "https://tver.jp/episodes/ephwz1nu9r",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephwz1nu9r.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmfmubgck",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国老舗の味　九州沖縄編",
+      "link": "https://tver.jp/episodes/epmfmubgck",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmfmubgck.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppu17ugux",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国老舗の味　北海道編",
+      "link": "https://tver.jp/episodes/eppu17ugux",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppu17ugux.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqwxlp7cq",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国老舗の味　東北編",
+      "link": "https://tver.jp/episodes/epqwxlp7cq",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqwxlp7cq.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv8x78h9e",
+      "title": "フジテレビ - ぽかぽか - 金曜（1）豪華！投扇興トーナメント2026冬",
+      "link": "https://tver.jp/episodes/epv8x78h9e",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv8x78h9e.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1a0hmtbw",
+      "title": "テレビ朝日 - 熱冬！高校バスケ デイリーハイライト～SoftBank ウインターカップ2026～ - 大会第2日",
+      "link": "https://tver.jp/episodes/ep1a0hmtbw",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1a0hmtbw.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa6mf8w01",
+      "title": "TBS - ニューイヤー駅伝2027 - GMOインターネットグループ 史上8チーム目の連覇へ",
+      "link": "https://tver.jp/episodes/epa6mf8w01",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa6mf8w01.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbq8dhjta",
+      "title": "TBS - ニューイヤー駅伝2027 - ニューイヤー駅伝2027 ナビ",
+      "link": "https://tver.jp/episodes/epbq8dhjta",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbq8dhjta.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmlj9nvpx",
+      "title": "TBS - ニューイヤー駅伝2027 - 駅伝の醍醐味「ごぼう抜き」",
+      "link": "https://tver.jp/episodes/epmlj9nvpx",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmlj9nvpx.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppjq36xql",
+      "title": "TBS - ニューイヤー駅伝2027 - トップランナー集結",
+      "link": "https://tver.jp/episodes/eppjq36xql",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppjq36xql.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsufpxbes",
+      "title": "TBS - ニューイヤー駅伝2027 - シン・ニューイヤー駅伝",
+      "link": "https://tver.jp/episodes/epsufpxbes",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsufpxbes.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0o9kub9b",
+      "title": "ABCテレビ - newsおかえり - 【人間模様】よなよな自動車専用道路の道の駅に集まる人たち　24時間利用できる憩いの場　名阪国道「針テラス」【真夜中の定点観測】",
+      "link": "https://tver.jp/episodes/ep0o9kub9b",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0o9kub9b.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep16hi8vb8",
+      "title": "ABCテレビ - newsおかえり - 【徹底取材】「ホテルでジムも付いて」元暴力団員に届いた甘い勧誘　東南アジアの特殊詐欺グループ拠点の実態　被害額は去年約721億円で過去最悪【#ウラドリ】",
+      "link": "https://tver.jp/episodes/ep16hi8vb8",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep16hi8vb8.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epaum98j6u",
+      "title": "ABCテレビ - newsおかえり - 【人間模様】大阪有数の繁華街・十三にある24時間営業の託児所　よなよな子どもを預ける事情とは･･･【真夜中の定点観測】",
+      "link": "https://tver.jp/episodes/epaum98j6u",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaum98j6u.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcwfo3ngf",
+      "title": "読売テレビ - テッパン朝ライブ じゅーっと！ - T.N.T手越＆kyohey　大物芸人と学ぶ！ハンドメイドの世界【前編】",
+      "link": "https://tver.jp/episodes/epcwfo3ngf",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcwfo3ngf.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epn4v9m0xi",
+      "title": "日テレ - DayDay. - 147回の放送から厳選 動物“まさか”の瞬間！8連発【ホッとどうぶつ】",
+      "link": "https://tver.jp/episodes/epn4v9m0xi",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn4v9m0xi.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoj7q0tru",
+      "title": "読売テレビ - 厳選！ytvニュース特集 - 減少続ける“ローカルスーパー” 生き残りかけ磨く独自の魅力",
+      "link": "https://tver.jp/episodes/epoj7q0tru",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoj7q0tru.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyq2dpq8v",
+      "title": "テレビ大阪 - TVOやさしいニュース特集 - 【初公開！ガンプラ新工場にテレビカメラ初潜入】バンダイの新戦略とは",
+      "link": "https://tver.jp/episodes/epyq2dpq8v",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyq2dpq8v.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epztdo7t60",
+      "title": "ABCテレビ - newsおかえり - 【徹底取材】摘発の瞬間をとらえた！巧妙に隠された違法薬物にコピー品の数々…水際で阻止する大阪税関　密輸を防ぐ“最後の砦”に密着【ウラドリ】",
+      "link": "https://tver.jp/episodes/epztdo7t60",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epztdo7t60.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg95qfimz",
+      "title": "テレ東 - ダイヤのA actⅡ -Second Season- - #24 戦う君の歌",
+      "link": "https://tver.jp/episodes/epg95qfimz",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg95qfimz.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep61k2hkmu",
+      "title": "テレビ大阪 - 韓国ドラマ「王になった男」30分版 - 第15話",
+      "link": "https://tver.jp/episodes/ep61k2hkmu",
+      "pubDate": "2026-12-25T17:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep61k2hkmu.jpg?v=5",
+      "fetchedAt": "2026-12-25T18:33:27.236358+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep62u0pjj2",
       "title": "BS11 - 韓国ドラマ シンデレラゲーム - 第15話",
