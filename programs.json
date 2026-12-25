@@ -1,7 +1,139 @@
 {
-  "updatedAt": "2026-12-25 20:03 JST",
-  "count": 2350,
+  "updatedAt": "2026-12-25 20:33 JST",
+  "count": 2362,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epxawrgslt",
+      "title": "テレ東 - seju放課後じゃーなる - 【視聴者プレゼント企画】音を立てたらビリビリ！sejuサンタがクリスマス特別ミッションにチャレンジ…成功したら視聴者プレゼントも",
+      "link": "https://tver.jp/episodes/epxawrgslt",
+      "pubDate": "2026-12-25T20:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxawrgslt.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmo65ou15",
+      "title": "フジテレビ - この世は戦う価値がある - 【決算予告】1月7日（木）22時～放送（30秒予告A）",
+      "link": "https://tver.jp/episodes/epmo65ou15",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmo65ou15.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5o13pi9w",
+      "title": "フジテレビ - ぽかぽか - 金曜（3）投扇興トーナメント冬の優勝チームは",
+      "link": "https://tver.jp/episodes/ep5o13pi9w",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5o13pi9w.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6aqz48pu",
+      "title": "ぐんテレ - いぬ日和 - バービーと神ちゃんの草木湖でマイナスイオンに包まれる旅",
+      "link": "https://tver.jp/episodes/ep6aqz48pu",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6aqz48pu.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9wfeokqf",
+      "title": "フジテレビ - ぽかぽか - 金曜（2）投扇興トーナメント僅差が続く準決勝",
+      "link": "https://tver.jp/episodes/ep9wfeokqf",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9wfeokqf.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo0wo3m7g",
+      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #5　【目利き対決】明太子からゴリラまで…わかって当然！？",
+      "link": "https://tver.jp/episodes/epo0wo3m7g",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo0wo3m7g.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epol900anh",
+      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #1　そこにメンバー愛はあるんかい⁉クイズ他己紹介！",
+      "link": "https://tver.jp/episodes/epol900anh",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epol900anh.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr9us4ewn",
+      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #4　【激辛チャレンジ】過酷リアクション＆裏ルールで赤っ恥？",
+      "link": "https://tver.jp/episodes/epr9us4ewn",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr9us4ewn.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epry619pf8",
+      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #3　テレビの王道・街ブラに初挑戦！珍発言連発！？（後編）",
+      "link": "https://tver.jp/episodes/epry619pf8",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epry619pf8.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept8i2dbwa",
+      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #7　学力王が遂に決定！＆心理テストメンバー素顔が丸裸に！？",
+      "link": "https://tver.jp/episodes/ept8i2dbwa",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept8i2dbwa.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epver13qir",
+      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #2　テレビの王道・街ブラに初挑戦！大暴走連発！？（前編）",
+      "link": "https://tver.jp/episodes/epver13qir",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epver13qir.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyqiuolwz",
+      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #6　【学力テスト対決】学力王は誰だ！…珍回答続出！？",
+      "link": "https://tver.jp/episodes/epyqiuolwz",
+      "pubDate": "2026-12-25T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyqiuolwz.jpg?v=5",
+      "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep09tste44",
       "title": "ぐんテレ - ダイアンのガチで！ごめんやす - 2026年TVer再生回数ランキング",
