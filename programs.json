@@ -1,7 +1,106 @@
 {
-  "updatedAt": "2026-12-25 11:03 JST",
-  "count": 2039,
+  "updatedAt": "2026-12-25 11:33 JST",
+  "count": 2048,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epgqnwbqjs",
+      "title": "読売テレビ - あつまれ！ちきゅうキッズ いろりろ - クリスマス特別編！京都鉄道博物館・おうちでホログラム・モナキ",
+      "link": "https://tver.jp/episodes/epgqnwbqjs",
+      "pubDate": "2026-12-25T11:19:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgqnwbqjs.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl67p4trq",
+      "title": "BSフジ - 【韓国ドラマ】天国の階段 - 第8話",
+      "link": "https://tver.jp/episodes/epl67p4trq",
+      "pubDate": "2026-12-25T11:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl67p4trq.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwji28cfh",
+      "title": "テレビ大阪 - 韓国ドラマ「カーテンコール」 - 第7話",
+      "link": "https://tver.jp/episodes/epwji28cfh",
+      "pubDate": "2026-12-25T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwji28cfh.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eparzh9yfx",
+      "title": "TBS - 滝沢カレン＆和田明日香のフィーリンきっちん - 和田明日香がバジルチーズチキンを、中村倫也がトマトパスタを作る",
+      "link": "https://tver.jp/episodes/eparzh9yfx",
+      "pubDate": "2026-12-25T10:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eparzh9yfx.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl1al58xr",
+      "title": "テレビ朝日 - 有働由美子の健康案内人！ - 「何の曲だっけ？」音の物忘れ",
+      "link": "https://tver.jp/episodes/epl1al58xr",
+      "pubDate": "2026-12-25T10:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl1al58xr.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppdsyn1sr",
+      "title": "カンテレ - アンメット　ある脳外科医の日記 - 2027年1月4日続編スタート！前作&1話ミニガイド",
+      "link": "https://tver.jp/episodes/eppdsyn1sr",
+      "pubDate": "2026-12-25T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppdsyn1sr.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc5mopaze",
+      "title": "テレ東 - 真空レンズ - M-1グランプリ2026最速振り返り!!実際どうだった？MC本音トークSP",
+      "link": "https://tver.jp/episodes/epc5mopaze",
+      "pubDate": "2026-12-25T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc5mopaze.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epedoxkxky",
+      "title": "ぐんテレ - ＧＯ！ＧＯ！グリーンウイングス - ヴィクトリーナ姫路戦振り返り",
+      "link": "https://tver.jp/episodes/epedoxkxky",
+      "pubDate": "2026-12-25T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epedoxkxky.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkhkdwc53",
+      "title": "テレ玉 - 地球★熱帯紀行 - #８ 北マリアナ諸島ダイビング ディープブルーの世界にようこそ",
+      "link": "https://tver.jp/episodes/epkhkdwc53",
+      "pubDate": "2026-12-25T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkhkdwc53.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep7zbg0k9d",
       "title": "テレ玉 - 時代劇シリーズ　必殺橋掛人 - 第２話　佃島のおとめ魚を探ります",
