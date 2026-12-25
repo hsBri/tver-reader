@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-26 00:33 JST",
-  "count": 2548,
+  "updatedAt": "2026-12-26 01:03 JST",
+  "count": 2554,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epizlp7itl",
+      "title": "テレ東 - DOORS 人生の鍵をくれた人 - DOORS　旅館再生に1億5000万円…スザンヌの覚悟を決めた言葉",
+      "link": "https://tver.jp/episodes/epizlp7itl",
+      "pubDate": "2026-12-26T00:34:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epizlp7itl.jpg?v=5",
+      "fetchedAt": "2026-12-26T01:03:26.197852+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgu2wrfml",
+      "title": "サンテレビ - 格闘TvR - #32 超RIZIN.6 師走の尾張名古屋の下剋上祭り 緊急ファンミーティング総集編",
+      "link": "https://tver.jp/episodes/epgu2wrfml",
+      "pubDate": "2026-12-26T00:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgu2wrfml.jpg?v=5",
+      "fetchedAt": "2026-12-26T01:03:26.197852+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2mponnzx",
+      "title": "TOKYO MX - 彼方から - 第12話「企み」",
+      "link": "https://tver.jp/episodes/ep2mponnzx",
+      "pubDate": "2026-12-26T00:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2mponnzx.jpg?v=5",
+      "fetchedAt": "2026-12-26T01:03:26.197852+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoi8qmpku",
+      "title": "テレ東 - 追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～ - 第12話 ゆっくり時間をかけて丁寧に、そうすれば危険なモンスターだって何とかできるし、終わりそうになった友情だってもちろん元通り！そう俺の強化付与ならね！！",
+      "link": "https://tver.jp/episodes/epoi8qmpku",
+      "pubDate": "2026-12-26T00:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoi8qmpku.jpg?v=5",
+      "fetchedAt": "2026-12-26T01:03:26.197852+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5rqfp8vr",
+      "title": "テレ東 - 出川哲朗のプロ野球順位予想２０２６ 答え合わせ大反省会 - ひいき球団の急降下に“WHY？” お騒がせ、あの騒動の真相も。ポンコツ予想師は屈辱の○○!?",
+      "link": "https://tver.jp/episodes/ep5rqfp8vr",
+      "pubDate": "2026-12-26T00:28:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5rqfp8vr.jpg?v=5",
+      "fetchedAt": "2026-12-26T01:03:26.197852+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgg3ghe0i",
+      "title": "テレ東 - 出川哲朗のプロ野球順位予想２０２６ 答え合わせ大反省会 - 【配信オリジナル】妖怪泥かけ降臨！はじめチョロチョロ泥パッパ…志らく＆田中に屈辱の罰ゲーム",
+      "link": "https://tver.jp/episodes/epgg3ghe0i",
+      "pubDate": "2026-12-26T00:28:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgg3ghe0i.jpg?v=5",
+      "fetchedAt": "2026-12-26T01:03:26.197852+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep78ywvi62",
       "title": "ABCテレビ - 千鳥ナイト（ノブ・ツッコミサーキット） - M-1王者集結！ツッコミ猛者12人が聖夜に激走！ボケだらけのサーキットで猛者たちのクラッシュ続出！",
