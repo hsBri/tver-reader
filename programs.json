@@ -1,7 +1,128 @@
 {
-  "updatedAt": "2026-12-25 12:33 JST",
-  "count": 2155,
+  "updatedAt": "2026-12-25 13:33 JST",
+  "count": 2166,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0iah1jjb",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第20話",
+      "link": "https://tver.jp/episodes/ep0iah1jjb",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0iah1jjb.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2jbznm6k",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第25話",
+      "link": "https://tver.jp/episodes/ep2jbznm6k",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2jbznm6k.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep375e02kk",
+      "title": "BS日テレ - 中国時代劇「如懿伝～紫禁城に散る宿命の王妃～」 - 第２８話　寵愛（ちょうあい）の裏側",
+      "link": "https://tver.jp/episodes/ep375e02kk",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep375e02kk.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjvfnvebl",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第27話",
+      "link": "https://tver.jp/episodes/epjvfnvebl",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjvfnvebl.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq8dag7n1",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第26話",
+      "link": "https://tver.jp/episodes/epq8dag7n1",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq8dag7n1.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqns2oqsx",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第24話",
+      "link": "https://tver.jp/episodes/epqns2oqsx",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqns2oqsx.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprqkkqx1s",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第23話",
+      "link": "https://tver.jp/episodes/eprqkkqx1s",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprqkkqx1s.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptgxqzyy6",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第22話",
+      "link": "https://tver.jp/episodes/eptgxqzyy6",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptgxqzyy6.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvlxrtlcn",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第19話",
+      "link": "https://tver.jp/episodes/epvlxrtlcn",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvlxrtlcn.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwi9v7ur6",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第21話",
+      "link": "https://tver.jp/episodes/epwi9v7ur6",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwi9v7ur6.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep99ppbecg",
+      "title": "ＢＳテレ東 - NIKKEI NEWS NEXT - 国連迷走…ルールなき国際秩序▼その時日本は？企業は？",
+      "link": "https://tver.jp/episodes/ep99ppbecg",
+      "pubDate": "2026-12-25T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep99ppbecg.jpg?v=5",
+      "fetchedAt": "2026-12-25T13:33:26.328107+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep80t58vcn",
       "title": "読売テレビ - 秘密諜報員 エリカ - Mission 7",
