@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-26 08:03 JST",
-  "count": 2592,
+  "updatedAt": "2026-12-26 08:33 JST",
+  "count": 2598,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epl8aft4nc",
+      "title": "ぐんテレ - ピコラネ - Episode60 かんな星にいた恐竜のヒミツを探ろう！",
+      "link": "https://tver.jp/episodes/epl8aft4nc",
+      "pubDate": "2026-12-26T08:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl8aft4nc.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep38taq0bw",
+      "title": "BSフジ - ガチャムク - 第434回 ことしはどんな1年だったかな？",
+      "link": "https://tver.jp/episodes/ep38taq0bw",
+      "pubDate": "2026-12-26T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep38taq0bw.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep12qnaam06",
+      "title": "カンテレ - THE RULES - 転職業界の新星を率いる経営者",
+      "link": "https://tver.jp/episodes/ep12qnaam06",
+      "pubDate": "2026-12-26T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep12qnaam06.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4va0j6rk",
+      "title": "カンテレ - THE RULES - ネスレ日本の若きエース",
+      "link": "https://tver.jp/episodes/ep4va0j6rk",
+      "pubDate": "2026-12-26T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4va0j6rk.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7xtrrplz",
+      "title": "カンテレ - THE RULES - 気鋭の若手社長",
+      "link": "https://tver.jp/episodes/ep7xtrrplz",
+      "pubDate": "2026-12-26T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7xtrrplz.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epghgfr50s",
+      "title": "カンテレ - THE RULES - 三つ星レストランCEO",
+      "link": "https://tver.jp/episodes/epghgfr50s",
+      "pubDate": "2026-12-26T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epghgfr50s.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl773lf7c",
+      "title": "カンテレ - THE RULES - バズり続ける料理家",
+      "link": "https://tver.jp/episodes/epl773lf7c",
+      "pubDate": "2026-12-26T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl773lf7c.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epr4e5umj3",
       "title": "テレビ大阪 - 韓国ドラマ「悪魔判事」 - 第25話",
@@ -25438,17 +25515,6 @@
       "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epq36papky",
-      "title": "ぐんテレ - ピコラネ - Episode59 ちよだ星ですてきなクリスマスツリーをつくろう！",
-      "link": "https://tver.jp/episodes/epq36papky",
-      "pubDate": "2026-12-19T08:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq36papky.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
