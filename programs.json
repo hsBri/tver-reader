@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-26 07:33 JST",
-  "count": 2584,
+  "updatedAt": "2026-12-26 08:03 JST",
+  "count": 2592,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epr4e5umj3",
+      "title": "テレビ大阪 - 韓国ドラマ「悪魔判事」 - 第25話",
+      "link": "https://tver.jp/episodes/epr4e5umj3",
+      "pubDate": "2026-12-26T07:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr4e5umj3.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epq5c2mer5",
       "title": "テレ玉 - 情報番組マチコミ - ▽【やればできる！サイタマ】絶品！こだわりのチーズケーキ専門店",
@@ -33,6 +44,83 @@
       "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep71hqxubt",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第62話「希望の扉」",
+      "link": "https://tver.jp/episodes/ep71hqxubt",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep71hqxubt.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7y4w2za6",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第64話「宣戦布告」",
+      "link": "https://tver.jp/episodes/ep7y4w2za6",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7y4w2za6.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcv1ylw1e",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第63話「手から手へ」",
+      "link": "https://tver.jp/episodes/epcv1ylw1e",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcv1ylw1e.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjj65ss66",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第60話「海の向こう側」",
+      "link": "https://tver.jp/episodes/epjj65ss66",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjj65ss66.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epno70db5s",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第65話「戦鎚の巨人」",
+      "link": "https://tver.jp/episodes/epno70db5s",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epno70db5s.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoir0eguo",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第61話「闇夜の列車」",
+      "link": "https://tver.jp/episodes/epoir0eguo",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoir0eguo.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprunvgxlq",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第66話「強襲」",
+      "link": "https://tver.jp/episodes/eprunvgxlq",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprunvgxlq.jpg?v=5",
+      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
+      "categories": [
+        "anime"
       ]
     },
     {
