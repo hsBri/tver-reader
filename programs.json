@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-25 19:03 JST",
-  "count": 2340,
+  "updatedAt": "2026-12-25 19:33 JST",
+  "count": 2342,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep4ulunpuf",
+      "title": "フジテレビ - Dr.アシュラ - 第10話 命のためなら何だってする・・・最期の約束",
+      "link": "https://tver.jp/episodes/ep4ulunpuf",
+      "pubDate": "2026-12-25T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4ulunpuf.jpg?v=5",
+      "fetchedAt": "2026-12-25T19:33:25.502135+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl9oupwet",
+      "title": "TBS - TBS NEWS DIG Powered by JNN - 物価高のお年玉「いくら渡す？」【Nスタ】",
+      "link": "https://tver.jp/episodes/epl9oupwet",
+      "pubDate": "2026-12-25T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl9oupwet.jpg?v=5",
+      "fetchedAt": "2026-12-25T19:33:25.502135+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epnvhwbcsd",
       "title": "TOKYO MX - 湯ったり温泉バラエティ 原田龍二の日本全国！湯一無二 supported by 山本漢方製薬 - 【湯一無二】個人の別荘に湧く神の湯 ～奇跡の足元湧出温泉～",
