@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-26 06:33 JST",
-  "count": 2577,
+  "updatedAt": "2026-12-26 07:03 JST",
+  "count": 2582,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epigjf9uie",
+      "title": "日テレ - 白銀山荘占拠 - 【予告】1月10日放送予定「白銀山荘占拠」PR第一弾・本編映像初解禁！",
+      "link": "https://tver.jp/episodes/epigjf9uie",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epigjf9uie.jpg?v=5",
+      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8n3j1k80",
+      "title": "テレビ朝日 - オーイシマサヨシ×鈴木愛理の【でしょでしょ!!】 - ハロプロファン西山宏太朗が大興奮！オーイシマサヨシ×鈴木愛理のでしょラジ!!",
+      "link": "https://tver.jp/episodes/ep8n3j1k80",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8n3j1k80.jpg?v=5",
+      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epknbxawj5",
+      "title": "フジテレビ - ぼのぼの - 第544話 アライグマくんはビックリしない",
+      "link": "https://tver.jp/episodes/epknbxawj5",
+      "pubDate": "2026-12-26T05:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epknbxawj5.jpg?v=5",
+      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph49rcpdm",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第５話",
+      "link": "https://tver.jp/episodes/eph49rcpdm",
+      "pubDate": "2026-12-26T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph49rcpdm.jpg?v=5",
+      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyqgaf79d",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Friday#36",
+      "link": "https://tver.jp/episodes/epyqgaf79d",
+      "pubDate": "2026-12-26T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyqgaf79d.jpg?v=5",
+      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epp88rza54",
       "title": "テレビ朝日 - Merry VIBY Christmas ～スペシャルクリスマスステージ～ - 2026年12月25日放送",
