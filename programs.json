@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-25 14:03 JST",
-  "count": 2169,
+  "updatedAt": "2026-12-25 14:33 JST",
+  "count": 2176,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0wz1q6dx",
+      "title": "BS日テレ - 韓国時代劇「客主」 - 第２０話",
+      "link": "https://tver.jp/episodes/ep0wz1q6dx",
+      "pubDate": "2026-12-25T14:02:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0wz1q6dx.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:33:25.600571+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep097x9opj",
+      "title": "読売テレビ - フレネミーゲーム～アナと秘密の症状～ - 【#5予告】1月5日（火）放送予定",
+      "link": "https://tver.jp/episodes/ep097x9opj",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep097x9opj.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:33:25.600571+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep82msr5vw",
+      "title": "BS11 - 中国時代劇　明蘭～才媛の春～ - 第7話「令嬢の嗜み」",
+      "link": "https://tver.jp/episodes/ep82msr5vw",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep82msr5vw.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:33:25.600571+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcaf7bmzs",
+      "title": "TOKYO MX - 韓国ドラマ「朝鮮心医ユ・セプン」 - 第２話",
+      "link": "https://tver.jp/episodes/epcaf7bmzs",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcaf7bmzs.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:33:25.600571+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9qdx37z9",
+      "title": "BSよしもと - 小倉淳の47フォーカス - 住みます芸人のパン店がイベント出店！#128",
+      "link": "https://tver.jp/episodes/ep9qdx37z9",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9qdx37z9.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:33:25.600571+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epswt2oosy",
+      "title": "BS朝日 - 王になった男 - 第17話",
+      "link": "https://tver.jp/episodes/epswt2oosy",
+      "pubDate": "2026-12-25T13:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epswt2oosy.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:33:25.600571+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu99imm0t",
+      "title": "BS朝日 - 王になった男 - 第16話",
+      "link": "https://tver.jp/episodes/epu99imm0t",
+      "pubDate": "2026-12-25T13:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu99imm0t.jpg?v=5",
+      "fetchedAt": "2026-12-25T14:33:25.600571+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epyzd0ujkg",
       "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - ゲストは大泉洋！鶏きのこ炊き込みご飯",
