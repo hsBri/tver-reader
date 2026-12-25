@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-25 21:33 JST",
-  "count": 2370,
+  "updatedAt": "2026-12-25 22:03 JST",
+  "count": 2371,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep7vqpck2g",
+      "title": "TBS - 巷のウワサ大検証！それって実際どうなの会 - 年末気になる！体重のウワサ大検証",
+      "link": "https://tver.jp/episodes/ep7vqpck2g",
+      "pubDate": "2026-12-25T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7vqpck2g.jpg?v=5",
+      "fetchedAt": "2026-12-25T22:03:26.472175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvjxge44d",
+      "title": "読売テレビ - 目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい - Chapter12 二度あることは三度ある",
+      "link": "https://tver.jp/episodes/epvjxge44d",
+      "pubDate": "2026-12-25T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvjxge44d.jpg?v=5",
+      "fetchedAt": "2026-12-25T22:03:26.472175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep2vzib2hs",
       "title": "三重テレビ - ボイメン☆パーク - ＃229「ふるさと納税ツアーin三重県鈴鹿市」",
@@ -22993,17 +23015,6 @@
       "link": "https://tver.jp/episodes/ep2xxf7c8q",
       "pubDate": "2026-12-18T22:30:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2xxf7c8q.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6k2ccqd6",
-      "title": "BS日テレ - ゴルフサバイバル - ２０２６年１２月の陣　第３週",
-      "link": "https://tver.jp/episodes/ep6k2ccqd6",
-      "pubDate": "2026-12-18T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6k2ccqd6.jpg?v=5",
       "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "sports"
