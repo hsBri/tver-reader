@@ -94,7 +94,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
     }
     .meta {
       font-size: 0.82rem;
@@ -119,6 +119,40 @@
       background: var(--accent);
       color: #000;
       font-weight: 600;
+    }
+    .cat-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .cat-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--surface);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cat-tab:hover {
+      color: var(--text);
+      background: var(--surface-2);
+    }
+    .cat-tab.active {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .cat-tab-count {
+      font-size: 0.72rem;
+      opacity: 0.78;
+      font-variant-numeric: tabular-nums;
     }
     .diag-banner {
       display: none;
@@ -261,7 +295,14 @@
       padding-top: 26px;
       align-items: end;
     }
-    .weekday-col {
+    .category-chart {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      padding-top: 26px;
+      align-items: end;
+    }
+    .weekday-col, .cat-col {
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -270,24 +311,26 @@
       border-radius: 8px;
       transition: background 0.15s ease;
     }
-    .weekday-col:hover { background: rgba(255, 255, 255, 0.04); }
-    .weekday-col.selected { background: rgba(62, 166, 255, 0.12); }
-    .weekday-col .bar-track { height: 160px; }
-    .weekday-col .bar-fill { width: 56%; max-width: 52px; }
-    .weekday-col .bar-val { font-size: 0.8rem; font-weight: 600; }
-    .weekday-name {
+    .weekday-col:hover, .cat-col:hover { background: rgba(255, 255, 255, 0.04); }
+    .weekday-col.selected, .cat-col.selected { background: rgba(62, 166, 255, 0.12); }
+    .weekday-col .bar-track, .cat-col .bar-track { height: 150px; }
+    .weekday-col .bar-fill, .cat-col .bar-fill { width: 56%; max-width: 52px; }
+    .weekday-col .bar-val, .cat-col .bar-val { font-size: 0.8rem; font-weight: 600; }
+    .weekday-name, .cat-name {
       margin-top: 7px;
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-weight: 600;
+      text-align: center;
     }
     .weekday-name.sat { color: var(--sat); }
     .weekday-name.sun { color: var(--sun); }
-    .weekday-dates {
+    .weekday-dates, .cat-ratio {
       font-size: 0.7rem;
       color: var(--text-muted);
       margin-top: 2px;
       text-align: center;
       min-height: 1.1em;
+      font-variant-numeric: tabular-nums;
     }
     .heatmap-table {
       width: 100%;
@@ -335,6 +378,16 @@
       color: var(--text-muted);
       padding: 40px 16px;
     }
+    @media (max-width: 600px) {
+      .cat-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 2px;
+      }
+      .category-chart {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
   </style>
 </head>
 <body>
@@ -359,6 +412,7 @@
       </div>
     </div>
 
+    <div class="cat-tabs" id="catTabs"></div>
     <div class="diag-banner" id="diagBanner"></div>
 
     <div id="contentArea" style="display:none;">
@@ -380,7 +434,7 @@
       <section>
         <div class="section-head">
           <div>
-            <h2>曜日別の番組数（月〜日）</h2>
+            <h2 id="weekdayTitle">曜日別の番組数（月〜日）</h2>
             <div class="section-note">棒をクリックすると、上の時間帯別グラフをその曜日に絞り込めます。</div>
           </div>
         </div>
@@ -399,6 +453,16 @@
         </div>
         <div class="heat-detail" id="heatDetail">セルにカーソルを合わせるかタップすると件数を表示します。</div>
       </section>
+
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>カテゴリ別の番組数</h2>
+            <div class="section-note">棒をクリックすると全体のグラフをそのカテゴリに絞り込めます（複数カテゴリに属する番組はそれぞれに計上されます）。</div>
+          </div>
+        </div>
+        <div class="category-chart" id="categoryChart"></div>
+      </section>
     </div>
 
     <div class="error-box" id="errorBox" style="display:none;"></div>
@@ -407,6 +471,24 @@
   <script>
     const STORAGE_NG_KEY = "tver_reader_ng_raw_v1";
     const STATS_START_TS = new Date("2026-12-21T21:00:00+09:00").getTime();
+
+    const CATEGORIES = [
+      { key: "drama", label: "ドラマ", aliases: ["drama", "ドラマ"] },
+      { key: "variety", label: "バラエティ", aliases: ["variety", "バラエティ", "バラエティー"] },
+      { key: "anime", label: "アニメ", aliases: ["anime", "アニメ"] },
+      { key: "sports", label: "スポーツ", aliases: ["sports", "スポーツ"] },
+      { key: "news_documentary", label: "ニュース", aliases: ["news_documentary", "news", "ニュース", "報道", "ドキュメンタリー", "ニュース・ドキュメンタリー"] },
+      { key: "other", label: "その他", aliases: ["other", "その他"] }
+    ];
+    const CATEGORY_LABEL_MAP = Object.fromEntries(CATEGORIES.map(c => [c.key, c.label]));
+    const CATEGORY_ALIAS_MAP = {};
+    for (const c of CATEGORIES) {
+      for (const a of c.aliases) CATEGORY_ALIAS_MAP[a.toLowerCase()] = c.key;
+    }
+    const ALL_CAT_ALIASES = new Set(["all", "全", "すべて", "全て"]);
+    const TITLE_SCOPE_ALIASES = new Set(["title", "タイトル", "番組名"]);
+    const FULL_SCOPE_ALIASES = new Set(["full", "全文"]);
+
     const DAYS = [
       { key: "Mon", label: "月", cls: "" },
       { key: "Tue", label: "火", cls: "" },
@@ -425,7 +507,7 @@
       "createdAt", "created_at", "updatedAt", "updated_at",
       "timestamp", "ts", "date", "time"
     ];
-    const IGNORE_FIELDS = new Set(["id", "title", "link", "url", "thumbnail", "image", "description"]);
+    const IGNORE_FIELDS = new Set(["id", "title", "link", "url", "thumbnail", "image", "description", "categories"]);
 
     const jstFormatter = new Intl.DateTimeFormat("en-US", {
       timeZone: "Asia/Tokyo",
@@ -441,11 +523,74 @@
     let allItems = [];
     let updatedAt = "";
     let excludeNg = false;
+    let selectedCategory = "all";
     let selectedDayIdx = -1;
 
-    function parseNgWords() {
+    function splitPrefix(str) {
+      const m = str.match(/^([^:：@]+)(:|：|@)(.*)$/);
+      if (!m) return null;
+      return { head: m[1].trim(), sep: m[2], tail: m[3] };
+    }
+
+    function parseNgRule(rawLine) {
+      let rest = (rawLine || "").trim();
+      if (!rest) return null;
+
+      let category = null;
+      let scope = "full";
+
+      const p1 = splitPrefix(rest);
+      if (p1) {
+        const lowerHead = p1.head.toLowerCase();
+        if (lowerHead in CATEGORY_ALIAS_MAP) {
+          category = CATEGORY_ALIAS_MAP[lowerHead];
+          rest = p1.tail;
+        } else if (ALL_CAT_ALIASES.has(lowerHead) && p1.sep !== "@") {
+          rest = p1.tail;
+        }
+      }
+
+      const p2 = splitPrefix(rest);
+      if (p2 && p2.sep !== "@") {
+        const lowerHead = p2.head.toLowerCase();
+        if (TITLE_SCOPE_ALIASES.has(lowerHead)) {
+          scope = "title";
+          rest = p2.tail;
+        } else if (FULL_SCOPE_ALIASES.has(lowerHead)) {
+          scope = "full";
+          rest = p2.tail;
+        }
+      }
+
+      const keyword = rest.trim();
+      if (!keyword) return null;
+      const wildcard = Boolean(category && (keyword === "*" || keyword === "＊"));
+      return { category, scope, wildcard, keyword };
+    }
+
+    function parseNgRules() {
       const raw = localStorage.getItem(STORAGE_NG_KEY) || "";
-      return raw.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+      return raw.split(/\r?\n/).map(parseNgRule).filter(Boolean);
+    }
+
+    function extractProgramTitle(fullTitle) {
+      const trimmed = (fullTitle || "").trim();
+      const parts = trimmed.split(" - ").map(p => p.trim()).filter(Boolean);
+      if (parts.length >= 2) return parts[1];
+      return trimmed;
+    }
+
+    function matchesNgRule(item, rule) {
+      if (!rule) return false;
+      if (rule.category) {
+        const cats = Array.isArray(item.categories) ? item.categories : [];
+        if (!cats.includes(rule.category)) return false;
+      }
+      if (rule.wildcard) return true;
+      const target = rule.scope === "title"
+        ? extractProgramTitle(item.title || "")
+        : (item.title || "");
+      return target.includes(rule.keyword);
     }
 
     function toValidDate(val) {
@@ -511,28 +656,44 @@
       };
     }
 
-    function getTargetItems() {
+    function getBaseItems() {
       if (!excludeNg) return allItems;
-      const ngWords = parseNgWords();
-      if (ngWords.length === 0) return allItems;
-      return allItems.filter(item => !ngWords.some(w => item.title.includes(w)));
+      const rules = parseNgRules();
+      if (rules.length === 0) return allItems;
+      return allItems.filter(item => !rules.some(rule => matchesNgRule(item, rule)));
     }
 
-    function buildStats(items) {
+    function buildStats(baseItems) {
+      const catCounts = { all: 0 };
+      for (const c of CATEGORIES) catCounts[c.key] = 0;
+
       const matrix = Array.from({ length: 7 }, () => Array(24).fill(0));
       const dayTotals = Array(7).fill(0);
       const dayDates = Array.from({ length: 7 }, () => new Set());
       const usedFields = new Set();
       let validCount = 0;
+      let totalInPeriod = 0;
       let minItem = null;
       let maxItem = null;
 
-      for (const item of items) {
+      for (const item of baseItems) {
         const extracted = extractItemDate(item);
         if (!extracted) continue;
         if (STATS_START_TS && extracted.date.getTime() < STATS_START_TS) continue;
         const p = parseJstParts(extracted.date);
         if (!p) continue;
+
+        totalInPeriod++;
+        catCounts.all++;
+        const cats = Array.isArray(item.categories) ? item.categories : [];
+        for (const ck of cats) {
+          if (ck in catCounts) catCounts[ck]++;
+        }
+
+        if (selectedCategory !== "all" && !cats.includes(selectedCategory)) {
+          continue;
+        }
+
         validCount++;
         usedFields.add(extracted.field);
         matrix[p.dayIdx][p.hour]++;
@@ -550,26 +711,28 @@
       }
 
       return {
-        matrix, dayTotals, dayDates, hourlyAll, validCount, minItem, maxItem,
+        matrix, dayTotals, dayDates, hourlyAll, validCount, totalInPeriod,
+        minItem, maxItem, catCounts,
         usedFields: Array.from(usedFields)
       };
     }
 
     function renderAll() {
-      const targetItems = getTargetItems();
-      const stats = buildStats(targetItems);
+      const baseItems = getBaseItems();
+      const stats = buildStats(baseItems);
 
-      const ngWordCount = parseNgWords().length;
-      const modeText = excludeNg ? `NG除外後（登録NG: ${ngWordCount}件）` : "全番組（NG込み）";
+      const ngRuleCount = parseNgRules().length;
+      const modeText = excludeNg ? `NG除外後（登録NG: ${ngRuleCount}件）` : "全番組（NG込み）";
+      const catText = selectedCategory === "all" ? "全カテゴリ" : CATEGORY_LABEL_MAP[selectedCategory];
       const rangeText = (stats.minItem && stats.maxItem)
         ? `${stats.minItem.full} 〜 ${stats.maxItem.full}`
         : "-";
       const fieldNote = stats.usedFields.length ? ` / 基準: ${stats.usedFields.join(", ")}` : "";
       document.getElementById("statusText").textContent =
-        `対象: ${modeText} / 期間: ${rangeText}${fieldNote} / 更新: ${updatedAt || "-"}`;
+        `対象: ${modeText}・${catText} / 期間: ${rangeText}${fieldNote} / 更新: ${updatedAt || "-"}`;
 
       const diagEl = document.getElementById("diagBanner");
-      if (allItems.length > 0 && stats.validCount === 0) {
+      if (allItems.length > 0 && stats.totalInPeriod === 0) {
         const sample = allItems[0];
         diagEl.style.display = "block";
         diagEl.textContent =
@@ -578,11 +741,23 @@
         diagEl.style.display = "none";
       }
 
+      renderCatTabs(stats);
       renderSummary(stats);
       renderDayTabs();
       renderHourlyChart(stats);
       renderWeekdayChart(stats);
       renderHeatmap(stats);
+      renderCategoryChart(stats);
+    }
+
+    function renderCatTabs(stats) {
+      const tabsEl = document.getElementById("catTabs");
+      const defs = [{ key: "all", label: "すべて" }, ...CATEGORIES];
+      tabsEl.innerHTML = defs.map(c => {
+        const count = stats.catCounts[c.key] || 0;
+        const activeCls = selectedCategory === c.key ? "active" : "";
+        return `<button class="cat-tab ${activeCls}" data-cat="${c.key}">${c.label}<span class="cat-tab-count">${count}</span></button>`;
+      }).join("");
     }
 
     function renderSummary(stats) {
@@ -600,20 +775,21 @@
 
       const activeDayCount = stats.dayDates.reduce((acc, s) => acc + s.size, 0);
       const avgPerDay = activeDayCount > 0 ? (stats.validCount / activeDayCount).toFixed(1) : "0.0";
+      const catScopeLabel = selectedCategory === "all" ? "全体" : CATEGORY_LABEL_MAP[selectedCategory];
 
       document.getElementById("summaryGrid").innerHTML = `
         <div class="stat-card">
-          <div class="stat-label">集計対象 番組数</div>
+          <div class="stat-label">集計対象 番組数（${catScopeLabel}）</div>
           <div class="stat-value">${stats.validCount.toLocaleString()} 件</div>
           <div class="stat-sub">収録日数: ${activeDayCount}日分（1日平均 ${avgPerDay}件）</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">最頻出の時間帯（全体）</div>
+          <div class="stat-label">最頻出の時間帯（${catScopeLabel}）</div>
           <div class="stat-value">${peakHours.length ? peakHours.join("・") : "-"}</div>
           <div class="stat-sub">${maxHourVal > 0 ? `合計 ${maxHourVal}件` : "データなし"}</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">最も多い曜日</div>
+          <div class="stat-label">最も多い曜日（${catScopeLabel}）</div>
           <div class="stat-value">${peakDays.length ? peakDays.join("・") : "-"}</div>
           <div class="stat-sub">${maxDayVal > 0 ? `${maxDayVal}件` : "データなし"}</div>
         </div>
@@ -635,9 +811,10 @@
       const counts = selectedDayIdx === -1 ? stats.hourlyAll : stats.matrix[selectedDayIdx];
       const maxVal = Math.max(...counts, 0);
       const dayTitle = selectedDayIdx === -1 ? "全曜日合計" : `${DAYS[selectedDayIdx].label}曜日`;
+      const catTitle = selectedCategory === "all" ? "" : `${CATEGORY_LABEL_MAP[selectedCategory]}・`;
       const daySum = counts.reduce((a, b) => a + b, 0);
       document.getElementById("hourlyTitle").textContent =
-        `時間帯別の番組数（0時〜23時・${dayTitle}：${daySum}件）`;
+        `時間帯別の番組数（0時〜23時・${catTitle}${dayTitle}：${daySum}件）`;
 
       const chartEl = document.getElementById("hourlyChart");
       chartEl.innerHTML = counts.map((count, h) => {
@@ -646,7 +823,7 @@
         const isPeak = maxVal > 0 && count === maxVal;
         const cls = count === 0 ? "zero" : (isPeak ? "peak" : "");
         return `
-          <div class="bar-col" title="${dayTitle} ${h}時台: ${count}件">
+          <div class="bar-col" title="${catTitle}${dayTitle} ${h}時台: ${count}件">
             <div class="bar-track">
               <div class="bar-fill ${cls}" style="${heightStyle}">
                 <span class="bar-val">${count}</span>
@@ -659,6 +836,9 @@
     }
 
     function renderWeekdayChart(stats) {
+      const catTitle = selectedCategory === "all" ? "" : `（${CATEGORY_LABEL_MAP[selectedCategory]}）`;
+      document.getElementById("weekdayTitle").textContent = `曜日別の番組数（月〜日）${catTitle}`;
+
       const maxVal = Math.max(...stats.dayTotals, 0);
       const chartEl = document.getElementById("weekdayChart");
 
@@ -679,6 +859,34 @@
             </div>
             <div class="weekday-name ${d.cls}">${d.label}</div>
             <div class="weekday-dates">${dateList || "-"}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderCategoryChart(stats) {
+      const counts = CATEGORIES.map(c => stats.catCounts[c.key] || 0);
+      const maxVal = Math.max(...counts, 0);
+      const denom = stats.totalInPeriod > 0 ? stats.totalInPeriod : 1;
+      const chartEl = document.getElementById("categoryChart");
+
+      chartEl.innerHTML = CATEGORIES.map((c, idx) => {
+        const count = counts[idx];
+        const pct = maxVal > 0 ? (count / maxVal) * 100 : 0;
+        const share = stats.totalInPeriod > 0 ? ((count / denom) * 100).toFixed(1) : "0.0";
+        const heightStyle = count > 0 ? `height: max(3px, ${pct.toFixed(1)}%);` : "height: 0;";
+        const isPeak = maxVal > 0 && count === maxVal;
+        const cls = count === 0 ? "zero" : (isPeak ? "peak" : "");
+        const selectedCls = selectedCategory === c.key ? "selected" : "";
+        return `
+          <div class="cat-col ${selectedCls}" data-cat="${c.key}" title="${c.label}: ${count}件（クリックで絞り込み）">
+            <div class="bar-track">
+              <div class="bar-fill ${cls}" style="${heightStyle}">
+                <span class="bar-val">${count}</span>
+              </div>
+            </div>
+            <div class="cat-name">${c.label}</div>
+            <div class="cat-ratio">${share}%</div>
           </div>
         `;
       }).join("");
@@ -723,6 +931,21 @@
       renderAll();
     });
 
+    document.getElementById("catTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".cat-tab");
+      if (!btn) return;
+      selectedCategory = btn.dataset.cat;
+      renderAll();
+    });
+
+    document.getElementById("categoryChart").addEventListener("click", (e) => {
+      const col = e.target.closest(".cat-col");
+      if (!col) return;
+      const cat = col.dataset.cat;
+      selectedCategory = (selectedCategory === cat) ? "all" : cat;
+      renderAll();
+    });
+
     document.getElementById("dayTabs").addEventListener("click", (e) => {
       const btn = e.target.closest(".day-tab");
       if (!btn) return;
@@ -742,8 +965,9 @@
       const cell = e.target.closest(".heat-cell");
       if (!cell) return;
       const d = DAYS[parseInt(cell.dataset.day, 10)].label;
+      const catPrefix = selectedCategory === "all" ? "" : `${CATEGORY_LABEL_MAP[selectedCategory]}・`;
       document.getElementById("heatDetail").innerHTML =
-        `<strong>${d}曜日 ${cell.dataset.hour}時台：${cell.dataset.val}件</strong>`;
+        `<strong>${catPrefix}${d}曜日 ${cell.dataset.hour}時台：${cell.dataset.val}件</strong>`;
     });
 
     document.getElementById("heatmapTable").addEventListener("click", (e) => {
@@ -751,8 +975,9 @@
       if (!cell) return;
       const di = parseInt(cell.dataset.day, 10);
       const d = DAYS[di].label;
+      const catPrefix = selectedCategory === "all" ? "" : `${CATEGORY_LABEL_MAP[selectedCategory]}・`;
       document.getElementById("heatDetail").innerHTML =
-        `<strong>${d}曜日 ${cell.dataset.hour}時台：${cell.dataset.val}件</strong>（上の時間帯グラフを${d}曜日に切り替えました）`;
+        `<strong>${catPrefix}${d}曜日 ${cell.dataset.hour}時台：${cell.dataset.val}件</strong>（上の時間帯グラフを${d}曜日に切り替えました）`;
       selectedDayIdx = di;
       renderAll();
     });
