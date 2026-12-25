@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-26 07:03 JST",
-  "count": 2582,
+  "updatedAt": "2026-12-26 07:33 JST",
+  "count": 2584,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epq5c2mer5",
+      "title": "テレ玉 - 情報番組マチコミ - ▽【やればできる！サイタマ】絶品！こだわりのチーズケーキ専門店",
+      "link": "https://tver.jp/episodes/epq5c2mer5",
+      "pubDate": "2026-12-26T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq5c2mer5.jpg?v=5",
+      "fetchedAt": "2026-12-26T07:33:26.327063+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epigjf9uie",
       "title": "日テレ - 白銀山荘占拠 - 【予告】1月10日放送予定「白銀山荘占拠」PR第一弾・本編映像初解禁！",
@@ -33,6 +44,17 @@
       "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epldsnijza",
+      "title": "MBS - つながる～enn - File087・「がん専門の精神科医」シリーズ⑤生きる意味を探す◆人生は一度きり、自分が望む方向へ",
+      "link": "https://tver.jp/episodes/epldsnijza",
+      "pubDate": "2026-12-26T05:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epldsnijza.jpg?v=5",
+      "fetchedAt": "2026-12-26T07:33:26.327063+09:00",
+      "categories": [
+        "news_documentary"
       ]
     },
     {
