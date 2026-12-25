@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-25 21:03 JST",
-  "count": 2362,
+  "updatedAt": "2026-12-25 21:33 JST",
+  "count": 2370,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep2vzib2hs",
+      "title": "三重テレビ - ボイメン☆パーク - ＃229「ふるさと納税ツアーin三重県鈴鹿市」",
+      "link": "https://tver.jp/episodes/ep2vzib2hs",
+      "pubDate": "2026-12-25T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2vzib2hs.jpg?v=5",
+      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7y5yoc4k",
+      "title": "日テレ - ぐるぐるナインティナイン - 【前編】ゴチ最終戦クビは最大3人!!倉科・白石・増田がクビ!?コスプレ紅白歌合戦",
+      "link": "https://tver.jp/episodes/ep7y5yoc4k",
+      "pubDate": "2026-12-25T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7y5yoc4k.jpg?v=5",
+      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8dsn00fd",
+      "title": "テレビ朝日 - 相葉ヒロミのお困りですカー？ - 【相葉誕生日SP】15年立入禁止の水上庭園を大復活",
+      "link": "https://tver.jp/episodes/ep8dsn00fd",
+      "pubDate": "2026-12-25T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8dsn00fd.jpg?v=5",
+      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephmvsccz7",
+      "title": "テレビ朝日 - マツコ＆有吉 かりそめ天国 - マツコが愛してやまない車 施設の美味い食堂",
+      "link": "https://tver.jp/episodes/ephmvsccz7",
+      "pubDate": "2026-12-25T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephmvsccz7.jpg?v=5",
+      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj9qkz56a",
+      "title": "日テレ - ぐるぐるナインティナイン - 【後編】ゴチ最終戦クビは最大3人!!倉科・白石・増田がクビ!?コスプレ紅白歌合戦",
+      "link": "https://tver.jp/episodes/epj9qkz56a",
+      "pubDate": "2026-12-25T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj9qkz56a.jpg?v=5",
+      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl691i8g0",
+      "title": "テレ玉 - オレアル　年末スペシャル2026 - オレアル　年末スペシャル2026",
+      "link": "https://tver.jp/episodes/epl691i8g0",
+      "pubDate": "2026-12-25T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl691i8g0.jpg?v=5",
+      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcf1nn65i",
+      "title": "BS11 - 松本清張シリーズ - 指",
+      "link": "https://tver.jp/episodes/epcf1nn65i",
+      "pubDate": "2026-12-25T20:58:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcf1nn65i.jpg?v=5",
+      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd0q3b7n4",
+      "title": "日テレ - 沸騰ワード10 - 伝説の家政婦志麻さん コストコの人気食材を大アレンジ！に、岡田准一＆清野菜名＆吉沢亮感動",
+      "link": "https://tver.jp/episodes/epd0q3b7n4",
+      "pubDate": "2026-12-25T20:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd0q3b7n4.jpg?v=5",
+      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epxawrgslt",
       "title": "テレ東 - seju放課後じゃーなる - 【視聴者プレゼント企画】音を立てたらビリビリ！sejuサンタがクリスマス特別ミッションにチャレンジ…成功したら視聴者プレゼントも",
