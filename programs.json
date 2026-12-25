@@ -1,7 +1,183 @@
 {
-  "updatedAt": "2026-12-26 04:03 JST",
-  "count": 2561,
+  "updatedAt": "2026-12-26 04:33 JST",
+  "count": 2577,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epp88rza54",
+      "title": "テレビ朝日 - Merry VIBY Christmas ～スペシャルクリスマスステージ～ - 2026年12月25日放送",
+      "link": "https://tver.jp/episodes/epp88rza54",
+      "pubDate": "2026-12-26T03:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp88rza54.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyojgtl4d",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 第3話「夫婦間の合意」",
+      "link": "https://tver.jp/episodes/epyojgtl4d",
+      "pubDate": "2026-12-26T03:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyojgtl4d.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5i1pkgqb",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Friday#35",
+      "link": "https://tver.jp/episodes/ep5i1pkgqb",
+      "pubDate": "2026-12-26T03:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5i1pkgqb.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy6o6jhh6",
+      "title": "フジテレビ - 寺門ジモンの取材拒否の店 - ▼銀座寿司の最高峰 ▼リベンジ焼肉",
+      "link": "https://tver.jp/episodes/epy6o6jhh6",
+      "pubDate": "2026-12-26T03:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy6o6jhh6.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbkee54w8",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 第2話「新たなる戦法」",
+      "link": "https://tver.jp/episodes/epbkee54w8",
+      "pubDate": "2026-12-26T03:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbkee54w8.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmfgl2fzp",
+      "title": "KBCテレビ - 地域×筋肉　マッスル注入中 - ＃９　福岡県筑後市・市町村対抗！福岡駅伝",
+      "link": "https://tver.jp/episodes/epmfgl2fzp",
+      "pubDate": "2026-12-26T02:58:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmfgl2fzp.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1by4emdi",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 第1話「頼み方がわからない…」",
+      "link": "https://tver.jp/episodes/ep1by4emdi",
+      "pubDate": "2026-12-26T02:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1by4emdi.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epaibrbtel",
+      "title": "MBS - 茉莉花官吏伝 - TVアニメ『茉莉花官吏伝』放送直前！魅力深掘りスペシャル",
+      "link": "https://tver.jp/episodes/epaibrbtel",
+      "pubDate": "2026-12-26T02:38:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaibrbtel.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy2ncxv0b",
+      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Friday#34",
+      "link": "https://tver.jp/episodes/epy2ncxv0b",
+      "pubDate": "2026-12-26T02:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy2ncxv0b.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3zz3vxfq",
+      "title": "BS12 トゥエルビ - サンタ・カンパニー - サンタ・カンパニー ～真夏のメリークリスマス～",
+      "link": "https://tver.jp/episodes/ep3zz3vxfq",
+      "pubDate": "2026-12-26T02:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3zz3vxfq.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyx61e6w9",
+      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #9　【マナー対決】名刺・上座・靴の脱ぎ方で常識人No.1決定！",
+      "link": "https://tver.jp/episodes/epyx61e6w9",
+      "pubDate": "2026-12-26T02:28:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyx61e6w9.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf2ug84f6",
+      "title": "日テレ - バズリズム02 - 芸能人も踊ってみたダンスアワード2026",
+      "link": "https://tver.jp/episodes/epf2ug84f6",
+      "pubDate": "2026-12-26T02:14:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf2ug84f6.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwdqw8d7a",
+      "title": "中京テレビ - オードリーさん、ぜひ会ってほしい人がいるんです。 - オドぜひ年末SP2026　気づけばもう15年だよ！同窓会SP",
+      "link": "https://tver.jp/episodes/epwdqw8d7a",
+      "pubDate": "2026-12-26T02:04:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwdqw8d7a.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep52s4806h",
+      "title": "テレビ朝日 - とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト - 全てのアイドルファンへ贈る、とびっきりの『ギフト』を地上波でもダイジェストでお届けいたします！",
+      "link": "https://tver.jp/episodes/ep52s4806h",
+      "pubDate": "2026-12-26T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep52s4806h.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6ucotzqp",
+      "title": "BSフジ - For JAPAN〜日本を経営せよ〜 - 医療は平等であるべきか？",
+      "link": "https://tver.jp/episodes/ep6ucotzqp",
+      "pubDate": "2026-12-26T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6ucotzqp.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0j61c00p",
+      "title": "テレ東 - 40までにしたい10のこと - 「40までにしたい10のこと」映画化記念！新作ドラマ＆見どころ大公開SP",
+      "link": "https://tver.jp/episodes/ep0j61c00p",
+      "pubDate": "2026-12-26T01:53:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0j61c00p.jpg?v=5",
+      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epfe4i9rwz",
       "title": "フジテレビ - ルパンの娘（シーズン1） - 第3話 泥棒の嫁VS鑑識の姑バトル！！秘宝を巡る争奪戦！！",
