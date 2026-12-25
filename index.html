@@ -34,7 +34,7 @@
       background: rgba(18, 18, 18, 0.95);
       backdrop-filter: blur(6px);
       border-bottom: 1px solid var(--border);
-      padding: 12px 16px;
+      padding: 12px 16px 10px;
     }
     .container {
       max-width: 960px;
@@ -80,6 +80,40 @@
       flex-wrap: wrap;
       gap: 8px;
       align-items: center;
+    }
+    .cat-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 9px;
+    }
+    .cat-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--surface);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cat-tab:hover {
+      color: var(--text);
+      background: var(--surface-hover);
+    }
+    .cat-tab.active {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .cat-tab-count {
+      font-size: 0.72rem;
+      opacity: 0.78;
+      font-variant-numeric: tabular-nums;
     }
     input[type="text"], textarea {
       background: var(--surface);
@@ -178,6 +212,7 @@
     .item:hover { background: var(--surface-hover); }
     .item.read .title-link { color: var(--read-text); }
     .item.read .thumb-img { opacity: 0.45; }
+    .item.read .cat-badge { opacity: 0.5; }
     .thumb-link {
       flex-shrink: 0;
       display: block;
@@ -207,10 +242,57 @@
       display: block;
     }
     .title-link:hover { color: var(--accent); }
+    .item-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 3px;
+    }
     .item-date {
       font-size: 0.76rem;
       color: var(--text-muted);
-      margin-top: 2px;
+    }
+    .cat-badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      line-height: 1.35;
+      padding: 1px 6px;
+      border-radius: 4px;
+      border: 1px solid #3c3c3c;
+      background: rgba(255, 255, 255, 0.05);
+      color: #a8a8a8;
+      white-space: nowrap;
+    }
+    .cat-badge.cat-drama {
+      color: #d699b6;
+      border-color: rgba(214, 153, 182, 0.28);
+      background: rgba(214, 153, 182, 0.08);
+    }
+    .cat-badge.cat-variety {
+      color: #d9b073;
+      border-color: rgba(217, 176, 115, 0.28);
+      background: rgba(217, 176, 115, 0.08);
+    }
+    .cat-badge.cat-anime {
+      color: #7cc0e8;
+      border-color: rgba(124, 192, 232, 0.28);
+      background: rgba(124, 192, 232, 0.08);
+    }
+    .cat-badge.cat-sports {
+      color: #82c79a;
+      border-color: rgba(130, 199, 154, 0.28);
+      background: rgba(130, 199, 154, 0.08);
+    }
+    .cat-badge.cat-news_documentary {
+      color: #9fb2c7;
+      border-color: rgba(159, 178, 199, 0.28);
+      background: rgba(159, 178, 199, 0.08);
+    }
+    .cat-badge.cat-other {
+      color: #a6a6a6;
+      border-color: rgba(166, 166, 166, 0.25);
+      background: rgba(166, 166, 166, 0.07);
     }
     .item-actions {
       display: flex;
@@ -247,7 +329,7 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       width: 100%;
-      max-width: 560px;
+      max-width: 580px;
       padding: 18px;
       box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
     }
@@ -270,6 +352,26 @@
       resize: vertical;
       line-height: 1.45;
     }
+    .ng-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 12px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .ng-options label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .ng-options input[type="checkbox"] {
+      accent-color: var(--accent);
+      cursor: pointer;
+      margin: 0;
+    }
     .preview-box {
       font-size: 0.84rem;
       margin-top: 12px;
@@ -279,6 +381,11 @@
       border: 1px solid var(--border);
     }
     .preview-count { font-weight: bold; color: var(--danger); }
+    .preview-rule {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
     .modal-footer {
       display: flex;
       flex-wrap: wrap;
@@ -300,6 +407,11 @@
       .item { flex-wrap: wrap; align-items: flex-start; gap: 10px; }
       .item-actions { width: 100%; justify-content: flex-end; }
       .modal-backdrop { align-items: flex-start; padding-top: 16px; }
+      .cat-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 2px;
+      }
     }
   </style>
 </head>
@@ -327,6 +439,7 @@
         <button id="openNgListBtn">NGリスト管理</button>
         <button id="reloadBtn">再読み込み</button>
       </div>
+      <div class="cat-tabs" id="catTabs"></div>
     </div>
   </header>
 
@@ -341,6 +454,16 @@
       <h2>NGワードを追加</h2>
       <div class="modal-desc">元タイトル: <span id="ngOriginalTitle"></span></div>
       <input type="text" id="ngWordInput" placeholder="除外したい文字列を入力">
+      <div class="ng-options">
+        <label>
+          <input type="checkbox" id="ngTitleOnlyChk">
+          <span>番組名のみ対象（サブタイトルを除外）</span>
+        </label>
+        <label id="ngCatOnlyWrap" style="display:none;">
+          <input type="checkbox" id="ngCatOnlyChk">
+          <span id="ngCatOnlyLabel">このカテゴリのみ対象</span>
+        </label>
+      </div>
       <div class="modal-footer">
         <div class="modal-footer-left">
           <button id="ngWithStationBtn">局名も付ける</button>
@@ -358,9 +481,11 @@
   <!-- NGリスト管理モーダル -->
   <div class="modal-backdrop" id="ngListModal">
     <div class="modal">
-      <h2>NGリスト管理（1行に1ワード）</h2>
-      <div class="modal-desc">1行につき1つのNGワードを入力します。データはこのブラウザに保存されます。</div>
-      <textarea id="ngListTextarea" placeholder="中国ドラマ&#10;韓国ドラマ"></textarea>
+      <h2>NGリスト管理（1行に1ルール）</h2>
+      <div class="modal-desc">
+        通常の単語のほか、<code>アニメ:タイトル:転生</code>（カテゴリ＋番組名のみ）、<code>タイトル:追放</code>（全カテゴリの番組名のみ）、<code>スポーツ:*</code>（カテゴリ全体）が使えます。
+      </div>
+      <textarea id="ngListTextarea" placeholder="韓国ドラマ&#10;アニメ:タイトル:転生&#10;アニメ:タイトル:異世界&#10;スポーツ:*"></textarea>
       <div class="modal-footer">
         <div style="display:flex; gap:6px; flex-wrap:wrap;">
           <button id="exportNgBtn">テキスト保存</button>
@@ -383,8 +508,26 @@
     const STORAGE_THUMB_SIZE_KEY = "tver_reader_thumb_size_v1";
     const MAX_READ_HISTORY = 2000;
 
+    const CATEGORIES = [
+      { key: "drama", label: "ドラマ", aliases: ["drama", "ドラマ"] },
+      { key: "variety", label: "バラエティ", aliases: ["variety", "バラエティ", "バラエティー"] },
+      { key: "anime", label: "アニメ", aliases: ["anime", "アニメ"] },
+      { key: "sports", label: "スポーツ", aliases: ["sports", "スポーツ"] },
+      { key: "news_documentary", label: "ニュース", aliases: ["news_documentary", "news", "ニュース", "報道", "ドキュメンタリー", "ニュース・ドキュメンタリー"] },
+      { key: "other", label: "その他", aliases: ["other", "その他"] }
+    ];
+    const CATEGORY_LABEL_MAP = Object.fromEntries(CATEGORIES.map(c => [c.key, c.label]));
+    const CATEGORY_ALIAS_MAP = {};
+    for (const c of CATEGORIES) {
+      for (const a of c.aliases) CATEGORY_ALIAS_MAP[a.toLowerCase()] = c.key;
+    }
+    const ALL_CAT_ALIASES = new Set(["all", "全", "すべて", "全て"]);
+    const TITLE_SCOPE_ALIASES = new Set(["title", "タイトル", "番組名"]);
+    const FULL_SCOPE_ALIASES = new Set(["full", "全文"]);
+
     let allItems = [];
     let updatedAt = "";
+    let selectedCategory = "all";
     let unreadOnly = localStorage.getItem(STORAGE_UNREAD_ONLY_KEY) !== "false";
     let showThumb = localStorage.getItem(STORAGE_THUMB_KEY) !== "false";
     let thumbSize = parseInt(localStorage.getItem(STORAGE_THUMB_SIZE_KEY) || "128", 10);
@@ -392,6 +535,7 @@
 
     let currentOriginalTitle = "";
     let currentStationAndProgram = "";
+    let currentItemCategory = null;
 
     function getNgRaw() {
       return localStorage.getItem(STORAGE_NG_KEY) || "";
@@ -401,11 +545,86 @@
       localStorage.setItem(STORAGE_NG_KEY, text);
     }
 
-    function parseNgWords(rawText) {
+    function parseNgLines(rawText) {
       return rawText
         .split(/\r?\n/)
         .map(line => line.trim())
         .filter(Boolean);
+    }
+
+    function splitPrefix(str) {
+      const m = str.match(/^([^:：@]+)(:|：|@)(.*)$/);
+      if (!m) return null;
+      return { head: m[1].trim(), sep: m[2], tail: m[3] };
+    }
+
+    function parseNgRule(rawLine) {
+      let rest = (rawLine || "").trim();
+      if (!rest) return null;
+
+      let category = null;
+      let scope = "full";
+
+      const p1 = splitPrefix(rest);
+      if (p1) {
+        const lowerHead = p1.head.toLowerCase();
+        if (lowerHead in CATEGORY_ALIAS_MAP) {
+          category = CATEGORY_ALIAS_MAP[lowerHead];
+          rest = p1.tail;
+        } else if (ALL_CAT_ALIASES.has(lowerHead) && p1.sep !== "@") {
+          rest = p1.tail;
+        }
+      }
+
+      const p2 = splitPrefix(rest);
+      if (p2 && p2.sep !== "@") {
+        const lowerHead = p2.head.toLowerCase();
+        if (TITLE_SCOPE_ALIASES.has(lowerHead)) {
+          scope = "title";
+          rest = p2.tail;
+        } else if (FULL_SCOPE_ALIASES.has(lowerHead)) {
+          scope = "full";
+          rest = p2.tail;
+        }
+      }
+
+      const keyword = rest.trim();
+      if (!keyword) return null;
+      const wildcard = Boolean(category && (keyword === "*" || keyword === "＊"));
+
+      return { category, scope, wildcard, keyword, raw: rawLine.trim() };
+    }
+
+    function parseNgRules(rawText) {
+      return parseNgLines(rawText).map(parseNgRule).filter(Boolean);
+    }
+
+    function extractProgramTitle(fullTitle) {
+      const trimmed = (fullTitle || "").trim();
+      const parts = trimmed.split(" - ").map(p => p.trim()).filter(Boolean);
+      if (parts.length >= 2) return parts[1];
+      return trimmed;
+    }
+
+    function matchesNgRule(item, rule) {
+      if (!rule) return false;
+      if (rule.category) {
+        const cats = Array.isArray(item.categories) ? item.categories : [];
+        if (!cats.includes(rule.category)) return false;
+      }
+      if (rule.wildcard) return true;
+      const target = rule.scope === "title"
+        ? extractProgramTitle(item.title || "")
+        : (item.title || "");
+      return target.includes(rule.keyword);
+    }
+
+    function formatRuleSummary(rule) {
+      if (!rule) return "";
+      const catText = rule.category ? `「${CATEGORY_LABEL_MAP[rule.category]}」のみ` : "全カテゴリ";
+      if (rule.wildcard) return `条件: ${catText}をすべて除外`;
+      const scopeText = rule.scope === "title" ? "番組名のみ対象" : "全文対象";
+      return `条件: ${catText} / ${scopeText} / ワード「${rule.keyword}」`;
     }
 
     function getReadSet() {
@@ -422,7 +641,7 @@
     }
 
     function escapeHtml(str) {
-      return str
+      return String(str)
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
@@ -464,24 +683,38 @@
     }
 
     function getVisibleItems() {
-      const ngWords = parseNgWords(getNgRaw());
+      const ngRules = parseNgRules(getNgRaw());
       const readSet = getReadSet();
       const query = document.getElementById("searchInput").value.trim().toLowerCase();
 
       let ngCount = 0;
-      const visible = [];
+      const baseVisible = [];
+      const catCounts = { all: 0 };
+      for (const c of CATEGORIES) catCounts[c.key] = 0;
 
       for (const item of allItems) {
-        if (ngWords.some(w => item.title.includes(w))) {
+        if (ngRules.some(rule => matchesNgRule(item, rule))) {
           ngCount++;
           continue;
         }
         const isRead = readSet.has(item.id);
         if (unreadOnly && isRead) continue;
-        if (query && !item.title.toLowerCase().includes(query)) continue;
-        visible.push({ ...item, isRead });
+        if (query && !(item.title || "").toLowerCase().includes(query)) continue;
+
+        const enriched = { ...item, isRead };
+        baseVisible.push(enriched);
+        catCounts.all++;
+        const cats = Array.isArray(item.categories) ? item.categories : [];
+        for (const ck of cats) {
+          if (ck in catCounts) catCounts[ck]++;
+        }
       }
-      return { visible, ngCount, ngWordCount: ngWords.length };
+
+      const visible = selectedCategory === "all"
+        ? baseVisible
+        : baseVisible.filter(item => Array.isArray(item.categories) && item.categories.includes(selectedCategory));
+
+      return { visible, ngCount, ngWordCount: ngRules.length, catCounts };
     }
 
     function applyThumbSize(size) {
@@ -503,13 +736,26 @@
       document.getElementById("thumbSizeWrap").style.display = showThumb ? "inline-flex" : "none";
     }
 
+    function renderCatTabs(catCounts) {
+      const tabsEl = document.getElementById("catTabs");
+      const defs = [{ key: "all", label: "すべて" }, ...CATEGORIES];
+      tabsEl.innerHTML = defs.map(c => {
+        const count = catCounts[c.key] || 0;
+        const activeCls = selectedCategory === c.key ? "active" : "";
+        return `<button class="cat-tab ${activeCls}" data-cat="${c.key}">${c.label}<span class="cat-tab-count">${count}</span></button>`;
+      }).join("");
+    }
+
     function render() {
       const listEl = document.getElementById("programList");
       const emptyEl = document.getElementById("emptyMsg");
       const statusEl = document.getElementById("statusText");
 
-      const { visible, ngCount, ngWordCount } = getVisibleItems();
-      statusEl.textContent = `表示: ${visible.length}件 / NG除外: ${ngCount}件 (登録NG: ${ngWordCount}件) / 更新: ${updatedAt || "-"}`;
+      const { visible, ngCount, ngWordCount, catCounts } = getVisibleItems();
+      renderCatTabs(catCounts);
+
+      const catNote = selectedCategory === "all" ? "" : ` [${CATEGORY_LABEL_MAP[selectedCategory]}]`;
+      statusEl.textContent = `表示: ${visible.length}件${catNote} / NG除外: ${ngCount}件 (登録NG: ${ngWordCount}件) / 更新: ${updatedAt || "-"}`;
 
       if (visible.length === 0) {
         listEl.innerHTML = "";
@@ -525,12 +771,21 @@
         const thumbHtml = (showThumb && item.thumbnail)
           ? `<a class="thumb-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer"><img class="thumb-img" src="${escapeHtml(item.thumbnail)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb-link').remove()"></a>`
           : "";
+        const badgesHtml = (Array.isArray(item.categories) ? item.categories : [])
+          .filter(ck => ck in CATEGORY_LABEL_MAP)
+          .map(ck => `<span class="cat-badge cat-${ck}">${escapeHtml(CATEGORY_LABEL_MAP[ck])}</span>`)
+          .join("");
+        const dateStr = formatDate(item.pubDate);
+        const dateHtml = dateStr ? `<span class="item-date">${escapeHtml(dateStr)}</span>` : "";
+        const metaHtml = (badgesHtml || dateHtml)
+          ? `<div class="item-meta">${badgesHtml}${dateHtml}</div>`
+          : "";
         return `
           <li class="item ${item.isRead ? "read" : ""}" data-id="${escapeHtml(item.id)}">
             ${thumbHtml}
             <div class="item-main">
               <a class="title-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
-              <div class="item-date">${escapeHtml(formatDate(item.pubDate))}</div>
+              ${metaHtml}
             </div>
             <div class="item-actions">
               <button class="read-toggle">${item.isRead ? "未読に戻す" : "既読"}</button>
@@ -560,30 +815,70 @@
       }
     }
 
+    function syncNgModalCheckboxesFromInput() {
+      const rule = parseNgRule(document.getElementById("ngWordInput").value);
+      document.getElementById("ngTitleOnlyChk").checked = Boolean(rule && rule.scope === "title");
+      const catChk = document.getElementById("ngCatOnlyChk");
+      if (currentItemCategory) {
+        catChk.checked = Boolean(rule && rule.category === currentItemCategory);
+      } else {
+        catChk.checked = false;
+      }
+    }
+
+    function rebuildNgInputFromCheckboxes() {
+      const input = document.getElementById("ngWordInput");
+      const parsed = parseNgRule(input.value);
+      const baseKeyword = parsed ? parsed.keyword : input.value.trim();
+      const useCat = currentItemCategory && document.getElementById("ngCatOnlyChk").checked;
+      const useTitleOnly = document.getElementById("ngTitleOnlyChk").checked;
+
+      let prefix = "";
+      if (useCat) prefix += `${CATEGORY_LABEL_MAP[currentItemCategory]}:`;
+      if (useTitleOnly) prefix += "タイトル:";
+      input.value = prefix + baseKeyword;
+      updateNgPreview();
+    }
+
     function updateNgPreview() {
-      const word = document.getElementById("ngWordInput").value.trim();
+      const raw = document.getElementById("ngWordInput").value.trim();
       const previewEl = document.getElementById("ngPreview");
-      if (!word) {
+      const rule = parseNgRule(raw);
+      if (!rule) {
         previewEl.textContent = "キーワードを入力してください。";
         return;
       }
-      const hits = allItems.filter(item => item.title.includes(word));
+      const hits = allItems.filter(item => matchesNgRule(item, rule));
       const sample = hits.slice(0, 3).map(h => `・${escapeHtml(h.title)}`).join("<br>");
-      previewEl.innerHTML = `現在の全番組のうち <span class="preview-count">${hits.length}件</span> が除外されます。` +
+      previewEl.innerHTML =
+        `現在の全番組のうち <span class="preview-count">${hits.length}件</span> が除外されます。` +
+        `<div class="preview-rule">${escapeHtml(formatRuleSummary(rule))}</div>` +
         (sample ? `<div style="margin-top:6px; color:#aaa; font-size:0.78rem;">${sample}${hits.length > 3 ? "<br>..." : ""}</div>` : "");
     }
 
-    function openNgAddModal(title) {
-      currentOriginalTitle = title;
-      const candidates = parseTitleCandidates(title);
+    function openNgAddModal(item) {
+      currentOriginalTitle = item.title;
+      const candidates = parseTitleCandidates(item.title);
       currentStationAndProgram = candidates.withStation;
 
-      document.getElementById("ngOriginalTitle").textContent = title;
+      const cats = Array.isArray(item.categories) ? item.categories.filter(ck => ck in CATEGORY_LABEL_MAP) : [];
+      currentItemCategory = cats.length > 0 ? cats[0] : null;
+
+      document.getElementById("ngOriginalTitle").textContent = item.title;
       const stationBtn = document.getElementById("ngWithStationBtn");
       stationBtn.style.display = currentStationAndProgram ? "inline-block" : "none";
 
+      const catWrap = document.getElementById("ngCatOnlyWrap");
+      if (currentItemCategory) {
+        catWrap.style.display = "inline-flex";
+        document.getElementById("ngCatOnlyLabel").textContent = `「${CATEGORY_LABEL_MAP[currentItemCategory]}」カテゴリのみ対象`;
+      } else {
+        catWrap.style.display = "none";
+      }
+
       const input = document.getElementById("ngWordInput");
       input.value = candidates.suggested;
+      syncNgModalCheckboxesFromInput();
       updateNgPreview();
       document.getElementById("ngAddModal").classList.add("open");
 
@@ -599,9 +894,9 @@
 
     function confirmNgAdd() {
       const word = document.getElementById("ngWordInput").value.trim();
-      if (!word) return;
+      if (!parseNgRule(word)) return;
       const raw = getNgRaw();
-      const existing = parseNgWords(raw);
+      const existing = parseNgLines(raw);
       if (!existing.includes(word)) {
         const prefix = raw && !raw.endsWith("\n") ? "\n" : "";
         setNgRaw(raw + prefix + word + "\n");
@@ -611,6 +906,13 @@
     }
 
     // イベント設定
+    document.getElementById("catTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".cat-tab");
+      if (!btn) return;
+      selectedCategory = btn.dataset.cat;
+      render();
+    });
+
     document.getElementById("programList").addEventListener("click", (e) => {
       const li = e.target.closest(".item");
       if (!li) return;
@@ -632,7 +934,7 @@
         saveReadSet(readSet);
         render();
       } else if (e.target.closest(".ng-btn")) {
-        openNgAddModal(item.title);
+        openNgAddModal(item);
       }
     });
 
@@ -668,7 +970,13 @@
 
     document.getElementById("reloadBtn").addEventListener("click", loadFeed);
 
-    document.getElementById("ngWordInput").addEventListener("input", updateNgPreview);
+    document.getElementById("ngWordInput").addEventListener("input", () => {
+      syncNgModalCheckboxesFromInput();
+      updateNgPreview();
+    });
+    document.getElementById("ngTitleOnlyChk").addEventListener("change", rebuildNgInputFromCheckboxes);
+    document.getElementById("ngCatOnlyChk").addEventListener("change", rebuildNgInputFromCheckboxes);
+
     document.getElementById("ngWordInput").addEventListener("keydown", (e) => {
       if (e.key === "Enter") {
         e.preventDefault();
@@ -679,13 +987,17 @@
     });
     document.getElementById("ngWithStationBtn").addEventListener("click", () => {
       if (!currentStationAndProgram) return;
-      const input = document.getElementById("ngWordInput");
-      input.value = currentStationAndProgram;
+      document.getElementById("ngTitleOnlyChk").checked = false;
+      const useCat = currentItemCategory && document.getElementById("ngCatOnlyChk").checked;
+      const prefix = useCat ? `${CATEGORY_LABEL_MAP[currentItemCategory]}:` : "";
+      document.getElementById("ngWordInput").value = prefix + currentStationAndProgram;
       updateNgPreview();
     });
     document.getElementById("ngUseFullBtn").addEventListener("click", () => {
-      const input = document.getElementById("ngWordInput");
-      input.value = currentOriginalTitle;
+      document.getElementById("ngTitleOnlyChk").checked = false;
+      const useCat = currentItemCategory && document.getElementById("ngCatOnlyChk").checked;
+      const prefix = useCat ? `${CATEGORY_LABEL_MAP[currentItemCategory]}:` : "";
+      document.getElementById("ngWordInput").value = prefix + currentOriginalTitle;
       updateNgPreview();
     });
     document.getElementById("ngAddCancelBtn").addEventListener("click", closeNgAddModal);
