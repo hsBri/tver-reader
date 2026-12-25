@@ -1,7 +1,1140 @@
 {
-  "updatedAt": "2026-12-25 12:03 JST",
-  "count": 2052,
+  "updatedAt": "2026-12-25 12:33 JST",
+  "count": 2155,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep80t58vcn",
+      "title": "読売テレビ - 秘密諜報員 エリカ - Mission 7",
+      "link": "https://tver.jp/episodes/ep80t58vcn",
+      "pubDate": "2026-12-25T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep80t58vcn.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwzmd5hcw",
+      "title": "読売テレビ - オクトー ～感情捜査官 心野朱梨～Season2 - #7 姉の殺人疑惑の裏にまさかの人物！",
+      "link": "https://tver.jp/episodes/epwzmd5hcw",
+      "pubDate": "2026-12-25T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwzmd5hcw.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7al63drn",
+      "title": "テレ東 - 韓流プレミア　トクスリ５兄弟をよろしく！～マッコリは甘い恋の味～ - 第32話【韓国語版】",
+      "link": "https://tver.jp/episodes/ep7al63drn",
+      "pubDate": "2026-12-25T12:00:07+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7al63drn.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdn4arrcf",
+      "title": "テレ東 - 韓流プレミア　トクスリ５兄弟をよろしく！～マッコリは甘い恋の味～ - 第32話【日本語吹替版】",
+      "link": "https://tver.jp/episodes/epdn4arrcf",
+      "pubDate": "2026-12-25T12:00:06+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdn4arrcf.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5g2j5z40",
+      "title": "テレ東 - 推しエンタＴＶ - 2026年12月24日放送分",
+      "link": "https://tver.jp/episodes/ep5g2j5z40",
+      "pubDate": "2026-12-25T12:00:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5g2j5z40.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfkqbw2yu",
+      "title": "テレ東 - 推しエンタＴＶ - 2026年12月23日放送分",
+      "link": "https://tver.jp/episodes/epfkqbw2yu",
+      "pubDate": "2026-12-25T12:00:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfkqbw2yu.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1hwxc3o7",
+      "title": "TBS - 重版出来！ - 第８話 鬼編集長男泣き！14歳の笑顔を取り戻せ！",
+      "link": "https://tver.jp/episodes/ep1hwxc3o7",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1hwxc3o7.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2tqsm624",
+      "title": "日テレ - きょうは会社休みます。 - 第6話",
+      "link": "https://tver.jp/episodes/ep2tqsm624",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2tqsm624.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3j1pjvzq",
+      "title": "TBS - 19番目のカルテ - ３話 どの道を選んでも",
+      "link": "https://tver.jp/episodes/ep3j1pjvzq",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3j1pjvzq.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3wbm1jsu",
+      "title": "TBS - ペテロの葬列 - 第８話「衝撃の一夜！妻はー夫の決断 全ての謎を知る意外な共犯者！」",
+      "link": "https://tver.jp/episodes/ep3wbm1jsu",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3wbm1jsu.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7r1axvmd",
+      "title": "読売テレビ - 女帝 - 【10分でわかる】Season1ダイジェスト",
+      "link": "https://tver.jp/episodes/ep7r1axvmd",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7r1axvmd.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep88kpto1o",
+      "title": "日テレ - 斉藤さん2 - 第7話",
+      "link": "https://tver.jp/episodes/ep88kpto1o",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep88kpto1o.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9xi0clko",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #22　パパ、全国デビュー／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/ep9xi0clko",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9xi0clko.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epawg6x6jx",
+      "title": "TBS - ペテロの葬列 - 第９話「第２のバスジャック事件発生！人質はあの人ー犯人は誰か!?」",
+      "link": "https://tver.jp/episodes/epawg6x6jx",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epawg6x6jx.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb38ux310",
+      "title": "TBS - 中学聖日記 - 第９話 初めての２人だけの夜…もう離さない！",
+      "link": "https://tver.jp/episodes/epb38ux310",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb38ux310.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc3yun76t",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #24　パパ、そっと見守る／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/epc3yun76t",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc3yun76t.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeboc1r9t",
+      "title": "フジテレビ - 波うららかに、めおと日和 - 第11話 【解説放送版】この日々に、幸あれ",
+      "link": "https://tver.jp/episodes/epeboc1r9t",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeboc1r9t.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg0d2v2qh",
+      "title": "TBS - 中学聖日記 - 第８話 先生さようなら…命懸けの逃避行！運命の決断と告白",
+      "link": "https://tver.jp/episodes/epg0d2v2qh",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg0d2v2qh.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj7fn5idm",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #25　なっちゃんは見た ／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/epj7fn5idm",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj7fn5idm.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjsbzdfsj",
+      "title": "TBS - 下剋上受験 - 第８話 スランプ脱出！絶対に諦めない家族の絆",
+      "link": "https://tver.jp/episodes/epjsbzdfsj",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjsbzdfsj.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplmfwm6ud",
+      "title": "HTB北海道テレビ - 時をかけるおじいちゃん - 【予告】時をかけるおじいちゃん",
+      "link": "https://tver.jp/episodes/eplmfwm6ud",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplmfwm6ud.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplnltzuhx",
+      "title": "TBS - 愛の劇場 最終シリーズ 大好き！五つ子 - 第11回 宣告の果て",
+      "link": "https://tver.jp/episodes/eplnltzuhx",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplnltzuhx.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm0ahydy4",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #21　なっちゃん悩む／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/epm0ahydy4",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm0ahydy4.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnmniv0ik",
+      "title": "日テレ - 斉藤さん2 - 第6話",
+      "link": "https://tver.jp/episodes/epnmniv0ik",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnmniv0ik.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnpwbifba",
+      "title": "TBS - VIVANT - 第六話 愛する父は悪魔か!? F誕生の秘密…",
+      "link": "https://tver.jp/episodes/epnpwbifba",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnpwbifba.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo72lwjjf",
+      "title": "TBS - 悪党たちは千里を走る - #8 子供の為に命懸けで走れ!!",
+      "link": "https://tver.jp/episodes/epo72lwjjf",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo72lwjjf.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppse58ars",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #23　パパのトキメキ ／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/eppse58ars",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppse58ars.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsxoiokri",
+      "title": "TBS - フェルマーの料理 - ＃８ 孤高",
+      "link": "https://tver.jp/episodes/epsxoiokri",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsxoiokri.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuml5g4lu",
+      "title": "HTB北海道テレビ - 妄想芹那 - 【予告】妄想芹那",
+      "link": "https://tver.jp/episodes/epuml5g4lu",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuml5g4lu.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz5qdcgwr",
+      "title": "TBS - 名もなき毒 - 第４話「父と母が犯罪者…犯人からの謎の脅迫電話」",
+      "link": "https://tver.jp/episodes/epz5qdcgwr",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz5qdcgwr.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epztcgecqw",
+      "title": "TBS - 病室で念仏を唱えないでください - 第８話 犯人は誰だ!?",
+      "link": "https://tver.jp/episodes/epztcgecqw",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epztcgecqw.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzvd9zcy7",
+      "title": "日テレ - 今日から俺は！！ - 第6話",
+      "link": "https://tver.jp/episodes/epzvd9zcy7",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzvd9zcy7.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzxz1530b",
+      "title": "TOKYO MX - 中国ドラマ「長風渡〜あなたと綴る、運命の縁～」 - 第18話「夫婦それぞれの道」",
+      "link": "https://tver.jp/episodes/epzxz1530b",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzxz1530b.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep645fzkro",
+      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - テーマ：「DAIGOが得意料理をふるまう！みんなで忘年会！」",
+      "link": "https://tver.jp/episodes/ep645fzkro",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep645fzkro.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6j8nl1hh",
+      "title": "TBS - 笑いの王者が大集結！ドリーム東西ネタ合戦2026 - 豪華芸人26組登場！ゲスト吉田羊 田中樹 MC浜田雅功",
+      "link": "https://tver.jp/episodes/ep6j8nl1hh",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6j8nl1hh.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjhvpwzlw",
+      "title": "TeNY - 新潟炊きたてバラエティー　おにぎりハウス - 世界に誇るチョコレートに藤井＆須山も感動！サプライズも",
+      "link": "https://tver.jp/episodes/epjhvpwzlw",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjhvpwzlw.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl12iaecp",
+      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - テーマ：「DAIGO家でも大好評！“ハッシュドシリーズ”の新作」",
+      "link": "https://tver.jp/episodes/epl12iaecp",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl12iaecp.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqgoh6s9h",
+      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - スッキリ！冷蔵庫の野菜使い切り！",
+      "link": "https://tver.jp/episodes/epqgoh6s9h",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqgoh6s9h.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqr0u1ywq",
+      "title": "中京テレビ - オードリーさん、ぜひ会ってほしい人がいるんです。 - ＃395　中二からずっと七三分け",
+      "link": "https://tver.jp/episodes/epqr0u1ywq",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqr0u1ywq.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept5l2ng1b",
+      "title": "BSN - 土曜ランチTV　なじラテ - 新潟グルメを総決算！極上グルメ一挙紹介SP",
+      "link": "https://tver.jp/episodes/ept5l2ng1b",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept5l2ng1b.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptq5rvyzl",
+      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - 先生プレゼンツ！ソース焼きそば",
+      "link": "https://tver.jp/episodes/eptq5rvyzl",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptq5rvyzl.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw2rcyrhv",
+      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - みんなで忘年会！餅つきをしよう",
+      "link": "https://tver.jp/episodes/epw2rcyrhv",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw2rcyrhv.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz4aaduzy",
+      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - テーマ：「年越しはやっぱりお蕎麦」",
+      "link": "https://tver.jp/episodes/epz4aaduzy",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz4aaduzy.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0f2kje0i",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 沖縄代表 興南",
+      "link": "https://tver.jp/episodes/ep0f2kje0i",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0f2kje0i.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0n6m0gg9",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 千葉代表 流通経済大柏",
+      "link": "https://tver.jp/episodes/ep0n6m0gg9",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0n6m0gg9.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0q0vv8g5",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 岡山代表 岡山学芸館",
+      "link": "https://tver.jp/episodes/ep0q0vv8g5",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0q0vv8g5.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0rwh4zll",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 山口代表 高川学園",
+      "link": "https://tver.jp/episodes/ep0rwh4zll",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0rwh4zll.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1eamw6sw",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 鹿児島代表 神村学園",
+      "link": "https://tver.jp/episodes/ep1eamw6sw",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1eamw6sw.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3euq2bi7",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 栃木代表 佐野日大",
+      "link": "https://tver.jp/episodes/ep3euq2bi7",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3euq2bi7.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3xq10lfg",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 山梨代表 山梨学院",
+      "link": "https://tver.jp/episodes/ep3xq10lfg",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3xq10lfg.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4s6xiv77",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 富山代表 富山第一",
+      "link": "https://tver.jp/episodes/ep4s6xiv77",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4s6xiv77.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep51zzmnhr",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 青森代表 青森山田",
+      "link": "https://tver.jp/episodes/ep51zzmnhr",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep51zzmnhr.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5i6nw9jg",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 兵庫代表 AIE国際",
+      "link": "https://tver.jp/episodes/ep5i6nw9jg",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5i6nw9jg.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep62mlica9",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 長崎代表 長崎総大附",
+      "link": "https://tver.jp/episodes/ep62mlica9",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep62mlica9.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep740m8x2c",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 熊本代表 大津",
+      "link": "https://tver.jp/episodes/ep740m8x2c",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep740m8x2c.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8b1s1c5g",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 和歌山代表 初芝橋本",
+      "link": "https://tver.jp/episodes/ep8b1s1c5g",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8b1s1c5g.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep95vpa8up",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 山形代表 羽黒",
+      "link": "https://tver.jp/episodes/ep95vpa8up",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep95vpa8up.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9xqz5acl",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 宮崎代表 日章学園",
+      "link": "https://tver.jp/episodes/ep9xqz5acl",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9xqz5acl.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epamawuoqd",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 群馬代表 前橋育英",
+      "link": "https://tver.jp/episodes/epamawuoqd",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epamawuoqd.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epas6wn636",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 福島代表 尚志",
+      "link": "https://tver.jp/episodes/epas6wn636",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epas6wn636.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc2zxrejb",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 京都代表 東山",
+      "link": "https://tver.jp/episodes/epc2zxrejb",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc2zxrejb.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcatbnctr",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 埼玉代表 西武台",
+      "link": "https://tver.jp/episodes/epcatbnctr",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcatbnctr.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcm26osoy",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 大阪代表 金光大阪",
+      "link": "https://tver.jp/episodes/epcm26osoy",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcm26osoy.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epej04a0hm",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 徳島代表 徳島市立",
+      "link": "https://tver.jp/episodes/epej04a0hm",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epej04a0hm.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf73z0h0x",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 東京A代表 帝京",
+      "link": "https://tver.jp/episodes/epf73z0h0x",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf73z0h0x.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfcdzlq6g",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 滋賀代表 近江",
+      "link": "https://tver.jp/episodes/epfcdzlq6g",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfcdzlq6g.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgub7rs80",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 愛媛代表 済美",
+      "link": "https://tver.jp/episodes/epgub7rs80",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgub7rs80.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/episvf1uwu",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 三重代表 三重",
+      "link": "https://tver.jp/episodes/episvf1uwu",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/episvf1uwu.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjgi42i78",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 神奈川代表 日大藤沢",
+      "link": "https://tver.jp/episodes/epjgi42i78",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjgi42i78.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkbmajq4l",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 島根代表 立正大淞南",
+      "link": "https://tver.jp/episodes/epkbmajq4l",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkbmajq4l.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epklv6cfrr",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 高知代表 高知",
+      "link": "https://tver.jp/episodes/epklv6cfrr",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epklv6cfrr.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkowgqedp",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 大分代表 柳ヶ浦",
+      "link": "https://tver.jp/episodes/epkowgqedp",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkowgqedp.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epktkmgo7v",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 福井代表 丸岡",
+      "link": "https://tver.jp/episodes/epktkmgo7v",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epktkmgo7v.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl0hb0qqu",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 秋田代表 明桜",
+      "link": "https://tver.jp/episodes/epl0hb0qqu",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl0hb0qqu.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl6okwtjd",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 香川代表 大手前高松",
+      "link": "https://tver.jp/episodes/epl6okwtjd",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl6okwtjd.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmak1he52",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 東京B代表 堀越",
+      "link": "https://tver.jp/episodes/epmak1he52",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmak1he52.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmhq3yyhf",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 北海道代表 札幌大谷",
+      "link": "https://tver.jp/episodes/epmhq3yyhf",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmhq3yyhf.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo3xvafj6",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 宮城代表 聖和学園",
+      "link": "https://tver.jp/episodes/epo3xvafj6",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo3xvafj6.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps55zy37e",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 長野代表 市立長野",
+      "link": "https://tver.jp/episodes/eps55zy37e",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps55zy37e.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps7yy3188",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 奈良代表 生駒",
+      "link": "https://tver.jp/episodes/eps7yy3188",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps7yy3188.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps8nqfxrc",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 岩手代表 専大北上",
+      "link": "https://tver.jp/episodes/eps8nqfxrc",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps8nqfxrc.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epso49ekmz",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 新潟代表 帝京長岡",
+      "link": "https://tver.jp/episodes/epso49ekmz",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epso49ekmz.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv1ync55m",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 佐賀代表 佐賀東",
+      "link": "https://tver.jp/episodes/epv1ync55m",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv1ync55m.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvazc9p2r",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 石川代表 星稜",
+      "link": "https://tver.jp/episodes/epvazc9p2r",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvazc9p2r.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvtqbca0f",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 広島代表 如水館",
+      "link": "https://tver.jp/episodes/epvtqbca0f",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvtqbca0f.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwihd6d79",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 岐阜代表 帝京大可児",
+      "link": "https://tver.jp/episodes/epwihd6d79",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwihd6d79.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwmkpd7u7",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 静岡代表 静岡学園",
+      "link": "https://tver.jp/episodes/epwmkpd7u7",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwmkpd7u7.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwno0xnis",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 茨城代表 鹿島学園",
+      "link": "https://tver.jp/episodes/epwno0xnis",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwno0xnis.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epychzxydq",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 鳥取代表 米子北",
+      "link": "https://tver.jp/episodes/epychzxydq",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epychzxydq.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz2jccjls",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 福岡代表 飯塚",
+      "link": "https://tver.jp/episodes/epz2jccjls",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz2jccjls.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzv30iogw",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 愛知代表 豊川",
+      "link": "https://tver.jp/episodes/epzv30iogw",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzv30iogw.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2y7kofk2",
+      "title": "BS-TBS - カンニング竹山の昼酒は人生の味。 - 角打ちSP・阿佐ヶ谷編▼奇跡の出逢いが紡いだプロポーズ",
+      "link": "https://tver.jp/episodes/ep2y7kofk2",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2y7kofk2.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0jrk2kjp",
+      "title": "読売テレビ - 真・侍伝 YAIBA - 【予告】第2期 メインPV",
+      "link": "https://tver.jp/episodes/ep0jrk2kjp",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0jrk2kjp.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2p6kl3co0",
+      "title": "日テレ - HUNTER×HUNTER - 第45話　コウソク×ト×ヤクソク",
+      "link": "https://tver.jp/episodes/ep2p6kl3co0",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2p6kl3co0.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3zp06b9to",
+      "title": "日テレ - HUNTER×HUNTER - 第44話　ゲキセン×ノ×フクセン",
+      "link": "https://tver.jp/episodes/ep3zp06b9to",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3zp06b9to.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4ph1opm8",
+      "title": "日テレ - 中間管理録 トネガワ - Agenda06 『自爆』",
+      "link": "https://tver.jp/episodes/ep4ph1opm8",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4ph1opm8.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6702lv53",
+      "title": "TOKYO MX - メラ×デス　死神と僕の異常な恋 - 【予告】PV第2弾",
+      "link": "https://tver.jp/episodes/ep6702lv53",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6702lv53.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7b4m0v8j",
+      "title": "日テレ - ザ・ファブル - 第24話　星空のララバイ……。",
+      "link": "https://tver.jp/episodes/ep7b4m0v8j",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7b4m0v8j.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epei8ozihh",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第10話 使者",
+      "link": "https://tver.jp/episodes/epei8ozihh",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epei8ozihh.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiornr1kr",
+      "title": "日テレ - 美味しんぼ - 第29話 にんにくパワー",
+      "link": "https://tver.jp/episodes/epiornr1kr",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiornr1kr.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr9g54vzl",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第11話 狂宴",
+      "link": "https://tver.jp/episodes/epr9g54vzl",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr9g54vzl.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps1wkwvp8",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第12話 転落",
+      "link": "https://tver.jp/episodes/eps1wkwvp8",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps1wkwvp8.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptupczr6y",
+      "title": "日テレ - 中間管理録 トネガワ - Agenda05 『猛省』",
+      "link": "https://tver.jp/episodes/eptupczr6y",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptupczr6y.jpg?v=5",
+      "fetchedAt": "2026-12-25T12:33:29.992175+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0680rufs",
       "title": "フジテレビ - ノンストップ！ - 「シャトレーゼ」の秘密！看板商品の値下げも",
