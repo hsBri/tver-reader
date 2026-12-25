@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-25 09:03 JST",
-  "count": 2035,
+  "updatedAt": "2026-12-25 09:33 JST",
+  "count": 2040,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep7zbg0k9d",
+      "title": "テレ玉 - 時代劇シリーズ　必殺橋掛人 - 第２話　佃島のおとめ魚を探ります",
+      "link": "https://tver.jp/episodes/ep7zbg0k9d",
+      "pubDate": "2026-12-25T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7zbg0k9d.jpg?v=5",
+      "fetchedAt": "2026-12-25T09:33:26.428726+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcyeetve1",
+      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第26話",
+      "link": "https://tver.jp/episodes/epcyeetve1",
+      "pubDate": "2026-12-25T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcyeetve1.jpg?v=5",
+      "fetchedAt": "2026-12-25T09:33:26.428726+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epppgb9v34",
+      "title": "テレビ大阪 - 韓国ドラマ「太宗　イ・バンウォン～龍の国～」 - 第26話",
+      "link": "https://tver.jp/episodes/epppgb9v34",
+      "pubDate": "2026-12-25T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epppgb9v34.jpg?v=5",
+      "fetchedAt": "2026-12-25T09:33:26.428726+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk8gwnhcc",
+      "title": "BS11 - 報道ライブ インサイドOUT - いまそこにある危機③大島理森×漆原良夫　日本よどこに向かうのか",
+      "link": "https://tver.jp/episodes/epk8gwnhcc",
+      "pubDate": "2026-12-25T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk8gwnhcc.jpg?v=5",
+      "fetchedAt": "2026-12-25T09:33:26.428726+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephf76uicu",
+      "title": "TOKYO MX - クッキングパパ - 第1話　ガハッ！ボクの父ちゃんアゴデカ主任／きくぅ！！うちのばあちゃんスーパーパワー",
+      "link": "https://tver.jp/episodes/ephf76uicu",
+      "pubDate": "2026-12-25T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephf76uicu.jpg?v=5",
+      "fetchedAt": "2026-12-25T09:33:26.428726+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep53zwos5i",
       "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第７話　同郷の再会",
