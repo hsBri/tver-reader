@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-25 18:33 JST",
-  "count": 2339,
+  "updatedAt": "2026-12-25 19:03 JST",
+  "count": 2340,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epnvhwbcsd",
+      "title": "TOKYO MX - 湯ったり温泉バラエティ 原田龍二の日本全国！湯一無二 supported by 山本漢方製薬 - 【湯一無二】個人の別荘に湧く神の湯 ～奇跡の足元湧出温泉～",
+      "link": "https://tver.jp/episodes/epnvhwbcsd",
+      "pubDate": "2026-12-25T18:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnvhwbcsd.jpg?v=5",
+      "fetchedAt": "2026-12-25T19:03:26.512503+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epbgqail4d",
       "title": "読売テレビ - 復讐相手がすでに不幸のどん底なんですが！ - #5「パンドラの箱」POV：アイ",
