@@ -39,13 +39,34 @@
     }
     .header-inner {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
     h1 {
       font-size: 1.15rem;
       margin: 0;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-btn {
+      display: inline-block;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.82rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 5px 11px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .nav-btn:hover {
+      color: var(--accent);
+      border-color: var(--accent);
     }
     .back-btn {
       display: inline-block;
@@ -88,6 +109,30 @@
     }
     li { margin-bottom: 8px; }
     li:last-child { margin-bottom: 0; }
+    code {
+      background: #262626;
+      border: 1px solid #383838;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 0.86em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .rule-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.88rem;
+    }
+    .rule-table th, .rule-table td {
+      border: 1px solid var(--border);
+      padding: 7px 10px;
+      text-align: left;
+    }
+    .rule-table th {
+      background: #252525;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
     .badge {
       display: inline-block;
       background: #2a2a2a;
@@ -122,17 +167,21 @@
   <header>
     <div class="container header-inner">
       <h1>TVer 新着リーダー の使い方</h1>
-      <a class="back-btn" href="./">リーダーに戻る</a>
+      <div class="nav-links">
+        <a class="nav-btn" href="stats.html">統計</a>
+        <a class="back-btn" href="./">リーダーに戻る</a>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section>
       <h2>このリーダーについて</h2>
-      <p>TVerの新着配信番組を一覧でチェックし、見ない番組をNGワードでどんどん非表示にしていける非公式リーダーです。</p>
+      <p>TVerの新着配信番組をカテゴリ別に収集・一覧表示し、見ない番組をNGワードでどんどん非表示にしていける非公式リーダーです。</p>
       <ul>
         <li><strong>会員登録・ログイン不要：</strong>開くだけですぐに使えます。</li>
-        <li><strong>直近7日分を自動蓄積：</strong>番組データは約30分おきに自動更新され、過去7日以内の新着が一覧に残ります（混雑状況により更新間隔が前後する場合があります）。</li>
+        <li><strong>直近7日分を自動蓄積：</strong>番組データは約30分おきに自動更新され、過去7日以内の新着が一覧に残ります。</li>
+        <li><strong>配信統計ページ：</strong>上部の <span class="badge">統計</span> から、時間帯別・曜日別・カテゴリ別の配信数グラフを確認できます。</li>
       </ul>
     </section>
 
@@ -140,8 +189,9 @@
       <h2>基本的な見方・操作</h2>
       <ul>
         <li><strong>番組を見る：</strong>番組タイトルまたはサムネイルをクリックすると、TVerの視聴ページが新しいタブで開き、その番組は自動で「既読」になります。</li>
+        <li><strong>カテゴリ切り替えタブ：</strong>上部のタブ（すべて・ドラマ・バラエティ・アニメ・スポーツ・ニュース・その他）でジャンルごとに絞り込めます。各番組の下にもカテゴリバッジが表示されます。</li>
         <li><span class="badge">未読のみ</span>：未読の番組だけを表示します（初期設定はON）。チェック済みの番組を見返したいときにOFFにしてください。</li>
-        <li><span class="badge">既読</span> / <span class="badge">表示中をすべて既読</span>：見ないけれどNGにはしない番組を既読にして一覧から片付けられます。</li>
+        <li><span class="badge">既読</span> / <span class="badge">表示中をすべて既読</span>：見ないけれどNGにはしない番組を既読にして一覧から片付けられます（カテゴリ絞り込み中は表示中のカテゴリ分のみ既読になります）。</li>
         <li><span class="badge">サムネ: ON</span> と <strong>サイズスライダー</strong>：サムネイルの表示切り替えと、横幅（64px〜320px）の調整ができます。</li>
         <li><strong>番組名を検索：</strong>表示中の未除外番組からキーワードで絞り込めます。</li>
         <li><span class="badge">再読み込み</span>：最新の番組データを再取得します。</li>
@@ -153,7 +203,8 @@
       <p>興味のない番組やジャンルを登録しておくと、今後の新着も含めて自動で非表示になります。</p>
       <ul>
         <li><strong>番組からワンタッチ登録：</strong>各番組の横にある <span class="badge badge-ng">NG</span> ボタンを押すと、タイトルから<strong>番組名部分だけを自動抽出</strong>した状態で登録画面が開きます。</li>
-        <li><strong>巻き込みチェック：</strong>登録画面の下に「現在の全番組のうち何件が除外されるか」が表示されるため、短い単語で関係ない番組まで消してしまわないか確認できます。</li>
+        <li><strong>巻き込みチェック：</strong>登録画面の下に「現在の全番組のうち何件が除外されるか」と対象例が表示されるため、短い単語で関係ない番組まで消してしまわないか確認できます。</li>
+        <li><strong>対象範囲のチェックボックス：</strong>登録画面で「番組名のみ対象（サブタイトルを除外）」や「このカテゴリのみ対象」にチェックを入れると、条件付きのルールを簡単に作れます。</li>
         <li><span class="badge">局名も付ける</span>：短い番組名で他の番組を巻き込みそうなときは、このボタンで「放送局 - 番組名」の形に切り替えられます。</li>
         <li><span class="badge">元タイトル全文に戻す</span>：特定の回だけ除外したいときや、自動抽出をやり直したいときに使います。</li>
         <li><strong>PCでの高速登録：</strong>PCでは <span class="badge badge-ng">NG</span> ボタンのあと <strong>Enterキー</strong> を押すだけで即座に登録できます。</li>
@@ -161,9 +212,47 @@
     </section>
 
     <section>
+      <h2>カテゴリ限定・番組名のみ対象のNG記法</h2>
+      <p><span class="badge">NGリスト管理</span> では、1行につき1つのルールを記述します。行頭にカテゴリ名や <code>タイトル:</code> を付けることで、サブタイトルの巻き込みや他ジャンルへの誤爆を防げます。</p>
+      <table class="rule-table">
+        <thead>
+          <tr>
+            <th>記述例</th>
+            <th>除外される条件</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>韓国ドラマ</code></td>
+            <td>全カテゴリ・全文（放送局＋番組名＋サブタイトル）に部分一致</td>
+          </tr>
+          <tr>
+            <td><code>タイトル:追放</code></td>
+            <td>全カテゴリ・<strong>番組名のみ</strong>（「放送局 - 番組名 - サブタイトル」の中央部分）に部分一致</td>
+          </tr>
+          <tr>
+            <td><code>アニメ:転生</code></td>
+            <td>アニメカテゴリのみ・全文に部分一致</td>
+          </tr>
+          <tr>
+            <td><code>アニメ:タイトル:転生</code></td>
+            <td>アニメカテゴリのみ・<strong>番組名のみ</strong>に部分一致</td>
+          </tr>
+          <tr>
+            <td><code>スポーツ:*</code></td>
+            <td>スポーツカテゴリに属する番組をすべて除外</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="note">
+        指定できるカテゴリ名は <code>ドラマ</code> <code>バラエティ</code> <code>アニメ</code> <code>スポーツ</code> <code>ニュース</code> <code>その他</code>（英語の <code>drama</code> / <code>anime</code> 等も可）です。<code>Re:ゼロ</code> のように先頭がカテゴリ名でない場合は、そのまま通常のNGワードとして扱われます。
+      </div>
+    </section>
+
+    <section>
       <h2>NGリストの管理・バックアップ</h2>
       <ul>
-        <li><span class="badge">NGリスト管理</span> を開くと、登録済みのNGワードを一覧で直接編集できます（<strong>1行につき1ワード</strong>、部分一致で除外されます）。</li>
+        <li><span class="badge">NGリスト管理</span> を開くと、登録済みのNGルールを一覧で直接編集できます。</li>
         <li><span class="badge">テキスト保存</span>：現在のNGリストを <code>ng_words.txt</code> として保存します。バックアップや別端末への引っ越しに使えます。</li>
         <li><span class="badge">ファイル読込</span>：保存したテキストファイルを読み込んで反映します。</li>
       </ul>
