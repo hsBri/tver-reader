@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26 12:33 JST",
-  "count": 2623,
+  "updatedAt": "2026-12-26 13:03 JST",
+  "count": 2671,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep0l2itjrg",
@@ -33,6 +33,28 @@
       "fetchedAt": "2026-12-26T12:33:26.144551+09:00",
       "categories": [
         "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3h8y4wsk",
+      "title": "テレ東 - ミュージックブレイク―キミレコ― - STARNOTE・4WORD　他2組",
+      "link": "https://tver.jp/episodes/ep3h8y4wsk",
+      "pubDate": "2026-12-26T12:00:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3h8y4wsk.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplnahzwvz",
+      "title": "テレ東 - 超超音波 - 今回はWienners!!",
+      "link": "https://tver.jp/episodes/eplnahzwvz",
+      "pubDate": "2026-12-26T12:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplnahzwvz.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -154,6 +176,512 @@
       "fetchedAt": "2026-12-26T12:33:26.144551+09:00",
       "categories": [
         "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1f84sdmw",
+      "title": "TBS - 夜明けのラヴィット！ - 1週間分のオープニングトーク＆OA後の未公開トークをギューッと凝縮してお届け！",
+      "link": "https://tver.jp/episodes/ep1f84sdmw",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1f84sdmw.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3vjkgxp2",
+      "title": "BS-TBS - サンド伊達のコロッケあがってます - 麒麟・川島明と墨田区でコロッケ旅",
+      "link": "https://tver.jp/episodes/ep3vjkgxp2",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3vjkgxp2.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5riu9e29",
+      "title": "RKB毎日放送 - 福岡上陸！ノブコブ吉村のぱくTube - 見えたら負けの紙隠しの巻",
+      "link": "https://tver.jp/episodes/ep5riu9e29",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5riu9e29.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epch6srfnr",
+      "title": "テレビ大阪 - はばたけ！アイドルフェス - 「はばフェス秋の陣」全アイドルイッキ見ＳＰ　ＤＡＹ２",
+      "link": "https://tver.jp/episodes/epch6srfnr",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epch6srfnr.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfmm0aaz7",
+      "title": "テレビ朝日 - アイ＝ラブ！げーみんぐ ～〇〇さんがオンラインになりました～ - 「インフィニティニキ」で、アイ＝ラブ！げーみんぐ!!",
+      "link": "https://tver.jp/episodes/epfmm0aaz7",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfmm0aaz7.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgo03qe6s",
+      "title": "テレビ大阪 - はばたけ！アイドルフェス - 「はばフェス秋の陣」全アイドルイッキ見ＳＰ　ＤＡＹ１",
+      "link": "https://tver.jp/episodes/epgo03qe6s",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgo03qe6s.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eproh1lfur",
+      "title": "HBC - 音楽マシマシ - 今年デビュー３０周年を迎えたPUFFYが登場！",
+      "link": "https://tver.jp/episodes/eproh1lfur",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eproh1lfur.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv6iiq9od",
+      "title": "テレビ朝日 - アイ＝ラブ！げーみんぐ ～〇〇さんがオンラインになりました～ - 「新幹線 0号」で、アイ＝ラブ！げーみんぐ!!",
+      "link": "https://tver.jp/episodes/epv6iiq9od",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv6iiq9od.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzbdvfvtl",
+      "title": "テレビ朝日 - アイ＝ラブ！げーみんぐ ～〇〇さんがオンラインになりました～ - 「ソニック × シャドウ ジェネレーションズ」で、アイ＝ラブ！げーみんぐ!!",
+      "link": "https://tver.jp/episodes/epzbdvfvtl",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzbdvfvtl.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjwl0n79w",
+      "title": "RBC - 感動を再び! 第40回NAHAマラソン総集編 - 大会史上初となる「競技打ち切り」に",
+      "link": "https://tver.jp/episodes/epjwl0n79w",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjwl0n79w.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplthk0lag",
+      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - ファイナル　流通経済大学付属柏高校（EAST王者） vs. ヴィッセル神戸U-18（WEST王者）",
+      "link": "https://tver.jp/episodes/eplthk0lag",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplthk0lag.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprf7qqu9l",
+      "title": "フジテレビ - ジャパネット杯 春の高校バレー JVA第79回全日本バレーボール高等学校選手権大会 - 1月4日開幕！春の高校バレー",
+      "link": "https://tver.jp/episodes/eprf7qqu9l",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprf7qqu9l.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep89fzdlw6",
+      "title": "TSCテレビせとうち - おばあちゃんの台所 - 美知枝おばあちゃんの山と海の煮物（岡山県吉備中央町）",
+      "link": "https://tver.jp/episodes/ep89fzdlw6",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep89fzdlw6.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep494uilfl",
+      "title": "MBS - 黄泉のツガイ - 第十話「手長と足長」",
+      "link": "https://tver.jp/episodes/ep494uilfl",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep494uilfl.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5bv7vxqg",
+      "title": "MBS - 黄泉のツガイ - 第七話「アサと『解』」",
+      "link": "https://tver.jp/episodes/ep5bv7vxqg",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5bv7vxqg.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5e9afu2m3",
+      "title": "日テレ - HUNTER×HUNTER - 第46話　オウモノ×ト×マツモノ",
+      "link": "https://tver.jp/episodes/ep5e9afu2m3",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5e9afu2m3.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5hwrewva",
+      "title": "MBS - 黄泉のツガイ - 第二十一話「ザシキワラシと東村」",
+      "link": "https://tver.jp/episodes/ep5hwrewva",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5hwrewva.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6bm8x2ow",
+      "title": "MBS - 黄泉のツガイ - 第二十三話「情と理」",
+      "link": "https://tver.jp/episodes/ep6bm8x2ow",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6bm8x2ow.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7w92h65a",
+      "title": "MBS - 黄泉のツガイ - 第二十四話「東村と西ノ村」",
+      "link": "https://tver.jp/episodes/ep7w92h65a",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7w92h65a.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8047c1bg",
+      "title": "MBS - 黄泉のツガイ - 第十六話「影森と新郷」",
+      "link": "https://tver.jp/episodes/ep8047c1bg",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8047c1bg.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8c82xurl",
+      "title": "MBS - 黄泉のツガイ - 第五話「兎と亀」",
+      "link": "https://tver.jp/episodes/ep8c82xurl",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8c82xurl.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbpnur1fa",
+      "title": "MBS - 黄泉のツガイ - 第十八話「風神と雷神」",
+      "link": "https://tver.jp/episodes/epbpnur1fa",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbpnur1fa.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbt28efps",
+      "title": "MBS - 黄泉のツガイ - 第十五話「ユルとダンジ」",
+      "link": "https://tver.jp/episodes/epbt28efps",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbt28efps.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbwx7s6j7",
+      "title": "MBS - 黄泉のツガイ - 第十四話「家族と友」",
+      "link": "https://tver.jp/episodes/epbwx7s6j7",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbwx7s6j7.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe67yflvg",
+      "title": "日テレ - 闘牌伝説アカギ 闇に舞い降りた天才 - 第7話 無邪気な悪鬼",
+      "link": "https://tver.jp/episodes/epe67yflvg",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe67yflvg.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe7dfbxpx",
+      "title": "日テレ - 美味しんぼ - 第30話 ビールと枝豆",
+      "link": "https://tver.jp/episodes/epe7dfbxpx",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe7dfbxpx.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfqj11zbr",
+      "title": "MBS - 黄泉のツガイ - 第二十話「逃亡者と追跡者」",
+      "link": "https://tver.jp/episodes/epfqj11zbr",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfqj11zbr.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg05dx4bv",
+      "title": "MBS - 黄泉のツガイ - 第十九話「刀と弓」",
+      "link": "https://tver.jp/episodes/epg05dx4bv",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg05dx4bv.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjotkcr6ta",
+      "title": "日テレ - HUNTER×HUNTER - 第47話　セイヤク×ト×セイヤク",
+      "link": "https://tver.jp/episodes/epjotkcr6ta",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjotkcr6ta.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eple0vhlq5",
+      "title": "MBS - 黄泉のツガイ - 第四話「ジンとユル」",
+      "link": "https://tver.jp/episodes/eple0vhlq5",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eple0vhlq5.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epms6i31gr",
+      "title": "MBS - 黄泉のツガイ - 第三話「デラとハナ」",
+      "link": "https://tver.jp/episodes/epms6i31gr",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epms6i31gr.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnez474aq",
+      "title": "日テレ - 闘牌伝説アカギ 闇に舞い降りた天才 - 第8話 復活の前兆",
+      "link": "https://tver.jp/episodes/epnez474aq",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnez474aq.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqfb7vkdt",
+      "title": "MBS - 黄泉のツガイ - 第十三話「大凶と小凶」",
+      "link": "https://tver.jp/episodes/epqfb7vkdt",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqfb7vkdt.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqy5idbsd",
+      "title": "MBS - 黄泉のツガイ - 第一話「アサとユル」",
+      "link": "https://tver.jp/episodes/epqy5idbsd",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqy5idbsd.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps14u0rjv",
+      "title": "MBS - 黄泉のツガイ - 第十二話「番小者と祈祷師」",
+      "link": "https://tver.jp/episodes/eps14u0rjv",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps14u0rjv.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptoe7lm1q",
+      "title": "MBS - 黄泉のツガイ - 第九話「抱擁と囁き（エンブレイスとウィスパー）」",
+      "link": "https://tver.jp/episodes/eptoe7lm1q",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptoe7lm1q.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwm78x83r",
+      "title": "MBS - 黄泉のツガイ - 第二十二話「影森兄弟と黒谷姉弟」",
+      "link": "https://tver.jp/episodes/epwm78x83r",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwm78x83r.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwsh61kbg",
+      "title": "MBS - 黄泉のツガイ - 第十七話「泣く子と悪い子」",
+      "link": "https://tver.jp/episodes/epwsh61kbg",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwsh61kbg.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxl84qhum",
+      "title": "MBS - 黄泉のツガイ - 第六話「影森家と謎の襲撃者」",
+      "link": "https://tver.jp/episodes/epxl84qhum",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxl84qhum.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy4y92egb",
+      "title": "MBS - 黄泉のツガイ - 第二話「右と左」",
+      "link": "https://tver.jp/episodes/epy4y92egb",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy4y92egb.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy8r4pa9f",
+      "title": "MBS - 黄泉のツガイ - 第十一話「兄と弟」",
+      "link": "https://tver.jp/episodes/epy8r4pa9f",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy8r4pa9f.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyfny8tx5",
+      "title": "MBS - 黄泉のツガイ - 第八話「疑念と確信」",
+      "link": "https://tver.jp/episodes/epyfny8tx5",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyfny8tx5.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzoe0sulw",
+      "title": "日テレ - ザ・ファブル - 第25話　想像する男♪",
+      "link": "https://tver.jp/episodes/epzoe0sulw",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzoe0sulw.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzug1nr9z",
+      "title": "MBS - 「東京リベンジャーズ」 三天戦争編 - 第62話「Inherit the crown」",
+      "link": "https://tver.jp/episodes/epzug1nr9z",
+      "pubDate": "2026-12-26T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzug1nr9z.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0h2dd2d6",
+      "title": "テレビ大阪 - 日経創刊150周年スペシャル　関西リーダー列伝ザフォーラム　～未来のリーダーへ贈る　あの日の決断～ - 未来を変えた！あの日の『決断』 知られざるリーダーたちの物語",
+      "link": "https://tver.jp/episodes/ep0h2dd2d6",
+      "pubDate": "2026-12-26T11:57:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0h2dd2d6.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcbvrzwfz",
+      "title": "中京テレビ - 親子時間をまるっと解決！クッキンぐ～たくさん！ - #55 スピードミートローフ",
+      "link": "https://tver.jp/episodes/epcbvrzwfz",
+      "pubDate": "2026-12-26T11:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcbvrzwfz.jpg?v=5",
+      "fetchedAt": "2026-12-26T13:03:26.530059+09:00",
+      "categories": [
+        "other"
       ]
     },
     {
