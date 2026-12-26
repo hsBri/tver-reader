@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-27 07:33 JST",
-  "count": 2580,
+  "updatedAt": "2026-12-27 08:03 JST",
+  "count": 2584,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep6s22b7d9",
+      "title": "南海放送 - 女子プロ木本若菜の真剣Ｇｏｌｆ！ - 小澤美奈瀬&西山星空 編 Vol.2",
+      "link": "https://tver.jp/episodes/ep6s22b7d9",
+      "pubDate": "2026-12-27T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6s22b7d9.jpg?v=5",
+      "fetchedAt": "2026-12-27T08:03:35.362022+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8g6yw15f",
+      "title": "読売テレビ - 遠くへ行きたい - 【堀内敬子】常陸の国・茨城～冬支度、幸せ招く人情の里",
+      "link": "https://tver.jp/episodes/ep8g6yw15f",
+      "pubDate": "2026-12-27T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8g6yw15f.jpg?v=5",
+      "fetchedAt": "2026-12-27T08:03:35.362022+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppl04i4gn",
+      "title": "日テレ - 所さんの目がテン！ - いきものの森で国の天然記念物ヤマネの撮影に成功!?",
+      "link": "https://tver.jp/episodes/eppl04i4gn",
+      "pubDate": "2026-12-27T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppl04i4gn.jpg?v=5",
+      "fetchedAt": "2026-12-27T08:03:35.362022+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiqu6wp77",
+      "title": "テレ東 - アニもり！ - 第38話",
+      "link": "https://tver.jp/episodes/epiqu6wp77",
+      "pubDate": "2026-12-27T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiqu6wp77.jpg?v=5",
+      "fetchedAt": "2026-12-27T08:03:35.362022+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1lmet5p3",
+      "title": "フジテレビ - ぱちぱちるんるん - ぱちぱちるんるんおうたSP★藤井アナが生歌唱",
+      "link": "https://tver.jp/episodes/ep1lmet5p3",
+      "pubDate": "2026-12-27T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1lmet5p3.jpg?v=5",
+      "fetchedAt": "2026-12-27T08:03:35.362022+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmd9d0xsj",
+      "title": "テレ玉 - 情報番組マチコミ - 【クリスマス特別企画】クイズ大会＆ケーキ作り！",
+      "link": "https://tver.jp/episodes/epmd9d0xsj",
+      "pubDate": "2026-12-27T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmd9d0xsj.jpg?v=5",
+      "fetchedAt": "2026-12-27T08:03:35.362022+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epj1z4mn0g",
       "title": "テレビ大阪 - 韓国ドラマ「悪魔判事」 - 第26話",
@@ -26195,28 +26261,6 @@
       "fetchedAt": "2026-12-20T11:06:01.166482+09:00",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvdi6fbu2",
-      "title": "BSフジ - JUDO - 第247回",
-      "link": "https://tver.jp/episodes/epvdi6fbu2",
-      "pubDate": "2026-12-20T08:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvdi6fbu2.jpg?v=5",
-      "fetchedAt": "2026-12-20T11:06:01.166482+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epeo7hl4ac",
-      "title": "TBS - がっちりマンデー!! - 5年で倍増！100店舗超え飲食チェーン",
-      "link": "https://tver.jp/episodes/epeo7hl4ac",
-      "pubDate": "2026-12-20T08:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeo7hl4ac.jpg?v=5",
-      "fetchedAt": "2026-12-20T11:06:01.166482+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
