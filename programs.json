@@ -1,7 +1,106 @@
 {
-  "updatedAt": "2026-12-26 15:03 JST",
-  "count": 2678,
+  "updatedAt": "2026-12-26 15:33 JST",
+  "count": 2687,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep5gc0qkwp",
+      "title": "日テレ - 花ざかりの君たちへ - #4 ジャンプ失敗したら強制帰国！？【あの日の空を】",
+      "link": "https://tver.jp/episodes/ep5gc0qkwp",
+      "pubDate": "2026-12-26T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5gc0qkwp.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep93m86ijz",
+      "title": "TBS - 手越×孝太郎の今こそ栓を抜く時だ～アテのないアテ探し～ - アテのないアテ探し湘南エリア編",
+      "link": "https://tver.jp/episodes/ep93m86ijz",
+      "pubDate": "2026-12-26T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep93m86ijz.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9nzeq848",
+      "title": "フジテレビ - 億様の毎日がスペシャル - SixTONES髙地も仰天！年億稼ぐ妻に密着",
+      "link": "https://tver.jp/episodes/ep9nzeq848",
+      "pubDate": "2026-12-26T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9nzeq848.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk8ueojgy",
+      "title": "MBS - ごぶごぶ - 「年末忘年会SP!!阪急デパ地下で高級肉・人気手土産を中丸雄一と買い出し」(＃678)",
+      "link": "https://tver.jp/episodes/epk8ueojgy",
+      "pubDate": "2026-12-26T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk8ueojgy.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgbzjjb4a",
+      "title": "ミヤギテレビ - ミヤギテレビ報道特別番組　学び舎のあす ～少子化と再編の現場から～ - ミヤギテレビ報道特別番組　学び舎のあす ～少子化と再編の現場から～",
+      "link": "https://tver.jp/episodes/epgbzjjb4a",
+      "pubDate": "2026-12-26T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgbzjjb4a.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprb61p49u",
+      "title": "BSフジ - プライムニュース - 櫻井よしこ氏が斬る！トランプ流の後遺症と高市流の決断",
+      "link": "https://tver.jp/episodes/eprb61p49u",
+      "pubDate": "2026-12-26T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprb61p49u.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk2u0r5uv",
+      "title": "カンテレ - おかべろ - 倖田來未が初出し！最高月収2億円超え!?大豪邸も公開！2本ぶち抜きSP",
+      "link": "https://tver.jp/episodes/epk2u0r5uv",
+      "pubDate": "2026-12-26T14:57:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk2u0r5uv.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvltogjd6",
+      "title": "岩手めんこいテレビ - 東北発！ときめきスタート　ｓｅａｓｏｎ２ - 第３回　炎",
+      "link": "https://tver.jp/episodes/epvltogjd6",
+      "pubDate": "2026-12-26T14:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvltogjd6.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdgpzp5pr",
+      "title": "カンテレ - モモコのOH！ソレ！み～よ！ - 波岡一喜が語る！沢尻、キムタク、井筒監督",
+      "link": "https://tver.jp/episodes/epdgpzp5pr",
+      "pubDate": "2026-12-26T14:28:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdgpzp5pr.jpg?v=5",
+      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep3mne14pn",
       "title": "テレ東 - テレ東系 旅の日～ローカル路線バス乗り継ぎの旅９時間SP～ - 【第一夜】ローカル路線バス乗り継ぎの旅！総勢15名で挑む550キロSP",
