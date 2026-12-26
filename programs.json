@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-27 02:33 JST",
-  "count": 2687,
+  "updatedAt": "2026-12-27 03:03 JST",
+  "count": 2692,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epkmc6g1kt",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 第4話「二人目作戦」",
+      "link": "https://tver.jp/episodes/epkmc6g1kt",
+      "pubDate": "2026-12-27T02:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkmc6g1kt.jpg?v=5",
+      "fetchedAt": "2026-12-27T03:03:26.073718+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk2aw6mlc",
+      "title": "テレ東 - ヴィクトリーグ！ - 翼空＆峻乃介持ち込みメイク企画！",
+      "link": "https://tver.jp/episodes/epk2aw6mlc",
+      "pubDate": "2026-12-27T02:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk2aw6mlc.jpg?v=5",
+      "fetchedAt": "2026-12-27T03:03:26.073718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa6lyk8iq",
+      "title": "カンテレ - オトノアソビバ ～新世代アーティストがはじける夜～ - 【13】クレイジーウォウウォ!!参戦の後半戦！まだまだMVトークは終わらない！",
+      "link": "https://tver.jp/episodes/epa6lyk8iq",
+      "pubDate": "2026-12-27T02:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa6lyk8iq.jpg?v=5",
+      "fetchedAt": "2026-12-27T03:03:26.073718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epn7bzviuk",
+      "title": "フジテレビ - スパドラ★クエスト - さや香がドラフェス潜入！最後は全員でドミノ",
+      "link": "https://tver.jp/episodes/epn7bzviuk",
+      "pubDate": "2026-12-27T02:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn7bzviuk.jpg?v=5",
+      "fetchedAt": "2026-12-27T03:03:26.073718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epop77glsg",
+      "title": "TBS - カバン持ちさせてください！ - 若い世代に選ばれる企業",
+      "link": "https://tver.jp/episodes/epop77glsg",
+      "pubDate": "2026-12-27T02:27:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epop77glsg.jpg?v=5",
+      "fetchedAt": "2026-12-27T03:03:26.073718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0gnwpnfs",
       "title": "テレビ朝日 - SCENE -sumika×瑠東東一郎 CINEMA＆LIVE- - sumikaの音楽とファンの想いが交差する、2つの奇跡の物語",
