@@ -1,7 +1,150 @@
 {
-  "updatedAt": "2026-12-26 19:33 JST",
-  "count": 2659,
+  "updatedAt": "2026-12-26 20:03 JST",
+  "count": 2673,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epfhq7t531",
+      "title": "ABCテレビ - すべての恋が終わるとしても - 最終回 全部がきっと、人生に繋がっていく",
+      "link": "https://tver.jp/episodes/epfhq7t531",
+      "pubDate": "2026-12-26T19:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfhq7t531.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3wiz5in0",
+      "title": "カンテレ - フットマップ - フジモン＆くっきー！と広島・呉【中編】",
+      "link": "https://tver.jp/episodes/ep3wiz5in0",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3wiz5in0.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8h2sy1j3",
+      "title": "TBS - 王様のブランチ - ブランチBOOK大賞2026『ファイア・ドーム』",
+      "link": "https://tver.jp/episodes/ep8h2sy1j3",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8h2sy1j3.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8mug7gdx",
+      "title": "TBS - 王様のブランチ - 買い物の達人「小森隼＆森香澄」",
+      "link": "https://tver.jp/episodes/ep8mug7gdx",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8mug7gdx.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8sespgeh",
+      "title": "長野放送 - 土曜はこれダネッ！ - 出会いに感謝！77市町村めぐり喬木村・泰阜村・宮田村　プレイバック",
+      "link": "https://tver.jp/episodes/ep8sespgeh",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8sespgeh.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd5kii9pe",
+      "title": "仙台放送 - 仙台市青葉区　かのおが便利軒 - 奇跡連発！リガーレ仙台と全力バレーボール完結編",
+      "link": "https://tver.jp/episodes/epd5kii9pe",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd5kii9pe.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epghc1kvb5",
+      "title": "BS12 トゥエルビ - シャイニングタイム-週末 大人の趣味時間- - 【#14 アーチェリー】",
+      "link": "https://tver.jp/episodes/epghc1kvb5",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epghc1kvb5.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epixdmxfvr",
+      "title": "テレビ西日本 - うどんMAPサタデー - 福岡のうどんを食べ尽くす！2026年ラスト一杯！！ 出汁に浸して味わう！揚げたてちくわうどん",
+      "link": "https://tver.jp/episodes/epixdmxfvr",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epixdmxfvr.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmkmdbpfe",
+      "title": "TBS - 王様のブランチ - トレンド部「冬休みにガチで行きたい！おでかけスポット4」",
+      "link": "https://tver.jp/episodes/epmkmdbpfe",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmkmdbpfe.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsn99idg5",
+      "title": "STSサガテレビ - どぶろっくの一物 - 第246話 年末1時間グルメスペシャル",
+      "link": "https://tver.jp/episodes/epsn99idg5",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsn99idg5.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epum3z8s3y",
+      "title": "テレビ愛媛 - さらば青春の光の青春ジャック！！ - 恋バナ、進学などイマドキ女子高生のお悩みにさらばがガチアドバイス！",
+      "link": "https://tver.jp/episodes/epum3z8s3y",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epum3z8s3y.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq9rrx9jz",
+      "title": "テレ玉 - 鉄腕アトム - 白熱人間の巻",
+      "link": "https://tver.jp/episodes/epq9rrx9jz",
+      "pubDate": "2026-12-26T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq9rrx9jz.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyqxh9g93",
+      "title": "BS朝日 - 銀のマルシェpresents　人生のワンステップ ～さぁ一歩踏み出そう～ - 番組初の公開収録！ゲスト・羽田美智子",
+      "link": "https://tver.jp/episodes/epyqxh9g93",
+      "pubDate": "2026-12-26T18:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyqxh9g93.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epy7s0t4au",
       "title": "読売テレビ - 名探偵コナン - #1225「三十一島の殺人（解決）」",
@@ -11,6 +154,17 @@
       "fetchedAt": "2026-12-26T19:33:25.994887+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxp497r51",
+      "title": "テレ東 - 知られざるガリバー～エクセレントカンパニーファイル～ - 全国浄水場の「ろ過砂」約8割担う！砂の超精密選別と独自の水処理装置で水インフラ守る 日本原料",
+      "link": "https://tver.jp/episodes/epxp497r51",
+      "pubDate": "2026-12-26T18:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxp497r51.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
+      "categories": [
+        "news_documentary"
       ]
     },
     {
