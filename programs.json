@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27 00:03 JST",
-  "count": 2598,
+  "updatedAt": "2026-12-27 00:33 JST",
+  "count": 2597,
   "items": [
     {
       "id": "https://tver.jp/episodes/eppx2313nz",
@@ -26020,17 +26020,6 @@
       "fetchedAt": "2026-12-20T07:25:49.055461+09:00",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3rbgxlrq",
-      "title": "テレ東 - RACING LABO　SUPER GT ＋ KYOJO - 王者決定！インタープロト最終戦",
-      "link": "https://tver.jp/episodes/ep3rbgxlrq",
-      "pubDate": "2026-12-20T00:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3rbgxlrq.jpg?v=5",
-      "fetchedAt": "2026-12-20T04:13:13.593665+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
