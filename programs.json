@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-26 18:03 JST",
-  "count": 2644,
+  "updatedAt": "2026-12-26 18:33 JST",
+  "count": 2658,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epoarveuuc",
+      "title": "MBS - そんなに言うなら抱いてやる - 【予告】沢村玲＆鬼倉龍大　同一人物と知らずに恋に落ちる！すれ違いラブコメディ　OP主題歌60秒ver",
+      "link": "https://tver.jp/episodes/epoarveuuc",
+      "pubDate": "2026-12-26T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoarveuuc.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8uvc0680",
+      "title": "TOKYO MX - 70号室の住人 - #87 今夜はPerfumeを語りたい！ 3人が選んだFavorites！ ゲスト：栗原類、ありぼぼ(ヤバイTシャツ屋さん)",
+      "link": "https://tver.jp/episodes/ep8uvc0680",
+      "pubDate": "2026-12-26T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8uvc0680.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplkwxmia1",
+      "title": "テレビ朝日 - 熱冬！高校バスケ デイリーハイライト～SoftBank ウインターカップ2026～ - 大会第3日",
+      "link": "https://tver.jp/episodes/eplkwxmia1",
+      "pubDate": "2026-12-26T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplkwxmia1.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprkkf3k0v",
+      "title": "テレビ大阪 - THEフィッシング - 北海道の大物に挑む！津軽海峡サーフゲーム",
+      "link": "https://tver.jp/episodes/eprkkf3k0v",
+      "pubDate": "2026-12-26T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprkkf3k0v.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epye77era0",
+      "title": "テレビ朝日 - ワールドプロレスリング - 新日本プロレスタッグのリーグ戦 優勝者決定！",
+      "link": "https://tver.jp/episodes/epye77era0",
+      "pubDate": "2026-12-26T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epye77era0.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8lqthzlf",
+      "title": "テレビ大阪 - ドキュメンタリー７ - ピアノ奏でる移動スーパー　～夫婦で届ける小さな幸せ～",
+      "link": "https://tver.jp/episodes/ep8lqthzlf",
+      "pubDate": "2026-12-26T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8lqthzlf.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwrduyn7r",
+      "title": "読売テレビ - テッパン朝ライブ じゅーっと！ - T.N.T手越＆kyohey　かつみ♥と学ぶ！ハンドメイドの世界【後編】",
+      "link": "https://tver.jp/episodes/epwrduyn7r",
+      "pubDate": "2026-12-26T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwrduyn7r.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqnrqcc5x",
+      "title": "読売テレビ - 朱色の仮面 - 第12話「秤聯隊」",
+      "link": "https://tver.jp/episodes/epqnrqcc5x",
+      "pubDate": "2026-12-26T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqnrqcc5x.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epppbc7dqo",
       "title": "テレビ朝日 - ドラえもん - 「あとからアルバム」「月面クレーターを滑っちゃえ！」",
@@ -11,6 +99,72 @@
       "fetchedAt": "2026-12-26T18:03:23.615934+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epru4huk4u",
+      "title": "カンテレ - かまいたちの机上の空論城 - 【激シブ酒場で今年最後の大暴走】濱家懐かしの最強コスパ老舗メシ！酒の力で煙が大噴出!?",
+      "link": "https://tver.jp/episodes/epru4huk4u",
+      "pubDate": "2026-12-26T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epru4huk4u.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3wn9cub9",
+      "title": "BSよしもと - GG.LEAGUE2026 presented by TETRIX - 【第4試合】蛍原チームVS遠藤チーム（16～18H）これは読めない⋯決勝に突き進むのはどっちだ!?#12",
+      "link": "https://tver.jp/episodes/ep3wn9cub9",
+      "pubDate": "2026-12-26T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3wn9cub9.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epic71e0pb",
+      "title": "ＢＳテレ東 - いいね！じゃぱん - 長野伊那市のそばの魅力とは？",
+      "link": "https://tver.jp/episodes/epic71e0pb",
+      "pubDate": "2026-12-26T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epic71e0pb.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk0lw1kbn",
+      "title": "TOKYO MX - 香港テックの衝撃～アジアの未来は、ここから始まる～ - 香港テックの衝撃～アジアの未来は、ここから始まる～",
+      "link": "https://tver.jp/episodes/epk0lw1kbn",
+      "pubDate": "2026-12-26T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk0lw1kbn.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epolhn1zrf",
+      "title": "MBS - 住人十色～家の数だけある 家族のカタチ～ - ＃839「DIYマニアがハーフビルド！淡路島で３つの夢を叶えた家」",
+      "link": "https://tver.jp/episodes/epolhn1zrf",
+      "pubDate": "2026-12-26T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epolhn1zrf.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephv2olra7",
+      "title": "富山テレビ放送 - サバンナ高橋のサウナ漫遊記4 - ○○といえば、富山",
+      "link": "https://tver.jp/episodes/ephv2olra7",
+      "pubDate": "2026-12-26T17:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephv2olra7.jpg?v=5",
+      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
