@@ -1,7 +1,139 @@
 {
-  "updatedAt": "2026-12-27 02:03 JST",
-  "count": 2675,
+  "updatedAt": "2026-12-27 02:33 JST",
+  "count": 2687,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0gnwpnfs",
+      "title": "テレビ朝日 - SCENE -sumika×瑠東東一郎 CINEMA＆LIVE- - sumikaの音楽とファンの想いが交差する、2つの奇跡の物語",
+      "link": "https://tver.jp/episodes/ep0gnwpnfs",
+      "pubDate": "2026-12-27T02:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0gnwpnfs.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5vapg6in",
+      "title": "テレビ愛知 - ただ愛する仲 - 第24話",
+      "link": "https://tver.jp/episodes/ep5vapg6in",
+      "pubDate": "2026-12-27T02:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5vapg6in.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqnh0u4tb",
+      "title": "ＡＢＳ秋田放送 - それいけ！秋田犬調査隊～はなちゃんが秋田の魅力をたどる～ - 男女ともに全国へ！U15バスケットボールチーム",
+      "link": "https://tver.jp/episodes/epqnh0u4tb",
+      "pubDate": "2026-12-27T02:05:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqnh0u4tb.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep64w8sejd",
+      "title": "テレビ岩手 - ぼくのケツは青い - ぼくケツファンミーティングの全貌を公開！",
+      "link": "https://tver.jp/episodes/ep64w8sejd",
+      "pubDate": "2026-12-27T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep64w8sejd.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjz0bp83z",
+      "title": "日テレ - アニメ化55周年特別企画　ルパン三世傑作選 - LUPIN the Third ～峰不二子という女～ 『大泥棒VS女怪盗』",
+      "link": "https://tver.jp/episodes/epjz0bp83z",
+      "pubDate": "2026-12-27T01:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjz0bp83z.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyjic28nt",
+      "title": "TBS - プロ野球戦力外通告 - 戦力外通告を受けたプロ野球選手とその家族の物語",
+      "link": "https://tver.jp/episodes/epyjic28nt",
+      "pubDate": "2026-12-27T01:47:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyjic28nt.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb7wylqfw",
+      "title": "テレ東 - 二軒目どうする？～ツマミのハナシ～ - 山内惠介と中目黒で乾杯！",
+      "link": "https://tver.jp/episodes/epb7wylqfw",
+      "pubDate": "2026-12-27T01:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb7wylqfw.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqbzuqay4",
+      "title": "さんいん中央テレビ - THE FROGMAN SHOW EVOLUTION - 第8話 中の人移植・後編",
+      "link": "https://tver.jp/episodes/epqbzuqay4",
+      "pubDate": "2026-12-27T01:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqbzuqay4.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epasms0cxl",
+      "title": "フジテレビ - いたジャン！ - 第127回 年末年始おすすめ！お取り寄せ企画第8弾！",
+      "link": "https://tver.jp/episodes/epasms0cxl",
+      "pubDate": "2026-12-27T01:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epasms0cxl.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps6gqwilt",
+      "title": "カンテレ - アンタッチャブルでやらせてもらってます - 番組愛はあるのか!?『アンやら』クイズにアンタッチャブルが挑戦！",
+      "link": "https://tver.jp/episodes/eps6gqwilt",
+      "pubDate": "2026-12-27T01:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps6gqwilt.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5tya0iic",
+      "title": "日テレ - 芸人報道 - ▼ダウ90000給料を暴露▼レインボー&ジェラードン&四千頭身",
+      "link": "https://tver.jp/episodes/ep5tya0iic",
+      "pubDate": "2026-12-27T01:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5tya0iic.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept0kungvk",
+      "title": "テレビ大阪 - あのとあーだこーだ - あの＆三宅香帆が“マッチングアプリ”初体験！／ＡＩと結婚した54歳男に密着",
+      "link": "https://tver.jp/episodes/ept0kungvk",
+      "pubDate": "2026-12-27T01:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept0kungvk.jpg?v=5",
+      "fetchedAt": "2026-12-27T02:33:26.009403+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep8r31z1b2",
       "title": "テレ東 - すっかり　にちようチャップリン - 絶好調ヤッホイ＆都内限定コント!?ザ・マミィ",
