@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-26 16:33 JST",
-  "count": 2687,
+  "updatedAt": "2026-12-26 17:03 JST",
+  "count": 2689,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ephthp7rht",
+      "title": "BSよしもと - 西川きよしのコツコツ大冒険！ - 西川きよしのコツコツ大冒険！#165",
+      "link": "https://tver.jp/episodes/ephthp7rht",
+      "pubDate": "2026-12-26T16:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephthp7rht.jpg?v=5",
+      "fetchedAt": "2026-12-26T17:03:24.624288+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbe4nvrat",
+      "title": "日テレ - アメリカ横断ウルトラクイズ - アメリカ横断ウルトラクイズ伝説の名勝負から令和の最新作まで一挙大放出SP",
+      "link": "https://tver.jp/episodes/epbe4nvrat",
+      "pubDate": "2026-12-26T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbe4nvrat.jpg?v=5",
+      "fetchedAt": "2026-12-26T17:03:24.624288+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph62q3k4p",
+      "title": "MBS - 痛快！明石家電視台 - ＃1626「なにをきくねん」",
+      "link": "https://tver.jp/episodes/eph62q3k4p",
+      "pubDate": "2026-12-26T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph62q3k4p.jpg?v=5",
+      "fetchedAt": "2026-12-26T17:03:24.624288+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5gc0qkwp",
       "title": "日テレ - 花ざかりの君たちへ - #4 ジャンプ失敗したら強制帰国！？【あの日の空を】",
@@ -26480,17 +26513,6 @@
       "link": "https://tver.jp/episodes/epm1vt0z9w",
       "pubDate": "2026-12-19T17:30:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm1vt0z9w.jpg?v=5",
-      "fetchedAt": "2026-12-19T23:26:49.852294+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epep9pol75",
-      "title": "フジテレビ - ジャンクSPORTS - プロ野球Bクラス大反省会 前編",
-      "link": "https://tver.jp/episodes/epep9pol75",
-      "pubDate": "2026-12-19T17:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epep9pol75.jpg?v=5",
       "fetchedAt": "2026-12-19T23:26:49.852294+09:00",
       "categories": [
         "sports"
