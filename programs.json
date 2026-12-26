@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-26 20:03 JST",
-  "count": 2673,
+  "updatedAt": "2026-12-26 20:33 JST",
+  "count": 2675,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epkgy7nt0h",
+      "title": "フジテレビ - この世は戦う価値がある - 【感涙予告】1月7日（木）22時～放送（30秒予告B）",
+      "link": "https://tver.jp/episodes/epkgy7nt0h",
+      "pubDate": "2026-12-26T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkgy7nt0h.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:33:24.337582+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkphzpz90",
+      "title": "BS11 - 偉人・素顔の履歴書 - 第28回  平安仏教のカリスマ・空海",
+      "link": "https://tver.jp/episodes/epkphzpz90",
+      "pubDate": "2026-12-26T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkphzpz90.jpg?v=5",
+      "fetchedAt": "2026-12-26T20:33:24.337582+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epfhq7t531",
       "title": "ABCテレビ - すべての恋が終わるとしても - 最終回 全部がきっと、人生に繋がっていく",
