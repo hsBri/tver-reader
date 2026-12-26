@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26 22:33 JST",
-  "count": 2693,
+  "updatedAt": "2026-12-26 23:03 JST",
+  "count": 2692,
   "items": [
     {
       "id": "https://tver.jp/episodes/eppx2313nz",
@@ -26790,17 +26790,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephr7p9o1a.jpg?v=5",
       "fetchedAt": "2026-12-19T23:26:49.852294+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9pcet8rz",
-      "title": "テレビ朝日 - 港時間 - #360 神戸市須磨／兵庫",
-      "link": "https://tver.jp/episodes/ep9pcet8rz",
-      "pubDate": "2026-12-19T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9pcet8rz.jpg?v=5",
-      "fetchedAt": "2026-12-20T04:13:13.593665+09:00",
-      "categories": [
-        "sports"
-      ]
     }
   ]
 }
