@@ -1,7 +1,216 @@
 {
-  "updatedAt": "2026-12-26 22:03 JST",
-  "count": 2674,
+  "updatedAt": "2026-12-26 22:33 JST",
+  "count": 2693,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eppx2313nz",
+      "title": "テレ東 - テレ東系 旅の日～ローカル路線バス乗り継ぎの旅９時間SP～ - 【第二夜】ローカル路線バス乗り継ぎの旅！難関・豪雪の北陸挑戦SP",
+      "link": "https://tver.jp/episodes/eppx2313nz",
+      "pubDate": "2026-12-26T22:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppx2313nz.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsqg3tofg",
+      "title": "TBS - ジョブチューン ～アノ職業のヒミツぶっちゃけます！ - コンビニTOP3社VS超一流スイーツ職人",
+      "link": "https://tver.jp/episodes/epsqg3tofg",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsqg3tofg.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept35vpxev",
+      "title": "TBS - ジョブチューン ～アノ職業のヒミツぶっちゃけます！ - スシロー×超一流寿司職人",
+      "link": "https://tver.jp/episodes/ept35vpxev",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept35vpxev.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptjb6vpnm",
+      "title": "BS11 - 鶴瓶のええ歌やなぁ - 特選集 野口五郎名曲ＳＰ！「私鉄沿線」盟友・西城秀樹との秘話",
+      "link": "https://tver.jp/episodes/eptjb6vpnm",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptjb6vpnm.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6esgkioc",
+      "title": "BS11 - 転生した大聖女は、聖女であることをひた隠す - 第12話『フィーア、離島の民を支配下に置く』",
+      "link": "https://tver.jp/episodes/ep6esgkioc",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6esgkioc.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdb7kr0aa",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第12話「魔女と騎士と惚れ薬」",
+      "link": "https://tver.jp/episodes/epdb7kr0aa",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdb7kr0aa.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf8cbb2ir",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第8話「眠れる森の魔女」",
+      "link": "https://tver.jp/episodes/epf8cbb2ir",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf8cbb2ir.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephuqkarvm",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第7話「お姫様に魔法をかけるのは魔女」",
+      "link": "https://tver.jp/episodes/ephuqkarvm",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephuqkarvm.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjd6goz1y",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第2話「湖の善き魔女」",
+      "link": "https://tver.jp/episodes/epjd6goz1y",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjd6goz1y.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm8n1kp3k",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第4話「魔女も知らない騎士の任」",
+      "link": "https://tver.jp/episodes/epm8n1kp3k",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm8n1kp3k.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo1co6wct",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第9話「魔女と婚礼の祝祭」",
+      "link": "https://tver.jp/episodes/epo1co6wct",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo1co6wct.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptcn1n5w1",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第3話「紅茶の香る魔女の歌」",
+      "link": "https://tver.jp/episodes/eptcn1n5w1",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptcn1n5w1.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv2p8z6jt",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第6話「魔女と約束の惚れ薬」",
+      "link": "https://tver.jp/episodes/epv2p8z6jt",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv2p8z6jt.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epycnh5tcq",
+      "title": "MBS - どうも、好きな人に惚れ薬を依頼された魔女です。 - 第5話「魔女であること」",
+      "link": "https://tver.jp/episodes/epycnh5tcq",
+      "pubDate": "2026-12-26T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epycnh5tcq.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq51ee0hc",
+      "title": "ＢＳテレ東 - ワタシが日本に住む理由 - 13歳で大学生に！秀才米国人…爆笑！津軽弁乱れ打ち",
+      "link": "https://tver.jp/episodes/epq51ee0hc",
+      "pubDate": "2026-12-26T21:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq51ee0hc.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkav1aket",
+      "title": "テレビ朝日 - 池上彰のニュースそうだったのか!! - 【池上彰からの挑戦状】何問わかる？アナタの常識アップデートSP",
+      "link": "https://tver.jp/episodes/epkav1aket",
+      "pubDate": "2026-12-26T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkav1aket.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzro3lnqm",
+      "title": "BSよしもと - 向井長田のくるま温泉ちゃんねる - 向井長田のくるま温泉ちゃんねる #91",
+      "link": "https://tver.jp/episodes/epzro3lnqm",
+      "pubDate": "2026-12-26T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzro3lnqm.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8wm7ihhg",
+      "title": "BS10 - ユニコーンロード2026～国内予選編～ - ユニコーンロード2026・後編～世界大会編～",
+      "link": "https://tver.jp/episodes/ep8wm7ihhg",
+      "pubDate": "2026-12-26T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8wm7ihhg.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdja9rofz",
+      "title": "BS日テレ - 磯田道史の歴史をゆく - 天下人の名城 特別公開2時間SP",
+      "link": "https://tver.jp/episodes/epdja9rofz",
+      "pubDate": "2026-12-26T20:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdja9rofz.jpg?v=5",
+      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epkgy7nt0h",
       "title": "フジテレビ - この世は戦う価値がある - 【感涙予告】1月7日（木）22時～放送（30秒予告B）",
