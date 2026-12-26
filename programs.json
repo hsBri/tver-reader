@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27 01:33 JST",
-  "count": 2676,
+  "updatedAt": "2026-12-27 02:03 JST",
+  "count": 2675,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep8r31z1b2",
@@ -26879,17 +26879,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxq8ycktd.jpg?v=5",
       "fetchedAt": "2026-12-20T04:13:13.593665+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epchzcst3l",
-      "title": "読売テレビ - あすリート - アメリカンフットボール応援企画＆関西スポーツニュース",
-      "link": "https://tver.jp/episodes/epchzcst3l",
-      "pubDate": "2026-12-20T01:40:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epchzcst3l.jpg?v=5",
-      "fetchedAt": "2026-12-20T07:25:49.055461+09:00",
-      "categories": [
-        "sports"
-      ]
     }
   ]
 }
