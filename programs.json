@@ -1,7 +1,117 @@
 {
-  "updatedAt": "2026-12-26 09:33 JST",
-  "count": 2597,
+  "updatedAt": "2026-12-26 10:03 JST",
+  "count": 2606,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epq5gl070o",
+      "title": "ＢＳテレ東 - 一柳良雄が問う 日本の未来 - 総集編 AIと共存する",
+      "link": "https://tver.jp/episodes/epq5gl070o",
+      "pubDate": "2026-12-26T09:30:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq5gl070o.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep40cvvz3y",
+      "title": "BSフジ - パンサー尾形のどんぶり旅～ニッポンのうまい！にサンキュー～ - 2026年ベストどんぶり＆年末年始に行きたい神社仏閣",
+      "link": "https://tver.jp/episodes/ep40cvvz3y",
+      "pubDate": "2026-12-26T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep40cvvz3y.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe6sc99k9",
+      "title": "テレ東 - ウルトラマンテオ - 特別総集編 またまた超時空からこんにちは",
+      "link": "https://tver.jp/episodes/epe6sc99k9",
+      "pubDate": "2026-12-26T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe6sc99k9.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeup513ih",
+      "title": "TBS - アニメ「リラックマ」（Rilakkuma） - #38",
+      "link": "https://tver.jp/episodes/epeup513ih",
+      "pubDate": "2026-12-26T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeup513ih.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplyzztz51",
+      "title": "MBS - サタプラ - 観光客数が過去最高！伝統が現代風に進化するシン金沢！絶品金沢テイクアウトグルメ試してランキング！豪華グルメをかけ金沢の定番スポットインプットクイズ！（＃596）",
+      "link": "https://tver.jp/episodes/eplyzztz51",
+      "pubDate": "2026-12-26T09:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplyzztz51.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3rxhew4a",
+      "title": "三重テレビ - 新・ええじゃないか - ＃193　お宝再発見の旅",
+      "link": "https://tver.jp/episodes/ep3rxhew4a",
+      "pubDate": "2026-12-26T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3rxhew4a.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5k6j81tw",
+      "title": "BS11 - 報道ライブ インサイドOUT - いまそこにある危機４　日本のミライ変えるかフィジカルAIの可能性",
+      "link": "https://tver.jp/episodes/ep5k6j81tw",
+      "pubDate": "2026-12-26T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5k6j81tw.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq6uz8urn",
+      "title": "TSCテレビせとうち - しまじろうのわお！ - ふしぎどうの　おおそうじ",
+      "link": "https://tver.jp/episodes/epq6uz8urn",
+      "pubDate": "2026-12-26T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq6uz8urn.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep332gsygg",
+      "title": "STV札幌テレビ放送 - ＳＴＶどさんこドキュメント - ＳＴＶどさんこドキュメント「消えるメス～“外科医がいない”危機」",
+      "link": "https://tver.jp/episodes/ep332gsygg",
+      "pubDate": "2026-12-26T08:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep332gsygg.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephsy7phe2",
+      "title": "TOKYO MX - 霜降り明星せいやのスーパーキングTV - スタジオでモルック大会！",
+      "link": "https://tver.jp/episodes/ephsy7phe2",
+      "pubDate": "2026-12-26T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephsy7phe2.jpg?v=5",
+      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epl8aft4nc",
       "title": "ぐんテレ - ピコラネ - Episode60 かんな星にいた恐竜のヒミツを探ろう！",
@@ -25491,17 +25601,6 @@
       "pubDate": "2026-12-19T11:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq3hngep3.jpg?v=5",
       "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epsegwc4oe",
-      "title": "中京テレビ - あすりーとHOLIDAY - 岐阜出身の五輪メダリストが伝授！引退危機を救った究極の姿勢づくりの裏技 あすホリ",
-      "link": "https://tver.jp/episodes/epsegwc4oe",
-      "pubDate": "2026-12-19T09:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsegwc4oe.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "sports"
       ]
