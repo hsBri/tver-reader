@@ -1,7 +1,238 @@
 {
-  "updatedAt": "2026-12-26 11:33 JST",
-  "count": 2604,
+  "updatedAt": "2026-12-26 12:03 JST",
+  "count": 2609,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep1ou90kdx",
+      "title": "フジテレビ - ミキティダイニング - 坂本花織の恋愛を深掘り！結婚までの裏側を赤裸々告白！",
+      "link": "https://tver.jp/episodes/ep1ou90kdx",
+      "pubDate": "2026-12-26T11:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1ou90kdx.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa6a9z6u8",
+      "title": "読売テレビ - トクそうCOMPANY - 【出演：内藤剛志】初心者にもおススメ！独自技術を採用！コンタクトレンズの秘密をトクそうせよ！",
+      "link": "https://tver.jp/episodes/epa6a9z6u8",
+      "pubDate": "2026-12-26T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa6a9z6u8.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgvngf9f2",
+      "title": "メ〜テレ - おぎやはぎのハピキャン ～1Day Trip～ - 冬の長良川鉄道旅 1Day Trip 第2話",
+      "link": "https://tver.jp/episodes/epgvngf9f2",
+      "pubDate": "2026-12-26T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgvngf9f2.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eped3dikaf",
+      "title": "中京テレビ - でんじろう先生のはぴエネ！ - エアダスター大爆発！",
+      "link": "https://tver.jp/episodes/eped3dikaf",
+      "pubDate": "2026-12-26T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eped3dikaf.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy764l881",
+      "title": "日テレ - 天才！！カンパニー - お口、クチュクチュ。モンダミンがやさしい使用感でお口ケア！",
+      "link": "https://tver.jp/episodes/epy764l881",
+      "pubDate": "2026-12-26T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy764l881.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5smoghon",
+      "title": "TOKYO MX - パンプキン・シザーズ - Episode：21　木偶と偶像",
+      "link": "https://tver.jp/episodes/ep5smoghon",
+      "pubDate": "2026-12-26T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5smoghon.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfst8z6w6",
+      "title": "日テレ - オー！マイゴッド！私だけの神様、教えます - 温度を操る寿司の神&武豊行きつけの京都の肉割烹",
+      "link": "https://tver.jp/episodes/epfst8z6w6",
+      "pubDate": "2026-12-26T11:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfst8z6w6.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi7hnl2t5",
+      "title": "FBS福岡放送 - 九州報道SP 武田真一のニュースの現場2026 - 九州報道SP 武田真一のニュースの現場2026",
+      "link": "https://tver.jp/episodes/epi7hnl2t5",
+      "pubDate": "2026-12-26T11:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi7hnl2t5.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5km5qh56",
+      "title": "南海放送 - 今治市政広報特別番組 - IMABARI FUTURE CRUISE",
+      "link": "https://tver.jp/episodes/ep5km5qh56",
+      "pubDate": "2026-12-26T11:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5km5qh56.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu8t6ibdv",
+      "title": "カンテレ - 土曜日もよ～いドン！ - 83歳日本一のバーテンダーが守る思い出の店＆夫の心を救った妻のピアノ",
+      "link": "https://tver.jp/episodes/epu8t6ibdv",
+      "pubDate": "2026-12-26T11:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu8t6ibdv.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptpmkdx3i",
+      "title": "テレビ熊本 - 七人の侍（おじさん）だけ。 - １２月恒例企画「ゴルフ対決」完結編！最後の最後にまさかのミラクルが！？",
+      "link": "https://tver.jp/episodes/eptpmkdx3i",
+      "pubDate": "2026-12-26T10:58:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptpmkdx3i.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2tqjax7o",
+      "title": "BS11 - ヴェラ～信念の女警部～ シーズン13 - 第5話「２つの致命傷（前編）」",
+      "link": "https://tver.jp/episodes/ep2tqjax7o",
+      "pubDate": "2026-12-26T10:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2tqjax7o.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep736h7zmr",
+      "title": "テレビ静岡 - ＴＨＥ　ＬＥＡＤＥＲＳ　～未来を創るモノづくり企業～ - ２０２６冬　特別篇",
+      "link": "https://tver.jp/episodes/ep736h7zmr",
+      "pubDate": "2026-12-26T10:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep736h7zmr.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiqpi7o97",
+      "title": "日テレ - ぶらり途中下車の旅 - 【前半】年末！京都3時間スペシャル",
+      "link": "https://tver.jp/episodes/epiqpi7o97",
+      "pubDate": "2026-12-26T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiqpi7o97.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu8y3fwnj",
+      "title": "日テレ - ぶらり途中下車の旅 - 【後半】年末！京都3時間スペシャル",
+      "link": "https://tver.jp/episodes/epu8y3fwnj",
+      "pubDate": "2026-12-26T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu8y3fwnj.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplsx3t8tb",
+      "title": "カンテレ - 土曜はナニする！？日帰りぷらっとりっぷ - 竹中直人&永尾柚乃 年の差60歳旅！大人の階段上る体験",
+      "link": "https://tver.jp/episodes/eplsx3t8tb",
+      "pubDate": "2026-12-26T10:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplsx3t8tb.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqo5ey08c",
+      "title": "カンテレ - パンの赤ちゃん - 26 なわとび ／ いいな",
+      "link": "https://tver.jp/episodes/epqo5ey08c",
+      "pubDate": "2026-12-26T10:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqo5ey08c.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw7ej4uly",
+      "title": "テレビ朝日 - 僕と彼女の49日 - 【1話予告】『僕と彼女の49日』＜60秒PR＞1月9日土曜23時スタート ！",
+      "link": "https://tver.jp/episodes/epw7ej4uly",
+      "pubDate": "2026-12-26T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw7ej4uly.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1ypy1ap9",
+      "title": "MBS - MIRAI JAM - #52「知って得する！2027年注目急上昇スタートアップ大予測SP」",
+      "link": "https://tver.jp/episodes/ep1ypy1ap9",
+      "pubDate": "2026-12-26T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1ypy1ap9.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv6vi6o4p",
+      "title": "MBS - 土曜のあさはほめるちゃん - ＃137「関西のいま気になるエリアのええところ“ほめるポイント=ほめポ”を見つけながら、ぶらりするほめぶら番組！今回は“大阪天満宮周辺”をぶらり！」",
+      "link": "https://tver.jp/episodes/epv6vi6o4p",
+      "pubDate": "2026-12-26T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv6vi6o4p.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf3439fwj",
+      "title": "ＢＳテレ東 - THE名門校 日本全国すごい学校名鑑 - 芝浦工業大学附属中学高等学校",
+      "link": "https://tver.jp/episodes/epf3439fwj",
+      "pubDate": "2026-12-26T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf3439fwj.jpg?v=5",
+      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epq5gl070o",
       "title": "ＢＳテレ東 - 一柳良雄が問う 日本の未来 - 総集編 AIと共存する",
@@ -25402,182 +25633,6 @@
       "link": "https://tver.jp/episodes/ep3whxkgnv",
       "pubDate": "2026-12-19T13:25:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3whxkgnv.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwgjp0mba",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第1・9・10節ダイジェスト",
-      "link": "https://tver.jp/episodes/epwgjp0mba",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwgjp0mba.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epuqri5sj9",
-      "title": "TBS - 第34回全日本高等学校女子サッカー選手権大会 - 昨年企画VTR（3回戦ハイライト）",
-      "link": "https://tver.jp/episodes/epuqri5sj9",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuqri5sj9.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epu8cigitr",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第11節ダイジェスト",
-      "link": "https://tver.jp/episodes/epu8cigitr",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu8cigitr.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eptpsmoctf",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第12節ダイジェスト",
-      "link": "https://tver.jp/episodes/eptpsmoctf",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptpsmoctf.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epthximspw",
-      "title": "TBS - 第34回全日本高等学校女子サッカー選手権大会 - 昨年大会決勝",
-      "link": "https://tver.jp/episodes/epthximspw",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epthximspw.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprc0r7djq",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第10節ダイジェスト",
-      "link": "https://tver.jp/episodes/eprc0r7djq",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprc0r7djq.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eppkzsg51j",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第11節ダイジェスト",
-      "link": "https://tver.jp/episodes/eppkzsg51j",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppkzsg51j.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmlstk1vy",
-      "title": "TBS - 第34回全日本高等学校女子サッカー選手権大会 - 昨年大会準決勝②",
-      "link": "https://tver.jp/episodes/epmlstk1vy",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmlstk1vy.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgs7a0nap",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第9・10節ダイジェスト",
-      "link": "https://tver.jp/episodes/epgs7a0nap",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgs7a0nap.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcoh1p07t",
-      "title": "TBS - 第34回全日本高等学校女子サッカー選手権大会 - 昨年大会準決勝①",
-      "link": "https://tver.jp/episodes/epcoh1p07t",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcoh1p07t.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcl2klf82",
-      "title": "TBS - 第34回全日本高等学校女子サッカー選手権大会 - 昨年大会準々決勝④",
-      "link": "https://tver.jp/episodes/epcl2klf82",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcl2klf82.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep70llmq0l",
-      "title": "TBS - 第34回全日本高等学校女子サッカー選手権大会 - 昨年大会準々決勝①",
-      "link": "https://tver.jp/episodes/ep70llmq0l",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep70llmq0l.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5womqh4f",
-      "title": "TBS - 第34回全日本高等学校女子サッカー選手権大会 - 昨年大会準々決勝③",
-      "link": "https://tver.jp/episodes/ep5womqh4f",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5womqh4f.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5i4sp9q2",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第11・12節ダイジェスト",
-      "link": "https://tver.jp/episodes/ep5i4sp9q2",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5i4sp9q2.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0wdoje5o",
-      "title": "TBS - 第34回全日本高等学校女子サッカー選手権大会 - 昨年大会準々決勝②",
-      "link": "https://tver.jp/episodes/ep0wdoje5o",
-      "pubDate": "2026-12-19T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0wdoje5o.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epbikli1wf",
-      "title": "中京テレビ - 親子時間をまるっと解決！クッキンぐ～たくさん！ - #54 チキンのコーンクリームシチュー風",
-      "link": "https://tver.jp/episodes/epbikli1wf",
-      "pubDate": "2026-12-19T11:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbikli1wf.jpg?v=5",
       "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
       "categories": [
         "other"
