@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-27 06:03 JST",
-  "count": 2612,
+  "updatedAt": "2026-12-27 06:33 JST",
+  "count": 2615,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epipg9ehwz",
+      "title": "日テレ - 日テレアップDate! - 「第105回全国高校サッカー選手権大会」について",
+      "link": "https://tver.jp/episodes/epipg9ehwz",
+      "pubDate": "2026-12-27T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epipg9ehwz.jpg?v=5",
+      "fetchedAt": "2026-12-27T06:33:25.068092+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epskwry7ex",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第67話「凶弾」",
+      "link": "https://tver.jp/episodes/epskwry7ex",
+      "pubDate": "2026-12-27T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epskwry7ex.jpg?v=5",
+      "fetchedAt": "2026-12-27T06:33:25.068092+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3354u5ip",
+      "title": "カンテレ - EN-GINE ～時代を動かす者たち～ - #21 株式会社フライヤー",
+      "link": "https://tver.jp/episodes/ep3354u5ip",
+      "pubDate": "2026-12-27T05:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3354u5ip.jpg?v=5",
+      "fetchedAt": "2026-12-27T06:33:25.068092+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep98xe7ovy",
       "title": "フジテレビ - アン・シャーリー - 第13話 素晴らしいことが起こると思うと、あたし想像の翼に乗って飛び上がるの",
