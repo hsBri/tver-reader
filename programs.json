@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26 13:03 JST",
-  "count": 2671,
+  "updatedAt": "2026-12-26 13:33 JST",
+  "count": 2670,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep0l2itjrg",
@@ -26307,17 +26307,6 @@
       "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3whxkgnv",
-      "title": "BSよしもと - 花王名人劇場 - 花王名人劇場#56",
-      "link": "https://tver.jp/episodes/ep3whxkgnv",
-      "pubDate": "2026-12-19T13:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3whxkgnv.jpg?v=5",
-      "fetchedAt": "2026-12-19T17:52:41.170896+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
