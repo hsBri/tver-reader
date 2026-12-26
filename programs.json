@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-27 01:03 JST",
-  "count": 2670,
+  "updatedAt": "2026-12-27 01:33 JST",
+  "count": 2676,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep8r31z1b2",
+      "title": "テレ東 - すっかり　にちようチャップリン - 絶好調ヤッホイ＆都内限定コント!?ザ・マミィ",
+      "link": "https://tver.jp/episodes/ep8r31z1b2",
+      "pubDate": "2026-12-27T01:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8r31z1b2.jpg?v=5",
+      "fetchedAt": "2026-12-27T01:33:25.041955+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3k5xs8ew",
+      "title": "福島中央テレビ - 二畳半レコード - イケメンスター3人集結！Not Found成田が先輩2人に真剣相談（#776）",
+      "link": "https://tver.jp/episodes/ep3k5xs8ew",
+      "pubDate": "2026-12-27T01:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3k5xs8ew.jpg?v=5",
+      "fetchedAt": "2026-12-27T01:33:25.041955+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr8qqfa9q",
+      "title": "ABCテレビ - 音バナ♪ついつい - 1時間SP！！ 初の外ロケ新企画も！　miwa & ふみの 女性シンガーソングライターSP",
+      "link": "https://tver.jp/episodes/epr8qqfa9q",
+      "pubDate": "2026-12-27T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr8qqfa9q.jpg?v=5",
+      "fetchedAt": "2026-12-27T01:33:25.041955+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd223ffj2",
+      "title": "東海テレビ - ようこそ運ダーランド2026～今年イチの強運は誰だ？～ - 今年イチの強運は誰だ？",
+      "link": "https://tver.jp/episodes/epd223ffj2",
+      "pubDate": "2026-12-27T00:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd223ffj2.jpg?v=5",
+      "fetchedAt": "2026-12-27T01:33:25.041955+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppwanepkn",
+      "title": "読売テレビ - あすリート - アメリカンフットボール応援企画＆関西スポーツニュース",
+      "link": "https://tver.jp/episodes/eppwanepkn",
+      "pubDate": "2026-12-27T00:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppwanepkn.jpg?v=5",
+      "fetchedAt": "2026-12-27T01:33:25.041955+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep36zenx7v",
       "title": "テレ東 - RACING LABO　SUPER GT ＋ KYOJO - スーパーカー頂上決戦！ジャパンカップ",
@@ -627,6 +682,39 @@
       "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6pqc6mzu",
+      "title": "BSよしもと - 思考実験～30分でちょっと賢くなるテレビ～ - 思考実験～30分でちょっと賢くなるテレビ～#11",
+      "link": "https://tver.jp/episodes/ep6pqc6mzu",
+      "pubDate": "2026-12-27T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6pqc6mzu.jpg?v=5",
+      "fetchedAt": "2026-12-27T01:33:25.041955+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb225awo4",
+      "title": "読売テレビ - しんごの🌱 - ついに決着！大阪ｖｓ熊本　美味しそうに食べる人",
+      "link": "https://tver.jp/episodes/epb225awo4",
+      "pubDate": "2026-12-26T23:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb225awo4.jpg?v=5",
+      "fetchedAt": "2026-12-27T01:33:25.041955+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwndyhfch",
+      "title": "日テレ - サクサクヒムヒム☆推しの降る夜☆ - 【ヨコヨコヒムヒムやりたい！？】もっと売れたい横山が佐久間にお祈り？2027年に行くべき最強開運スポット！",
+      "link": "https://tver.jp/episodes/epwndyhfch",
+      "pubDate": "2026-12-26T23:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwndyhfch.jpg?v=5",
+      "fetchedAt": "2026-12-27T01:33:25.041955+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -26801,28 +26889,6 @@
       "fetchedAt": "2026-12-20T07:25:49.055461+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplluqf3az",
-      "title": "TBS - BREAK～一流が迫る、アスリートの真実～ - 三浦龍司×齋藤みう",
-      "link": "https://tver.jp/episodes/eplluqf3az",
-      "pubDate": "2026-12-20T01:28:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplluqf3az.jpg?v=5",
-      "fetchedAt": "2026-12-20T07:25:49.055461+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epksxh69qd",
-      "title": "福島中央テレビ - 二畳半レコード - 中テレ祭り「福島のイケメンスター3人登場！」感動のフィナーレ「謝音祭」（#775）",
-      "link": "https://tver.jp/episodes/epksxh69qd",
-      "pubDate": "2026-12-20T01:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epksxh69qd.jpg?v=5",
-      "fetchedAt": "2026-12-20T07:25:49.055461+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
