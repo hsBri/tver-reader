@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-27 08:03 JST",
-  "count": 2584,
+  "updatedAt": "2026-12-27 08:33 JST",
+  "count": 2585,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ept7o2b5uo",
+      "title": "テレビ朝日 - コウペンちゃん - #90「除夜の鐘」",
+      "link": "https://tver.jp/episodes/ept7o2b5uo",
+      "pubDate": "2026-12-27T08:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept7o2b5uo.jpg?v=5",
+      "fetchedAt": "2026-12-27T08:33:43.609959+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8qg5u23d",
+      "title": "CBCテレビ - 健康カプセル！ゲンキの時間 - 正月太り攻略スペシャル",
+      "link": "https://tver.jp/episodes/ep8qg5u23d",
+      "pubDate": "2026-12-27T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8qg5u23d.jpg?v=5",
+      "fetchedAt": "2026-12-27T08:33:43.609959+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep6s22b7d9",
       "title": "南海放送 - 女子プロ木本若菜の真剣Ｇｏｌｆ！ - 小澤美奈瀬&西山星空 編 Vol.2",
@@ -26250,17 +26272,6 @@
       "fetchedAt": "2026-12-20T11:06:01.166482+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epg0wplogu",
-      "title": "テレ玉 - スギちゃんの旅は浪漫だぜぇ ～沖縄編～ - ＃１１　スギちゃん鳥になる！？石垣島の空中散歩",
-      "link": "https://tver.jp/episodes/epg0wplogu",
-      "pubDate": "2026-12-20T08:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg0wplogu.jpg?v=5",
-      "fetchedAt": "2026-12-20T11:06:01.166482+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
