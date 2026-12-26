@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-27 06:33 JST",
+  "updatedAt": "2026-12-27 07:03 JST",
   "count": 2615,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epj1z4mn0g",
+      "title": "テレビ大阪 - 韓国ドラマ「悪魔判事」 - 第26話",
+      "link": "https://tver.jp/episodes/epj1z4mn0g",
+      "pubDate": "2026-12-27T06:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj1z4mn0g.jpg?v=5",
+      "fetchedAt": "2026-12-27T07:03:24.337518+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epipg9ehwz",
       "title": "日テレ - 日テレアップDate! - 「第105回全国高校サッカー選手権大会」について",
@@ -26496,17 +26507,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplwy7ddhc.jpg?v=5",
       "fetchedAt": "2026-12-20T07:25:49.055461+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epcxg0cx5k",
-      "title": "テレ玉 - 情報番組マチコミ - スペシャルパーソナリティはレジェンド・デビット伊東！＆平田風果",
-      "link": "https://tver.jp/episodes/epcxg0cx5k",
-      "pubDate": "2026-12-20T07:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcxg0cx5k.jpg?v=5",
-      "fetchedAt": "2026-12-20T11:06:01.166482+09:00",
-      "categories": [
-        "news_documentary"
-      ]
     }
   ]
 }
