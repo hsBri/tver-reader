@@ -1,7 +1,106 @@
 {
-  "updatedAt": "2026-12-26 14:03 JST",
-  "count": 2670,
+  "updatedAt": "2026-12-26 14:33 JST",
+  "count": 2679,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep3mne14pn",
+      "title": "テレ東 - テレ東系 旅の日～ローカル路線バス乗り継ぎの旅９時間SP～ - 【第一夜】ローカル路線バス乗り継ぎの旅！総勢15名で挑む550キロSP",
+      "link": "https://tver.jp/episodes/ep3mne14pn",
+      "pubDate": "2026-12-26T14:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3mne14pn.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiphze7sx",
+      "title": "カンテレ - ウラマヨ！ - 2026年に大ヒットした“アレ”の裏側",
+      "link": "https://tver.jp/episodes/epiphze7sx",
+      "pubDate": "2026-12-26T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiphze7sx.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epljz8xu60",
+      "title": "ABCテレビ - 朝だ！生です旅サラダ - 高橋克典は父の故郷、秋田の魅力再発見の旅！「ロコレコ」は山梨県甲府市でオススメ巡り！",
+      "link": "https://tver.jp/episodes/epljz8xu60",
+      "pubDate": "2026-12-26T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epljz8xu60.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe1tu9ozh",
+      "title": "フジテレビ - タカトシ温水の路線バスで！ - 傑作選 三崎まぐろ×甘トロ深谷ねぎ",
+      "link": "https://tver.jp/episodes/epe1tu9ozh",
+      "pubDate": "2026-12-26T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe1tu9ozh.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmb2l9ek0",
+      "title": "BSよしもと - 花王名人劇場 - 花王名人劇場#57",
+      "link": "https://tver.jp/episodes/epmb2l9ek0",
+      "pubDate": "2026-12-26T13:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmb2l9ek0.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5r2rui2x",
+      "title": "ABCテレビ - 獄中捜査～死者の最期を視る男～ - GACKT主題歌初公開！30秒ティザームービー！",
+      "link": "https://tver.jp/episodes/ep5r2rui2x",
+      "pubDate": "2026-12-26T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5r2rui2x.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9x8pbwkm",
+      "title": "テレ玉 - 韓国ドラマ　会いたい～I Miss You～ - #18　第３の事件",
+      "link": "https://tver.jp/episodes/ep9x8pbwkm",
+      "pubDate": "2026-12-26T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9x8pbwkm.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf09wm7qj",
+      "title": "ABCテレビ - 獄中捜査～死者の最期を視る男～ - 【予告】主題歌初解禁！120秒ティザームービー公開！",
+      "link": "https://tver.jp/episodes/epf09wm7qj",
+      "pubDate": "2026-12-26T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf09wm7qj.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep79m3sjvd",
+      "title": "ＢＳテレ東 - NIKKEI NEWS NEXT - 過去最大151兆円予算！財源確保は？▼レア品査定部隊",
+      "link": "https://tver.jp/episodes/ep79m3sjvd",
+      "pubDate": "2026-12-26T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep79m3sjvd.jpg?v=5",
+      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0l2itjrg",
       "title": "読売テレビ - 勝利の法廷式 - CASE8【追憶】連続殺人の再開…妻殺害の容疑を晴らせ！",
