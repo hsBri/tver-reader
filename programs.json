@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-27 05:33 JST",
-  "count": 2609,
+  "updatedAt": "2026-12-27 06:03 JST",
+  "count": 2612,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep98xe7ovy",
+      "title": "フジテレビ - アン・シャーリー - 第13話 素晴らしいことが起こると思うと、あたし想像の翼に乗って飛び上がるの",
+      "link": "https://tver.jp/episodes/ep98xe7ovy",
+      "pubDate": "2026-12-27T05:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep98xe7ovy.jpg?v=5",
+      "fetchedAt": "2026-12-27T06:03:23.750334+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epalp8x9qc",
+      "title": "テレビ愛知 - サイバークライシス - 総集編",
+      "link": "https://tver.jp/episodes/epalp8x9qc",
+      "pubDate": "2026-12-27T04:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epalp8x9qc.jpg?v=5",
+      "fetchedAt": "2026-12-27T06:03:23.750334+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfi9hfxh3",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 第7話「愛なのか執着なのか…」",
+      "link": "https://tver.jp/episodes/epfi9hfxh3",
+      "pubDate": "2026-12-27T04:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfi9hfxh3.jpg?v=5",
+      "fetchedAt": "2026-12-27T06:03:23.750334+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epe1o8jqs8",
       "title": "テレビ大阪 - それでも俺は、妻としたい - 第6話「身も心も寂しいのです」",
