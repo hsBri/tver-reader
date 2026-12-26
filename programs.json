@@ -1,7 +1,150 @@
 {
-  "updatedAt": "2026-12-27 03:33 JST",
-  "count": 2692,
+  "updatedAt": "2026-12-27 04:03 JST",
+  "count": 2705,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epe1o8jqs8",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 第6話「身も心も寂しいのです」",
+      "link": "https://tver.jp/episodes/epe1o8jqs8",
+      "pubDate": "2026-12-27T03:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe1o8jqs8.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzwimkxfw",
+      "title": "日テレ - 読売日本交響楽団　粗品と絶品クラシック - 「指揮：セバスティアン・ヴァイグレ ソプラノ：竹多倫子 メゾ・ソプラノ：藤村実穂子 テノール：伊藤達人 バス：クワンチュル・ユン 合唱：新国立劇場合唱団 合唱指揮：平野桂子 管弦楽：読売日本交響楽団／司会：粗品(霜降り明星)ベートーヴェン作曲 交響曲第9番 ニ短調 作品125〈合唱付き〉」",
+      "link": "https://tver.jp/episodes/epzwimkxfw",
+      "pubDate": "2026-12-27T03:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzwimkxfw.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbatiw42k",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 第5話「妻が浮気…？」",
+      "link": "https://tver.jp/episodes/epbatiw42k",
+      "pubDate": "2026-12-27T03:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbatiw42k.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep99atnm7s",
+      "title": "テレビ朝日 - メダリスト - score08 西の強豪（前）",
+      "link": "https://tver.jp/episodes/ep99atnm7s",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep99atnm7s.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep99o8qdup",
+      "title": "テレビ朝日 - メダリスト - score05 名港杯 初級女子FS（後）",
+      "link": "https://tver.jp/episodes/ep99o8qdup",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep99o8qdup.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeynbqk91",
+      "title": "テレビ朝日 - メダリスト - score10 夜に吠える",
+      "link": "https://tver.jp/episodes/epeynbqk91",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeynbqk91.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfrsy5qjp",
+      "title": "テレビ朝日 - メダリスト - score02 初級バッジテスト",
+      "link": "https://tver.jp/episodes/epfrsy5qjp",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfrsy5qjp.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg04ftpjp",
+      "title": "テレビ朝日 - メダリスト - score04 名港杯 初級女子FS（前）",
+      "link": "https://tver.jp/episodes/epg04ftpjp",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg04ftpjp.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplbinp8lv",
+      "title": "テレビ朝日 - メダリスト - score03 たい焼きとケーキ",
+      "link": "https://tver.jp/episodes/eplbinp8lv",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplbinp8lv.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqeijwmmz",
+      "title": "テレビ朝日 - メダリスト - score09 西の強豪（後）",
+      "link": "https://tver.jp/episodes/epqeijwmmz",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqeijwmmz.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqjwd1j6i",
+      "title": "テレビ朝日 - メダリスト - score07 1級バッジテスト",
+      "link": "https://tver.jp/episodes/epqjwd1j6i",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqjwd1j6i.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptj866sfh",
+      "title": "テレビ朝日 - メダリスト - score13 朝が来る",
+      "link": "https://tver.jp/episodes/eptj866sfh",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptj866sfh.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptulqtzdm",
+      "title": "テレビ朝日 - メダリスト - score06 初戦の夜",
+      "link": "https://tver.jp/episodes/eptulqtzdm",
+      "pubDate": "2026-12-27T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptulqtzdm.jpg?v=5",
+      "fetchedAt": "2026-12-27T04:03:24.187906+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epkmc6g1kt",
       "title": "テレビ大阪 - それでも俺は、妻としたい - 第4話「二人目作戦」",
