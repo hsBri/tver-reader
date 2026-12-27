@@ -1,7 +1,161 @@
 {
-  "updatedAt": "2026-12-27 09:33 JST",
-  "count": 2585,
+  "updatedAt": "2026-12-27 10:03 JST",
+  "count": 2601,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epu2hyy2k3",
+      "title": "BSよしもと - 巡って発見！ぶらり中国周遊紀 シーズン4 - 巡って発見！ぶらり中国周遊紀 シーズン4 #6",
+      "link": "https://tver.jp/episodes/epu2hyy2k3",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu2hyy2k3.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep29jvm3uu",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第1話「子マイスターとお嬢様」",
+      "link": "https://tver.jp/episodes/ep29jvm3uu",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep29jvm3uu.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8glmrqif",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第6話「ワシさんになあれ！」",
+      "link": "https://tver.jp/episodes/ep8glmrqif",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8glmrqif.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9rz9fnvd",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第2話「モダンウサギと走るカメ」",
+      "link": "https://tver.jp/episodes/ep9rz9fnvd",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9rz9fnvd.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf2o3zydo",
+      "title": "テレ東 - ぷにるんず ぷに４ - 第13話『めざせ！おそうじごうかくーるん♪』",
+      "link": "https://tver.jp/episodes/epf2o3zydo",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf2o3zydo.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epibphmtqn",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第3話「正義の黒猫ライダーにゃ」",
+      "link": "https://tver.jp/episodes/epibphmtqn",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epibphmtqn.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj41z7q7k",
+      "title": "フジテレビ - 僕らが選んだベストアドベンチャー - Episode.13 ギルモン誕生！僕の考えたデジモン",
+      "link": "https://tver.jp/episodes/epj41z7q7k",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj41z7q7k.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjbh3qauz",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第16話「マイスの願い」",
+      "link": "https://tver.jp/episodes/epjbh3qauz",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjbh3qauz.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjhy1wjio",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第4話「狼には裏がある」",
+      "link": "https://tver.jp/episodes/epjhy1wjio",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjhy1wjio.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplf49cxom",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第5話「犬が出るか蛇が出るか」",
+      "link": "https://tver.jp/episodes/eplf49cxom",
+      "pubDate": "2026-12-27T09:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplf49cxom.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcxfdm2wj",
+      "title": "テレ東 - ギャビーのドールハウス - 第140話 ネコちゃんお耳のお部屋（前編）",
+      "link": "https://tver.jp/episodes/epcxfdm2wj",
+      "pubDate": "2026-12-27T09:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcxfdm2wj.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph9qhb52t",
+      "title": "テレ東 - トミプラワールド　のりのりタイムズ!! - クイズにちょうせん！のりタイかんしゃさい",
+      "link": "https://tver.jp/episodes/eph9qhb52t",
+      "pubDate": "2026-12-27T09:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph9qhb52t.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epld4m45en",
+      "title": "TOKYO MX - ガラスの仮面 - 第12話　わたしはキャサリン",
+      "link": "https://tver.jp/episodes/epld4m45en",
+      "pubDate": "2026-12-27T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epld4m45en.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxovb7jcl",
+      "title": "ABCテレビ - 名探偵プリキュア！ - 第47話　また逢う日まで",
+      "link": "https://tver.jp/episodes/epxovb7jcl",
+      "pubDate": "2026-12-27T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxovb7jcl.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ephnnn70lc",
       "title": "テレ東 - ポケモンとどこいく！？ - モナキ、なにわ男子が揃って登場！ほんまやで☆",
@@ -11,6 +165,28 @@
       "fetchedAt": "2026-12-27T09:03:26.343471+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epidr2frvm",
+      "title": "テレビ朝日 - よ～い！スターと！トビダスクール - しなこ＆MADAMADA バズ歌謡祭",
+      "link": "https://tver.jp/episodes/epidr2frvm",
+      "pubDate": "2026-12-27T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epidr2frvm.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyuw3rlme",
+      "title": "テレ玉 - スギちゃんの旅は浪漫だぜぇ ～沖縄編～ - ＃１２　生命の宝庫！？石垣島・川平湾の海中探索",
+      "link": "https://tver.jp/episodes/epyuw3rlme",
+      "pubDate": "2026-12-27T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyuw3rlme.jpg?v=5",
+      "fetchedAt": "2026-12-27T10:03:23.494395+09:00",
+      "categories": [
+        "other"
       ]
     },
     {
