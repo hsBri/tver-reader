@@ -1,7 +1,117 @@
 {
-  "updatedAt": "2026-12-27 19:33 JST",
-  "count": 2604,
+  "updatedAt": "2026-12-27 20:03 JST",
+  "count": 2616,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epvqsbkv9v",
+      "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 6輪目",
+      "link": "https://tver.jp/episodes/epvqsbkv9v",
+      "pubDate": "2026-12-27T19:48:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvqsbkv9v.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephq0jqg9x",
+      "title": "テレ玉 - 未来探訪 - いずみかわみほ・森山未唯が総合インフラサービス企業『前田建設』に潜入調査！",
+      "link": "https://tver.jp/episodes/ephq0jqg9x",
+      "pubDate": "2026-12-27T19:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephq0jqg9x.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvjkdhs23",
+      "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 5輪目",
+      "link": "https://tver.jp/episodes/epvjkdhs23",
+      "pubDate": "2026-12-27T19:27:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvjkdhs23.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyu3hxt80",
+      "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 4輪目",
+      "link": "https://tver.jp/episodes/epyu3hxt80",
+      "pubDate": "2026-12-27T19:06:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyu3hxt80.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephwh0iroi",
+      "title": "日テレ - 博士は今日も嫉妬する～人生が楽しくなる最新テクノロジー～ - 落としても割れないたまごケース",
+      "link": "https://tver.jp/episodes/ephwh0iroi",
+      "pubDate": "2026-12-27T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephwh0iroi.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2ctukhmz",
+      "title": "読売テレビ - サタデーLIVE ニュース ジグザグ - 【京成押上線で脱線事故】事故から3日ですべての車両撤去完了…試運転始まる【ニュース ジグザグ】",
+      "link": "https://tver.jp/episodes/ep2ctukhmz",
+      "pubDate": "2026-12-27T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2ctukhmz.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkiacryxh",
+      "title": "読売テレビ - サタデーLIVE ニュース ジグザグ - 独自入手「決定に背いたら“追放”」自民党県議団の誓約書 告発県議が語る変わらぬ姿勢　【ニュース ジグザグ】",
+      "link": "https://tver.jp/episodes/epkiacryxh",
+      "pubDate": "2026-12-27T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkiacryxh.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epktl1gefy",
+      "title": "読売テレビ - サタデーLIVE ニュース ジグザグ - “私的訓練”で陸自隊員死亡　特別防衛監察で新事実…大臣への報告はなぜなかった？【ニュース ジグザグ】",
+      "link": "https://tver.jp/episodes/epktl1gefy",
+      "pubDate": "2026-12-27T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epktl1gefy.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppgt89h4j",
+      "title": "読売テレビ - サタデーLIVE ニュース ジグザグ - 自衛隊員“私的な訓練”で死亡 特別防衛監察で判明した新事実【ニュース ジグザグ】",
+      "link": "https://tver.jp/episodes/eppgt89h4j",
+      "pubDate": "2026-12-27T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppgt89h4j.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8jtanmyt",
+      "title": "テレ東 - 遊☆戯☆王デュエルモンスターズGX 20th Remaster - 第89話 ヘルカイザーＶＳダークネス吹雪",
+      "link": "https://tver.jp/episodes/ep8jtanmyt",
+      "pubDate": "2026-12-27T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8jtanmyt.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epbbtkunn1",
       "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 3輪目",
@@ -33,6 +143,17 @@
       "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4949uoks",
+      "title": "ＢＳテレ東 - 飯尾和樹のずん喫茶 - ＜東京・神保町＞の名店で引き継がれる特製カレーに感動！",
+      "link": "https://tver.jp/episodes/ep4949uoks",
+      "pubDate": "2026-12-27T18:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4949uoks.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -187,6 +308,39 @@
       "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
       "categories": [
         "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgdp6023q",
+      "title": "日テレ - 笑点 - ナイツの爆笑漫才!昇太は「ちいかわ」?立川談志&桂歌丸、貴重な対談映像",
+      "link": "https://tver.jp/episodes/epgdp6023q",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgdp6023q.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsdyp77ik",
+      "title": "読売テレビ - しんごの🌱 - 誰もがご飯をおごりたくなる少年の食べ様",
+      "link": "https://tver.jp/episodes/epsdyp77ik",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsdyp77ik.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephaa3ttz7",
+      "title": "BS10 - 鈴木拓とマルコスの釣りわっしょい！ - #194　スペイン上陸！世界遺産タラゴナやバルセロナを巡り、街の魅力も満喫！-最終話-",
+      "link": "https://tver.jp/episodes/ephaa3ttz7",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephaa3ttz7.jpg?v=5",
+      "fetchedAt": "2026-12-27T20:03:26.184021+09:00",
+      "categories": [
+        "other"
       ]
     },
     {
@@ -26765,28 +26919,6 @@
       "link": "https://tver.jp/episodes/ep645nxg3o",
       "pubDate": "2026-12-20T20:55:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep645nxg3o.jpg?v=5",
-      "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epn1vu1e7h",
-      "title": "ぐんテレ - ガチ歌Ｎｏ．１決定戦 - ついにファイナリスト8名決定！歌の精鋭たちが火花を散らす！",
-      "link": "https://tver.jp/episodes/epn1vu1e7h",
-      "pubDate": "2026-12-20T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn1vu1e7h.jpg?v=5",
-      "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epr027eyci",
-      "title": "BS10 - 中山秀征の有楽町で逢いまSHOW - 豪華共演！工藤夕貴・岩波理恵・岩佐美咲・津吹みゆ",
-      "link": "https://tver.jp/episodes/epr027eyci",
-      "pubDate": "2026-12-20T19:50:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr027eyci.jpg?v=5",
       "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
       "categories": [
         "other"
