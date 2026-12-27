@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-27 14:33 JST",
-  "count": 2643,
+  "updatedAt": "2026-12-27 15:03 JST",
+  "count": 2646,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep350ulixh",
+      "title": "カンテレ - 居残りポロリ - 【TVer限定】収録の裏話やこぼれ話をほぼノーカットでお届け！モグライダーともしげ&カーネーション吉田&ヤッホイ泉&にゃんこスター3助",
+      "link": "https://tver.jp/episodes/ep350ulixh",
+      "pubDate": "2026-12-27T14:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep350ulixh.jpg?v=5",
+      "fetchedAt": "2026-12-27T15:03:26.697300+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm26hfbop",
+      "title": "カンテレ - マルコポロリ！ - 【年末恒例！東野×坂上のお悩み相談ポロリ前編】コント界の新星･ヤッホイの知られざる素顔！見届け人はさらば青春の光！",
+      "link": "https://tver.jp/episodes/epm26hfbop",
+      "pubDate": "2026-12-27T14:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm26hfbop.jpg?v=5",
+      "fetchedAt": "2026-12-27T15:03:26.697300+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epohol6sox",
+      "title": "カンテレ - マルコポロリ！ - 【年末恒例！東野×坂上のお悩み相談ポロリ後編】モグライダーともしげが涙!! カーネーション吉田が激怒!?",
+      "link": "https://tver.jp/episodes/epohol6sox",
+      "pubDate": "2026-12-27T14:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epohol6sox.jpg?v=5",
+      "fetchedAt": "2026-12-27T15:03:26.697300+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6u783pxh",
+      "title": "日テレ - メシドラ　～兼近＆真之介のグルメドライブ～ - 石垣島で2人旅!パラセーリングで大空を舞う!豪華ゲストとの名場面も!",
+      "link": "https://tver.jp/episodes/ep6u783pxh",
+      "pubDate": "2026-12-27T14:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6u783pxh.jpg?v=5",
+      "fetchedAt": "2026-12-27T15:03:26.697300+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgx07aman",
+      "title": "東海テレビ - ダイアン津田のバーディーチャンす～ - 第３回津田チャンピオンシップ　ゴルフ好き芸人と一流アスリートが愛知で頂上決戦！",
+      "link": "https://tver.jp/episodes/epgx07aman",
+      "pubDate": "2026-12-27T14:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgx07aman.jpg?v=5",
+      "fetchedAt": "2026-12-27T15:03:26.697300+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyu1ymwua",
+      "title": "テレビ大阪 - 発見!!食遺産 ＃あなたのレシピ残させてください - 【関西人オススメ！お取り寄せグルメSP】激うま㊙餃子＆新感覚みそ鍋",
+      "link": "https://tver.jp/episodes/epyu1ymwua",
+      "pubDate": "2026-12-27T14:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyu1ymwua.jpg?v=5",
+      "fetchedAt": "2026-12-27T15:03:26.697300+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epv61o00fy",
       "title": "ABCテレビ - 華丸丼と大吉麺 - ゲスト・横澤夏子の思い出の街・亀戸で、3人の上京物語に花が咲く。激戦区の絶品麺か。年内ラストの丼麺が決定！",
@@ -26943,39 +27009,6 @@
       "fetchedAt": "2026-12-20T17:32:36.552071+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eppzhnplki",
-      "title": "BSフジ - プライムニュース - 河野太郎氏が陸自隊員死亡事件そして高市外交を本音で語る",
-      "link": "https://tver.jp/episodes/eppzhnplki",
-      "pubDate": "2026-12-20T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppzhnplki.jpg?v=5",
-      "fetchedAt": "2026-12-20T17:32:36.552071+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epe5riekac",
-      "title": "テレビ大阪 - 関西リーダー列伝　～キーパーソンの成功秘話～ - 鮮度がごちそう！関西限定回転寿司「大起水産」独自戦略と舞台裏",
-      "link": "https://tver.jp/episodes/epe5riekac",
-      "pubDate": "2026-12-20T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe5riekac.jpg?v=5",
-      "fetchedAt": "2026-12-20T17:32:36.552071+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3dgr16w0",
-      "title": "フジテレビ - ザ・ノンフィクション - 人生を生き直す占い師 後編～消えた母を捜して",
-      "link": "https://tver.jp/episodes/ep3dgr16w0",
-      "pubDate": "2026-12-20T14:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3dgr16w0.jpg?v=5",
-      "fetchedAt": "2026-12-20T17:32:36.552071+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
