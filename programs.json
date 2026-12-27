@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-28 05:33 JST",
+  "updatedAt": "2026-12-28 06:03 JST",
   "count": 2515,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep3vwn1rmh",
+      "title": "メ〜テレ - メ～テレシネマ - 英国王のスピーチ【吹替版】",
+      "link": "https://tver.jp/episodes/ep3vwn1rmh",
+      "pubDate": "2026-12-28T05:34:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3vwn1rmh.jpg?v=5",
+      "fetchedAt": "2026-12-28T06:03:33.676665+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epbm2s2flo",
       "title": "テレビ愛知 - キング・オブ・エジプト - 人智を超えた神々の戦いを見届けよ",
@@ -26286,17 +26297,6 @@
       "fetchedAt": "2026-12-21T08:45:06.640416+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1uzr0yct",
-      "title": "MBS - 進撃の巨人 Season 3 - 第55話「白夜」",
-      "link": "https://tver.jp/episodes/ep1uzr0yct",
-      "pubDate": "2026-12-21T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1uzr0yct.jpg?v=5",
-      "fetchedAt": "2026-12-21T08:45:06.640416+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
