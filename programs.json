@@ -1,7 +1,139 @@
 {
-  "updatedAt": "2026-12-28 02:03 JST",
-  "count": 2587,
+  "updatedAt": "2026-12-28 02:33 JST",
+  "count": 2598,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epcdjgyfc7",
+      "title": "日テレ - 高校サッカー選手権大会 - 開幕直前スペシャル!!",
+      "link": "https://tver.jp/episodes/epcdjgyfc7",
+      "pubDate": "2026-12-28T02:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcdjgyfc7.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd3p3o0p5",
+      "title": "MBS - 追放された転生重騎士はゲーム知識で無双する - 第26話「転生重騎士エルマ」",
+      "link": "https://tver.jp/episodes/epd3p3o0p5",
+      "pubDate": "2026-12-28T01:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd3p3o0p5.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epar1nfr5x",
+      "title": "フジテレビ - スパイストラベラー - 第64話 「REBOOT」",
+      "link": "https://tver.jp/episodes/epar1nfr5x",
+      "pubDate": "2026-12-28T01:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epar1nfr5x.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9hx6r6gm",
+      "title": "MBS - かまいたちの知らんけど - 仲良し同期大集合で大はしゃぎの倉敷旅行！M-1は絶対出ろ!?同期へのクレーム大爆発",
+      "link": "https://tver.jp/episodes/ep9hx6r6gm",
+      "pubDate": "2026-12-28T01:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9hx6r6gm.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo45cf7kh",
+      "title": "テレビ朝日 - ボケもツッコミもできる最強芸人　スイッチGP - 【スイッチGP】笑いの祭典 審査員さまぁ～ず＆芸人8名集結!!ボケもツッコミもできる最強芸人は誰だ!?",
+      "link": "https://tver.jp/episodes/epo45cf7kh",
+      "pubDate": "2026-12-28T01:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo45cf7kh.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2p6jkuk1",
+      "title": "tvk - CHALLENGERS - CHALLENGERS",
+      "link": "https://tver.jp/episodes/ep2p6jkuk1",
+      "pubDate": "2026-12-28T01:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2p6jkuk1.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0xkzcix2",
+      "title": "フジテレビ - 突然ですが占ってもいいですか？ - 素顔全バレで大汗！モテ過去＆短気で仲間割れ！？",
+      "link": "https://tver.jp/episodes/ep0xkzcix2",
+      "pubDate": "2026-12-28T01:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0xkzcix2.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9308afou",
+      "title": "日テレ - X秒後の新世界 - お母さん力が高い“占いの母”選手権!浮気を見抜く究極の質問とは",
+      "link": "https://tver.jp/episodes/ep9308afou",
+      "pubDate": "2026-12-28T01:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9308afou.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfknairbh",
+      "title": "BS日テレ - そろそろマリッジしませんか⁉ - そろそろマリッジしませんか⁉ #2",
+      "link": "https://tver.jp/episodes/epfknairbh",
+      "pubDate": "2026-12-28T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfknairbh.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg76r4thd",
+      "title": "BS日テレ - そろそろマリッジしませんか⁉ - そろそろマリッジしませんか⁉ #1",
+      "link": "https://tver.jp/episodes/epg76r4thd",
+      "pubDate": "2026-12-28T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg76r4thd.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epijx41imy",
+      "title": "BSよしもと - ジュニア、伺う - ジュニア、伺う#13",
+      "link": "https://tver.jp/episodes/epijx41imy",
+      "pubDate": "2026-12-28T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epijx41imy.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppejadykf",
+      "title": "TOKYO MX - てつりょー！meet with 鉄道むすめ - 第12話　てつりょー会に、会えたから。",
+      "link": "https://tver.jp/episodes/eppejadykf",
+      "pubDate": "2026-12-28T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppejadykf.jpg?v=5",
+      "fetchedAt": "2026-12-28T02:33:23.434984+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epnewkmhxd",
       "title": "ABCテレビ - 熱闘甲子園 - 熱闘甲子園年末ＳＰ　～語り継がれる伝説　あなたは知っていますか？～",
@@ -26794,17 +26926,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaf6iojim.jpg?v=5",
       "fetchedAt": "2026-12-21T04:28:42.506931+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epn4h9n7m2",
-      "title": "フジテレビ - LYKN ワールドツアー大阪公演 ライブ＆舞台裏 - これがT-POPの最前線！",
-      "link": "https://tver.jp/episodes/epn4h9n7m2",
-      "pubDate": "2026-12-21T02:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn4h9n7m2.jpg?v=5",
-      "fetchedAt": "2026-12-21T04:28:42.506931+09:00",
-      "categories": [
-        "other"
-      ]
     }
   ]
 }
