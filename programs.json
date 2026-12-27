@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-27 08:33 JST",
+  "updatedAt": "2026-12-27 09:03 JST",
   "count": 2585,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ephnnn70lc",
+      "title": "テレ東 - ポケモンとどこいく！？ - モナキ、なにわ男子が揃って登場！ほんまやで☆",
+      "link": "https://tver.jp/episodes/ephnnn70lc",
+      "pubDate": "2026-12-27T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephnnn70lc.jpg?v=5",
+      "fetchedAt": "2026-12-27T09:03:26.343471+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ept7o2b5uo",
       "title": "テレビ朝日 - コウペンちゃん - #90「除夜の鐘」",
@@ -26258,17 +26269,6 @@
       "link": "https://tver.jp/episodes/epjmsjr8vx",
       "pubDate": "2026-12-20T10:30:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjmsjr8vx.jpg?v=5",
-      "fetchedAt": "2026-12-20T11:06:01.166482+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep72kjm458",
-      "title": "ＢＳテレ東 - ゴルフ侍、見参！ - #690 岩本高志プロ vs 小林大輔アマ＠境川カントリー倶楽部",
-      "link": "https://tver.jp/episodes/ep72kjm458",
-      "pubDate": "2026-12-20T09:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep72kjm458.jpg?v=5",
       "fetchedAt": "2026-12-20T11:06:01.166482+09:00",
       "categories": [
         "sports"
