@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27 23:03 JST",
-  "count": 2618,
+  "updatedAt": "2026-12-27 23:33 JST",
+  "count": 2615,
   "items": [
     {
       "id": "https://tver.jp/episodes/epp8avxjdz",
@@ -26911,39 +26911,6 @@
       "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1mgmzlhe",
-      "title": "テレ玉 - ケア探訪記〜福祉の魅力を掘り起こせ！〜 - 採用から教育まで！須田亜香里とパンプキンポテトフライが歯科医院でやりがいの達人に突撃取材！",
-      "link": "https://tver.jp/episodes/ep1mgmzlhe",
-      "pubDate": "2026-12-20T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1mgmzlhe.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1ec5n49a",
-      "title": "日テレ - サムライが見た景色2026 ワールドベースボールクラシックとワールドカップ熱狂の舞台裏 - ワールドベースボールクラシックとワールドカップ熱狂の舞台裏",
-      "link": "https://tver.jp/episodes/ep1ec5n49a",
-      "pubDate": "2026-12-20T23:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1ec5n49a.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2m5yi7x4",
-      "title": "東海テレビ - 凱 KACHIDOKI - 小田凱人×安藤美姫 ぶっちゃけ「パラどう思った？」",
-      "link": "https://tver.jp/episodes/ep2m5yi7x4",
-      "pubDate": "2026-12-20T23:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2m5yi7x4.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
