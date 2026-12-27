@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28 01:03 JST",
-  "count": 2588,
+  "updatedAt": "2026-12-28 01:33 JST",
+  "count": 2587,
   "items": [
     {
       "id": "https://tver.jp/episodes/epnewkmhxd",
@@ -26804,17 +26804,6 @@
       "fetchedAt": "2026-12-21T04:28:42.506931+09:00",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epxpfzl7zb",
-      "title": "広島テレビ - NNNドキュメント - NNNドキュメント'26「20才の自分へ～大切な命を守る～」",
-      "link": "https://tver.jp/episodes/epxpfzl7zb",
-      "pubDate": "2026-12-21T01:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxpfzl7zb.jpg?v=5",
-      "fetchedAt": "2026-12-21T04:28:42.506931+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
