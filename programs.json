@@ -1,7 +1,403 @@
 {
-  "updatedAt": "2026-12-28 00:33 JST",
-  "count": 2551,
+  "updatedAt": "2026-12-28 01:03 JST",
+  "count": 2588,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epnewkmhxd",
+      "title": "ABCテレビ - 熱闘甲子園 - 熱闘甲子園年末ＳＰ　～語り継がれる伝説　あなたは知っていますか？～",
+      "link": "https://tver.jp/episodes/epnewkmhxd",
+      "pubDate": "2026-12-28T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnewkmhxd.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epofc6a2pg",
+      "title": "テレ東 - Snow Man向井とパンサー向井のあなたの１週間、壁にしました - #1 紅白2年連続出場 ＆TEAM登場！結成約半年で紅白出場！iiONDOとは？",
+      "link": "https://tver.jp/episodes/epofc6a2pg",
+      "pubDate": "2026-12-28T00:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epofc6a2pg.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0mtr2cej",
+      "title": "フジテレビ - わたしのお嫁くん - 第8話 今日は俺の彼女やけん・・・博多先輩が本領発揮！？",
+      "link": "https://tver.jp/episodes/ep0mtr2cej",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0mtr2cej.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep10wdfpwc",
+      "title": "フジテレビ - 恋ノチカラ - 第11話 幸せはかならずやってくる！！今夜あなたの上にも",
+      "link": "https://tver.jp/episodes/ep10wdfpwc",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep10wdfpwc.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4146goi6",
+      "title": "フジテレビ - マルモのおきて - 第11話 おきてを守ったからずっと楽しかったよ。マルモありがとう、そしてさようなら",
+      "link": "https://tver.jp/episodes/ep4146goi6",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4146goi6.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5gdlpxcm",
+      "title": "テレビ朝日 - 相棒 season10 - 第14話「悪友」",
+      "link": "https://tver.jp/episodes/ep5gdlpxcm",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5gdlpxcm.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep73f9dtlu",
+      "title": "フジテレビ - PICU 小児集中治療室 - 第11話 命の物語、完結！試される、PICUの意義",
+      "link": "https://tver.jp/episodes/ep73f9dtlu",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep73f9dtlu.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7br1hzb1",
+      "title": "テレビ朝日 - 相棒 season10 - 第16話「宣誓」",
+      "link": "https://tver.jp/episodes/ep7br1hzb1",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7br1hzb1.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8uje29ky",
+      "title": "中京テレビ - 海老だって鯛が釣りたい - 第４話「韓国王子の恋と夢にキュン！」",
+      "link": "https://tver.jp/episodes/ep8uje29ky",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8uje29ky.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epby4w879q",
+      "title": "フジテレビ - 最後の鑑定人 - 第8話 二通の遺言書に隠された真実・・・家族の絆と涙",
+      "link": "https://tver.jp/episodes/epby4w879q",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epby4w879q.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd4da4r1u",
+      "title": "テレビ朝日 - 相棒 season10 - 第17話「陣川、父親になる」",
+      "link": "https://tver.jp/episodes/epd4da4r1u",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd4da4r1u.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdblx13if",
+      "title": "中京テレビ - 海老だって鯛が釣りたい - 最終話「海老子から愛の告白」",
+      "link": "https://tver.jp/episodes/epdblx13if",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdblx13if.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epigvyj7mb",
+      "title": "TBS - シマシマ - Sleep ９ それぞれの決心と突然の別れ",
+      "link": "https://tver.jp/episodes/epigvyj7mb",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epigvyj7mb.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj3z8vu46",
+      "title": "中京テレビ - 海老だって鯛が釣りたい - 第５話「１泊２日、憧れ上司と２人で出張！」",
+      "link": "https://tver.jp/episodes/epj3z8vu46",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj3z8vu46.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj4ji4guy",
+      "title": "フジテレビ - 問題物件 - 第8話 神隠しの部屋",
+      "link": "https://tver.jp/episodes/epj4ji4guy",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj4ji4guy.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm0blxgq8",
+      "title": "テレビ朝日 - 相棒 season10 - 第13話「藍よりも青し」",
+      "link": "https://tver.jp/episodes/epm0blxgq8",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm0blxgq8.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm3n7xvaq",
+      "title": "フジテレビ - 美女か野獣 - 第11話 もう一人じゃない",
+      "link": "https://tver.jp/episodes/epm3n7xvaq",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm3n7xvaq.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmah6vej7",
+      "title": "フジテレビ - いつもふたりで - 第11話 ファースト・キス",
+      "link": "https://tver.jp/episodes/epmah6vej7",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmah6vej7.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epna1y711i",
+      "title": "フジテレビ - 北の国から - 第13話",
+      "link": "https://tver.jp/episodes/epna1y711i",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epna1y711i.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnxdlnfsi",
+      "title": "中京テレビ - 海老だって鯛が釣りたい - 第９話「鯛男から告白された！でも・・・」",
+      "link": "https://tver.jp/episodes/epnxdlnfsi",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnxdlnfsi.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eposv0xfi2",
+      "title": "中京テレビ - 海老だって鯛が釣りたい - 第６話「幼なじみ男子といきなり同居！」",
+      "link": "https://tver.jp/episodes/eposv0xfi2",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eposv0xfi2.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqatar6s1",
+      "title": "テレビ朝日 - 相棒 season10 - 最終回「罪と罰」",
+      "link": "https://tver.jp/episodes/epqatar6s1",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqatar6s1.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqzi5crbb",
+      "title": "テレビ朝日 - 相棒 season10 - 第15話「アンテナ」",
+      "link": "https://tver.jp/episodes/epqzi5crbb",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqzi5crbb.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprtlhhaje",
+      "title": "TBS - この初恋はフィクションです - EP.29",
+      "link": "https://tver.jp/episodes/eprtlhhaje",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprtlhhaje.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsm9g6bom",
+      "title": "テレビ朝日 - 相棒 season10 - 第12話「つきすぎている女」",
+      "link": "https://tver.jp/episodes/epsm9g6bom",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsm9g6bom.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptj6byn9x",
+      "title": "フジテレビ - やまとなでしこ - 第8話 やさしいウソ",
+      "link": "https://tver.jp/episodes/eptj6byn9x",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptj6byn9x.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwmnmbquu",
+      "title": "フジテレビ - 風のガーデン - 第8話 フロックス",
+      "link": "https://tver.jp/episodes/epwmnmbquu",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwmnmbquu.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwr3mj8o4",
+      "title": "フジテレビ - うちの弁護士は手がかかる - 第8話 骨肉の遺産相続争い！バディに迫られる決断とは",
+      "link": "https://tver.jp/episodes/epwr3mj8o4",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwr3mj8o4.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxf5rzy6o",
+      "title": "テレビ朝日 - 相棒 season10 - 第11話「名探偵再登場」",
+      "link": "https://tver.jp/episodes/epxf5rzy6o",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxf5rzy6o.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy854oix7",
+      "title": "フジテレビ - 救命病棟24時（第3シリーズ） - 第11話 命と希望が蘇る街へ！",
+      "link": "https://tver.jp/episodes/epy854oix7",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy854oix7.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyd8wn09k",
+      "title": "フジテレビ - コード・ブルー －ドクターヘリ緊急救命－ - 第8話 避けられぬ決断",
+      "link": "https://tver.jp/episodes/epyd8wn09k",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyd8wn09k.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzy10oekm",
+      "title": "テレビ朝日 - 相棒 season10 - 第18話「守るべきもの」",
+      "link": "https://tver.jp/episodes/epzy10oekm",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzy10oekm.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc29wsdu2",
+      "title": "テレ玉 - それゆけ！大宮セブン - 新たな賞レースが誕生！シェアフルPresents「スキマネタグランプリ」開幕！",
+      "link": "https://tver.jp/episodes/epc29wsdu2",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc29wsdu2.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbm5s6joq",
+      "title": "BS11 - 千歳くんはラムネ瓶のなか（第2クール） - 第24話「太陽の笑顔」",
+      "link": "https://tver.jp/episodes/epbm5s6joq",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbm5s6joq.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep652d215k",
+      "title": "日テレ - 特命リサーチ20XX - 藤原竜也・鈴鹿央士・黒木メイサ・関水渚・池田鉄洋が科学調査",
+      "link": "https://tver.jp/episodes/ep652d215k",
+      "pubDate": "2026-12-27T23:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep652d215k.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep34jzf0bq",
+      "title": "MBS - 情熱大陸 - 今村聖奈（競馬騎手・＃1435）",
+      "link": "https://tver.jp/episodes/ep34jzf0bq",
+      "pubDate": "2026-12-27T23:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep34jzf0bq.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0kv112qs",
       "title": "ABCテレビ - M-1グランプリ2026 アナザーストーリー - 新王者豪快キャプテン完全密着×敗者復活ちゃんぴおんずの逆襲！2組が起こしたM-1史上最大の冬の嵐！",
@@ -25,6 +421,28 @@
       ]
     },
     {
+      "id": "https://tver.jp/episodes/epbmxo6tcg",
+      "title": "テレ玉 - ケア探訪記〜福祉の魅力を掘り起こせ！〜 - 大病を経験しても前向きに！ワークライフバランスの達人に須田亜香里・パンプキンポテトフライが密着！",
+      "link": "https://tver.jp/episodes/epbmxo6tcg",
+      "pubDate": "2026-12-27T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbmxo6tcg.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3v9x0tba",
+      "title": "TOKYO MX - 『BEHIND THE LIGHT 〜チェン・リッキーの今とその先へ〜』 - 『BEHIND THE LIGHT 〜チェン・リッキーの今とその先へ〜』",
+      "link": "https://tver.jp/episodes/ep3v9x0tba",
+      "pubDate": "2026-12-27T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3v9x0tba.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "id": "https://tver.jp/episodes/epc72fh5ce",
       "title": "カンテレ - 中川家と博士のねじねじの世界 - #65　役に立つ！ねじの豆知識",
       "link": "https://tver.jp/episodes/epc72fh5ce",
@@ -33,6 +451,17 @@
       "fetchedAt": "2026-12-28T00:33:26.810704+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeexvbh4r",
+      "title": "フジテレビ - Mr.サンデー - 期限が迫る“31億円”眠れる億万長者を探せ！",
+      "link": "https://tver.jp/episodes/epeexvbh4r",
+      "pubDate": "2026-12-27T23:09:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeexvbh4r.jpg?v=5",
+      "fetchedAt": "2026-12-28T01:03:44.478029+09:00",
+      "categories": [
+        "news_documentary"
       ]
     },
     {
@@ -26386,28 +26815,6 @@
       "fetchedAt": "2026-12-21T04:28:42.506931+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epbawy4px0",
-      "title": "TOKYO MX - てつりょー！meet with 鉄道むすめ - 第11話　やっぱり、カッコいいですね。",
-      "link": "https://tver.jp/episodes/epbawy4px0",
-      "pubDate": "2026-12-21T01:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbawy4px0.jpg?v=5",
-      "fetchedAt": "2026-12-21T04:28:42.506931+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epysozf0fp",
-      "title": "MBS - KICK OFF! KANSAI - 「関西チャレンジカップ ＃50」",
-      "link": "https://tver.jp/episodes/epysozf0fp",
-      "pubDate": "2026-12-21T00:50:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epysozf0fp.jpg?v=5",
-      "fetchedAt": "2026-12-21T04:28:42.506931+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
