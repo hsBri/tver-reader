@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-27 20:33 JST",
+  "updatedAt": "2026-12-27 21:03 JST",
   "count": 2616,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epryrgs6ng",
+      "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 7輪目",
+      "link": "https://tver.jp/episodes/epryrgs6ng",
+      "pubDate": "2026-12-27T20:09:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epryrgs6ng.jpg?v=5",
+      "fetchedAt": "2026-12-27T21:03:24.762329+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9l8mg7b2",
+      "title": "BSよしもと - 営業-1グランプリ - 営業-1グランプリ2026 上半期スペシャル",
+      "link": "https://tver.jp/episodes/ep9l8mg7b2",
+      "pubDate": "2026-12-27T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9l8mg7b2.jpg?v=5",
+      "fetchedAt": "2026-12-27T21:03:24.762329+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epaby1gc28",
+      "title": "BS10 - GOLF JOKER ～ゴルフジョーカー～ - #209　ゴルフジョーカー第29回大会　1回戦第4試合　大竹麻琴VSジョーカー今江敏晃",
+      "link": "https://tver.jp/episodes/epaby1gc28",
+      "pubDate": "2026-12-27T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaby1gc28.jpg?v=5",
+      "fetchedAt": "2026-12-27T21:03:24.762329+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epvqsbkv9v",
       "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 6輪目",
@@ -26889,39 +26922,6 @@
       "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epk4cmebm8",
-      "title": "テレ東 - サタデーナイトＪ - Ｊ１年内最終戦！昨季王者鹿島＆百年構想リーグ覇者神戸＆今季首位ＦＣ東京を徹底解説！",
-      "link": "https://tver.jp/episodes/epk4cmebm8",
-      "pubDate": "2026-12-20T21:00:01+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk4cmebm8.jpg?v=5",
-      "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1oz2abai",
-      "title": "BS10 - GOLF JOKER ～ゴルフジョーカー～ - #208　「ゴルフジョーカー第29回大会」1回戦第3試合　廣岡絵美理VS岸田真衣奈",
-      "link": "https://tver.jp/episodes/ep1oz2abai",
-      "pubDate": "2026-12-20T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1oz2abai.jpg?v=5",
-      "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep645nxg3o",
-      "title": "BSフジ - ぞっこん！-昭和歌謡を愛する者たちの歌マネの競演- - #4",
-      "link": "https://tver.jp/episodes/ep645nxg3o",
-      "pubDate": "2026-12-20T20:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep645nxg3o.jpg?v=5",
-      "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
