@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-27 13:33 JST",
-  "count": 2638,
+  "updatedAt": "2026-12-27 14:03 JST",
+  "count": 2643,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0jed4jqb",
+      "title": "フジテレビ - なりゆき街道旅 - 立川志らく＆春風亭一之輔と柴又の旅！",
+      "link": "https://tver.jp/episodes/ep0jed4jqb",
+      "pubDate": "2026-12-27T13:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0jed4jqb.jpg?v=5",
+      "fetchedAt": "2026-12-27T14:03:26.283713+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxaec5rfc",
+      "title": "読売テレビ - 草彅やすともの うさぎとかめ - ともこ誕生日SP",
+      "link": "https://tver.jp/episodes/epxaec5rfc",
+      "pubDate": "2026-12-27T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxaec5rfc.jpg?v=5",
+      "fetchedAt": "2026-12-27T14:03:26.283713+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1jb96yyp",
+      "title": "ABCテレビ - 新婚さんいらっしゃい！ - 2週連続放送！美術教師の夫と結婚した元教え子の妻「1年後も同じ気持ちなら…」約束の日に出した2人の答えとは",
+      "link": "https://tver.jp/episodes/ep1jb96yyp",
+      "pubDate": "2026-12-27T13:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1jb96yyp.jpg?v=5",
+      "fetchedAt": "2026-12-27T14:03:26.283713+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo18cafm1",
+      "title": "南海放送 - ミズタのレシピ！ - #127　韓国の芸人さんと交流のレシピ",
+      "link": "https://tver.jp/episodes/epo18cafm1",
+      "pubDate": "2026-12-27T13:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo18cafm1.jpg?v=5",
+      "fetchedAt": "2026-12-27T14:03:26.283713+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgzzqvltu",
+      "title": "BS10 - マネして踊って！DANCE TRAIN - #42 特別編！全国のシニアと一緒に踊った人数が多い順に10位からご紹介！",
+      "link": "https://tver.jp/episodes/epgzzqvltu",
+      "pubDate": "2026-12-27T13:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgzzqvltu.jpg?v=5",
+      "fetchedAt": "2026-12-27T14:03:26.283713+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep6odjqgf1",
       "title": "ＡＢＳ秋田放送 - 石川和男のトークサミット　どこまでいっちゃうの～⁉ - 石川和男のトークサミット　どこまでいっちゃうの～⁉",
