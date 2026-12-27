@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-28 06:03 JST",
-  "count": 2515,
+  "updatedAt": "2026-12-28 06:33 JST",
+  "count": 2520,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epa5d22yk2",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【佐伯三貴＠サイパンSP!】百獣の王の天敵・佐伯三貴プロ降臨！武井リベンジなるか⁉",
+      "link": "https://tver.jp/episodes/epa5d22yk2",
+      "pubDate": "2026-12-28T06:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa5d22yk2.jpg?v=5",
+      "fetchedAt": "2026-12-28T06:33:23.561494+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epaseaernk",
+      "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 小泉防衛大臣“アザと集団暴行結びつかず”重大性認識は",
+      "link": "https://tver.jp/episodes/epaseaernk",
+      "pubDate": "2026-12-28T06:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaseaernk.jpg?v=5",
+      "fetchedAt": "2026-12-28T06:33:23.561494+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4wap83j6",
+      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第５９話　祖母の機転",
+      "link": "https://tver.jp/episodes/ep4wap83j6",
+      "pubDate": "2026-12-28T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4wap83j6.jpg?v=5",
+      "fetchedAt": "2026-12-28T06:33:23.561494+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjsou7eu8",
+      "title": "テレ東 - 逆襲シンデレラ〜毒妹のすべてを奪うまで〜 - 「逆襲シンデレラ〜毒妹のすべてを奪うまで〜」記者会見",
+      "link": "https://tver.jp/episodes/epjsou7eu8",
+      "pubDate": "2026-12-28T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjsou7eu8.jpg?v=5",
+      "fetchedAt": "2026-12-28T06:33:23.561494+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps2mnvfgs",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#1",
+      "link": "https://tver.jp/episodes/eps2mnvfgs",
+      "pubDate": "2026-12-28T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps2mnvfgs.jpg?v=5",
+      "fetchedAt": "2026-12-28T06:33:23.561494+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6ao4o292",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第68話「義勇兵」",
+      "link": "https://tver.jp/episodes/ep6ao4o292",
+      "pubDate": "2026-12-28T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6ao4o292.jpg?v=5",
+      "fetchedAt": "2026-12-28T06:33:23.561494+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep3vwn1rmh",
       "title": "メ〜テレ - メ～テレシネマ - 英国王のスピーチ【吹替版】",
@@ -26286,17 +26352,6 @@
       "fetchedAt": "2026-12-21T12:18:08.948369+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epoua1076d",
-      "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 徹底調査　海外視察は必要？　地方議会の主張と実態",
-      "link": "https://tver.jp/episodes/epoua1076d",
-      "pubDate": "2026-12-21T06:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoua1076d.jpg?v=5",
-      "fetchedAt": "2026-12-21T08:45:06.640416+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
