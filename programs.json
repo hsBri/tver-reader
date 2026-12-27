@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27 23:33 JST",
-  "count": 2615,
+  "updatedAt": "2026-12-28 00:03 JST",
+  "count": 2612,
   "items": [
     {
       "id": "https://tver.jp/episodes/epp8avxjdz",
@@ -26879,39 +26879,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephghlkrxb.jpg?v=5",
       "fetchedAt": "2026-12-21T00:23:08.605527+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epibfkgrgp",
-      "title": "広島テレビ - テレビ派増刊号 - 第7回　関西ジュニアのBoys be 角 紳太郎さんが驚きの身体能力を発揮！",
-      "link": "https://tver.jp/episodes/epibfkgrgp",
-      "pubDate": "2026-12-21T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epibfkgrgp.jpg?v=5",
-      "fetchedAt": "2026-12-21T04:28:42.506931+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep65knb040",
-      "title": "MBS - 情熱大陸 - 志田千陽（バドミントン選手・＃1434）",
-      "link": "https://tver.jp/episodes/ep65knb040",
-      "pubDate": "2026-12-21T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep65knb040.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfso2ujjn",
-      "title": "テレ玉 - 高尾奏音と早川博隆のハーモニーカフェ - 【第１９回】今回は「昭和・平成アイドルの名曲」特集！",
-      "link": "https://tver.jp/episodes/epfso2ujjn",
-      "pubDate": "2026-12-20T23:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfso2ujjn.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "other"
-      ]
     }
   ]
 }
