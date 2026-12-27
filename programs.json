@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-28 04:33 JST",
-  "count": 2512,
+  "updatedAt": "2026-12-28 05:03 JST",
+  "count": 2515,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epbm2s2flo",
+      "title": "テレビ愛知 - キング・オブ・エジプト - 人智を超えた神々の戦いを見届けよ",
+      "link": "https://tver.jp/episodes/epbm2s2flo",
+      "pubDate": "2026-12-28T04:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbm2s2flo.jpg?v=5",
+      "fetchedAt": "2026-12-28T05:03:23.911928+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg2a3bfxl",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 最終話「セックス」",
+      "link": "https://tver.jp/episodes/epg2a3bfxl",
+      "pubDate": "2026-12-28T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg2a3bfxl.jpg?v=5",
+      "fetchedAt": "2026-12-28T05:03:23.911928+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkyapg9tx",
+      "title": "BSよしもと - 東野ぶらぶらチーキーズ - 東野ぶらぶらチーキーズ#12",
+      "link": "https://tver.jp/episodes/epkyapg9tx",
+      "pubDate": "2026-12-28T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkyapg9tx.jpg?v=5",
+      "fetchedAt": "2026-12-28T05:03:23.911928+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epgsdy75xg",
       "title": "テレビ大阪 - それでも俺は、妻としたい - 第11話「私って本物のバカなの？」",
