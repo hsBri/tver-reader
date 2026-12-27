@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-27 10:33 JST",
-  "count": 2600,
+  "updatedAt": "2026-12-27 11:03 JST",
+  "count": 2605,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epp0vfuciv",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - ≪天才！≫元女子バレー日本代表・迫田さおりワールド全開！すくっちゃダメよ！「ダウンブロー簡単習得術」(#154)",
+      "link": "https://tver.jp/episodes/epp0vfuciv",
+      "pubDate": "2026-12-27T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp0vfuciv.jpg?v=5",
+      "fetchedAt": "2026-12-27T11:03:25.632301+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgs8awq1i",
+      "title": "BSフジ - 鉄道伝説 - 第198回 「東急世田谷線 ～世田谷名士たちの鉄路～」",
+      "link": "https://tver.jp/episodes/epgs8awq1i",
+      "pubDate": "2026-12-27T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgs8awq1i.jpg?v=5",
+      "fetchedAt": "2026-12-27T11:03:25.632301+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnekgoxgk",
+      "title": "テレビ朝日 - ポップパップポルターズ - 第12話　ダンシングポルターズ",
+      "link": "https://tver.jp/episodes/epnekgoxgk",
+      "pubDate": "2026-12-27T10:05:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnekgoxgk.jpg?v=5",
+      "fetchedAt": "2026-12-27T11:03:25.632301+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephfyx9a59",
+      "title": "テレビ朝日 - くりぃむナンタラ - 加護ちゃんが打ち合わせ中に喫煙!?「裸の王様度チェック」",
+      "link": "https://tver.jp/episodes/ephfyx9a59",
+      "pubDate": "2026-12-27T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephfyx9a59.jpg?v=5",
+      "fetchedAt": "2026-12-27T11:03:25.632301+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa1s72a3a",
+      "title": "テレビ朝日 - 角醒ハンター オメガホーン - 第22話「集え！自由とエゴの町！」",
+      "link": "https://tver.jp/episodes/epa1s72a3a",
+      "pubDate": "2026-12-27T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa1s72a3a.jpg?v=5",
+      "fetchedAt": "2026-12-27T11:03:25.632301+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkv8kctsq",
+      "title": "BSフジ - まいど！ジャーニィ～ - #695「増刊号㉑」井上蒼生が初MC。今年の締めはアンビで耽美！",
+      "link": "https://tver.jp/episodes/epkv8kctsq",
+      "pubDate": "2026-12-27T09:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkv8kctsq.jpg?v=5",
+      "fetchedAt": "2026-12-27T11:03:25.632301+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epu2hyy2k3",
       "title": "BSよしもと - 巡って発見！ぶらり中国周遊紀 シーズン4 - 巡って発見！ぶらり中国周遊紀 シーズン4 #6",
@@ -26427,17 +26493,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep04yusr1d.jpg?v=5",
       "fetchedAt": "2026-12-20T11:06:01.166482+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep16adsxqy",
-      "title": "読売テレビ - グッと！地球便 - グッと！地球便スペシャル　ぐっさんスリランカで宝石探し＆ジュエリー制作！",
-      "link": "https://tver.jp/episodes/ep16adsxqy",
-      "pubDate": "2026-12-20T10:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep16adsxqy.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "news_documentary"
-      ]
     }
   ]
 }
