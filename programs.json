@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-28 08:03 JST",
-  "count": 2520,
+  "updatedAt": "2026-12-28 08:33 JST",
+  "count": 2524,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epv9wbozkp",
+      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第８話　届いた真心",
+      "link": "https://tver.jp/episodes/epv9wbozkp",
+      "pubDate": "2026-12-28T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv9wbozkp.jpg?v=5",
+      "fetchedAt": "2026-12-28T08:33:25.543016+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep60ni6sn3",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#2",
+      "link": "https://tver.jp/episodes/ep60ni6sn3",
+      "pubDate": "2026-12-28T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep60ni6sn3.jpg?v=5",
+      "fetchedAt": "2026-12-28T08:33:25.543016+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5f7qt3b4",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【佐伯三貴＠サイパンSP完結編】佐伯三貴ｖｓ武井壮＆山本茉央ペアのガチンコ対決がついに決着！",
+      "link": "https://tver.jp/episodes/ep5f7qt3b4",
+      "pubDate": "2026-12-28T07:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5f7qt3b4.jpg?v=5",
+      "fetchedAt": "2026-12-28T08:33:25.543016+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdbpkuyak",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【佐伯三貴＠サイパンSP】佐伯三貴ｖｓ武井壮・山本茉央ペアがガチンコ対決！！",
+      "link": "https://tver.jp/episodes/epdbpkuyak",
+      "pubDate": "2026-12-28T06:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdbpkuyak.jpg?v=5",
+      "fetchedAt": "2026-12-28T08:33:25.543016+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj9uktbyq",
+      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第５話",
+      "link": "https://tver.jp/episodes/epj9uktbyq",
+      "pubDate": "2026-12-28T06:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj9uktbyq.jpg?v=5",
+      "fetchedAt": "2026-12-28T08:33:25.543016+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epa5d22yk2",
       "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【佐伯三貴＠サイパンSP!】百獣の王の天敵・佐伯三貴プロ降臨！武井リベンジなるか⁉",
@@ -26342,17 +26397,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epax5dfy7a.jpg?v=5",
       "fetchedAt": "2026-12-21T08:45:06.640416+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epds7z9zfn",
-      "title": "TOKYO MX - NG騎士ラムネ＆40 - 第21話　輝け!守護騎士コンテスト",
-      "link": "https://tver.jp/episodes/epds7z9zfn",
-      "pubDate": "2026-12-21T08:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epds7z9zfn.jpg?v=5",
-      "fetchedAt": "2026-12-21T12:18:08.948369+09:00",
-      "categories": [
-        "anime"
-      ]
     }
   ]
 }
