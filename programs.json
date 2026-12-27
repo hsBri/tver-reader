@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-27 12:33 JST",
-  "count": 2628,
+  "updatedAt": "2026-12-27 13:03 JST",
+  "count": 2635,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep2ph139or",
+      "title": "日テレ - スクール革命！ - 年末恒例!お鍋の会▼背徳鍋&極上シメをかけダーツ争奪",
+      "link": "https://tver.jp/episodes/ep2ph139or",
+      "pubDate": "2026-12-27T12:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2ph139or.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:03:25.855985+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epslsttci2",
+      "title": "読売テレビ - 上沼・高田のクギズケ！ - 年末笑い納め！高田純次＆アントニーが大阪・鶴橋へ▽一発録り歌唱に挑戦！",
+      "link": "https://tver.jp/episodes/epslsttci2",
+      "pubDate": "2026-12-27T12:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epslsttci2.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:03:25.855985+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epbr5d2dbj",
       "title": "読売テレビ - FOGDOG - 第８話「烏合の朱(しゅう)」",
@@ -627,6 +649,61 @@
       "fetchedAt": "2026-12-27T12:33:26.001777+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa196odm4",
+      "title": "あいテレビ - サンデーゴルフ - サンデーゴルフ We Love Golf宣言 目指せ4アンダー！年末SP協力企画！",
+      "link": "https://tver.jp/episodes/epa196odm4",
+      "pubDate": "2026-12-27T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa196odm4.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:03:25.855985+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephrl4xwh3",
+      "title": "RCCテレビ - ファ～！時々バーディ！！今日イチだしちゃお！ - キラ星輝く福山④決着…最終決戦、勝者は！？",
+      "link": "https://tver.jp/episodes/ephrl4xwh3",
+      "pubDate": "2026-12-27T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephrl4xwh3.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:03:25.855985+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr5rhb2w4",
+      "title": "BSよしもと - 若手創作落語の会～よしもと若手噺家による創作落語バトル！～ - 若手創作落語の会～よしもと若手噺家による創作落語バトル！～#13",
+      "link": "https://tver.jp/episodes/epr5rhb2w4",
+      "pubDate": "2026-12-27T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr5rhb2w4.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:03:25.855985+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplg2loxmo",
+      "title": "テレビ朝日 - つながるピックル - みやぞんが関東最大級の大学ピックルボールサークルで青春の体験入部！",
+      "link": "https://tver.jp/episodes/eplg2loxmo",
+      "pubDate": "2026-12-27T11:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplg2loxmo.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:03:25.855985+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzoec4v9o",
+      "title": "中京テレビ - ぐ～たくさん - 番組見たで超お得！！海産物が衝撃価格！野菜詰め放題がワンコイン！？",
+      "link": "https://tver.jp/episodes/epzoec4v9o",
+      "pubDate": "2026-12-27T11:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzoec4v9o.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:03:25.855985+09:00",
+      "categories": [
+        "other"
       ]
     },
     {
