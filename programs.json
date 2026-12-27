@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-27 22:33 JST",
-  "count": 2616,
+  "updatedAt": "2026-12-27 23:03 JST",
+  "count": 2618,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epp8avxjdz",
+      "title": "tvk - クルマでいこう！～ENGINE FOR THE LIFE～ - 2026-2027 日本カー・オブ・ザ・イヤーSP",
+      "link": "https://tver.jp/episodes/epp8avxjdz",
+      "pubDate": "2026-12-27T22:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp8avxjdz.jpg?v=5",
+      "fetchedAt": "2026-12-27T23:03:30.897926+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq4b7wh0p",
+      "title": "BSよしもと - 営業-1グランプリ - 営業-1GP番外編 中川家×サバンナ＋おたけの鉄板トークinもんじゃ竹の子二号店 延長戦",
+      "link": "https://tver.jp/episodes/epq4b7wh0p",
+      "pubDate": "2026-12-27T22:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq4b7wh0p.jpg?v=5",
+      "fetchedAt": "2026-12-27T23:03:30.897926+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm60ryj7y",
+      "title": "テレ玉 - 鈴木福ゴルフはじめました - 南総カントリークラブで、１８ホールラウンドに挑戦した福のナイスプレー集をお届けします！",
+      "link": "https://tver.jp/episodes/epm60ryj7y",
+      "pubDate": "2026-12-27T22:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm60ryj7y.jpg?v=5",
+      "fetchedAt": "2026-12-27T23:03:30.897926+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5hlbtm5b",
       "title": "BSフジ - BARレモン・ハート - 女心と3色ウイスキー",
@@ -26911,17 +26944,6 @@
       "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0dgziwxc",
-      "title": "BS朝日 - 月イチ一茂　日本のミライを考える - #3 ゲスト：岸谷蘭丸",
-      "link": "https://tver.jp/episodes/ep0dgziwxc",
-      "pubDate": "2026-12-20T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0dgziwxc.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
