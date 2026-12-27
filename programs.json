@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-27 16:03 JST",
-  "count": 2646,
+  "updatedAt": "2026-12-27 16:33 JST",
+  "count": 2649,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0ja2vz2g",
+      "title": "テレビ大阪 - やすとものどこいこ！？ - おいでやす小田＆モンエン西森とクレーンゲーム？！",
+      "link": "https://tver.jp/episodes/ep0ja2vz2g",
+      "pubDate": "2026-12-27T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0ja2vz2g.jpg?v=5",
+      "fetchedAt": "2026-12-27T16:33:24.300357+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6i9cav6w",
+      "title": "BS12 トゥエルビ - 中国ドラマ「愛しているのに」 - 第６話　悪者になる覚悟",
+      "link": "https://tver.jp/episodes/ep6i9cav6w",
+      "pubDate": "2026-12-27T15:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6i9cav6w.jpg?v=5",
+      "fetchedAt": "2026-12-27T16:33:24.300357+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epejqgbqjd",
+      "title": "BS12 トゥエルビ - 中国ドラマ「愛しているのに」 - 第５話　暴かれる秘密",
+      "link": "https://tver.jp/episodes/epejqgbqjd",
+      "pubDate": "2026-12-27T15:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epejqgbqjd.jpg?v=5",
+      "fetchedAt": "2026-12-27T16:33:24.300357+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epou8ma2hs",
+      "title": "ＢＳテレ東 - ランナーズサロン - ゆうちゃみが人生初のマラソン大会出場 ハーフマラソン完走に挑戦",
+      "link": "https://tver.jp/episodes/epou8ma2hs",
+      "pubDate": "2026-12-27T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epou8ma2hs.jpg?v=5",
+      "fetchedAt": "2026-12-27T16:33:24.300357+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep350ulixh",
       "title": "カンテレ - 居残りポロリ - 【TVer限定】収録の裏話やこぼれ話をほぼノーカットでお届け！モグライダーともしげ&カーネーション吉田&ヤッホイ泉&にゃんこスター3助",
@@ -26998,17 +27042,6 @@
       "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3ng2a189",
-      "title": "フジテレビ - 全日本フィギュア2026特別編『ミライ、覚醒。』 - ミライ女子編 -Golden Pride-",
-      "link": "https://tver.jp/episodes/ep3ng2a189",
-      "pubDate": "2026-12-20T16:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3ng2a189.jpg?v=5",
-      "fetchedAt": "2026-12-20T17:32:36.552071+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
