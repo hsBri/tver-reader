@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-28 03:03 JST",
-  "count": 2603,
+  "updatedAt": "2026-12-28 03:33 JST",
+  "count": 2605,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eptdegjfp1",
+      "title": "テレビ朝日 - ゲームズ・ボンド - Lienelとティモンディが「Nintendo Switch Sports Resort」で罰ゲームをかけて対決!!",
+      "link": "https://tver.jp/episodes/eptdegjfp1",
+      "pubDate": "2026-12-28T03:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptdegjfp1.jpg?v=5",
+      "fetchedAt": "2026-12-28T03:33:36.198126+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptu7gbpeo",
+      "title": "テレビ大阪 - それでも俺は、妻としたい - 第9話「人は結果を出さなければならないときがある」",
+      "link": "https://tver.jp/episodes/eptu7gbpeo",
+      "pubDate": "2026-12-28T03:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptu7gbpeo.jpg?v=5",
+      "fetchedAt": "2026-12-28T03:33:36.198126+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epl1a66puw",
       "title": "フジテレビ - エンタメサーチバラエティ プレミアの巣窟 - 戸塚純貴、渡邊圭祐から稽古中の不満が爆発！？",
