@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-27 13:03 JST",
-  "count": 2635,
+  "updatedAt": "2026-12-27 13:33 JST",
+  "count": 2638,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep6odjqgf1",
+      "title": "ＡＢＳ秋田放送 - 石川和男のトークサミット　どこまでいっちゃうの～⁉ - 石川和男のトークサミット　どこまでいっちゃうの～⁉",
+      "link": "https://tver.jp/episodes/ep6odjqgf1",
+      "pubDate": "2026-12-27T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6odjqgf1.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:33:26.480291+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgggju165",
+      "title": "KBCテレビ - ぼる部屋 - 1年間頑張ってきた自分にごほうび！ ２０２６年のシメ『ぼる肉』",
+      "link": "https://tver.jp/episodes/epgggju165",
+      "pubDate": "2026-12-27T12:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgggju165.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:33:26.480291+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplyz481sn",
+      "title": "東日本放送 - 宮城まるごと忘年旅 - 宮城まるごと忘年旅",
+      "link": "https://tver.jp/episodes/eplyz481sn",
+      "pubDate": "2026-12-27T12:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplyz481sn.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:33:26.480291+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmym8vxx1",
+      "title": "テレビ大阪 - 日経スペシャル　見直そうニッポン！ - 日経スペシャル　見直そうニッポン！",
+      "link": "https://tver.jp/episodes/epmym8vxx1",
+      "pubDate": "2026-12-27T12:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmym8vxx1.jpg?v=5",
+      "fetchedAt": "2026-12-27T13:33:26.480291+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep2ph139or",
       "title": "日テレ - スクール革命！ - 年末恒例!お鍋の会▼背徳鍋&極上シメをかけダーツ争奪",
@@ -26877,17 +26921,6 @@
       "fetchedAt": "2026-12-20T17:32:36.552071+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epiof8fpbw",
-      "title": "BS10 - マネして踊って！DANCE TRAIN - #41 EXILE TETSUYA&岩谷翔吾が番組史上最高齢！90歳超えシニアと名曲ダンス！",
-      "link": "https://tver.jp/episodes/epiof8fpbw",
-      "pubDate": "2026-12-20T13:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiof8fpbw.jpg?v=5",
-      "fetchedAt": "2026-12-20T17:32:36.552071+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
