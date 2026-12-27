@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-27 22:03 JST",
-  "count": 2613,
+  "updatedAt": "2026-12-27 22:33 JST",
+  "count": 2616,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep5hlbtm5b",
+      "title": "BSフジ - BARレモン・ハート - 女心と3色ウイスキー",
+      "link": "https://tver.jp/episodes/ep5hlbtm5b",
+      "pubDate": "2026-12-27T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5hlbtm5b.jpg?v=5",
+      "fetchedAt": "2026-12-27T22:33:24.577853+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept0efwi1l",
+      "title": "フジテレビ - 突然ですが占ってもいいですか？ - トリオからコンビへ再始動！闇は抜けたのか？",
+      "link": "https://tver.jp/episodes/ept0efwi1l",
+      "pubDate": "2026-12-27T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept0efwi1l.jpg?v=5",
+      "fetchedAt": "2026-12-27T22:33:24.577853+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epur9terul",
+      "title": "日テレ - 世界の果てまでイッテQ！ - 豪華SP!!祭り宮川手越▼アイナ初出演で熱唱▼出川女子会▼オーシャンズ",
+      "link": "https://tver.jp/episodes/epur9terul",
+      "pubDate": "2026-12-27T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epur9terul.jpg?v=5",
+      "fetchedAt": "2026-12-27T22:33:24.577853+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkxaf32y5",
+      "title": "テレ東 - サタデーナイトＪ - レジェンド厳選！前半戦ベストゴール＆アシスト ２０２７年最強運ＪリーガーＢＥＳＴ３発表！",
+      "link": "https://tver.jp/episodes/epkxaf32y5",
+      "pubDate": "2026-12-27T21:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkxaf32y5.jpg?v=5",
+      "fetchedAt": "2026-12-27T22:33:24.577853+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep60f9vhly",
+      "title": "TBS - 坂上&指原のつぶれない店 - 47都道府県で大行列！地元で噂の愛され繁盛店グランプリ",
+      "link": "https://tver.jp/episodes/ep60f9vhly",
+      "pubDate": "2026-12-27T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep60f9vhly.jpg?v=5",
+      "fetchedAt": "2026-12-27T22:33:24.577853+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2sgfzkck",
+      "title": "BS10 - 蛍原徹の真剣ゴルフ部!ホトオープン - 真剣ゴルフ部vs江澤プロの12ホール対決は、いよいよ残り3ホールで勝負が決まる！！",
+      "link": "https://tver.jp/episodes/ep2sgfzkck",
+      "pubDate": "2026-12-27T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2sgfzkck.jpg?v=5",
+      "fetchedAt": "2026-12-27T22:33:24.577853+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epryrgs6ng",
       "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 7輪目",
@@ -26854,39 +26920,6 @@
       "pubDate": "2026-12-20T23:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0dgziwxc.jpg?v=5",
       "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epz1rw3inm",
-      "title": "テレ玉 - 鈴木福ゴルフはじめました - 南総カントリークラブで、福が１８ホールラウンドに挑戦！",
-      "link": "https://tver.jp/episodes/epz1rw3inm",
-      "pubDate": "2026-12-20T22:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz1rw3inm.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9hsg8qzn",
-      "title": "BS10 - 加藤浩次×鈴木おさむのビジネスサバイブ～挑戦者たちの本音会議～ - ナイキスニーカーから2,600万円ポケカ！真贋鑑定までしてくれるフリマサービスの裏側とは？",
-      "link": "https://tver.jp/episodes/ep9hsg8qzn",
-      "pubDate": "2026-12-20T22:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9hsg8qzn.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epqlw2xbzj",
-      "title": "TBS - むしめがね ～真の価値をのぞく～ - 「たわし」を覗く",
-      "link": "https://tver.jp/episodes/epqlw2xbzj",
-      "pubDate": "2026-12-20T22:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqlw2xbzj.jpg?v=5",
-      "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
       "categories": [
         "news_documentary"
       ]
