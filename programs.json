@@ -1,7 +1,117 @@
 {
-  "updatedAt": "2026-12-27 16:33 JST",
-  "count": 2649,
+  "updatedAt": "2026-12-27 17:03 JST",
+  "count": 2658,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eppdsyn1sr",
+      "title": "カンテレ - アンメット　ある脳外科医の日記 - 2027年1月4日続編スタート！前作&1話ミニガイド",
+      "link": "https://tver.jp/episodes/eppdsyn1sr",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppdsyn1sr.jpg?v=5",
+      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epugzhidjy",
+      "title": "TOKYO MX - スケバン刑事Ⅱ少女鉄仮面伝説 - 第31話「サキ失神！秘孔を突かれる」",
+      "link": "https://tver.jp/episodes/epugzhidjy",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epugzhidjy.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3xqw6vgm",
+      "title": "鹿児島テレビ放送 - 参上！もぐもぐ学園 - ～鹿児島グルメ食べ尽くしツアー～",
+      "link": "https://tver.jp/episodes/ep3xqw6vgm",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3xqw6vgm.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9m3ohbwf",
+      "title": "鹿児島テレビ放送 - 参上！もぐもぐ学園 - ～退学になるのは誰だ！？転校生ＳＰ～",
+      "link": "https://tver.jp/episodes/ep9m3ohbwf",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9m3ohbwf.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephai4hifc",
+      "title": "日テレ - 東野・岡村の旅猿 特別版 韓国グルメ食いだおれの旅 - 特別版 韓国グルメ食いだおれの旅",
+      "link": "https://tver.jp/episodes/ephai4hifc",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephai4hifc.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkimjg1x3",
+      "title": "鹿児島テレビ放送 - 参上！もぐもぐ学園 - ～指宿まるごと頂きますツアー～",
+      "link": "https://tver.jp/episodes/epkimjg1x3",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkimjg1x3.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnjf2rr61",
+      "title": "北海道文化放送 - 藤森湯 produced by &sauna - 駅長チャラ男化計画！？",
+      "link": "https://tver.jp/episodes/epnjf2rr61",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnjf2rr61.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp5i2ooal",
+      "title": "鹿児島テレビ放送 - 参上！もぐもぐ学園 - ～鹿児島が誇る日本一の○○を学べ！～",
+      "link": "https://tver.jp/episodes/epp5i2ooal",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp5i2ooal.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyv29oaur",
+      "title": "鹿児島テレビ放送 - 参上！もぐもぐ学園 - もう一度食べたい！鹿児島グルメBEST5",
+      "link": "https://tver.jp/episodes/epyv29oaur",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyv29oaur.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epts9bo4ht",
+      "title": "STV札幌テレビ放送 - GO！GO！ファイターズ年末総決算！～レジェンドも00年世代も大集合SP～ - GO！GO！ファイターズ年末総決算！～レジェンドも00年世代も大集合SP～",
+      "link": "https://tver.jp/episodes/epts9bo4ht",
+      "pubDate": "2026-12-27T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epts9bo4ht.jpg?v=5",
+      "fetchedAt": "2026-12-27T17:03:23.035240+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0ja2vz2g",
       "title": "テレビ大阪 - やすとものどこいこ！？ - おいでやす小田＆モンエン西森とクレーンゲーム？！",
@@ -11055,17 +11165,6 @@
       "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eppdsyn1sr",
-      "title": "カンテレ - アンメット　ある脳外科医の日記 - 2027年1月4日続編スタート！前作&1話ミニガイド",
-      "link": "https://tver.jp/episodes/eppdsyn1sr",
-      "pubDate": "2026-12-25T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppdsyn1sr.jpg?v=5",
-      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
-      "categories": [
-        "drama"
       ]
     },
     {
