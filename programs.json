@@ -1,7 +1,150 @@
 {
-  "updatedAt": "2026-12-27 18:33 JST",
-  "count": 2580,
+  "updatedAt": "2026-12-27 19:03 JST",
+  "count": 2592,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epbbtkunn1",
+      "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 3輪目",
+      "link": "https://tver.jp/episodes/epbbtkunn1",
+      "pubDate": "2026-12-27T18:44:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbbtkunn1.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5cn7qufz",
+      "title": "フジテレビ - ちびまる子ちゃん - 第1562話 『家庭内クリスマス』の巻／『年越しまるちゃん』の巻",
+      "link": "https://tver.jp/episodes/ep5cn7qufz",
+      "pubDate": "2026-12-27T18:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5cn7qufz.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4rszs0ql",
+      "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 2輪目",
+      "link": "https://tver.jp/episodes/ep4rszs0ql",
+      "pubDate": "2026-12-27T18:23:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4rszs0ql.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep93f2udt5",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 1回戦ハイライト AICJ(広島) vs 青山(三重)",
+      "link": "https://tver.jp/episodes/ep93f2udt5",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep93f2udt5.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe95t2e9s",
+      "title": "テレビ朝日 - 熱冬！高校バスケ デイリーハイライト～SoftBank ウインターカップ2026～ - 大会第4日",
+      "link": "https://tver.jp/episodes/epe95t2e9s",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe95t2e9s.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjisodcsl",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 1回戦ハイライト 日本航空(山梨) vs 京都精華(京都)",
+      "link": "https://tver.jp/episodes/epjisodcsl",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjisodcsl.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk3bew2tx",
+      "title": "BS11 - 飯島茜のアカネ式！大学女子ゴルフ部 - 第39回「グリーン周りのアプローチ」",
+      "link": "https://tver.jp/episodes/epk3bew2tx",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk3bew2tx.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp4kmm2ml",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 1回戦ハイライト 神埼(佐賀) vs 帝京長岡(新潟)",
+      "link": "https://tver.jp/episodes/epp4kmm2ml",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp4kmm2ml.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw2uwoiyy",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 1回戦 涙のロッカールーム",
+      "link": "https://tver.jp/episodes/epw2uwoiyy",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw2uwoiyy.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx5yux96l",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 1回戦ハイライト 愛媛合同(愛媛) vs 山形明正(山形)",
+      "link": "https://tver.jp/episodes/epx5yux96l",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx5yux96l.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep46xq7i47",
+      "title": "読売テレビ - そこまで言って委員会NP - 有名アスリートが激論！今年のスポーツ総決算SP",
+      "link": "https://tver.jp/episodes/ep46xq7i47",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep46xq7i47.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0jk8kudq",
+      "title": "TOKYO MX - TVアニメ『スピリットサークル』 - 1輪目",
+      "link": "https://tver.jp/episodes/ep0jk8kudq",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0jk8kudq.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk4z35w5q",
+      "title": "ＡＢＳ秋田放送 - 秋田のクマ対策10年の記録～教訓と未来への備え～ - 秋田のクマ対策10年の記録～教訓と未来への備え～",
+      "link": "https://tver.jp/episodes/epk4z35w5q",
+      "pubDate": "2026-12-27T17:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk4z35w5q.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep1x1juioh",
       "title": "読売テレビ - 結界師 - 第45話 黒芒楼の人柱",
@@ -26512,17 +26655,6 @@
       "link": "https://tver.jp/episodes/epachf73yq",
       "pubDate": "2026-12-20T19:30:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epachf73yq.jpg?v=5",
-      "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epxlz9xt9k",
-      "title": "BS11 - 沖縄探訪ありんくりん - #33「沖縄の名産品・海ぶどうの養殖秘話と美味しい食べ方をご紹介!!」",
-      "link": "https://tver.jp/episodes/epxlz9xt9k",
-      "pubDate": "2026-12-20T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxlz9xt9k.jpg?v=5",
       "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
       "categories": [
         "other"
