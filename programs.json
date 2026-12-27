@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27 19:03 JST",
-  "count": 2592,
+  "updatedAt": "2026-12-27 19:33 JST",
+  "count": 2604,
   "items": [
     {
       "id": "https://tver.jp/episodes/epbbtkunn1",
@@ -33,6 +33,50 @@
       "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3saodmzn",
+      "title": "読売テレビ - DQNの星に嫁ぎました - #15",
+      "link": "https://tver.jp/episodes/ep3saodmzn",
+      "pubDate": "2026-12-27T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3saodmzn.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6e2h36i8",
+      "title": "読売テレビ - 復讐相手がすでに不幸のどん底なんですが！ - #6「厄災の来訪」POV：ヨウコ＆ヒロシ",
+      "link": "https://tver.jp/episodes/ep6e2h36i8",
+      "pubDate": "2026-12-27T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6e2h36i8.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf5p2utfw",
+      "title": "読売テレビ - 復讐相手がすでに不幸のどん底なんですが！ - 【スマホ用】#6「厄災の来訪」POV：ヨウコ＆ヒロシ",
+      "link": "https://tver.jp/episodes/epf5p2utfw",
+      "pubDate": "2026-12-27T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf5p2utfw.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptc4h80wa",
+      "title": "読売テレビ - DQNの星に嫁ぎました - 【スマホ用】#15",
+      "link": "https://tver.jp/episodes/eptc4h80wa",
+      "pubDate": "2026-12-27T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptc4h80wa.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
@@ -135,6 +179,72 @@
       ]
     },
     {
+      "id": "https://tver.jp/episodes/epvlwj3s8h",
+      "title": "TBS - Mr.MYSTERY? - 【予告】60秒ロングスポット解禁！柳楽優弥vs大泉洋！1月17日(日)21時スタート！日曜劇場『Mr.MYSTERY?』",
+      "link": "https://tver.jp/episodes/epvlwj3s8h",
+      "pubDate": "2026-12-27T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvlwj3s8h.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep576x46xs",
+      "title": "新潟テレビ21 - にいがたガタ部 - 第１回　ガタ部ファミリー料理王決定戦",
+      "link": "https://tver.jp/episodes/ep576x46xs",
+      "pubDate": "2026-12-27T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep576x46xs.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9mvltbir",
+      "title": "TeNY - ガタオシ！！新潟いかがでＳＨＯＷ！ - 横澤夏子＆銀シャリが新潟を全力満喫！",
+      "link": "https://tver.jp/episodes/ep9mvltbir",
+      "pubDate": "2026-12-27T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9mvltbir.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcu5gp9od",
+      "title": "愛媛朝日テレビ - 寝耳にたくろう～僕らは何も知りません！～ - 怒涛の２０２６年をしっかり振り返っておこう",
+      "link": "https://tver.jp/episodes/epcu5gp9od",
+      "pubDate": "2026-12-27T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcu5gp9od.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgoe4rtjq",
+      "title": "高知放送 - 1万円で、高知をくらう - 1万円で、高知をくらう",
+      "link": "https://tver.jp/episodes/epgoe4rtjq",
+      "pubDate": "2026-12-27T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgoe4rtjq.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk7u0j35w",
+      "title": "読売テレビ - 大阪ほんわかテレビ - NON STYLEのNON SCHOOL,NON LIFE！",
+      "link": "https://tver.jp/episodes/epk7u0j35w",
+      "pubDate": "2026-12-27T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk7u0j35w.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
       "id": "https://tver.jp/episodes/epk4z35w5q",
       "title": "ＡＢＳ秋田放送 - 秋田のクマ対策10年の記録～教訓と未来への備え～ - 秋田のクマ対策10年の記録～教訓と未来への備え～",
       "link": "https://tver.jp/episodes/epk4z35w5q",
@@ -143,6 +253,39 @@
       "fetchedAt": "2026-12-27T19:03:25.869759+09:00",
       "categories": [
         "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbmytxz8r",
+      "title": "フジテレビ - 仮想サスペンス劇場 - もし温泉で殺人が起きたら・・・「もしも」の世界",
+      "link": "https://tver.jp/episodes/epbmytxz8r",
+      "pubDate": "2026-12-27T17:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbmytxz8r.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph8yv8k5l",
+      "title": "メ〜テレ - 超町人！チョコレートサムネット - チョコプラ 2027年の抱負を大絶叫！",
+      "link": "https://tver.jp/episodes/eph8yv8k5l",
+      "pubDate": "2026-12-27T17:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph8yv8k5l.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptgqm6kwv",
+      "title": "abn長野朝日放送 - 藤森慎吾の信州観光協会 - 【60分倍盛りSP】オリエンタルラジオの茅野市PR完結編！インパクト抜群ラーメンに名物パフェ頬張り語る未来予想図！藤森とっておきスポットに10年前の秘蔵映像も",
+      "link": "https://tver.jp/episodes/eptgqm6kwv",
+      "pubDate": "2026-12-27T17:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptgqm6kwv.jpg?v=5",
+      "fetchedAt": "2026-12-27T19:33:27.737395+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -26644,17 +26787,6 @@
       "link": "https://tver.jp/episodes/epr027eyci",
       "pubDate": "2026-12-20T19:50:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr027eyci.jpg?v=5",
-      "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epachf73yq",
-      "title": "テレ玉 - 入間市誕生60周年スペシャル　昔も、今も、これからも - 入間市誕生60周年スペシャル　昔も、今も、これからも",
-      "link": "https://tver.jp/episodes/epachf73yq",
-      "pubDate": "2026-12-20T19:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epachf73yq.jpg?v=5",
       "fetchedAt": "2026-12-21T00:23:08.605527+09:00",
       "categories": [
         "other"
