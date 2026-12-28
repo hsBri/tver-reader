@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-28 20:03 JST",
-  "count": 2490,
+  "updatedAt": "2026-12-28 20:33 JST",
+  "count": 2494,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep75jh06vp",
+      "title": "テレビ大阪 - 初耳怪談 - 呪われた心霊写真",
+      "link": "https://tver.jp/episodes/ep75jh06vp",
+      "pubDate": "2026-12-28T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep75jh06vp.jpg?v=5",
+      "fetchedAt": "2026-12-28T20:33:24.847560+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epus4jadzr",
+      "title": "BSフジ - クイズ！脳ベルSHOW - 第1684回 年末年始は野球番組づくしSP 内川聖一 高木豊 谷繁元信 野村弘樹 後半戦",
+      "link": "https://tver.jp/episodes/epus4jadzr",
+      "pubDate": "2026-12-28T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epus4jadzr.jpg?v=5",
+      "fetchedAt": "2026-12-28T20:33:24.847560+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps7cy05eq",
+      "title": "ＢＳテレ東 - お宝争奪！頂きゴルフ！２０２６　虎ＶＳ燕ＶＳゲッツ！　トップ女子プロとセ界の名将 - 虎vs燕vsゲッツ！トップ女子プロとセ界の名将が大バトルSP",
+      "link": "https://tver.jp/episodes/eps7cy05eq",
+      "pubDate": "2026-12-28T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps7cy05eq.jpg?v=5",
+      "fetchedAt": "2026-12-28T20:33:24.847560+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc2i9jy9v",
+      "title": "BS10 - 中山秀征の有楽町で逢いまSHOW - 豪華共演！工藤夕貴・岩波理恵・岩佐美咲・津吹みゆ",
+      "link": "https://tver.jp/episodes/epc2i9jy9v",
+      "pubDate": "2026-12-28T19:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc2i9jy9v.jpg?v=5",
+      "fetchedAt": "2026-12-28T20:33:24.847560+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep8bbcxt4e",
       "title": "フジテレビ - ルパンの娘（シーズン1） - 第4話 裏切りのお見合い！？恋敵出現 愛と哀しみの泥棒！！",
@@ -158,7 +202,7 @@
     },
     {
       "id": "https://tver.jp/episodes/epb3i5gd8k",
-      "title": "フジテレビ - みんなのKEIBA - 石渡花菜の勉強部屋【有馬記念・GI】",
+      "title": "フジテレビ - みんなのKEIBA - 【石渡花菜の勉強部屋】有馬記念はクロワデュノールV！秋2戦5着からの復活を細江純子が解説／年度代表馬の決まり方とは？",
       "link": "https://tver.jp/episodes/epb3i5gd8k",
       "pubDate": "2026-12-28T18:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb3i5gd8k.jpg?v=5",
