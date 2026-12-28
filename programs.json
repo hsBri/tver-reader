@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29 07:03 JST",
-  "count": 2447,
+  "updatedAt": "2026-12-29 07:33 JST",
+  "count": 2448,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epl35977hm",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【イ ボミが本気を出した】必見！賞金女王直伝バーディーの狙い方【ゲスト：イ ボミ】(#101)",
+      "link": "https://tver.jp/episodes/epl35977hm",
+      "pubDate": "2026-12-29T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl35977hm.jpg?v=5",
+      "fetchedAt": "2026-12-29T07:33:26.123628+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epamzkqm81",
       "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第６話",
