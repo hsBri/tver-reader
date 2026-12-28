@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-29 01:03 JST",
-  "count": 2460,
+  "updatedAt": "2026-12-29 01:33 JST",
+  "count": 2462,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epmtes6n4e",
+      "title": "TBS - カッコつけたい男たち - カッコつけたい男たち",
+      "link": "https://tver.jp/episodes/epmtes6n4e",
+      "pubDate": "2026-12-29T01:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmtes6n4e.jpg?v=5",
+      "fetchedAt": "2026-12-29T01:33:25.382088+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfsmmp09d",
+      "title": "テレ玉 - テレ玉NEWS CHOICE - ハワイアンズで踊り続ける～東日本大震災から14年～",
+      "link": "https://tver.jp/episodes/epfsmmp09d",
+      "pubDate": "2026-12-29T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfsmmp09d.jpg?v=5",
+      "fetchedAt": "2026-12-29T01:33:25.382088+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuluu31hv",
+      "title": "読売テレビ - The Walls - 閉じ込めサバイバルＴｈｅＷａｌｌｓ▽EBiDANラップ王vsクロちゃん",
+      "link": "https://tver.jp/episodes/epuluu31hv",
+      "pubDate": "2026-12-29T00:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuluu31hv.jpg?v=5",
+      "fetchedAt": "2026-12-29T01:33:25.382088+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epnhkvht31",
       "title": "東海テレビ - 蓮見と仲間とぶらり執筆旅'26　～愛知・蒲郡の旅～ - 愛知・蒲郡で「蓮見と仲間とぶらり執筆旅」",
@@ -26356,17 +26389,6 @@
       "fetchedAt": "2026-12-22T04:33:46.746581+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjo3wa2pr",
-      "title": "テレビ大阪 - オリックス、ちょっといいですか？ - 26シーズン名場面ランキング",
-      "link": "https://tver.jp/episodes/epjo3wa2pr",
-      "pubDate": "2026-12-22T01:05:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjo3wa2pr.jpg?v=5",
-      "fetchedAt": "2026-12-22T04:33:46.746581+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
