@@ -1,7 +1,194 @@
 {
-  "updatedAt": "2026-12-28 18:33 JST",
-  "count": 2501,
+  "updatedAt": "2026-12-28 19:03 JST",
+  "count": 2520,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep4o1lh2uw",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 開幕戦 堀越(東京B) VS 三重(三重)",
+      "link": "https://tver.jp/episodes/ep4o1lh2uw",
+      "pubDate": "2026-12-28T18:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4o1lh2uw.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephbgkds00",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 開幕戦 堀越(東京B) VS 三重(三重)",
+      "link": "https://tver.jp/episodes/ephbgkds00",
+      "pubDate": "2026-12-28T18:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephbgkds00.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4ti71avl",
+      "title": "TBS - ザ・イロモネア - ザ・ゴールドラッシュ〜イロモネアへの道〜",
+      "link": "https://tver.jp/episodes/ep4ti71avl",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4ti71avl.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4wwnrw2o",
+      "title": "BSよしもと - 第一芸人文芸部～俺の推し本～ - しずる純＆アキナ山名＆赤嶺総理ら不朽の神プレゼン5選",
+      "link": "https://tver.jp/episodes/ep4wwnrw2o",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4wwnrw2o.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfgimtciy",
+      "title": "読売テレビ - すもももももも！ピーチCAFE - 人気アーティストが多数出演！年末蔵出し総集編SP",
+      "link": "https://tver.jp/episodes/epfgimtciy",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfgimtciy.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzzlo5y0x",
+      "title": "ABCテレビ - ポツンと一軒家 - ３時間スペシャル！青森県と北海道に佇むポツンと一軒家を探訪！",
+      "link": "https://tver.jp/episodes/epzzlo5y0x",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzzlo5y0x.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4r2iylch",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 2回戦ハイライト 柳ヶ浦(大分) vs 航空石川(石川)",
+      "link": "https://tver.jp/episodes/ep4r2iylch",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4r2iylch.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb3i5gd8k",
+      "title": "フジテレビ - みんなのKEIBA - 石渡花菜の勉強部屋【有馬記念・GI】",
+      "link": "https://tver.jp/episodes/epb3i5gd8k",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb3i5gd8k.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkjvoxnty",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 2回戦ハイライト 星槎国際湘南(神奈川) vs 神戸弘陵(兵庫)",
+      "link": "https://tver.jp/episodes/epkjvoxnty",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkjvoxnty.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp79e7osw",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 2回戦ハイライト 日ノ本学園(兵庫) vs 鹿島学園(茨城)",
+      "link": "https://tver.jp/episodes/epp79e7osw",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp79e7osw.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr57un2iu",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 2回戦ハイライト 十文字(東京) vs 神村学園(鹿児島)",
+      "link": "https://tver.jp/episodes/epr57un2iu",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr57un2iu.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwsmgu2dc",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 2回戦 涙のロッカールーム",
+      "link": "https://tver.jp/episodes/epwsmgu2dc",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwsmgu2dc.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzhwrdrdc",
+      "title": "テレビ朝日 - 熱冬！高校バスケ デイリーハイライト～SoftBank ウインターカップ2026～ - 高校バスケ日本一決定戦 決勝直前SP～SoftBank ウインターカップ2026～",
+      "link": "https://tver.jp/episodes/epzhwrdrdc",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzhwrdrdc.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epku1qlqju",
+      "title": "日テレ - DayDay. - 開運も！絶景も！一度に まだ間に合う オススメ初日の出【ナゼ？ナゼ？】",
+      "link": "https://tver.jp/episodes/epku1qlqju",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epku1qlqju.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuose1wiq",
+      "title": "読売テレビ - そこまで言って委員会NP - 【今だから話せる】リオ五輪で〇〇をお持ち帰り！同じポジションの選手とは仲良くしない！織田信成・福原愛・柿谷曜一朗が明かす現役時代の㊙︎エピソード",
+      "link": "https://tver.jp/episodes/epuose1wiq",
+      "pubDate": "2026-12-28T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuose1wiq.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj3pubq8n",
+      "title": "TVQ九州放送 - 三石琴乃のゾンビランドサガ 新・聖地巡礼ツアー - レジェンド声優・三石琴乃が登場！劇場版『ゾンビランドサガ ゆめぎんがパラダイス』の聖地巡礼ツアー！",
+      "link": "https://tver.jp/episodes/epj3pubq8n",
+      "pubDate": "2026-12-28T17:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj3pubq8n.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep19j2av6x",
+      "title": "フジテレビ - 亀梨和也のごちそうキッチン - ごくせん秘話＆青春アミーゴ！亀梨流ごちそう術",
+      "link": "https://tver.jp/episodes/ep19j2av6x",
+      "pubDate": "2026-12-28T17:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep19j2av6x.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epjdvzzg2i",
       "title": "民間放送43社 - 高校サッカー選手権大会 - 全国大会 開会式",
@@ -190,6 +377,50 @@
       ]
     },
     {
+      "id": "https://tver.jp/episodes/epjg94vos5",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 東京の川の魚ぜんぶ捕る！ 荒川に怪魚",
+      "link": "https://tver.jp/episodes/epjg94vos5",
+      "pubDate": "2026-12-28T17:00:10+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjg94vos5.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8szdt5go",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 幻のお宝カエル祭り！ 江戸川で巨大怪魚出た",
+      "link": "https://tver.jp/episodes/ep8szdt5go",
+      "pubDate": "2026-12-28T17:00:09+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8szdt5go.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcz4he0af",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 無人島に初上陸だ！ 海賊伝説の島にお宝!?",
+      "link": "https://tver.jp/episodes/epcz4he0af",
+      "pubDate": "2026-12-28T17:00:08+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcz4he0af.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epns1g9zvx",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 新プロジェクト始動！ “今ヤバいのは湖だ”全国118湖の魚ぜんぶ捕る",
+      "link": "https://tver.jp/episodes/epns1g9zvx",
+      "pubDate": "2026-12-28T17:00:07+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epns1g9zvx.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
       "id": "https://tver.jp/episodes/epd46x3qmk",
       "title": "テレ東 - 痛ぶる恋の、ようなもの - 第1話 彼女は台風みたいなエイリアン",
       "link": "https://tver.jp/episodes/epd46x3qmk",
@@ -264,6 +495,39 @@
       "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
       "categories": [
         "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7v5p2zw9",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - うどん屋大捜査線！？",
+      "link": "https://tver.jp/episodes/ep7v5p2zw9",
+      "pubDate": "2026-12-28T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7v5p2zw9.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epn04n5su1",
+      "title": "四国放送 - さすらいグルメ旅ゴリシャス - 店主の目利きを活かした絶品刺身「活魚料理 魚榮」編",
+      "link": "https://tver.jp/episodes/epn04n5su1",
+      "pubDate": "2026-12-28T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn04n5su1.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu377mdi5",
+      "title": "テレビ朝日系列中部5局共同制作 - クイズ！お城が残した贈り物 - クイズ！お城が残した贈り物",
+      "link": "https://tver.jp/episodes/epu377mdi5",
+      "pubDate": "2026-12-28T16:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu377mdi5.jpg?v=5",
+      "fetchedAt": "2026-12-28T19:03:25.753025+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -26407,61 +26671,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnasgcinv.jpg?v=5",
       "fetchedAt": "2026-12-21T19:03:31.976648+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epyhwk9zaf",
-      "title": "テレ玉 - 怪盗セイント・テール - 中華の鉄人を盗め！",
-      "link": "https://tver.jp/episodes/epyhwk9zaf",
-      "pubDate": "2026-12-21T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyhwk9zaf.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwd71ihtp",
-      "title": "BS日テレ - 深層NEWS - “私的訓練”で自衛官死亡　小泉氏 文民統制に課題は",
-      "link": "https://tver.jp/episodes/epwd71ihtp",
-      "pubDate": "2026-12-21T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwd71ihtp.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvl2kmovh",
-      "title": "TBS - TBS NEWS DIG Powered by JNN - 12月都心で積雪なら22年ぶり？【Nスタ】",
-      "link": "https://tver.jp/episodes/epvl2kmovh",
-      "pubDate": "2026-12-21T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvl2kmovh.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjfzunx02",
-      "title": "BS10 - あこがれの絶景クルーズ旅 - 神保悟志夫妻&澤穂希夫妻が豪華客船を満喫！",
-      "link": "https://tver.jp/episodes/epjfzunx02",
-      "pubDate": "2026-12-21T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjfzunx02.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep27bsz587",
-      "title": "フジテレビ - 【しらべてみたら】Live News イット！特集 - 逆ギレ＆言い訳・・・自転車の違反なぜ",
-      "link": "https://tver.jp/episodes/ep27bsz587",
-      "pubDate": "2026-12-21T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep27bsz587.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00",
-      "categories": [
-        "news_documentary"
-      ]
     }
   ]
 }
