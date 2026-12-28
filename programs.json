@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28 14:33 JST",
-  "count": 2488,
+  "updatedAt": "2026-12-28 15:03 JST",
+  "count": 2484,
   "items": [
     {
       "id": "https://tver.jp/episodes/epnoscgc1a",
@@ -26241,50 +26241,6 @@
       "fetchedAt": "2026-12-21T16:56:06.071435+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epu1bjto0d",
-      "title": "ABCテレビ - Music House - ABCテレビ「news おかえり」のテーマソングを担当する”當山みれい”のスペシャルインタビュー！そのほか最新のミュージックビデオをご紹介",
-      "link": "https://tver.jp/episodes/epu1bjto0d",
-      "pubDate": "2026-12-21T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu1bjto0d.jpg?v=5",
-      "fetchedAt": "2026-12-21T16:56:06.071435+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfoccyicc",
-      "title": "ＢＳテレ東 - 日経モープラFT - 37年ぶり「年3回」利上げ　インフレ・景気への影響度",
-      "link": "https://tver.jp/episodes/epfoccyicc",
-      "pubDate": "2026-12-21T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfoccyicc.jpg?v=5",
-      "fetchedAt": "2026-12-21T16:56:06.071435+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epb65g1z9i",
-      "title": "カンテレ - 麒麟川島のクイズdeグランプリ2026　有馬記念を楽しもう！SP - クイズで有馬記念を紹介！競馬愛対決！",
-      "link": "https://tver.jp/episodes/epb65g1z9i",
-      "pubDate": "2026-12-21T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb65g1z9i.jpg?v=5",
-      "fetchedAt": "2026-12-21T16:56:06.071435+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2epoq1bf",
-      "title": "MBS - KICK OFF! KANSAI - ＃185「今年最後のリーグ戦を徹底解説！ガンバ大阪３連勝＆京都サンガ５得点大勝！さらに“シン・サッカー”では全国高校サッカー選手権初出場の奈良県立生駒高校に安田理大が潜入！」",
-      "link": "https://tver.jp/episodes/ep2epoq1bf",
-      "pubDate": "2026-12-21T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2epoq1bf.jpg?v=5",
-      "fetchedAt": "2026-12-21T16:56:06.071435+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
