@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-29 04:03 JST",
-  "count": 2474,
+  "updatedAt": "2026-12-29 04:33 JST",
+  "count": 2476,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epjnhbu5kf",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第1話 たのもしい顔",
+      "link": "https://tver.jp/episodes/epjnhbu5kf",
+      "pubDate": "2026-12-29T04:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjnhbu5kf.jpg?v=5",
+      "fetchedAt": "2026-12-29T04:33:25.386318+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsohaf8n7",
+      "title": "日テレ - ふぉ〜ゆ〜の王道テレビ - ～祝・CDデビュー!イケメンだんべ!大人の贅沢冬休みSP",
+      "link": "https://tver.jp/episodes/epsohaf8n7",
+      "pubDate": "2026-12-29T02:59:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsohaf8n7.jpg?v=5",
+      "fetchedAt": "2026-12-29T04:33:25.386318+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep4lsc2wz1",
       "title": "テレ玉 - おとばん!!! - #58 自虐ネタ禁止！２０２６年の自慢できるエピソードを発表",
