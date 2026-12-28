@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-29 06:33 JST",
-  "count": 2441,
+  "updatedAt": "2026-12-29 07:03 JST",
+  "count": 2447,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epamzkqm81",
+      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第６話",
+      "link": "https://tver.jp/episodes/epamzkqm81",
+      "pubDate": "2026-12-29T06:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epamzkqm81.jpg?v=5",
+      "fetchedAt": "2026-12-29T07:03:24.050491+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxeodjggq",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【イ ボミがやって来た】祝・100回記念SP!これが賞金女王のショットだ【ゲスト：イ ボミ】(#100)",
+      "link": "https://tver.jp/episodes/epxeodjggq",
+      "pubDate": "2026-12-29T06:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxeodjggq.jpg?v=5",
+      "fetchedAt": "2026-12-29T07:03:24.050491+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw2ilpg0h",
+      "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 不正アクセス 年末年始は要注意アナログ回帰の動き",
+      "link": "https://tver.jp/episodes/epw2ilpg0h",
+      "pubDate": "2026-12-29T06:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw2ilpg0h.jpg?v=5",
+      "fetchedAt": "2026-12-29T07:03:24.050491+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8bmxwsvm",
+      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第６０話　遠い過去の記憶",
+      "link": "https://tver.jp/episodes/ep8bmxwsvm",
+      "pubDate": "2026-12-29T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8bmxwsvm.jpg?v=5",
+      "fetchedAt": "2026-12-29T07:03:24.050491+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc307j3s9",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#5",
+      "link": "https://tver.jp/episodes/epc307j3s9",
+      "pubDate": "2026-12-29T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc307j3s9.jpg?v=5",
+      "fetchedAt": "2026-12-29T07:03:24.050491+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjipwi2cx",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第69話「正論」",
+      "link": "https://tver.jp/episodes/epjipwi2cx",
+      "pubDate": "2026-12-29T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjipwi2cx.jpg?v=5",
+      "fetchedAt": "2026-12-29T07:03:24.050491+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep6im4f4j2",
       "title": "BSよしもと - 教科書の外を歩く！ガクテンソク奥田の歴史雑談 - 教科書の外を歩く！ガクテンソク奥田の歴史雑談#1",
