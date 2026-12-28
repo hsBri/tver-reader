@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-29 07:33 JST",
+  "updatedAt": "2026-12-29 08:03 JST",
   "count": 2448,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep6kuk4liu",
+      "title": "TOKYO MX - きっくんのちょい足し！ - 第1回",
+      "link": "https://tver.jp/episodes/ep6kuk4liu",
+      "pubDate": "2026-12-29T07:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6kuk4liu.jpg?v=5",
+      "fetchedAt": "2026-12-29T08:03:24.088339+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfo9j4hq1",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#6",
+      "link": "https://tver.jp/episodes/epfo9j4hq1",
+      "pubDate": "2026-12-29T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfo9j4hq1.jpg?v=5",
+      "fetchedAt": "2026-12-29T08:03:24.088339+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw6tubqw2",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【イ ボミ降臨！永久保存版】イ ボミのスペシャルレッスン！with東ブクロ（さらば青春の光）(#102)",
+      "link": "https://tver.jp/episodes/epw6tubqw2",
+      "pubDate": "2026-12-29T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw6tubqw2.jpg?v=5",
+      "fetchedAt": "2026-12-29T08:03:24.088339+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epl35977hm",
       "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【イ ボミが本気を出した】必見！賞金女王直伝バーディーの狙い方【ゲスト：イ ボミ】(#101)",
@@ -26302,33 +26335,6 @@
       "categories": [
         "anime"
       ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epi53aj8z1",
-      "title": "フジテレビ - ちいかわ - 第144話 パジャマパーティーズ(1)",
-      "link": "https://tver.jp/episodes/epi53aj8z1",
-      "pubDate": "2026-12-22T08:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi53aj8z1.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epsq5obfb9",
-      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第１話",
-      "link": "https://tver.jp/episodes/epsq5obfb9",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsq5obfb9.jpg?v=5",
-      "fetchedAt": "2026-12-22T07:33:43.114013+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/eplrnjth75",
-      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第５５話　第二の悲劇",
-      "link": "https://tver.jp/episodes/eplrnjth75",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplrnjth75.jpg?v=5",
-      "fetchedAt": "2026-12-22T07:33:43.114013+09:00"
     }
   ]
 }
