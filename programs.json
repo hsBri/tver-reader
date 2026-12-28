@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-28 23:33 JST",
-  "count": 2496,
+  "updatedAt": "2026-12-29 00:03 JST",
+  "count": 2488,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep6qg7qg79",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART6（21時05分頃～21時50分頃）",
+      "link": "https://tver.jp/episodes/ep6qg7qg79",
+      "pubDate": "2026-12-28T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6qg7qg79.jpg?v=5",
+      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcff2tg33",
+      "title": "チバテレ - Bybe物語の会いに行くよ！ - バイロマ大忘年会で高級焼肉争奪戦！？",
+      "link": "https://tver.jp/episodes/epcff2tg33",
+      "pubDate": "2026-12-28T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcff2tg33.jpg?v=5",
+      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epro2m34jo",
+      "title": "フジテレビ - けるとめる - 第65回 コソ勉！助っ人外国人の超絶プレー！",
+      "link": "https://tver.jp/episodes/epro2m34jo",
+      "pubDate": "2026-12-28T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epro2m34jo.jpg?v=5",
+      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0n1xk8ef",
+      "title": "TOKYO MX - PSYREN -サイレン- - 第１０話　爆塵者【イクスプロジア】",
+      "link": "https://tver.jp/episodes/ep0n1xk8ef",
+      "pubDate": "2026-12-28T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0n1xk8ef.jpg?v=5",
+      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep1fs93naf",
       "title": "TBS - テレビ×ミセス - 和田アキ子×ミセス★名曲コラボ90分SP",
@@ -26416,138 +26460,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8dhr908y.jpg?v=5",
       "fetchedAt": "2026-12-22T00:33:26.904294+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8u6g3nfn",
-      "title": "テレ東 - 黒岩メダカに私の可愛いが通じない - 第6話 アイツを看病",
-      "link": "https://tver.jp/episodes/ep8u6g3nfn",
-      "pubDate": "2026-12-22T00:00:05+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8u6g3nfn.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmcycjygc",
-      "title": "テレ東 - 黒岩メダカに私の可愛いが通じない - 第5話 アイツとバスケ女子",
-      "link": "https://tver.jp/episodes/epmcycjygc",
-      "pubDate": "2026-12-22T00:00:04+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmcycjygc.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcthoz09z",
-      "title": "テレ東 - 黒岩メダカに私の可愛いが通じない - 第4話 アイツと伝説",
-      "link": "https://tver.jp/episodes/epcthoz09z",
-      "pubDate": "2026-12-22T00:00:03+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcthoz09z.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcjunadet",
-      "title": "テレ東 - 黒岩メダカに私の可愛いが通じない - 第3話 アイツと文化祭",
-      "link": "https://tver.jp/episodes/epcjunadet",
-      "pubDate": "2026-12-22T00:00:02+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcjunadet.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epr4azpw3p",
-      "title": "テレ東 - 黒岩メダカに私の可愛いが通じない - 第2話 アイツと“好き”",
-      "link": "https://tver.jp/episodes/epr4azpw3p",
-      "pubDate": "2026-12-22T00:00:01+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr4azpw3p.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvm9k404u",
-      "title": "テレ東 - 黒岩メダカに私の可愛いが通じない - 第1話 オチないアイツ",
-      "link": "https://tver.jp/episodes/epvm9k404u",
-      "pubDate": "2026-12-22T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvm9k404u.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eps8qedv3x",
-      "title": "MBS - 呪術廻戦 懐玉・玉折／渋谷事変 - 第26話「懐玉－弐－」",
-      "link": "https://tver.jp/episodes/eps8qedv3x",
-      "pubDate": "2026-12-22T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps8qedv3x.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epm0mze4wl",
-      "title": "TOKYO MX - アイドル伝説えり子 - 第1話　悲しみの前奏曲（プレリュード）",
-      "link": "https://tver.jp/episodes/epm0mze4wl",
-      "pubDate": "2026-12-22T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm0mze4wl.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epkrspkn8x",
-      "title": "MBS - 呪術廻戦 懐玉・玉折／渋谷事変 - 第25話「懐玉」",
-      "link": "https://tver.jp/episodes/epkrspkn8x",
-      "pubDate": "2026-12-22T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkrspkn8x.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eph0tviw18",
-      "title": "MBS - 呪術廻戦 懐玉・玉折／渋谷事変 - 第28話「懐玉－肆－」",
-      "link": "https://tver.jp/episodes/eph0tviw18",
-      "pubDate": "2026-12-22T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph0tviw18.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep4fyohubu",
-      "title": "MBS - 呪術廻戦 懐玉・玉折／渋谷事変 - 第29話「玉折」",
-      "link": "https://tver.jp/episodes/ep4fyohubu",
-      "pubDate": "2026-12-22T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4fyohubu.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2elp978e",
-      "title": "MBS - 呪術廻戦 懐玉・玉折／渋谷事変 - 第27話「懐玉－参－」",
-      "link": "https://tver.jp/episodes/ep2elp978e",
-      "pubDate": "2026-12-22T00:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2elp978e.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
     }
   ]
 }
