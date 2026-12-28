@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-28 21:33 JST",
-  "count": 2498,
+  "updatedAt": "2026-12-28 22:03 JST",
+  "count": 2493,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep4ixip142",
+      "title": "TOKYO MX - 魔法のプリンセス ミンキーモモ - 第13話　魔術師と11人の少年",
+      "link": "https://tver.jp/episodes/ep4ixip142",
+      "pubDate": "2026-12-28T21:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4ixip142.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:03:26.002556+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epizc6uwv9",
       "title": "ＢＳテレ東 - 日経スペシャル　わくわくマネー倶楽部　～みんな納得！お金のギモン～ - 「こどもNISA」やった方がいい？",
@@ -26468,72 +26479,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9qwciww3.jpg?v=5",
       "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epy78vhg2y",
-      "title": "BSよしもと - アニメ ふんばるず - アニメ ふんばるず#12",
-      "link": "https://tver.jp/episodes/epy78vhg2y",
-      "pubDate": "2026-12-21T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy78vhg2y.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epp9vo5kah",
-      "title": "MBS - 世界最強の魔女、始めました - 第11話「王都を観光してみた！」",
-      "link": "https://tver.jp/episodes/epp9vo5kah",
-      "pubDate": "2026-12-21T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp9vo5kah.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eph7318rr2",
-      "title": "BS11 - 転生ゴブリンだけど質問ある？ - 第10話「貴族に喧嘩売られてるけど質問ある？」",
-      "link": "https://tver.jp/episodes/eph7318rr2",
-      "pubDate": "2026-12-21T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph7318rr2.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep37ra2saw",
-      "title": "BS10 - ダグアウト!!! - #164　今回のゲストは今江敏晃さんと岡田幸文さんです！",
-      "link": "https://tver.jp/episodes/ep37ra2saw",
-      "pubDate": "2026-12-21T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep37ra2saw.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep50mkt0n7",
-      "title": "MBS - 凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録 - 第11話「水着でダンジョン」",
-      "link": "https://tver.jp/episodes/ep50mkt0n7",
-      "pubDate": "2026-12-21T21:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep50mkt0n7.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1wt6n0gu",
-      "title": "TOKYO MX - バジリスク～甲賀忍法帖～ - 第１１殺 石礫無告",
-      "link": "https://tver.jp/episodes/ep1wt6n0gu",
-      "pubDate": "2026-12-21T21:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1wt6n0gu.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
     }
   ]
 }
