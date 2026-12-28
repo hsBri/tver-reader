@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-28 11:33 JST",
-  "count": 2530,
+  "updatedAt": "2026-12-28 12:03 JST",
+  "count": 2516,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep20rz7b3x",
+      "title": "フジテレビ - サンド・石井のそんなところで戦わなくても！ - スイーツかけ対決！闘病の伊達を支えたコンビ愛",
+      "link": "https://tver.jp/episodes/ep20rz7b3x",
+      "pubDate": "2026-12-28T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep20rz7b3x.jpg?v=5",
+      "fetchedAt": "2026-12-28T12:03:24.494536+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkfnvzzpd",
+      "title": "カンテレ - ますだおかだのどこ住む？トラベル！2026 - 第三弾！松嶋尚美と北海道で“第２の人生”の住処を探す旅へ",
+      "link": "https://tver.jp/episodes/epkfnvzzpd",
+      "pubDate": "2026-12-28T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkfnvzzpd.jpg?v=5",
+      "fetchedAt": "2026-12-28T12:03:24.494536+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep08dmxpda",
       "title": "BSフジ - 【韓国ドラマ】天国の階段 - 第9話",
@@ -26314,182 +26336,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg6k5k3al.jpg?v=5",
       "fetchedAt": "2026-12-21T12:18:08.948369+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epwwnrl40z",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第17節ダイジェスト",
-      "link": "https://tver.jp/episodes/epwwnrl40z",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwwnrl40z.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eputz4sub7",
-      "title": "日テレ - 美味しんぼ - 第25話 ハンバーガーの要素",
-      "link": "https://tver.jp/episodes/eputz4sub7",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eputz4sub7.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epptcvywcc",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第16節ダイジェスト",
-      "link": "https://tver.jp/episodes/epptcvywcc",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epptcvywcc.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplm1t0mlt",
-      "title": "あいテレビ - サンデーゴルフ - サンデーゴルフ We Love Golf宣言 目指せ4アンダー！デカカップでホールインワン！？",
-      "link": "https://tver.jp/episodes/eplm1t0mlt",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplm1t0mlt.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epioro1g8l",
-      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第5話 決死",
-      "link": "https://tver.jp/episodes/epioro1g8l",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epioro1g8l.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epghhhaz89",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第17節ダイジェスト",
-      "link": "https://tver.jp/episodes/epghhhaz89",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epghhhaz89.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epg50cx6wc",
-      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第6話 興亡",
-      "link": "https://tver.jp/episodes/epg50cx6wc",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg50cx6wc.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epft4iwe7d",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第16節ダイジェスト",
-      "link": "https://tver.jp/episodes/epft4iwe7d",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epft4iwe7d.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epefupfril",
-      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第4話 破綻",
-      "link": "https://tver.jp/episodes/epefupfril",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epefupfril.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epdastfv4a",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第18節ダイジェスト",
-      "link": "https://tver.jp/episodes/epdastfv4a",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdastfv4a.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epctbfwj6yn",
-      "title": "日テレ - HUNTER×HUNTER - 第36話　オオキナカリ×ト×チイサナケリ",
-      "link": "https://tver.jp/episodes/epctbfwj6yn",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epctbfwj6yn.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epbudm74wts",
-      "title": "日テレ - HUNTER×HUNTER - 第37話　ジン×ト×ゴン",
-      "link": "https://tver.jp/episodes/epbudm74wts",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbudm74wts.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epbjn7dizt",
-      "title": "RSK山陽放送 - ＳＵＮＤＡＹスマイルＧＯＬＦ - 笑顔で打ち納め！岡山御津CCの苦手ホールに再挑戦！",
-      "link": "https://tver.jp/episodes/epbjn7dizt",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbjn7dizt.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epb35rhdgm",
-      "title": "日テレ - ザ・ファブル - 第20話　24時間…。",
-      "link": "https://tver.jp/episodes/epb35rhdgm",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb35rhdgm.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8k2foaw2",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第18節ダイジェスト",
-      "link": "https://tver.jp/episodes/ep8k2foaw2",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8k2foaw2.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep46gimhhq",
-      "title": "BS11 - FX戦士くるみちゃん - 第十二話「わたしのポジション」",
-      "link": "https://tver.jp/episodes/ep46gimhhq",
-      "pubDate": "2026-12-21T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep46gimhhq.jpg?v=5",
-      "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
-      "categories": [
-        "anime"
-      ]
     }
   ]
 }
