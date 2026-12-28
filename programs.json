@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 06:03 JST",
-  "count": 2442,
+  "updatedAt": "2026-12-29 06:33 JST",
+  "count": 2441,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep6im4f4j2",
@@ -26252,17 +26252,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplrnjth75.jpg?v=5",
       "fetchedAt": "2026-12-22T07:33:43.114013+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/eptmwqs68u",
-      "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 陸自隊員死亡　空白の2カ月半　揺らぐ文民統制",
-      "link": "https://tver.jp/episodes/eptmwqs68u",
-      "pubDate": "2026-12-22T06:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptmwqs68u.jpg?v=5",
-      "fetchedAt": "2026-12-22T07:33:43.114013+09:00",
-      "categories": [
-        "news_documentary"
-      ]
     }
   ]
 }
