@@ -1,7 +1,117 @@
 {
-  "updatedAt": "2026-12-28 22:03 JST",
-  "count": 2493,
+  "updatedAt": "2026-12-28 22:33 JST",
+  "count": 2491,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epi8ezdzx2",
+      "title": "テレ東 - YOUは何しに日本へ？ - 4時間SP！収録中にお宝探し＆吹奏楽部のエモ過ぎる夏",
+      "link": "https://tver.jp/episodes/epi8ezdzx2",
+      "pubDate": "2026-12-28T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi8ezdzx2.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxmdjzgde",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - 花月夜間学校",
+      "link": "https://tver.jp/episodes/epxmdjzgde",
+      "pubDate": "2026-12-28T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxmdjzgde.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjzm9ny6u",
+      "title": "テレ玉 - LIONS CHANNEL - LIONS CHANNEL年末特大号　栗山巧さんスペシャル",
+      "link": "https://tver.jp/episodes/epjzm9ny6u",
+      "pubDate": "2026-12-28T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjzm9ny6u.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppt4e4enf",
+      "title": "BS10 - ダグアウト!!! - #165　今回のゲストは番組常連の成瀬善久さんと今江敏晃さんが登場！",
+      "link": "https://tver.jp/episodes/eppt4e4enf",
+      "pubDate": "2026-12-28T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppt4e4enf.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1libz4t6",
+      "title": "BSよしもと - アニメ ふんばるず - アニメ ふんばるず#13",
+      "link": "https://tver.jp/episodes/ep1libz4t6",
+      "pubDate": "2026-12-28T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1libz4t6.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2rxsik4c",
+      "title": "BS11 - 転生ゴブリンだけど質問ある？ - 第11話「誰もひとりで死なせたくないけど質問ある？」",
+      "link": "https://tver.jp/episodes/ep2rxsik4c",
+      "pubDate": "2026-12-28T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2rxsik4c.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3r50vvig",
+      "title": "MBS - 世界最強の魔女、始めました - 第12話「最終回っぽくまとめてみた！」",
+      "link": "https://tver.jp/episodes/ep3r50vvig",
+      "pubDate": "2026-12-28T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3r50vvig.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf1icvi4z",
+      "title": "MBS - 凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録 - 第12話「冒険家デビュー」",
+      "link": "https://tver.jp/episodes/epf1icvi4z",
+      "pubDate": "2026-12-28T21:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf1icvi4z.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5wzrgb56",
+      "title": "TOKYO MX - バジリスク～甲賀忍法帖～ - 第１２殺 追想幻燈",
+      "link": "https://tver.jp/episodes/ep5wzrgb56",
+      "pubDate": "2026-12-28T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5wzrgb56.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep26fvhigr",
+      "title": "TBS - ザ・イロモネア - ザ・イロモネア2026年末SP",
+      "link": "https://tver.jp/episodes/ep26fvhigr",
+      "pubDate": "2026-12-28T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep26fvhigr.jpg?v=5",
+      "fetchedAt": "2026-12-28T22:33:27.580100+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep4ixip142",
       "title": "TOKYO MX - 魔法のプリンセス ミンキーモモ - 第13話　魔術師と11人の少年",
@@ -26383,102 +26493,6 @@
       "categories": [
         "news_documentary"
       ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epnkshug97",
-      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３２話",
-      "link": "https://tver.jp/episodes/epnkshug97",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnkshug97.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep104q0852",
-      "title": "フジテレビ - ネプリーグ - クリスマスの東京ディズニーリゾートから出題",
-      "link": "https://tver.jp/episodes/ep104q0852",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep104q0852.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8zxf91a8",
-      "title": "日テレ - 有吉ゼミ - ▼ギャル曽根VSモナキ!巨人&SBも!激辛グルメにフワちゃん緊急参戦",
-      "link": "https://tver.jp/episodes/ep8zxf91a8",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8zxf91a8.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epa2wsa0tx",
-      "title": "BSよしもと - ニコイチ出張～社員がカメラ、まわしてみました。～ - ニコイチ出張～社員がカメラ、まわしてみました。～#162",
-      "link": "https://tver.jp/episodes/epa2wsa0tx",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa2wsa0tx.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8hio4b9b",
-      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３１話",
-      "link": "https://tver.jp/episodes/ep8hio4b9b",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8hio4b9b.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epptbkjtlg",
-      "title": "フジテレビ - ぽかぽか - 月曜（3）優勝決定＆牛肉ぴったんこチャレンジ",
-      "link": "https://tver.jp/episodes/epptbkjtlg",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epptbkjtlg.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epjb3qg7pd",
-      "title": "フジテレビ - ぽかぽか - 月曜（2）もぐもぐタイム！おすすめグルメ紹介",
-      "link": "https://tver.jp/episodes/epjb3qg7pd",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjb3qg7pd.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9l9iny3i",
-      "title": "BSフジ - クイズ！脳ベルSHOW - 第1683回 年末年始は野球番組づくしSP 内川聖一 高木豊 谷繁元信 野村弘樹 前半戦",
-      "link": "https://tver.jp/episodes/ep9l9iny3i",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9l9iny3i.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epvk1yd9ng",
-      "title": "BSよしもと - ミキBASE～いいね!で応援～ - ヨネダ2000と仲良くなろう～完結編～#90",
-      "link": "https://tver.jp/episodes/epvk1yd9ng",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvk1yd9ng.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epqavyqzcg",
-      "title": "ABCテレビ - M-1グランプリ 2026 - 決勝戦 全編",
-      "link": "https://tver.jp/episodes/epqavyqzcg",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqavyqzcg.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epnby43oid",
-      "title": "TBS - ラヴィット！ - 【12/21 後半】田辺が伝授！一歩先を楽しめるディズニークリスマス！",
-      "link": "https://tver.jp/episodes/epnby43oid",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnby43oid.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9qwciww3",
-      "title": "TBS - ラヴィット！ - 【12/21 前半】M-1優勝＆準優勝参戦！ピザ大手3社全面協力クイズに上田竜也＆木村昴",
-      "link": "https://tver.jp/episodes/ep9qwciww3",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9qwciww3.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00"
     }
   ]
 }
