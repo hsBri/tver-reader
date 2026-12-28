@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-28 15:33 JST",
-  "count": 2491,
+  "updatedAt": "2026-12-28 16:03 JST",
+  "count": 2494,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0whvxhxk",
+      "title": "テレ東 - いま知っておくべき目の健康新常識 - いま知っておくべき目の健康新常識",
+      "link": "https://tver.jp/episodes/ep0whvxhxk",
+      "pubDate": "2026-12-28T15:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0whvxhxk.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:03:26.922562+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjjgz7zzp",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 【福岡県議会】「これは本当に犯罪ですよね」ハワイ視察中の“ゴルフ代”を「環境調査費」の名目で請求か　公費から支払われた可能性　政治ジャーナリスト青山和弘氏が指摘",
+      "link": "https://tver.jp/episodes/epjjgz7zzp",
+      "pubDate": "2026-12-28T15:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjjgz7zzp.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:03:26.922562+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjp7opy2p",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 約1カ月居座り“横浜サル”が連日出没　カラスを追うとまさかの遭遇　目撃情報相次ぎ「ペシンと叩かれた」中には威嚇される人も",
+      "link": "https://tver.jp/episodes/epjp7opy2p",
+      "pubDate": "2026-12-28T15:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjp7opy2p.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:03:26.922562+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epn1d9p3ch",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 【解説】小泉大臣の会見対応は「自衛隊の全否定…絶対やっちゃいけない」と橋下徹氏　自衛官“私的訓練”死亡　メールの宛先は132件「みんなスルーしていたのも大問題」",
+      "link": "https://tver.jp/episodes/epn1d9p3ch",
+      "pubDate": "2026-12-28T15:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn1d9p3ch.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:03:26.922562+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epplouis3f",
+      "title": "カンテレ - 旬感LIVE とれたてっ！ - 報告メールに“全身に無数のアザ”　小泉防衛大臣「集団暴行と結びつかなかった」「私の判断の問題と言われれば正面から受け止める」国会で追及　“私的訓練”で隊員死亡",
+      "link": "https://tver.jp/episodes/epplouis3f",
+      "pubDate": "2026-12-28T15:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epplouis3f.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:03:26.922562+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9xrhuxew",
+      "title": "BS11 - 韓国ドラマ「復讐の化身 ヨン・スジョン」 - 第53話",
+      "link": "https://tver.jp/episodes/ep9xrhuxew",
+      "pubDate": "2026-12-28T15:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9xrhuxew.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:03:26.922562+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep1zrcw51v",
       "title": "MBS - せやねん！ - #1310「豪快キャプテンの３択散歩＆アキナのハッピー物々交換」",
@@ -26286,39 +26352,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epktvupnjh.jpg?v=5",
       "fetchedAt": "2026-12-21T16:56:06.071435+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/eptjkwpg5t",
-      "title": "フジテレビ - ゆうさんち！from 遊ハち - 第23話 お野菜地雷",
-      "link": "https://tver.jp/episodes/eptjkwpg5t",
-      "pubDate": "2026-12-21T16:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptjkwpg5t.jpg?v=5",
-      "fetchedAt": "2026-12-21T16:56:06.071435+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epg5ygrdla",
-      "title": "MBS - MBSドキュメンタリー 「映像」シリーズ - アイドル人生～それぞれの熱狂交差点～",
-      "link": "https://tver.jp/episodes/epg5ygrdla",
-      "pubDate": "2026-12-21T16:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg5ygrdla.jpg?v=5",
-      "fetchedAt": "2026-12-21T16:56:06.071435+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epzuhlo2rc",
-      "title": "カンテレ - 旬感LIVE とれたてっ！幕末源太 - 歴史旅【京都】#13 龍馬暗殺の舞台･近江屋 現在は…",
-      "link": "https://tver.jp/episodes/epzuhlo2rc",
-      "pubDate": "2026-12-21T15:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzuhlo2rc.jpg?v=5",
-      "fetchedAt": "2026-12-21T16:56:06.071435+09:00",
-      "categories": [
-        "news_documentary"
-      ]
     }
   ]
 }
