@@ -1,7 +1,117 @@
 {
-  "updatedAt": "2026-12-28 23:03 JST",
-  "count": 2489,
+  "updatedAt": "2026-12-28 23:33 JST",
+  "count": 2496,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep1fs93naf",
+      "title": "TBS - テレビ×ミセス - 和田アキ子×ミセス★名曲コラボ90分SP",
+      "link": "https://tver.jp/episodes/ep1fs93naf",
+      "pubDate": "2026-12-28T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1fs93naf.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbom4h3l6",
+      "title": "BSよしもと - 水田信二の注文の多い料理教室 - 2026年納め！水田信二の注文の多い料理教室 かまいたち・モンスターエンジンと初めての公開収録SP",
+      "link": "https://tver.jp/episodes/epbom4h3l6",
+      "pubDate": "2026-12-28T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbom4h3l6.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx8x32ku5",
+      "title": "BS10 - 有村の智慧 - #182　「有村の智慧」初の長崎ロケ！有村智恵と成田美寿々が話題の長崎の新名所を視察＆絶景ゴルフも満喫！後半戦",
+      "link": "https://tver.jp/episodes/epx8x32ku5",
+      "pubDate": "2026-12-28T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx8x32ku5.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epab9vvwog",
+      "title": "ＢＳテレ東 - マネーのまなび - 2027年のNISA戦略！こどもNISAの活用法を徹底解剖",
+      "link": "https://tver.jp/episodes/epab9vvwog",
+      "pubDate": "2026-12-28T22:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epab9vvwog.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi9k8d6mn",
+      "title": "カンテレ - 南田南弁護士は天才肌 - #11 これが私だから",
+      "link": "https://tver.jp/episodes/epi9k8d6mn",
+      "pubDate": "2026-12-28T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi9k8d6mn.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5t4xwrz7",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART5（20時25分頃～21時05分頃）",
+      "link": "https://tver.jp/episodes/ep5t4xwrz7",
+      "pubDate": "2026-12-28T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5t4xwrz7.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep834e810t",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART3（18時55分頃～19時40分頃）",
+      "link": "https://tver.jp/episodes/ep834e810t",
+      "pubDate": "2026-12-28T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep834e810t.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa7xppsk8",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART4（19時40分頃～20時25分頃）",
+      "link": "https://tver.jp/episodes/epa7xppsk8",
+      "pubDate": "2026-12-28T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa7xppsk8.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgh7lugow",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART1（17時30分～18時10分頃）",
+      "link": "https://tver.jp/episodes/epgh7lugow",
+      "pubDate": "2026-12-28T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgh7lugow.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoejrmiqu",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART2（18時10分頃～18時55分頃）",
+      "link": "https://tver.jp/episodes/epoejrmiqu",
+      "pubDate": "2026-12-28T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoejrmiqu.jpg?v=5",
+      "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epi8ezdzx2",
       "title": "テレ東 - YOUは何しに日本へ？ - 4時間SP！収録中にお宝探し＆吹奏楽部のエモ過ぎる夏",
@@ -26437,39 +26547,6 @@
       "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epra6eob5a",
-      "title": "TOKYO MX - PSYREN -サイレン- - 第９話　ドルキ",
-      "link": "https://tver.jp/episodes/epra6eob5a",
-      "pubDate": "2026-12-21T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epra6eob5a.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epi2rarydg",
-      "title": "テレ東 - 夢遺産～Dreams for the future～ - カンロ株式会社 社長・村田哲也",
-      "link": "https://tver.jp/episodes/epi2rarydg",
-      "pubDate": "2026-12-21T23:06:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi2rarydg.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epejo31me2",
-      "title": "テレビ愛知 - ニッポン再生の処方箋 - #4 オフサイトPPAで拓く再エネ社会",
-      "link": "https://tver.jp/episodes/epejo31me2",
-      "pubDate": "2026-12-21T23:06:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epejo31me2.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
