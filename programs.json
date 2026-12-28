@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-28 15:03 JST",
-  "count": 2484,
+  "updatedAt": "2026-12-28 15:33 JST",
+  "count": 2491,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep1zrcw51v",
+      "title": "MBS - せやねん！ - #1310「豪快キャプテンの３択散歩＆アキナのハッピー物々交換」",
+      "link": "https://tver.jp/episodes/ep1zrcw51v",
+      "pubDate": "2026-12-28T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1zrcw51v.jpg?v=5",
+      "fetchedAt": "2026-12-28T15:33:24.309045+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5os03cte",
+      "title": "BSよしもと - 営業-1グランプリ - 営業-1グランプリ2026 総決算スペシャル～営業＆学園祭 出演回数ランキングTOP10～",
+      "link": "https://tver.jp/episodes/ep5os03cte",
+      "pubDate": "2026-12-28T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5os03cte.jpg?v=5",
+      "fetchedAt": "2026-12-28T15:33:24.309045+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp7tfdbdv",
+      "title": "テレビ朝日 - 徹子の部屋 - 〈タモリ〉故郷を後にしたあの頃…“花の都”東京の印象は？",
+      "link": "https://tver.jp/episodes/epp7tfdbdv",
+      "pubDate": "2026-12-28T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp7tfdbdv.jpg?v=5",
+      "fetchedAt": "2026-12-28T15:33:24.309045+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz172t5om",
+      "title": "ABCテレビ - Music House - M-1グランプリ2026予選テーマソング『レガアイハ』を書き下ろした”ORANGE RANGE”スペシャルインタビュー！そのほか最新のミュージックビデオをご紹介",
+      "link": "https://tver.jp/episodes/epz172t5om",
+      "pubDate": "2026-12-28T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz172t5om.jpg?v=5",
+      "fetchedAt": "2026-12-28T15:33:24.309045+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4q3jdz3x",
+      "title": "テレ東 - RACING LABO　SUPER GT ＋ KYOJO - 2026 KYOJO 激闘の記憶",
+      "link": "https://tver.jp/episodes/ep4q3jdz3x",
+      "pubDate": "2026-12-28T14:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4q3jdz3x.jpg?v=5",
+      "fetchedAt": "2026-12-28T15:33:24.309045+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep473vz02x",
+      "title": "テレ玉 - 韓国ドラマ　黒の旋律 - 第６話　隠し子でもいるの？",
+      "link": "https://tver.jp/episodes/ep473vz02x",
+      "pubDate": "2026-12-28T14:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep473vz02x.jpg?v=5",
+      "fetchedAt": "2026-12-28T15:33:24.309045+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epavaklmjw",
+      "title": "テレ東 - 今日もカレーですか？2 - 実在の名店カレーを味わい尽くす青春ドラマ",
+      "link": "https://tver.jp/episodes/epavaklmjw",
+      "pubDate": "2026-12-28T14:20:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epavaklmjw.jpg?v=5",
+      "fetchedAt": "2026-12-28T15:33:24.309045+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epnoscgc1a",
       "title": "テレ東 - 今日もカレーですか？ - カレーの聖地・葛西で味わうリピート必須の絶品ナン",
