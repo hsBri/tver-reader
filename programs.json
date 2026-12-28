@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-29 02:33 JST",
-  "count": 2469,
+  "updatedAt": "2026-12-29 03:03 JST",
+  "count": 2475,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep4lsc2wz1",
+      "title": "テレ玉 - おとばん!!! - #58 自虐ネタ禁止！２０２６年の自慢できるエピソードを発表",
+      "link": "https://tver.jp/episodes/ep4lsc2wz1",
+      "pubDate": "2026-12-29T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4lsc2wz1.jpg?v=5",
+      "fetchedAt": "2026-12-29T03:03:27.015107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephkx5g3lz",
+      "title": "チバテレ - LIVE&PEACE - [ゲスト] カラフルスクリーム / Toi Toi Toi　[インタビュー] ARLEY×EARLY ［pickup］Tialiss",
+      "link": "https://tver.jp/episodes/ephkx5g3lz",
+      "pubDate": "2026-12-29T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephkx5g3lz.jpg?v=5",
+      "fetchedAt": "2026-12-29T03:03:27.015107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoa56g937",
+      "title": "中京テレビ - フットンダ王決定戦2027 - フットンダ王決定戦２０２７直前ＳＰ【元旦夢の切符を掴め！ワイルドカード予選会】",
+      "link": "https://tver.jp/episodes/epoa56g937",
+      "pubDate": "2026-12-29T01:59:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoa56g937.jpg?v=5",
+      "fetchedAt": "2026-12-29T03:03:27.015107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep33r6otwq",
+      "title": "テレビ朝日 - 爆笑問題の検索ちゃんプラス ネタ祭り2026 - ＜前編＞真空ジェシカ・たくろう・ななまがり・ウエストランド・バイきんぐ",
+      "link": "https://tver.jp/episodes/ep33r6otwq",
+      "pubDate": "2026-12-29T01:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep33r6otwq.jpg?v=5",
+      "fetchedAt": "2026-12-29T03:03:27.015107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephxubj2ak",
+      "title": "テレビ朝日 - 爆笑問題の検索ちゃんプラス ネタ祭り2026 - ＜後編＞ダウ90000・ナイツ・東京03・爆笑問題",
+      "link": "https://tver.jp/episodes/ephxubj2ak",
+      "pubDate": "2026-12-29T01:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephxubj2ak.jpg?v=5",
+      "fetchedAt": "2026-12-29T03:03:27.015107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplknrxnmr",
+      "title": "テレビ朝日 - 爆笑問題の検索ちゃんプラス ネタ祭り2026 - 『太田光に会わせたい若手たち』しんみ・ドラマ☆麺・ヤッホイ",
+      "link": "https://tver.jp/episodes/eplknrxnmr",
+      "pubDate": "2026-12-29T01:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplknrxnmr.jpg?v=5",
+      "fetchedAt": "2026-12-29T03:03:27.015107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epuxshnf60",
       "title": "テレビ愛知 - NEWクリエイター映像アワード - 心を揺さぶる３つの個性！テレビ愛知賞受賞作",
