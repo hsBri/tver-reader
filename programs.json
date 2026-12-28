@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-29 01:33 JST",
-  "count": 2462,
+  "updatedAt": "2026-12-29 02:03 JST",
+  "count": 2470,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epuxshnf60",
+      "title": "テレビ愛知 - NEWクリエイター映像アワード - 心を揺さぶる３つの個性！テレビ愛知賞受賞作",
+      "link": "https://tver.jp/episodes/epuxshnf60",
+      "pubDate": "2026-12-29T01:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuxshnf60.jpg?v=5",
+      "fetchedAt": "2026-12-29T02:03:26.801463+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep26rizle3",
+      "title": "テレビ大阪 - ナジャの秘密の花園 - ナジャの秘密の花園",
+      "link": "https://tver.jp/episodes/ep26rizle3",
+      "pubDate": "2026-12-29T01:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep26rizle3.jpg?v=5",
+      "fetchedAt": "2026-12-29T02:03:26.801463+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8w99afv8",
+      "title": "テレビ大阪 - ナジャの秘密の花園 - ナジャの秘密の花園",
+      "link": "https://tver.jp/episodes/ep8w99afv8",
+      "pubDate": "2026-12-29T01:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8w99afv8.jpg?v=5",
+      "fetchedAt": "2026-12-29T02:03:26.801463+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppxinmhub",
+      "title": "テレビ大阪 - ナジャの秘密の花園 - ナジャの秘密の花園",
+      "link": "https://tver.jp/episodes/eppxinmhub",
+      "pubDate": "2026-12-29T01:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppxinmhub.jpg?v=5",
+      "fetchedAt": "2026-12-29T02:03:26.801463+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxrmkcxz1",
+      "title": "テレビ大阪 - ナジャの秘密の花園 - ナジャの秘密の花園",
+      "link": "https://tver.jp/episodes/epxrmkcxz1",
+      "pubDate": "2026-12-29T01:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxrmkcxz1.jpg?v=5",
+      "fetchedAt": "2026-12-29T02:03:26.801463+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe4jo11gq",
+      "title": "TVQ九州放送 - 野球が紡いだ親子の絆 ～共に障害を越えて～ - 車いすの19歳投手と左手のない父、親子で挑んだ世界大会",
+      "link": "https://tver.jp/episodes/epe4jo11gq",
+      "pubDate": "2026-12-29T01:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe4jo11gq.jpg?v=5",
+      "fetchedAt": "2026-12-29T02:03:26.801463+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epftwdwhp7",
+      "title": "BSよしもと - 東野山里のインプット - 吹奏楽&正しい日本語をインプット！",
+      "link": "https://tver.jp/episodes/epftwdwhp7",
+      "pubDate": "2026-12-29T01:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epftwdwhp7.jpg?v=5",
+      "fetchedAt": "2026-12-29T02:03:26.801463+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoy7jfyip",
+      "title": "日テレ - VS.超特急 - 2026年総まとめ…大忘年会SP",
+      "link": "https://tver.jp/episodes/epoy7jfyip",
+      "pubDate": "2026-12-29T01:29:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoy7jfyip.jpg?v=5",
+      "fetchedAt": "2026-12-29T02:03:26.801463+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epmtes6n4e",
       "title": "TBS - カッコつけたい男たち - カッコつけたい男たち",
