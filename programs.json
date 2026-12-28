@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28 19:33 JST",
-  "count": 2492,
+  "updatedAt": "2026-12-28 20:03 JST",
+  "count": 2490,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep8bbcxt4e",
@@ -26442,28 +26442,6 @@
       "link": "https://tver.jp/episodes/epkgbwnusd",
       "pubDate": "2026-12-21T20:53:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkgbwnusd.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmcd632on",
-      "title": "奈良テレビ - ならフライデー９ - 笑い飯哲夫流「行く年来る年」来年の干支「ひつじ」をめぐる冒険！？　２０２６年をふりかえる",
-      "link": "https://tver.jp/episodes/epmcd632on",
-      "pubDate": "2026-12-21T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmcd632on.jpg?v=5",
-      "fetchedAt": "2026-12-21T22:03:27.620102+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epikznmi80",
-      "title": "テレ玉 - テレ玉認定！たまぐるめ - 「肉ネギつけ汁うどん」【熊谷市】コシが強い！打ち立て・茹で立て「元祖田舎っぺうどん」【たまぐるめ#135】",
-      "link": "https://tver.jp/episodes/epikznmi80",
-      "pubDate": "2026-12-21T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epikznmi80.jpg?v=5",
       "fetchedAt": "2026-12-21T22:03:27.620102+09:00",
       "categories": [
         "news_documentary"
