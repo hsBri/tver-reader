@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-28 09:03 JST",
-  "count": 2515,
+  "updatedAt": "2026-12-28 09:33 JST",
+  "count": 2521,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep49zovnot",
+      "title": "テレ玉 - 時代劇シリーズ　必殺橋掛人 - 第３話　神田のゆうれい坂を探ります",
+      "link": "https://tver.jp/episodes/ep49zovnot",
+      "pubDate": "2026-12-28T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep49zovnot.jpg?v=5",
+      "fetchedAt": "2026-12-28T09:33:26.791490+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5wjw6pby",
+      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第27話",
+      "link": "https://tver.jp/episodes/ep5wjw6pby",
+      "pubDate": "2026-12-28T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5wjw6pby.jpg?v=5",
+      "fetchedAt": "2026-12-28T09:33:26.791490+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprx1pqzsi",
+      "title": "フジテレビ - 全日本オカンGP - ニッポンのオカンはすごい！",
+      "link": "https://tver.jp/episodes/eprx1pqzsi",
+      "pubDate": "2026-12-28T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprx1pqzsi.jpg?v=5",
+      "fetchedAt": "2026-12-28T09:33:26.791490+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptal5c1p6",
+      "title": "テレ東 - おはスタ - おはスタ３０周年直前！平成・令和まるわかりスペシャル！",
+      "link": "https://tver.jp/episodes/eptal5c1p6",
+      "pubDate": "2026-12-28T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptal5c1p6.jpg?v=5",
+      "fetchedAt": "2026-12-28T09:33:26.791490+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4rhckwsj",
+      "title": "tvk - 梅沢さんの今さら聞けないこんな話 - 今さら聞けないインフラの裏側",
+      "link": "https://tver.jp/episodes/ep4rhckwsj",
+      "pubDate": "2026-12-28T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4rhckwsj.jpg?v=5",
+      "fetchedAt": "2026-12-28T09:33:26.791490+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy9xwhkcv",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#3",
+      "link": "https://tver.jp/episodes/epy9xwhkcv",
+      "pubDate": "2026-12-28T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy9xwhkcv.jpg?v=5",
+      "fetchedAt": "2026-12-28T09:33:26.791490+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph8n95r1e",
+      "title": "TOKYO MX - NG騎士ラムネ＆40 - 第22話　最高だミャー!タマQ…その愛",
+      "link": "https://tver.jp/episodes/eph8n95r1e",
+      "pubDate": "2026-12-28T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph8n95r1e.jpg?v=5",
+      "fetchedAt": "2026-12-28T09:33:26.791490+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epv9wbozkp",
       "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第８話　届いた真心",
@@ -26313,17 +26390,6 @@
       "fetchedAt": "2026-12-21T14:23:34.849382+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epp7hu7u74",
-      "title": "BSよしもと - おはよう歌謡曲 - おはよう歌謡曲 #114",
-      "link": "https://tver.jp/episodes/epp7hu7u74",
-      "pubDate": "2026-12-21T09:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp7hu7u74.jpg?v=5",
-      "fetchedAt": "2026-12-21T12:18:08.948369+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
