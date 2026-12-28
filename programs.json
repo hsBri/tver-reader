@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 08:03 JST",
-  "count": 2448,
+  "updatedAt": "2026-12-29 08:33 JST",
+  "count": 2447,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep6kuk4liu",
@@ -26323,17 +26323,6 @@
       "fetchedAt": "2026-12-22T09:33:26.082925+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1ps3qms6",
-      "title": "TOKYO MX - アイドル伝説えり子 - 第25話　時迫る運命の助奏（オブリガード）",
-      "link": "https://tver.jp/episodes/ep1ps3qms6",
-      "pubDate": "2026-12-22T08:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1ps3qms6.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
