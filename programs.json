@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-28 21:03 JST",
-  "count": 2492,
+  "updatedAt": "2026-12-28 21:33 JST",
+  "count": 2498,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epizc6uwv9",
+      "title": "ＢＳテレ東 - 日経スペシャル　わくわくマネー倶楽部　～みんな納得！お金のギモン～ - 「こどもNISA」やった方がいい？",
+      "link": "https://tver.jp/episodes/epizc6uwv9",
+      "pubDate": "2026-12-28T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epizc6uwv9.jpg?v=5",
+      "fetchedAt": "2026-12-28T21:33:46.144950+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3v5o3flg",
+      "title": "TBS - 報道の日2026 解禁！あのニュースの舞台裏～キーパーソンが明かす新事実～ - 報道の日③武器輸出・AI・スマホ農場など",
+      "link": "https://tver.jp/episodes/ep3v5o3flg",
+      "pubDate": "2026-12-28T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3v5o3flg.jpg?v=5",
+      "fetchedAt": "2026-12-28T21:33:46.144950+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6vh04i3q",
+      "title": "TBS - 報道の日2026 解禁！あのニュースの舞台裏～キーパーソンが明かす新事実～ - 報道の日①パンダ・為替・気象・皇室など",
+      "link": "https://tver.jp/episodes/ep6vh04i3q",
+      "pubDate": "2026-12-28T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6vh04i3q.jpg?v=5",
+      "fetchedAt": "2026-12-28T21:33:46.144950+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi1wcdgqf",
+      "title": "テレ玉 - テレ玉認定！たまぐるめ - 「ゼリーフライ」【行田市】\"船長\"が営む個性派酒場！名物のこだわりとは？｜海賊酒場ザンビーニ【たまぐるめ#136】",
+      "link": "https://tver.jp/episodes/epi1wcdgqf",
+      "pubDate": "2026-12-28T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi1wcdgqf.jpg?v=5",
+      "fetchedAt": "2026-12-28T21:33:46.144950+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epogefl10c",
+      "title": "TBS - 報道の日2026 解禁！あのニュースの舞台裏～キーパーソンが明かす新事実～ - 報道の日②不老長寿・睡眠法・ゾンビたばこ他",
+      "link": "https://tver.jp/episodes/epogefl10c",
+      "pubDate": "2026-12-28T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epogefl10c.jpg?v=5",
+      "fetchedAt": "2026-12-28T21:33:46.144950+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvyipm6sm",
+      "title": "BS11 - 偉人・敗北からの教訓 - 第170回「シリーズ城③五稜郭・箱館戦争の舞台となった星形要塞の開城」",
+      "link": "https://tver.jp/episodes/epvyipm6sm",
+      "pubDate": "2026-12-28T20:53:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvyipm6sm.jpg?v=5",
+      "fetchedAt": "2026-12-28T21:33:46.144950+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplpqd8ftl",
+      "title": "BS10 - 今泊まりたい！いいふろ温泉宿 - 元純烈・小田井涼平がいく！長野・上田市！",
+      "link": "https://tver.jp/episodes/eplpqd8ftl",
+      "pubDate": "2026-12-28T20:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplpqd8ftl.jpg?v=5",
+      "fetchedAt": "2026-12-28T21:33:46.144950+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep75jh06vp",
       "title": "テレビ大阪 - 初耳怪談 - 呪われた心霊写真",
@@ -202,7 +279,7 @@
     },
     {
       "id": "https://tver.jp/episodes/epb3i5gd8k",
-      "title": "フジテレビ - みんなのKEIBA - 石渡花菜の勉強部屋【有馬記念・GI】",
+      "title": "フジテレビ - みんなのKEIBA - 【石渡花菜の勉強部屋】有馬記念はクロワデュノールV！秋2戦5着からの復活を細江純子が解説／年度代表馬の決まり方とは？",
       "link": "https://tver.jp/episodes/epb3i5gd8k",
       "pubDate": "2026-12-28T18:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb3i5gd8k.jpg?v=5",
@@ -26453,17 +26530,6 @@
       "link": "https://tver.jp/episodes/ep1wt6n0gu",
       "pubDate": "2026-12-21T21:54:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1wt6n0gu.jpg?v=5",
-      "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep70enidht",
-      "title": "TOKYO MX - 魔法のプリンセス ミンキーモモ - 第12話　怪盗ルビン大反撃",
-      "link": "https://tver.jp/episodes/ep70enidht",
-      "pubDate": "2026-12-21T21:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep70enidht.jpg?v=5",
       "fetchedAt": "2026-12-22T00:33:26.904294+09:00",
       "categories": [
         "anime"
