@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-29 05:03 JST",
-  "count": 2447,
+  "updatedAt": "2026-12-29 05:33 JST",
+  "count": 2453,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep6im4f4j2",
+      "title": "BSよしもと - 教科書の外を歩く！ガクテンソク奥田の歴史雑談 - 教科書の外を歩く！ガクテンソク奥田の歴史雑談#1",
+      "link": "https://tver.jp/episodes/ep6im4f4j2",
+      "pubDate": "2026-12-29T05:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6im4f4j2.jpg?v=5",
+      "fetchedAt": "2026-12-29T05:33:26.508157+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8ac0w1ry",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第６話",
+      "link": "https://tver.jp/episodes/ep8ac0w1ry",
+      "pubDate": "2026-12-29T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8ac0w1ry.jpg?v=5",
+      "fetchedAt": "2026-12-29T05:33:26.508157+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep84v38uan",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第5話 夢の一発屋",
+      "link": "https://tver.jp/episodes/ep84v38uan",
+      "pubDate": "2026-12-29T04:20:04+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep84v38uan.jpg?v=5",
+      "fetchedAt": "2026-12-29T05:33:26.508157+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqhkkupln",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第4話 決断ステッキ",
+      "link": "https://tver.jp/episodes/epqhkkupln",
+      "pubDate": "2026-12-29T04:20:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqhkkupln.jpg?v=5",
+      "fetchedAt": "2026-12-29T05:33:26.508157+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyyc22ype",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第3話 ソックリさん",
+      "link": "https://tver.jp/episodes/epyyc22ype",
+      "pubDate": "2026-12-29T04:20:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyyc22ype.jpg?v=5",
+      "fetchedAt": "2026-12-29T05:33:26.508157+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6bxttzx6",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第2話 シーソーゲーム",
+      "link": "https://tver.jp/episodes/ep6bxttzx6",
+      "pubDate": "2026-12-29T04:20:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6bxttzx6.jpg?v=5",
+      "fetchedAt": "2026-12-29T05:33:26.508157+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epjnhbu5kf",
       "title": "テレ東 - 笑ゥせぇるすまん - 第1話 たのもしい顔",
