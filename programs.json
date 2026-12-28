@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 03:33 JST",
-  "count": 2473,
+  "updatedAt": "2026-12-29 04:03 JST",
+  "count": 2474,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep4lsc2wz1",
@@ -33,6 +33,17 @@
       "fetchedAt": "2026-12-29T03:03:27.015107+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplwav72vl",
+      "title": "読売テレビ - 韓国ドラマ「雷雲と雨風」 - 第10話　君の秘密を知った日",
+      "link": "https://tver.jp/episodes/eplwav72vl",
+      "pubDate": "2026-12-29T01:59:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplwav72vl.jpg?v=5",
+      "fetchedAt": "2026-12-29T04:03:24.408559+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
