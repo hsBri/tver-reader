@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-28 11:03 JST",
-  "count": 2527,
+  "updatedAt": "2026-12-28 11:33 JST",
+  "count": 2530,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep08dmxpda",
+      "title": "BSフジ - 【韓国ドラマ】天国の階段 - 第9話",
+      "link": "https://tver.jp/episodes/ep08dmxpda",
+      "pubDate": "2026-12-28T11:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep08dmxpda.jpg?v=5",
+      "fetchedAt": "2026-12-28T11:33:39.661982+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptw4xttn8",
+      "title": "BS11 - 中国時代劇「月に咲く花の如く」 - 第48話「民富洋布の誕生」",
+      "link": "https://tver.jp/episodes/eptw4xttn8",
+      "pubDate": "2026-12-28T11:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptw4xttn8.jpg?v=5",
+      "fetchedAt": "2026-12-28T11:33:39.661982+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephjej0u8d",
+      "title": "テレ東 - ＬＢＳ（ローカルビジネスサテライト） - ～プロが選ぶ！地方発の逸品～各地域で長年磨かれた技、それをいかした独自商品にプロからの支持が殺到！世界も注目する知られざる逸品とは!?",
+      "link": "https://tver.jp/episodes/ephjej0u8d",
+      "pubDate": "2026-12-28T11:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephjej0u8d.jpg?v=5",
+      "fetchedAt": "2026-12-28T11:33:39.661982+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epo38k8j4i",
       "title": "テレ東 - 東京まち物語　井ノ原快彦のまち歩き ～東京駅八重洲口～ - 東京まち物語 井ノ原快彦のまち歩き ～東京駅八重洲口～",
