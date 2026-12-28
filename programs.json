@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-28 16:03 JST",
-  "count": 2494,
+  "updatedAt": "2026-12-28 16:33 JST",
+  "count": 2500,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eptlodzvjr",
+      "title": "TVQ九州放送 - 巨鳥に魅せられて～神の鳥？エミューで社会課題に挑め！～ - 人口5人の離島でエミューを育てる姉妹…九州から広がる巨大鳥プロジェクト",
+      "link": "https://tver.jp/episodes/eptlodzvjr",
+      "pubDate": "2026-12-28T16:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptlodzvjr.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:33:43.533441+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epahntkbe6",
+      "title": "TOKYO MX - 新五捕物帳 - 第８話：蛇の道は蛇？",
+      "link": "https://tver.jp/episodes/epahntkbe6",
+      "pubDate": "2026-12-28T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epahntkbe6.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:33:43.533441+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi37fkx7m",
+      "title": "BSフジ - 中川家&コント - アインシュタイン・ななまがり・馬場園梓が中川家とアドリブコント！",
+      "link": "https://tver.jp/episodes/epi37fkx7m",
+      "pubDate": "2026-12-28T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi37fkx7m.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:33:43.533441+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epib4qwj6v",
+      "title": "TBS - STU48 美活動部 はじめました！ - #36 目指せけん玉マスター！猛特訓！",
+      "link": "https://tver.jp/episodes/epib4qwj6v",
+      "pubDate": "2026-12-28T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epib4qwj6v.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:33:43.533441+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epucy1nn4i",
+      "title": "TSCテレビせとうち - この企画！私におまかせください - グラウンド・ゴルフの魅力を調査",
+      "link": "https://tver.jp/episodes/epucy1nn4i",
+      "pubDate": "2026-12-28T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epucy1nn4i.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:33:43.533441+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgtgrsb0d",
+      "title": "BS朝日 - イ・サン - 第61話「王の告白」",
+      "link": "https://tver.jp/episodes/epgtgrsb0d",
+      "pubDate": "2026-12-28T15:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgtgrsb0d.jpg?v=5",
+      "fetchedAt": "2026-12-28T16:33:43.533441+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep0whvxhxk",
       "title": "テレ東 - いま知っておくべき目の健康新常識 - いま知っておくべき目の健康新常識",
