@@ -1,7 +1,271 @@
 {
-  "updatedAt": "2026-12-28 17:03 JST",
-  "count": 2483,
+  "updatedAt": "2026-12-28 17:33 JST",
+  "count": 2507,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epjdvzzg2i",
+      "title": "民間放送43社 - 高校サッカー選手権大会 - 全国大会 開会式",
+      "link": "https://tver.jp/episodes/epjdvzzg2i",
+      "pubDate": "2026-12-28T17:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjdvzzg2i.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiwxvzi9i",
+      "title": "読売テレビ - 猫と竜 - 第6話「猫じゃらしの夜」",
+      "link": "https://tver.jp/episodes/epiwxvzi9i",
+      "pubDate": "2026-12-28T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiwxvzi9i.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjc6qra2m",
+      "title": "読売テレビ - 名探偵コナン - 空飛ぶ密室　工藤新一最初の事件",
+      "link": "https://tver.jp/episodes/epjc6qra2m",
+      "pubDate": "2026-12-28T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjc6qra2m.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprryhuban",
+      "title": "読売テレビ - 結界師 - 第46話 異界の迷路",
+      "link": "https://tver.jp/episodes/eprryhuban",
+      "pubDate": "2026-12-28T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprryhuban.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3sq4zmyv",
+      "title": "テレ東 - きのう何食べた？ season2 - 第4話 「カルボナーラは別れの合図！完璧な恋人？」",
+      "link": "https://tver.jp/episodes/ep3sq4zmyv",
+      "pubDate": "2026-12-28T17:00:23+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3sq4zmyv.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephmeif1n6",
+      "title": "テレ東 - きのう何食べた？ season2 - 第3話 「ハロウィンナイト！衝撃コスプレ…金目鯛の姿蒸し」",
+      "link": "https://tver.jp/episodes/ephmeif1n6",
+      "pubDate": "2026-12-28T17:00:22+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephmeif1n6.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2sbc020q",
+      "title": "テレ東 - きのう何食べた？ season2 - 第2話 「理想の休日デート!?バターチキンカレー！」",
+      "link": "https://tver.jp/episodes/ep2sbc020q",
+      "pubDate": "2026-12-28T17:00:21+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2sbc020q.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm8vow0ui",
+      "title": "テレ東 - きのう何食べた？ season2 - 第1話 「男2人暮らし、再び！愛情のカレイ煮付け」",
+      "link": "https://tver.jp/episodes/epm8vow0ui",
+      "pubDate": "2026-12-28T17:00:20+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm8vow0ui.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0xkhsniv",
+      "title": "テレ東 - きのう何食べた？ - きのう何食べた？ 正月スペシャル2020",
+      "link": "https://tver.jp/episodes/ep0xkhsniv",
+      "pubDate": "2026-12-28T17:00:19+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0xkhsniv.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmjyeaq5d",
+      "title": "テレ東 - 30歳まで童貞だと魔法使いになれるらしい - 第12話（最終回）",
+      "link": "https://tver.jp/episodes/epmjyeaq5d",
+      "pubDate": "2026-12-28T17:00:18+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmjyeaq5d.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppjixwqzw",
+      "title": "テレ東 - 30歳まで童貞だと魔法使いになれるらしい - 第11話",
+      "link": "https://tver.jp/episodes/eppjixwqzw",
+      "pubDate": "2026-12-28T17:00:17+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppjixwqzw.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmwhfo1d2",
+      "title": "テレ東 - 30歳まで童貞だと魔法使いになれるらしい - 第10話",
+      "link": "https://tver.jp/episodes/epmwhfo1d2",
+      "pubDate": "2026-12-28T17:00:16+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmwhfo1d2.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep80iel4ve",
+      "title": "テレ東 - 30歳まで童貞だと魔法使いになれるらしい - 第9話",
+      "link": "https://tver.jp/episodes/ep80iel4ve",
+      "pubDate": "2026-12-28T17:00:15+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep80iel4ve.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmmp7xc2r",
+      "title": "テレ東 - きのう何食べた？ - 第4話",
+      "link": "https://tver.jp/episodes/epmmp7xc2r",
+      "pubDate": "2026-12-28T17:00:14+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmmp7xc2r.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epatavcj38",
+      "title": "テレ東 - きのう何食べた？ - 第3話",
+      "link": "https://tver.jp/episodes/epatavcj38",
+      "pubDate": "2026-12-28T17:00:13+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epatavcj38.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbc5ad0ls",
+      "title": "テレ東 - きのう何食べた？ - 第2話",
+      "link": "https://tver.jp/episodes/epbc5ad0ls",
+      "pubDate": "2026-12-28T17:00:12+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbc5ad0ls.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2v64eq9t",
+      "title": "テレ東 - きのう何食べた？ - 第1話",
+      "link": "https://tver.jp/episodes/ep2v64eq9t",
+      "pubDate": "2026-12-28T17:00:11+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2v64eq9t.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd46x3qmk",
+      "title": "テレ東 - 痛ぶる恋の、ようなもの - 第1話 彼女は台風みたいなエイリアン",
+      "link": "https://tver.jp/episodes/epd46x3qmk",
+      "pubDate": "2026-12-28T17:00:06+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd46x3qmk.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep66ubtmgr",
+      "title": "テレ東 - 痛ぶる恋の、ようなもの - 第2話 俺とはメイクラブ？",
+      "link": "https://tver.jp/episodes/ep66ubtmgr",
+      "pubDate": "2026-12-28T17:00:05+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep66ubtmgr.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epex78cjac",
+      "title": "テレ東 - 痛ぶる恋の、ようなもの - 第3話 ハタチの結婚生活",
+      "link": "https://tver.jp/episodes/epex78cjac",
+      "pubDate": "2026-12-28T17:00:04+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epex78cjac.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi9gf1tdr",
+      "title": "テレ東 - 痛ぶる恋の、ようなもの - 第4話（最終回） 流れた血は緑色",
+      "link": "https://tver.jp/episodes/epi9gf1tdr",
+      "pubDate": "2026-12-28T17:00:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi9gf1tdr.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp7ph1q33",
+      "title": "ＢＳテレ東 - マネーのまなび - 累計利益100億円を達成した投資家が登場！スゴ腕投資術に迫る",
+      "link": "https://tver.jp/episodes/epp7ph1q33",
+      "pubDate": "2026-12-28T17:00:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp7ph1q33.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep45z7h4oj",
+      "title": "BS12 トゥエルビ - 中国ドラマ「紅き真珠の詩」 - 【第32話】逃げ道",
+      "link": "https://tver.jp/episodes/ep45z7h4oj",
+      "pubDate": "2026-12-28T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep45z7h4oj.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplwmcxopm",
+      "title": "BS12 トゥエルビ - 中国ドラマ「紅き真珠の詩」 - 【第33話】絶好の商機",
+      "link": "https://tver.jp/episodes/eplwmcxopm",
+      "pubDate": "2026-12-28T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplwmcxopm.jpg?v=5",
+      "fetchedAt": "2026-12-28T17:33:26.228587+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eptlodzvjr",
       "title": "TVQ九州放送 - 巨鳥に魅せられて～神の鳥？エミューで社会課題に挑め！～ - 人口5人の離島でエミューを育てる姉妹…九州から広がる巨大鳥プロジェクト",
