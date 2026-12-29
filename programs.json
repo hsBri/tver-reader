@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-29 08:33 JST",
-  "count": 2447,
+  "updatedAt": "2026-12-29 09:03 JST",
+  "count": 2450,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epd0fft47r",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#7",
+      "link": "https://tver.jp/episodes/epd0fft47r",
+      "pubDate": "2026-12-29T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd0fft47r.jpg?v=5",
+      "fetchedAt": "2026-12-29T09:03:39.355116+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph0c9o2q4",
+      "title": "TOKYO MX - アイドル伝説えり子 - 第26話　衝撃の即興曲（トッカータ）",
+      "link": "https://tver.jp/episodes/eph0c9o2q4",
+      "pubDate": "2026-12-29T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph0c9o2q4.jpg?v=5",
+      "fetchedAt": "2026-12-29T09:03:39.355116+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2tjbzmva",
+      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第９話　思いがけない再会",
+      "link": "https://tver.jp/episodes/ep2tjbzmva",
+      "pubDate": "2026-12-29T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2tjbzmva.jpg?v=5",
+      "fetchedAt": "2026-12-29T09:03:39.355116+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6mmerq4u",
+      "title": "ＢＳテレ東 - ふぉ〜ゆ〜って、だれ？ - ふぉ～ゆ～って、だれ？～完結編～",
+      "link": "https://tver.jp/episodes/ep6mmerq4u",
+      "pubDate": "2026-12-29T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6mmerq4u.jpg?v=5",
+      "fetchedAt": "2026-12-29T09:03:39.355116+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep6kuk4liu",
       "title": "TOKYO MX - きっくんのちょい足し！ - 第1回",
@@ -26313,17 +26357,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep85ix0169.jpg?v=5",
       "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6zavg8cq",
-      "title": "BS11 - 報道ライブ インサイドOUT - 何歳からもらえばいい？賢い年金の受け取り方と老後のお金",
-      "link": "https://tver.jp/episodes/ep6zavg8cq",
-      "pubDate": "2026-12-22T09:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6zavg8cq.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00",
-      "categories": [
-        "news_documentary"
-      ]
     }
   ]
 }
