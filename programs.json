@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-30 05:03 JST",
-  "count": 2401,
+  "updatedAt": "2026-12-30 05:33 JST",
+  "count": 2408,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epjl4i67lc",
+      "title": "BSよしもと - 教科書の外を歩く！ガクテンソク奥田の歴史雑談 - 教科書の外を歩く！ガクテンソク奥田の歴史雑談 #2",
+      "link": "https://tver.jp/episodes/epjl4i67lc",
+      "pubDate": "2026-12-30T05:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjl4i67lc.jpg?v=5",
+      "fetchedAt": "2026-12-30T05:33:25.419988+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzl1m2j2z",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第10話 海馬ガム",
+      "link": "https://tver.jp/episodes/epzl1m2j2z",
+      "pubDate": "2026-12-30T04:30:04+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzl1m2j2z.jpg?v=5",
+      "fetchedAt": "2026-12-30T05:33:25.419988+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8jk775qg",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第9話 イン主婦エンサー",
+      "link": "https://tver.jp/episodes/ep8jk775qg",
+      "pubDate": "2026-12-30T04:30:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8jk775qg.jpg?v=5",
+      "fetchedAt": "2026-12-30T05:33:25.419988+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2131krqp",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第8話 借りパクの泉",
+      "link": "https://tver.jp/episodes/ep2131krqp",
+      "pubDate": "2026-12-30T04:30:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2131krqp.jpg?v=5",
+      "fetchedAt": "2026-12-30T05:33:25.419988+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epklqrf463",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第7話 地下アイドル",
+      "link": "https://tver.jp/episodes/epklqrf463",
+      "pubDate": "2026-12-30T04:30:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epklqrf463.jpg?v=5",
+      "fetchedAt": "2026-12-30T05:33:25.419988+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdvzfcljp",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第6話 デトックスヒロイン",
+      "link": "https://tver.jp/episodes/epdvzfcljp",
+      "pubDate": "2026-12-30T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdvzfcljp.jpg?v=5",
+      "fetchedAt": "2026-12-30T05:33:25.419988+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq6suwx5i",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第７話",
+      "link": "https://tver.jp/episodes/epq6suwx5i",
+      "pubDate": "2026-12-30T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq6suwx5i.jpg?v=5",
+      "fetchedAt": "2026-12-30T05:33:25.419988+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep2nndslzu",
       "title": "TBS - 冰剣の魔術師が世界を統べるⅡ - 第12話 世界最強の魔術師である少年は 世界を……",
