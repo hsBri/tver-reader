@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29 22:33 JST",
-  "count": 2464,
+  "updatedAt": "2026-12-29 23:03 JST",
+  "count": 2455,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ephrvdh98c",
+      "title": "フジテレビ - M!LKしようぜ！ - M!LKしようぜ！収録の裏側に密着！",
+      "link": "https://tver.jp/episodes/ephrvdh98c",
+      "pubDate": "2026-12-29T22:48:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephrvdh98c.jpg?v=5",
+      "fetchedAt": "2026-12-29T23:03:28.230470+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epjt6su4ho",
       "title": "テレ東 - 開運！なんでも鑑定団 - 年末4時間SP！武田信玄と上杉謙信の書状＆総重量700キロの巨大ヒスイに超衝撃値！",
@@ -26739,116 +26750,6 @@
       "link": "https://tver.jp/episodes/ep2c9uh2aw",
       "pubDate": "2026-12-22T23:10:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2c9uh2aw.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjve45eya",
-      "title": "テレ東 - Weekly女子ゴルフ - 女子プロ50人に聞いた！○○すぎて滅！Part2",
-      "link": "https://tver.jp/episodes/epjve45eya",
-      "pubDate": "2026-12-22T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjve45eya.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epc6y911tw",
-      "title": "フジテレビ - 陽だまりのとき - ユニサイクリスト 所希恵",
-      "link": "https://tver.jp/episodes/epc6y911tw",
-      "pubDate": "2026-12-22T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc6y911tw.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6bqacehb",
-      "title": "日テレ - オフ・ザ・ピッチ - 今週は、ロス五輪世代の天才ドリブラー・横山夢樹選手(セレッソ大阪)の素顔と食の秘密に迫る!",
-      "link": "https://tver.jp/episodes/ep6bqacehb",
-      "pubDate": "2026-12-22T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6bqacehb.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eptu4zr4ka",
-      "title": "ＢＳテレ東 - 和田明日香とゆる宅飲み - 近藤春菜【ゴロッとひき肉ドリア＆イタリアン春巻き】",
-      "link": "https://tver.jp/episodes/eptu4zr4ka",
-      "pubDate": "2026-12-22T22:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptu4zr4ka.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6fbzcw71",
-      "title": "BSフジ - プロ野球 レジェン堂 - 2週連続古田敦也SP（1）",
-      "link": "https://tver.jp/episodes/ep6fbzcw71",
-      "pubDate": "2026-12-22T22:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6fbzcw71.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjfzlg31m",
-      "title": "日テレ - 踊る！さんま御殿!! - さんま御殿30年目突入SP(2)豪華ゲスト＆お宝映像大放出！",
-      "link": "https://tver.jp/episodes/epjfzlg31m",
-      "pubDate": "2026-12-22T22:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjfzlg31m.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9s054obo",
-      "title": "日テレ - 踊る！さんま御殿!! - さんま御殿30年目突入SP(1)レア名字vsメジャー名字！",
-      "link": "https://tver.jp/episodes/ep9s054obo",
-      "pubDate": "2026-12-22T22:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9s054obo.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep348i3rnd",
-      "title": "日テレ - 踊る！さんま御殿!! - さんま御殿30年目突入SP(3)最強2世の親子参観！",
-      "link": "https://tver.jp/episodes/ep348i3rnd",
-      "pubDate": "2026-12-22T22:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep348i3rnd.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ept1mo9bk9",
-      "title": "カンテレ - 華大さんと千鳥くん - 【前編】年末運試し！熱海ロケ2時間SP♪結婚後初バラエティりくりゅうの素顔",
-      "link": "https://tver.jp/episodes/ept1mo9bk9",
-      "pubDate": "2026-12-22T22:48:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept1mo9bk9.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eppawctit0",
-      "title": "カンテレ - 華大さんと千鳥くん - 【後編】年末運試し！熱海ロケ2時間SP♪濱家飲酒にトラジャ松田便乗！ハプニング続出旅",
-      "link": "https://tver.jp/episodes/eppawctit0",
-      "pubDate": "2026-12-22T22:48:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppawctit0.jpg?v=5",
       "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
       "categories": [
         "variety"
