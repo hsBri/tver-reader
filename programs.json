@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-29 23:03 JST",
-  "count": 2455,
+  "updatedAt": "2026-12-29 23:33 JST",
+  "count": 2456,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epthl727n5",
+      "title": "テレ東 - あちこちオードリー - 年末1時間SP！私の最高＆最悪オブザイヤー！",
+      "link": "https://tver.jp/episodes/epthl727n5",
+      "pubDate": "2026-12-29T23:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epthl727n5.jpg?v=5",
+      "fetchedAt": "2026-12-29T23:33:27.119113+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdvt3mwz7",
+      "title": "BSよしもと - 押忍！よしもとラケットサークル部 - 押忍！よしもとラケットサークル部",
+      "link": "https://tver.jp/episodes/epdvt3mwz7",
+      "pubDate": "2026-12-29T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdvt3mwz7.jpg?v=5",
+      "fetchedAt": "2026-12-29T23:33:27.119113+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzmpibse8",
+      "title": "テレ東 - Weekly女子ゴルフ - JLPGAアワード 勝手にWeekly大賞",
+      "link": "https://tver.jp/episodes/epzmpibse8",
+      "pubDate": "2026-12-29T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzmpibse8.jpg?v=5",
+      "fetchedAt": "2026-12-29T23:33:27.119113+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epezwq8xri",
+      "title": "フジテレビ - 陽だまりのとき - ベリーダンサー EYAMAX",
+      "link": "https://tver.jp/episodes/epezwq8xri",
+      "pubDate": "2026-12-29T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epezwq8xri.jpg?v=5",
+      "fetchedAt": "2026-12-29T23:33:27.119113+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwwdq8dnb",
+      "title": "BSフジ - プロ野球 レジェン堂 - 2週連続古田敦也SP（2）",
+      "link": "https://tver.jp/episodes/epwwdq8dnb",
+      "pubDate": "2026-12-29T22:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwwdq8dnb.jpg?v=5",
+      "fetchedAt": "2026-12-29T23:33:27.119113+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ephrvdh98c",
       "title": "フジテレビ - M!LKしようぜ！ - M!LKしようぜ！収録の裏側に密着！",
@@ -26706,50 +26761,6 @@
       "link": "https://tver.jp/episodes/epwohh81rt",
       "pubDate": "2026-12-22T23:57:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwohh81rt.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epxg1zzypz",
-      "title": "テレ玉 - いろはに千鳥 - 第15弾　千鳥に食べさせたい！ガチ岩津めし　後半戦",
-      "link": "https://tver.jp/episodes/epxg1zzypz",
-      "pubDate": "2026-12-22T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxg1zzypz.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epnjy5ybmt",
-      "title": "TOKYO MX - Battle Spirits [Re] 絶界の空 - CHAPTER:11 BEFORE THE REVOLUTION",
-      "link": "https://tver.jp/episodes/epnjy5ybmt",
-      "pubDate": "2026-12-22T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnjy5ybmt.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8m76l4q3",
-      "title": "カンテレ - 超巡！超条先輩 - 12話「ビデオレター巡査長」「アウトブレイク巡査長」",
-      "link": "https://tver.jp/episodes/ep8m76l4q3",
-      "pubDate": "2026-12-22T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8m76l4q3.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2c9uh2aw",
-      "title": "フジテレビ - 超調査チューズデイ～気になる答え今夜出します～ - クリスマスケーキ工場極秘潜入！衝撃の工程が！",
-      "link": "https://tver.jp/episodes/ep2c9uh2aw",
-      "pubDate": "2026-12-22T23:10:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2c9uh2aw.jpg?v=5",
       "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
       "categories": [
         "variety"
