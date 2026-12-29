@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-29 20:33 JST",
-  "count": 2471,
+  "updatedAt": "2026-12-29 21:03 JST",
+  "count": 2470,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epkwj8ffqd",
+      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３７話",
+      "link": "https://tver.jp/episodes/epkwj8ffqd",
+      "pubDate": "2026-12-29T20:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkwj8ffqd.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:03:26.522264+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe16lpu3m",
+      "title": "テレビ朝日 - 帰れマンデー見っけ隊!! - 超豪華3時間SP！大泉洋と北海道グルメ売上1位バトル！坂本冬美・一路真輝・ムロツヨシと鎌倉三社詣＆絶品グルメ旅！",
+      "link": "https://tver.jp/episodes/epe16lpu3m",
+      "pubDate": "2026-12-29T20:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe16lpu3m.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:03:26.522264+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epac4iksve",
+      "title": "BSフジ - わがまち散歩 - 第20回 松本明子が下積み時代を過ごした方南町で古い写真の場所探し",
+      "link": "https://tver.jp/episodes/epac4iksve",
+      "pubDate": "2026-12-29T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epac4iksve.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:03:26.522264+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epi9qxrj5l",
       "title": "TOKYO MX - 仮面ライダーアギト - 第33話「現われた敵」",
@@ -26852,50 +26885,6 @@
       "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6i29npod",
-      "title": "カンテレ - やすとも・友近のキメツケ！あくまで個人の感想です - クリスマスSP！チェーン店グルメ＆プレゼント交換会",
-      "link": "https://tver.jp/episodes/ep6i29npod",
-      "pubDate": "2026-12-22T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6i29npod.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8pn53hqi",
-      "title": "TBS - THE神業チャレンジ - 豪華3時間！Snow Man深澤クレーン＆岡田准一VS神フェイク",
-      "link": "https://tver.jp/episodes/ep8pn53hqi",
-      "pubDate": "2026-12-22T20:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8pn53hqi.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epdzlfij4g",
-      "title": "テレビ長崎 - 仲里依紗の長崎フリータイム - 牧島・戸石 漕ぎまくり食べまくり旅！",
-      "link": "https://tver.jp/episodes/epdzlfij4g",
-      "pubDate": "2026-12-22T20:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdzlfij4g.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epi32s975s",
-      "title": "BS11 - 京都浪漫　悠久の物語 - 第207回「伏見稲荷大社から泉涌寺へ〜東山トレイルコースを歩く〜」",
-      "link": "https://tver.jp/episodes/epi32s975s",
-      "pubDate": "2026-12-22T20:53:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi32s975s.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
