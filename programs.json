@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 19:03 JST",
-  "count": 2488,
+  "updatedAt": "2026-12-29 19:33 JST",
+  "count": 2487,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep4h3hmha5",
@@ -26980,17 +26980,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9dh0gr2y.jpg?v=5",
       "fetchedAt": "2026-12-22T19:33:27.072108+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epf39f9920",
-      "title": "TOKYO MX - 仮面ライダーアギト - 第32話「ギルス復活」",
-      "link": "https://tver.jp/episodes/epf39f9920",
-      "pubDate": "2026-12-22T19:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf39f9920.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
-      "categories": [
-        "anime"
-      ]
     }
   ]
 }
