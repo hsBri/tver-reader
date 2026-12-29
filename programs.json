@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 12:33 JST",
-  "count": 2429,
+  "updatedAt": "2026-12-29 13:03 JST",
+  "count": 2427,
   "items": [
     {
       "id": "https://tver.jp/episodes/eph47v0btw",
@@ -26148,28 +26148,6 @@
       "fetchedAt": "2026-12-22T17:03:25.874274+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epxsi61ogx",
-      "title": "ＢＳテレ東 - NIKKEI NEWS NEXT - 27年人類とAIの「知能逆転」？/日経平均3日続伸不安も",
-      "link": "https://tver.jp/episodes/epxsi61ogx",
-      "pubDate": "2026-12-22T13:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxsi61ogx.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfn1kobc9",
-      "title": "MBS - ガンバTV ～青と黒～ - リーグ戦３連勝！柏・町田戦＆５人のガンバ戦士が怒涛の2026年を振り返る（＃673）",
-      "link": "https://tver.jp/episodes/epfn1kobc9",
-      "pubDate": "2026-12-22T13:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfn1kobc9.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
