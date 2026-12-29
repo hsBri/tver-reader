@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-30 08:03 JST",
-  "count": 2411,
+  "updatedAt": "2026-12-30 08:33 JST",
+  "count": 2410,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep42708oul",
+      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第10話　ハオチェンの孤独",
+      "link": "https://tver.jp/episodes/ep42708oul",
+      "pubDate": "2026-12-30T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep42708oul.jpg?v=5",
+      "fetchedAt": "2026-12-30T08:33:26.422555+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc43rp6gw",
+      "title": "テレビ大阪 - ありがとう江夏豊さん　～伝説の左腕よ、永遠に～ - ありがとう江夏豊さん　～伝説の左腕よ、永遠に～",
+      "link": "https://tver.jp/episodes/epc43rp6gw",
+      "pubDate": "2026-12-30T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc43rp6gw.jpg?v=5",
+      "fetchedAt": "2026-12-30T08:33:26.422555+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep2wki004u",
       "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#10",
@@ -26441,30 +26463,6 @@
       "categories": [
         "news_documentary"
       ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eptrl7j5h0",
-      "title": "中京テレビ - 昭和だったら私だって結婚できるわ！ - 【予告】昭和だったら結婚できるわ！1月6日スタート[１話PR公開！]",
-      "link": "https://tver.jp/episodes/eptrl7j5h0",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptrl7j5h0.jpg?v=5",
-      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epz6agrd98",
-      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第２話",
-      "link": "https://tver.jp/episodes/epz6agrd98",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz6agrd98.jpg?v=5",
-      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6la7wikw",
-      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第５６話　母娘の絆",
-      "link": "https://tver.jp/episodes/ep6la7wikw",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6la7wikw.jpg?v=5",
-      "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
     }
   ]
 }
