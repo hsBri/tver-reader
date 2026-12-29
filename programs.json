@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 12:03 JST",
+  "updatedAt": "2026-12-29 12:33 JST",
   "count": 2429,
   "items": [
     {
@@ -1147,6 +1147,17 @@
       ]
     },
     {
+      "id": "https://tver.jp/episodes/ep6qg7qg79",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART6（21時05分頃～21時50分頃）",
+      "link": "https://tver.jp/episodes/ep6qg7qg79",
+      "pubDate": "2026-12-28T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6qg7qg79.jpg?v=5",
+      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
       "id": "https://tver.jp/episodes/ep1fs93naf",
       "title": "TBS - テレビ×ミセス - 和田アキ子×ミセス★名曲コラボ90分SP",
       "link": "https://tver.jp/episodes/ep1fs93naf",
@@ -1188,17 +1199,6 @@
       "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6qg7qg79",
-      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART6（21時05分頃～21時50分頃）",
-      "link": "https://tver.jp/episodes/ep6qg7qg79",
-      "pubDate": "2026-12-28T22:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6qg7qg79.jpg?v=5",
-      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
-      "categories": [
-        "variety"
       ]
     },
     {
