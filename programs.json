@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-30 04:03 JST",
+  "updatedAt": "2026-12-30 04:33 JST",
   "count": 2401,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep2nndslzu",
+      "title": "TBS - 冰剣の魔術師が世界を統べるⅡ - 第12話 世界最強の魔術師である少年は 世界を……",
+      "link": "https://tver.jp/episodes/ep2nndslzu",
+      "pubDate": "2026-12-30T02:58:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2nndslzu.jpg?v=5",
+      "fetchedAt": "2026-12-30T04:33:23.985409+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ephn95gena",
       "title": "テレ東 - 小峠地蔵とお狐風磨 - 【未公開付き】菊池風磨と同じアラサー高学歴の美女三人衆参上【年末SP】",
@@ -26341,17 +26352,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj64xkjd1.jpg?v=5",
       "fetchedAt": "2026-12-23T05:33:47.281779+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ephbei71jd",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Tuesday #36",
-      "link": "https://tver.jp/episodes/ephbei71jd",
-      "pubDate": "2026-12-23T04:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephbei71jd.jpg?v=5",
-      "fetchedAt": "2026-12-23T05:33:47.281779+09:00",
-      "categories": [
-        "variety"
-      ]
     }
   ]
 }
