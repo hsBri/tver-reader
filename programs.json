@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29 21:33 JST",
-  "count": 2478,
+  "updatedAt": "2026-12-29 22:03 JST",
+  "count": 2463,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epit8pfoht",
+      "title": "TOKYO MX - パンサー尾形の竹馬散歩 - 年越しSP直前祭り！笑撃の激走３連発！",
+      "link": "https://tver.jp/episodes/epit8pfoht",
+      "pubDate": "2026-12-29T21:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epit8pfoht.jpg?v=5",
+      "fetchedAt": "2026-12-29T22:03:27.187044+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5wauy7ak",
       "title": "テレ東 - 家、ついて行ってイイですか？ - 4時間SP★大間でマグロ漁＆路上生活のオンナと老人",
@@ -88,6 +99,17 @@
       "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
       "categories": [
         "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzk62t960",
+      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３８話",
+      "link": "https://tver.jp/episodes/epzk62t960",
+      "pubDate": "2026-12-29T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzk62t960.jpg?v=5",
+      "fetchedAt": "2026-12-29T22:03:27.187044+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
@@ -26819,160 +26841,6 @@
       "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0ouz3qfx",
-      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３４話",
-      "link": "https://tver.jp/episodes/ep0ouz3qfx",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0ouz3qfx.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epihi325ak",
-      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３３話",
-      "link": "https://tver.jp/episodes/epihi325ak",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epihi325ak.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epf8ozcqvw",
-      "title": "BSフジ - わがまち散歩 - 第19回 柳原可奈子が幼少期を過ごした新井薬師で古い写真の場所探し",
-      "link": "https://tver.jp/episodes/epf8ozcqvw",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf8ozcqvw.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epf4bq8zbe",
-      "title": "フジテレビ - ぽかぽか - 火曜（2）武豊の知られざる伝説＆今年のクイズ",
-      "link": "https://tver.jp/episodes/epf4bq8zbe",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf4bq8zbe.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epd8tca295",
-      "title": "フジテレビ - ぽかぽか - 火曜（3）武豊が牛肉ぴったんこチャレンジ",
-      "link": "https://tver.jp/episodes/epd8tca295",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd8tca295.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epd02bcdzl",
-      "title": "沖縄テレビ - アゲアゲめし - 「年末1時間SP」特集",
-      "link": "https://tver.jp/episodes/epd02bcdzl",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd02bcdzl.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epao4vpd7i",
-      "title": "TBS - 台風の目 - 台風級の大荒れハプニングも！？心の天気予報トーク！",
-      "link": "https://tver.jp/episodes/epao4vpd7i",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epao4vpd7i.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epzfivcoqu",
-      "title": "ABCテレビ - M-1グランプリ 2026 - M-1グランプリ2026 決勝戦直後！ファイナリスト最速密着インタビュー 激闘直後にあふれた漫才師たちの思い",
-      "link": "https://tver.jp/episodes/epzfivcoqu",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzfivcoqu.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epp4hmijye",
-      "title": "フジテレビ - Dr.アシュラ - 第9話 生まれてきてくれて、ありがとう",
-      "link": "https://tver.jp/episodes/epp4hmijye",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp4hmijye.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep7nd8gifr",
-      "title": "TBS - ラヴィット！ - 【12/22 後半】あづき＆あつこ！ビリビリクレーン！",
-      "link": "https://tver.jp/episodes/ep7nd8gifr",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7nd8gifr.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0l30ytba",
-      "title": "TBS - ラヴィット！ - 【12/22 前半】あづき＆あつこ！歌と体操のお姉さん共演！",
-      "link": "https://tver.jp/episodes/ep0l30ytba",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0l30ytba.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epwua7m8q2",
-      "title": "TBS - マツコの知らない世界 - 「クリームシチューの世界」",
-      "link": "https://tver.jp/episodes/epwua7m8q2",
-      "pubDate": "2026-12-22T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwua7m8q2.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epb4z56fy9",
-      "title": "TBS - マツコの知らない世界 - 「クリスマスマーケットの世界」",
-      "link": "https://tver.jp/episodes/epb4z56fy9",
-      "pubDate": "2026-12-22T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb4z56fy9.jpg?v=5",
-      "fetchedAt": "2026-12-23T00:33:26.084681+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep58t6gj0c",
-      "title": "BS12 トゥエルビ - 船越英一郎の昭和再生ファクトリー - 【#70】 皆に愛された“キンキン”愛川欽也の素顔を辿る旅",
-      "link": "https://tver.jp/episodes/ep58t6gj0c",
-      "pubDate": "2026-12-22T21:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep58t6gj0c.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epejqc97o8",
-      "title": "テレ東 - 世界が騒然！本当にあった(秘)衝撃ファイル - “娘に会うため脱獄！最高警備の刑務所を攻略＆エリート校毒混入事件 学園に潜む闇SP”",
-      "link": "https://tver.jp/episodes/epejqc97o8",
-      "pubDate": "2026-12-22T21:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epejqc97o8.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epeg766coe",
-      "title": "ABCテレビ - キラスマ - 子どもの心をつかむマジシャン　網野勝文さん",
-      "link": "https://tver.jp/episodes/epeg766coe",
-      "pubDate": "2026-12-22T21:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeg766coe.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epzulq3hjp",
-      "title": "フジテレビ - 超調査チューズデイ～気になる答え今夜出します～ - キテレツ岩﨑も衝撃！クリスマス工場潜入SP",
-      "link": "https://tver.jp/episodes/epzulq3hjp",
-      "pubDate": "2026-12-22T21:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzulq3hjp.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
