@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 07:03 JST",
-  "count": 2412,
+  "updatedAt": "2026-12-30 07:33 JST",
+  "count": 2410,
   "items": [
     {
       "id": "https://tver.jp/episodes/epu5hxojmq",
@@ -26453,28 +26453,6 @@
       "fetchedAt": "2026-12-23T09:33:26.730683+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epz3gx8nbl",
-      "title": "フジテレビ - M!LKしようぜ！ - M!LKしようぜ！ティザーフルバージョン",
-      "link": "https://tver.jp/episodes/epz3gx8nbl",
-      "pubDate": "2026-12-23T07:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz3gx8nbl.jpg?v=5",
-      "fetchedAt": "2026-12-23T08:03:27.361387+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epuzti83uc",
-      "title": "テレ東 - ちびゴジラの逆襲 - 第124話「ちびバトラのクリパ」",
-      "link": "https://tver.jp/episodes/epuzti83uc",
-      "pubDate": "2026-12-23T07:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuzti83uc.jpg?v=5",
-      "fetchedAt": "2026-12-23T08:03:27.361387+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
