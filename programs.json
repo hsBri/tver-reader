@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-30 06:33 JST",
-  "count": 2411,
+  "updatedAt": "2026-12-30 07:03 JST",
+  "count": 2412,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epu5hxojmq",
+      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第７話",
+      "link": "https://tver.jp/episodes/epu5hxojmq",
+      "pubDate": "2026-12-30T06:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu5hxojmq.jpg?v=5",
+      "fetchedAt": "2026-12-30T07:03:25.834761+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3ax87tvh",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 鈴木伸之（元劇団ＥＸＩＬＥ） 賞金王キャディー直伝！驚きリカバリー戦略",
+      "link": "https://tver.jp/episodes/ep3ax87tvh",
+      "pubDate": "2026-12-30T06:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3ax87tvh.jpg?v=5",
+      "fetchedAt": "2026-12-30T07:03:25.834761+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epblgctjex",
       "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 年末年始　高速道路40km予測も　渋滞学のプロ直伝！運転術",
@@ -26453,17 +26475,6 @@
       "fetchedAt": "2026-12-23T08:03:27.361387+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyc9kq4h3",
-      "title": "テレ玉 - 情報番組マチコミ - 【料理のおけいこ】もやしのハンバーグ",
-      "link": "https://tver.jp/episodes/epyc9kq4h3",
-      "pubDate": "2026-12-23T07:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyc9kq4h3.jpg?v=5",
-      "fetchedAt": "2026-12-23T08:03:27.361387+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
