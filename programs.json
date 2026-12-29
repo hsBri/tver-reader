@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29 09:33 JST",
-  "count": 2452,
+  "updatedAt": "2026-12-29 10:03 JST",
+  "count": 2444,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep34w1xghm",
+      "title": "フジテレビ - あさまぁ～ず - さまぁ～ずを早朝から強制連行！衝撃体験続々！",
+      "link": "https://tver.jp/episodes/ep34w1xghm",
+      "pubDate": "2026-12-29T09:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep34w1xghm.jpg?v=5",
+      "fetchedAt": "2026-12-29T10:03:23.720357+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5u0mqzhs",
       "title": "テレ玉 - 時代劇シリーズ　必殺橋掛人 - 第４話　小伝馬町の怪奇牢を探ります",
@@ -26298,87 +26309,6 @@
       "categories": [
         "anime"
       ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplrmwcqop",
-      "title": "長崎国際テレビ - Ｖタイムズ - 長崎ヴェルカ 滋賀＆千葉＆富山戦振り返り！／V・ファーレン長崎 生ヤスのイチオシ！ラベリング",
-      "link": "https://tver.jp/episodes/eplrmwcqop",
-      "pubDate": "2026-12-22T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplrmwcqop.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ephcu687l3",
-      "title": "東海テレビ - ダイアン津田のバーディーチャンす～ - 豪華アスリート＆芸人集結！桃プロの超絶レッスン！",
-      "link": "https://tver.jp/episodes/ephcu687l3",
-      "pubDate": "2026-12-22T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephcu687l3.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3ilqal2s",
-      "title": "テレ玉 - LIONS CHANNEL - ◇西口 文也監督インタビュー",
-      "link": "https://tver.jp/episodes/ep3ilqal2s",
-      "pubDate": "2026-12-22T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3ilqal2s.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epv60mopq5",
-      "title": "テレ玉 - 時代劇シリーズ　必殺仕事人Ⅴ - 第２５話　主水、源氏と平家に泣かされる",
-      "link": "https://tver.jp/episodes/epv60mopq5",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv60mopq5.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9839wmrc",
-      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第23話",
-      "link": "https://tver.jp/episodes/ep9839wmrc",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9839wmrc.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep7np9ks4f",
-      "title": "テレビ大阪 - 韓国ドラマ「太宗　イ・バンウォン～龍の国～」 - 第23話",
-      "link": "https://tver.jp/episodes/ep7np9ks4f",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7np9ks4f.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epmmldplqt",
-      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第４話　姉と妹",
-      "link": "https://tver.jp/episodes/epmmldplqt",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmmldplqt.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epdhzuwdtb",
-      "title": "テレ東 - シナぷしゅ - シナぷしゅ公式26/12/22",
-      "link": "https://tver.jp/episodes/epdhzuwdtb",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdhzuwdtb.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep85ix0169",
-      "title": "テレ東 - プレミアMelodiX! - 年末総集編☆EBiDAN/モナキ/AKB48/MAZZEL/のん/平手友梨奈/KO1KEYZほか",
-      "link": "https://tver.jp/episodes/ep85ix0169",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep85ix0169.jpg?v=5",
-      "fetchedAt": "2026-12-22T09:33:26.082925+09:00"
     }
   ]
 }
