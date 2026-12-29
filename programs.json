@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 02:33 JST",
-  "count": 2409,
+  "updatedAt": "2026-12-30 03:03 JST",
+  "count": 2406,
   "items": [
     {
       "id": "https://tver.jp/episodes/ephn95gena",
@@ -26398,36 +26398,6 @@
       "categories": [
         "variety"
       ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwjk3gjd0",
-      "title": "テレ東 - あのちゃんの電電電波 - 30歳を迎えたキタニタツヤと…大人の決まり文句ウソorホント",
-      "link": "https://tver.jp/episodes/epwjk3gjd0",
-      "pubDate": "2026-12-23T03:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwjk3gjd0.jpg?v=5",
-      "fetchedAt": "2026-12-23T04:03:26.297204+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfkwmkmhw",
-      "title": "フジテレビ - なんでも検証！？全力戦士OWV - 両国国技館で紙飛行機を飛ばして日本記録に挑戦",
-      "link": "https://tver.jp/episodes/epfkwmkmhw",
-      "pubDate": "2026-12-23T02:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfkwmkmhw.jpg?v=5",
-      "fetchedAt": "2026-12-23T04:03:26.297204+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epv2j529tj",
-      "title": "フジテレビ - フレンチ オン アイス～聖夜のLevel4～ - 第2話 転向",
-      "link": "https://tver.jp/episodes/epv2j529tj",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv2j529tj.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00"
     }
   ]
 }
