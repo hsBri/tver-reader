@@ -1,7 +1,887 @@
 {
-  "updatedAt": "2026-12-29 13:03 JST",
-  "count": 2427,
+  "updatedAt": "2026-12-29 14:03 JST",
+  "count": 2508,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eprrmp32yy",
+      "title": "TVQ九州放送 - SAS2026～下関から世界へ！ - DeNA南場・ロッテ玉塚・メルカリ小泉が下関に集結！AI時代の地域×スタートアップの経営を語る",
+      "link": "https://tver.jp/episodes/eprrmp32yy",
+      "pubDate": "2026-12-29T13:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprrmp32yy.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb6ylravt",
+      "title": "テレ東 - なんで勉強しなくちゃいけないの？ - 小4永尾柚乃vs各界の天才…「なんで勉強しなくちゃいけないの？」にどう答える！？",
+      "link": "https://tver.jp/episodes/epb6ylravt",
+      "pubDate": "2026-12-29T13:20:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb6ylravt.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epn43jirkx",
+      "title": "テレ東 - なんで勉強しなくちゃいけないの？ - 【配信オリジナル】未公開！！青学・原晋監督×永尾柚乃「なんで勉強しなくちゃいけないの？」",
+      "link": "https://tver.jp/episodes/epn43jirkx",
+      "pubDate": "2026-12-29T13:20:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn43jirkx.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epchp6n8h9",
+      "title": "テレ東 - なんで勉強しなくちゃいけないの？ - 【配信オリジナル】未公開！！ 安野貴博×永尾柚乃 AIについて色々聞いてきました！",
+      "link": "https://tver.jp/episodes/epchp6n8h9",
+      "pubDate": "2026-12-29T13:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epchp6n8h9.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4s16tb3c",
+      "title": "BS日テレ - 中国時代劇「如懿伝～紫禁城に散る宿命の王妃～」 - 第３０話　命懸けの出産",
+      "link": "https://tver.jp/episodes/ep4s16tb3c",
+      "pubDate": "2026-12-29T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4s16tb3c.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvoaocasg",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - 吉本新喜劇記念日2024 スペシャル芝居",
+      "link": "https://tver.jp/episodes/epvoaocasg",
+      "pubDate": "2026-12-29T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvoaocasg.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuss79ii5",
+      "title": "読売テレビ - 勝利の法廷式 - CASE9【再開】真犯人現る！再審を勝ち取れるか？",
+      "link": "https://tver.jp/episodes/epuss79ii5",
+      "pubDate": "2026-12-29T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuss79ii5.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwptrfvtk",
+      "title": "読売テレビ - オクトー ～感情捜査官 心野朱梨～Season2 - #9【衝撃の動機！】殺人犯に憧れた男",
+      "link": "https://tver.jp/episodes/epwptrfvtk",
+      "pubDate": "2026-12-29T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwptrfvtk.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyppxhyxh",
+      "title": "読売テレビ - 秘密諜報員 エリカ - Mission 9",
+      "link": "https://tver.jp/episodes/epyppxhyxh",
+      "pubDate": "2026-12-29T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyppxhyxh.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep00vpli7n",
+      "title": "BS-TBS - 精神分析医 氷室想介の事件簿２～ベストセラー小説に隠された殺人事件の謎～ - ベストセラー⼩説に隠された殺⼈事件の謎",
+      "link": "https://tver.jp/episodes/ep00vpli7n",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep00vpli7n.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0sfs7arz",
+      "title": "TOKYO MX - 中国ドラマ「長風渡〜あなたと綴る、運命の縁～」 - 第20話「商いは戦」",
+      "link": "https://tver.jp/episodes/ep0sfs7arz",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0sfs7arz.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1a24419v",
+      "title": "日テレ - 35歳の高校生 - 第5話",
+      "link": "https://tver.jp/episodes/ep1a24419v",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1a24419v.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1ixye82n",
+      "title": "日テレ - ZIP!朝ドラマ「サヨウナラのその前に」 - 第９話　隕石到着まで残り２０日",
+      "link": "https://tver.jp/episodes/ep1ixye82n",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1ixye82n.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3s9dew30",
+      "title": "日テレ - ZIP!朝ドラマ「サヨウナラのその前に」 - 第７話　隕石到着まで残り２２日",
+      "link": "https://tver.jp/episodes/ep3s9dew30",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3s9dew30.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep590awmbj",
+      "title": "RKB毎日放送 - 空想労働シリーズ「サラリーマン」 - サラリーマン誕生",
+      "link": "https://tver.jp/episodes/ep590awmbj",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep590awmbj.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5lxkt5ok",
+      "title": "TBS - フェルマーの料理 - ＃９ もう一回",
+      "link": "https://tver.jp/episodes/ep5lxkt5ok",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5lxkt5ok.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep717mjcqi",
+      "title": "日テレ - ZIP!朝ドラマ「サヨウナラのその前に」 - 第８話　隕石到着まで残り２１日",
+      "link": "https://tver.jp/episodes/ep717mjcqi",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep717mjcqi.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8ihxo7fj",
+      "title": "日テレ - 妖怪人間ベム - 第1話",
+      "link": "https://tver.jp/episodes/ep8ihxo7fj",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8ihxo7fj.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epav4yapl8k",
+      "title": "日テレ - たったひとつの恋 - 第1話",
+      "link": "https://tver.jp/episodes/epav4yapl8k",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epav4yapl8k.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc6oibxlf",
+      "title": "日テレ - 新・星の金貨 - 第5話 知りたくなかった彼女の秘密…",
+      "link": "https://tver.jp/episodes/epc6oibxlf",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc6oibxlf.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdksp2tr9",
+      "title": "日テレ - 新・星の金貨 - 第4話 突然のプロポーズ…母に言えない理由",
+      "link": "https://tver.jp/episodes/epdksp2tr9",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdksp2tr9.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe5apkd3i",
+      "title": "TBS - 名もなき毒 - 第５話「第一部 最終話 毒にまみれた衝撃の結末 新たな連続毒殺事件が始まるー」",
+      "link": "https://tver.jp/episodes/epe5apkd3i",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe5apkd3i.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph0jqu7zv",
+      "title": "日テレ - となりのナースエイド - 第5話　衝撃!大河の裏の顔",
+      "link": "https://tver.jp/episodes/eph0jqu7zv",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph0jqu7zv.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epn61e1b1c",
+      "title": "日テレ - 私たちはどうかしている - 第5話",
+      "link": "https://tver.jp/episodes/epn61e1b1c",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn61e1b1c.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo5im1wx3",
+      "title": "TBS - 恋する母たち - 第７話 君と子どもを一生守る！",
+      "link": "https://tver.jp/episodes/epo5im1wx3",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo5im1wx3.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp46xn7gl",
+      "title": "TBS - ライオンの隠れ家 - 最終話 僕たちの新しい始まり",
+      "link": "https://tver.jp/episodes/epp46xn7gl",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp46xn7gl.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqqy9hi0k",
+      "title": "TBS - 愛の劇場 最終シリーズ 大好き！五つ子 - 第13回 母の温もり",
+      "link": "https://tver.jp/episodes/epqqy9hi0k",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqqy9hi0k.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprtftf6yz",
+      "title": "日テレ - 35歳の高校生 - 第4話",
+      "link": "https://tver.jp/episodes/eprtftf6yz",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprtftf6yz.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps4ve4wth",
+      "title": "TBS - VIVANT - 第十七話 下された非情な決断 試される兄弟の愛!?",
+      "link": "https://tver.jp/episodes/eps4ve4wth",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps4ve4wth.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptp53dlf9",
+      "title": "TBS - 夜行観覧車 - 第６話 悲しい罪の告白…ついに、犯人逮捕!?",
+      "link": "https://tver.jp/episodes/eptp53dlf9",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptp53dlf9.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epupaag9nc",
+      "title": "TBS - VIVANT - 第七話 宿命の兄弟の対峙!!そして…",
+      "link": "https://tver.jp/episodes/epupaag9nc",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epupaag9nc.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuqc8g88e",
+      "title": "日テレ - 怪盗 山猫 - #1",
+      "link": "https://tver.jp/episodes/epuqc8g88e",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuqc8g88e.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuut3k21y",
+      "title": "日テレ - 私たちはどうかしている - 第4話",
+      "link": "https://tver.jp/episodes/epuut3k21y",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuut3k21y.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvsn90lza",
+      "title": "日テレ - となりのナースエイド - 第4話　新たなクセ強キャラ現る!",
+      "link": "https://tver.jp/episodes/epvsn90lza",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvsn90lza.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwga6oirn",
+      "title": "日テレ - ST 赤と白の捜査ファイル - 第5話",
+      "link": "https://tver.jp/episodes/epwga6oirn",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwga6oirn.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwsw7yc81",
+      "title": "日テレ - そして、誰もいなくなった - 第1話",
+      "link": "https://tver.jp/episodes/epwsw7yc81",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwsw7yc81.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx9qe8x6s",
+      "title": "日テレ - ZIP!朝ドラマ「サヨウナラのその前に」 - 第１０話　隕石到着まで残り１７日",
+      "link": "https://tver.jp/episodes/epx9qe8x6s",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx9qe8x6s.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxj9rhsaz",
+      "title": "日テレ - ZIP!朝ドラマ「サヨウナラのその前に」 - 第６話　隕石到着まで残り２３日",
+      "link": "https://tver.jp/episodes/epxj9rhsaz",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxj9rhsaz.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxst3lyzh",
+      "title": "TBS - 下剋上受験 - 第９話 入試本番 涙のクライマックスへいざ出陣",
+      "link": "https://tver.jp/episodes/epxst3lyzh",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxst3lyzh.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy8ux45xb",
+      "title": "日テレ - 先に生まれただけの僕 - 第9話",
+      "link": "https://tver.jp/episodes/epy8ux45xb",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy8ux45xb.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyj16dzj2",
+      "title": "日テレ - ST 赤と白の捜査ファイル - 第4話",
+      "link": "https://tver.jp/episodes/epyj16dzj2",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyj16dzj2.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyryfzu1z",
+      "title": "フジテレビ - ハボウの轍 公安調査官・テロを防ぐ公務員 - 【予告】1月12日（火）21時放送！公務員・公安調査官の心構え",
+      "link": "https://tver.jp/episodes/epyryfzu1z",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyryfzu1z.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4vmegtgp",
+      "title": "HBC - タイトル未定のパキラっしゅ★リターンズ - 1時間SP 安平の魅力満喫！",
+      "link": "https://tver.jp/episodes/ep4vmegtgp",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4vmegtgp.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg1g1bnty",
+      "title": "TOKYO MX - 宝塚カフェブレイク - ゲスト・聖乃あすか",
+      "link": "https://tver.jp/episodes/epg1g1bnty",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg1g1bnty.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvq4ddn78",
+      "title": "CBCテレビ - お歌詞もぐもぐスペシャル感謝祭～きゃんちゅー名曲生みの親が登場～ - きゃんちゅーの代表曲生みの親2組が歌詞を語りつくす！！",
+      "link": "https://tver.jp/episodes/epvq4ddn78",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvq4ddn78.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxceigahc",
+      "title": "MBS - よしもと新喜劇 - ＃1867「すち子と、夜の街をパトロール！」",
+      "link": "https://tver.jp/episodes/epxceigahc",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxceigahc.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0eqfdvwx",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】2区　権太坂～戸塚中継所",
+      "link": "https://tver.jp/episodes/ep0eqfdvwx",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0eqfdvwx.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0vj94xcf",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「復路」まとめ",
+      "link": "https://tver.jp/episodes/ep0vj94xcf",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0vj94xcf.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep20qnju5y",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】6区　函嶺洞門～小田原中継所",
+      "link": "https://tver.jp/episodes/ep20qnju5y",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep20qnju5y.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep38jd3uuo",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】1区　六郷橋～鶴見中継所",
+      "link": "https://tver.jp/episodes/ep38jd3uuo",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep38jd3uuo.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep43fk34b1",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】4区　酒匂橋～小田原中継所",
+      "link": "https://tver.jp/episodes/ep43fk34b1",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep43fk34b1.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7o1oktis",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「往路」3区戸塚～平塚　21.4km",
+      "link": "https://tver.jp/episodes/ep7o1oktis",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7o1oktis.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep80a5ivx7",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】9区　横浜駅～鶴見中継所",
+      "link": "https://tver.jp/episodes/ep80a5ivx7",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep80a5ivx7.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8llijav9",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「復路」9区戸塚～鶴見　23.1km",
+      "link": "https://tver.jp/episodes/ep8llijav9",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8llijav9.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9ur441w3",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「復路」7区小田原～平塚　21.3km",
+      "link": "https://tver.jp/episodes/ep9ur441w3",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9ur441w3.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epal64p64v",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】10区　馬場先門～銀座中央通り～日本橋",
+      "link": "https://tver.jp/episodes/epal64p64v",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epal64p64v.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbh8vo4cg",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】3区　湘南大橋～平塚中継所",
+      "link": "https://tver.jp/episodes/epbh8vo4cg",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbh8vo4cg.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf99sj5t2",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「往路」まとめ",
+      "link": "https://tver.jp/episodes/epf99sj5t2",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf99sj5t2.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgimt76hh",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「往路」5区小田原～箱根・芦ノ湖　20.8km",
+      "link": "https://tver.jp/episodes/epgimt76hh",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgimt76hh.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgrgk44oq",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「復路」10区鶴見～大手町　23.0km",
+      "link": "https://tver.jp/episodes/epgrgk44oq",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgrgk44oq.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephmbhk424",
+      "title": "フジテレビ - うまレボ！ - 有馬記念枠順抽選会に潜入＆陣営に突撃取材！",
+      "link": "https://tver.jp/episodes/ephmbhk424",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephmbhk424.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjqmm2geo",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「復路」6区箱根・芦ノ湖～小田原　20.8km",
+      "link": "https://tver.jp/episodes/epjqmm2geo",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjqmm2geo.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl07rqj0s",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「往路」4区平塚～小田原　20.9km",
+      "link": "https://tver.jp/episodes/epl07rqj0s",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl07rqj0s.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epla0zy7ez",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「復路」8区平塚～戸塚　21.4km",
+      "link": "https://tver.jp/episodes/epla0zy7ez",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epla0zy7ez.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplg0eiieh",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「往路」1区大手町～鶴見　21.3km",
+      "link": "https://tver.jp/episodes/eplg0eiieh",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplg0eiieh.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epont36bvx",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】7区　大磯松並木～平塚中継所",
+      "link": "https://tver.jp/episodes/epont36bvx",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epont36bvx.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptbad9zy8",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】5区　最高地点～芦ノ湖フィニッシュ",
+      "link": "https://tver.jp/episodes/eptbad9zy8",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptbad9zy8.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv9it43x9",
+      "title": "日テレ - 第103回箱根駅伝 - 【コース紹介】「往路」2区鶴見～戸塚　23.1km",
+      "link": "https://tver.jp/episodes/epv9it43x9",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv9it43x9.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwndah04c",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】5区　大平台～宮ノ下",
+      "link": "https://tver.jp/episodes/epwndah04c",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwndah04c.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzp1jd4cp",
+      "title": "日テレ - 第103回箱根駅伝 - 【ランナー目線映像】8区　遊行寺坂～戸塚中継所",
+      "link": "https://tver.jp/episodes/epzp1jd4cp",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzp1jd4cp.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep12h8gfy8",
+      "title": "日テレ - 闘牌伝説アカギ 闇に舞い降りた天才 - 第10話 逆襲の予告",
+      "link": "https://tver.jp/episodes/ep12h8gfy8",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep12h8gfy8.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3urlhn55",
+      "title": "日テレ - HUNTER×HUNTER - 第52話　シュウゲキ×ト×ショウゲキ",
+      "link": "https://tver.jp/episodes/ep3urlhn55",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3urlhn55.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdy4y143l",
+      "title": "日テレ - HUNTER×HUNTER - 第53話　フェイク×デ×サイク",
+      "link": "https://tver.jp/episodes/epdy4y143l",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdy4y143l.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi96shsg9",
+      "title": "日テレ - 闘牌伝説アカギ 闇に舞い降りた天才 - 第9話 天才の真贋",
+      "link": "https://tver.jp/episodes/epi96shsg9",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi96shsg9.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkq2tddfl",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第18話 翻弄",
+      "link": "https://tver.jp/episodes/epkq2tddfl",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkq2tddfl.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkxojlmoz",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第16話 怒髪",
+      "link": "https://tver.jp/episodes/epkxojlmoz",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkxojlmoz.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq4dqzbvw",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第17話 会話",
+      "link": "https://tver.jp/episodes/epq4dqzbvw",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq4dqzbvw.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv6n63sjz",
+      "title": "日テレ - 美味しんぼ - 第33話 青竹の香り",
+      "link": "https://tver.jp/episodes/epv6n63sjz",
+      "pubDate": "2026-12-29T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv6n63sjz.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxb6hwugr",
+      "title": "テレビ愛知 - 大沢あかね　堀未央奈のまた違う韓国女子旅 - 韓国好きの大沢あかね＆堀未央奈が全州・南原へ！",
+      "link": "https://tver.jp/episodes/epxb6hwugr",
+      "pubDate": "2026-12-29T11:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxb6hwugr.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephrfzmwmh",
+      "title": "中京テレビ - あさドレ♪ - あさドレ♪３姉妹とっておき名古屋土産！喜ぶ顔が浮かぶ一品、見つけました　＃２",
+      "link": "https://tver.jp/episodes/ephrfzmwmh",
+      "pubDate": "2026-12-29T11:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephrfzmwmh.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eph47v0btw",
       "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - 吉本新喜劇記念日2024 寛平GM杯争奪ネタバトル",
@@ -33,6 +913,17 @@
       "fetchedAt": "2026-12-29T12:03:26.283506+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4w6rv11b",
+      "title": "カンテレ - 鶴瓶×球児のスポーツな噺2026 - 今年のスポーツ界を深掘り！アスリートのウラ噺＆藤川球児が涙",
+      "link": "https://tver.jp/episodes/ep4w6rv11b",
+      "pubDate": "2026-12-29T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4w6rv11b.jpg?v=5",
+      "fetchedAt": "2026-12-29T14:03:24.938613+09:00",
+      "categories": [
+        "sports"
       ]
     },
     {
@@ -1147,17 +2038,6 @@
       ]
     },
     {
-      "id": "https://tver.jp/episodes/ep6qg7qg79",
-      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART6（21時05分頃～21時50分頃）",
-      "link": "https://tver.jp/episodes/ep6qg7qg79",
-      "pubDate": "2026-12-28T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6qg7qg79.jpg?v=5",
-      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
       "id": "https://tver.jp/episodes/ep1fs93naf",
       "title": "TBS - テレビ×ミセス - 和田アキ子×ミセス★名曲コラボ90分SP",
       "link": "https://tver.jp/episodes/ep1fs93naf",
@@ -1199,6 +2079,17 @@
       "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
       "categories": [
         "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6qg7qg79",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART6（21時05分頃～21時50分頃）",
+      "link": "https://tver.jp/episodes/ep6qg7qg79",
+      "pubDate": "2026-12-28T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6qg7qg79.jpg?v=5",
+      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
