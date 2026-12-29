@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2026-12-30 01:03 JST",
-  "count": 2423,
+  "updatedAt": "2026-12-30 01:33 JST",
+  "count": 2422,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epv7y8c5cx",
+      "title": "テレビ大阪 - さらば青春の光の東ブクロとデビュー作 - 【狙うは海外】世界進出プロジェクト「ＳＡＲＡ」始動！",
+      "link": "https://tver.jp/episodes/epv7y8c5cx",
+      "pubDate": "2026-12-30T01:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv7y8c5cx.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:33:26.541030+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplmgyus78",
+      "title": "TBS - 令和に足りないテレビ - 令和に足りないアレコレ豪華年末スペシャル",
+      "link": "https://tver.jp/episodes/eplmgyus78",
+      "pubDate": "2026-12-30T01:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplmgyus78.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:33:26.541030+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvixr708r",
+      "title": "フジテレビ - 世界で一番怖い答え - 有田哲平が贈る最恐クイズ番組！櫻坂46小島・高野も驚愕の答えとは…",
+      "link": "https://tver.jp/episodes/epvixr708r",
+      "pubDate": "2026-12-30T01:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvixr708r.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:33:26.541030+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3v5trrdn",
+      "title": "テレビ大阪 - さらばのこの本ダレが書いとんねん！ - 【紅白歌合戦】歴史と魅力に迫る！伝説的な“神回”とは？",
+      "link": "https://tver.jp/episodes/ep3v5trrdn",
+      "pubDate": "2026-12-30T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3v5trrdn.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:33:26.541030+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6ui967qn",
+      "title": "テレ東 - AIR JAM 2026 - AIR JAM 2026「ハイスタ主催！伝説のイベントを大特集」Hi-STANDARDの超貴重LIVE映像も！",
+      "link": "https://tver.jp/episodes/ep6ui967qn",
+      "pubDate": "2026-12-30T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6ui967qn.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:33:26.541030+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz707gjzc",
+      "title": "BSよしもと - ケンコバ＆くっきー！のヴィンテージ王国 BSよしもとSP - ケンコバ＆くっきー！のヴィンテージ王国 BSよしもとSP パート2",
+      "link": "https://tver.jp/episodes/epz707gjzc",
+      "pubDate": "2026-12-30T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz707gjzc.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:33:26.541030+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2jgil2rq",
+      "title": "日テレ - 夜の音 -TOKYO MIDNIGHT MUSIC- - 【夜の音1HSP】MC菊池風磨＆畑芽育の音楽番組！Ayumu Imazu & KAITO登場",
+      "link": "https://tver.jp/episodes/ep2jgil2rq",
+      "pubDate": "2026-12-30T00:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2jgil2rq.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:33:26.541030+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epgo1p8e0b",
       "title": "テレ東 - ゴッドタン - 第24回 芸人マジ歌選手権",
@@ -26490,94 +26567,6 @@
       "link": "https://tver.jp/episodes/epul6ds9io",
       "pubDate": "2026-12-23T01:45:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epul6ds9io.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epv3q865mn",
-      "title": "テレビ朝日 - ロンドンハーツ - 【モナキ登場】太夫フェス拡大SP…白すぎて滅！…シロ上等…白Tシャツが乾くまで",
-      "link": "https://tver.jp/episodes/epv3q865mn",
-      "pubDate": "2026-12-23T01:33:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv3q865mn.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epq5fj5ojp",
-      "title": "読売テレビ - にけつッ!! - 【せいや激白】Zoom事件の真相ここで完全決着！",
-      "link": "https://tver.jp/episodes/epq5fj5ojp",
-      "pubDate": "2026-12-23T01:29:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq5fj5ojp.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3w82rpzx",
-      "title": "日テレ - 映画「SUKIYAKI上を向いて歩こう」 zero特別版 - news zero×映画「SUKIYAKI 上を向いて歩こう」特別版 岡田准一",
-      "link": "https://tver.jp/episodes/ep3w82rpzx",
-      "pubDate": "2026-12-23T01:29:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3w82rpzx.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epg6mre6fb",
-      "title": "BSよしもと - Y-Tube大賞 - Y-Tube大賞#1077",
-      "link": "https://tver.jp/episodes/epg6mre6fb",
-      "pubDate": "2026-12-23T01:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg6mre6fb.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep97u9s2b1",
-      "title": "仙台放送 - 杜の都musicSPACE - 山下達郎＆BE:FIRSTのXmasソング♪山崎育三郎の舞台",
-      "link": "https://tver.jp/episodes/ep97u9s2b1",
-      "pubDate": "2026-12-23T01:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep97u9s2b1.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep4zr31y5o",
-      "title": "フジテレビ - キミはもっと＝LOVEを愛せるか！！！ - 第12回 年末大放出！イコラブお譲りショッピング",
-      "link": "https://tver.jp/episodes/ep4zr31y5o",
-      "pubDate": "2026-12-23T01:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4zr31y5o.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epa1w70jer",
-      "title": "中京テレビ - 太田上田 - 浜辺美波がやってきた！！　後編",
-      "link": "https://tver.jp/episodes/epa1w70jer",
-      "pubDate": "2026-12-23T01:24:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa1w70jer.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epovvgzfpp",
-      "title": "テレビ大阪 - さらば青春の光の東ブクロとデビュー作 - 【狙え海外進出】ブクデビから世界に通用する企画が誕生！",
-      "link": "https://tver.jp/episodes/epovvgzfpp",
-      "pubDate": "2026-12-23T01:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epovvgzfpp.jpg?v=5",
       "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
       "categories": [
         "variety"
