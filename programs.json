@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-29 11:03 JST",
-  "count": 2449,
+  "updatedAt": "2026-12-29 11:33 JST",
+  "count": 2454,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ept74m5rlv",
+      "title": "BS11 - 中国時代劇「月に咲く花の如く」 - 第49話「捨て身の策略」",
+      "link": "https://tver.jp/episodes/ept74m5rlv",
+      "pubDate": "2026-12-29T11:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept74m5rlv.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:33:26.165897+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6iowi5ar",
+      "title": "TVQ九州放送 - 食をつなぐ ～畜産、３つの物語～ - 23万羽を失った養鶏場の再起、子牛の命を守る温泉の微生物、病気を未然に防ぐ獣医師…食をつなぐ3つの挑戦",
+      "link": "https://tver.jp/episodes/ep6iowi5ar",
+      "pubDate": "2026-12-29T11:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6iowi5ar.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:33:26.165897+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep9fo1rpqx",
       "title": "フジテレビ - OUR ROAD～彼女たちの選択、未来への軌跡～ - 第1回 宮澤夕貴（バスケットボール）・宮部藍梨（バレーボール）・瀬野有希（サッカー）・サラワンジル（陸上）編",
@@ -11,6 +33,28 @@
       "fetchedAt": "2026-12-29T11:03:26.276134+09:00",
       "categories": [
         "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzretfi7c",
+      "title": "中京テレビ - 昭和だったら私だって結婚できるわ！ - 1月6日スタート！ドラマ「昭和だったら私だって結婚できるわ！」注目ポイント",
+      "link": "https://tver.jp/episodes/epzretfi7c",
+      "pubDate": "2026-12-29T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzretfi7c.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:33:26.165897+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjf3p31ou",
+      "title": "日テレ - 日テレ冬の新ドラマ見どころSP - 日テレ系冬の新ドラマ見どころＳＰ 豪華出演者が1月スタートの3ドラマの魅力を語る！",
+      "link": "https://tver.jp/episodes/epjf3p31ou",
+      "pubDate": "2026-12-29T10:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjf3p31ou.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:33:26.165897+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
@@ -55,6 +99,17 @@
       "fetchedAt": "2026-12-29T11:03:26.276134+09:00",
       "categories": [
         "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epov270jaq",
+      "title": "TOKYO MX - 中国ドラマ「君子盟」 - 第1話",
+      "link": "https://tver.jp/episodes/epov270jaq",
+      "pubDate": "2026-12-29T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epov270jaq.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:33:26.165897+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
