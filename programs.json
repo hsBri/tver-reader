@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 05:33 JST",
-  "count": 2408,
+  "updatedAt": "2026-12-30 06:03 JST",
+  "count": 2406,
   "items": [
     {
       "id": "https://tver.jp/episodes/epjl4i67lc",
@@ -26410,25 +26410,6 @@
       "categories": [
         "news_documentary"
       ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5uanpoyq",
-      "title": "MBS - 進撃の巨人 Season 3 - 第57話「あの日」",
-      "link": "https://tver.jp/episodes/ep5uanpoyq",
-      "pubDate": "2026-12-23T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5uanpoyq.jpg?v=5",
-      "fetchedAt": "2026-12-23T08:03:27.361387+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epj64xkjd1",
-      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第２話",
-      "link": "https://tver.jp/episodes/epj64xkjd1",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj64xkjd1.jpg?v=5",
-      "fetchedAt": "2026-12-23T05:33:47.281779+09:00"
     }
   ]
 }
