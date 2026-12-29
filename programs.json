@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-29 11:33 JST",
-  "count": 2454,
+  "updatedAt": "2026-12-29 12:03 JST",
+  "count": 2429,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eph47v0btw",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - 吉本新喜劇記念日2024 寛平GM杯争奪ネタバトル",
+      "link": "https://tver.jp/episodes/eph47v0btw",
+      "pubDate": "2026-12-29T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph47v0btw.jpg?v=5",
+      "fetchedAt": "2026-12-29T12:03:26.283506+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp4brvu3m",
+      "title": "仙台放送 - とろサーモン村田とソラシド本坊のアウトドア日和 - 第150回 つなぎ飯SP2026 ～お家でも作れる！かんたんキャンプ飯～",
+      "link": "https://tver.jp/episodes/epp4brvu3m",
+      "pubDate": "2026-12-29T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp4brvu3m.jpg?v=5",
+      "fetchedAt": "2026-12-29T12:03:26.283506+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyyo2xgex",
+      "title": "北海道文化放送 - みんテレ　噂の街グルメ - 噂の街グルメの石井雅子リポーターが厳選した人気店をご紹介！",
+      "link": "https://tver.jp/episodes/epyyo2xgex",
+      "pubDate": "2026-12-29T11:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyyo2xgex.jpg?v=5",
+      "fetchedAt": "2026-12-29T12:03:26.283506+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo658sn82",
+      "title": "テレ玉 - 韓国ドラマ　御史とジョイ～朝鮮捜査ショー～ - 第１０話",
+      "link": "https://tver.jp/episodes/epo658sn82",
+      "pubDate": "2026-12-29T11:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo658sn82.jpg?v=5",
+      "fetchedAt": "2026-12-29T12:03:26.283506+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ept74m5rlv",
       "title": "BS11 - 中国時代劇「月に咲く花の如く」 - 第49話「捨て身の策略」",
@@ -1070,17 +1114,6 @@
       ]
     },
     {
-      "id": "https://tver.jp/episodes/ep6qg7qg79",
-      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART6（21時05分頃～21時50分頃）",
-      "link": "https://tver.jp/episodes/ep6qg7qg79",
-      "pubDate": "2026-12-28T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6qg7qg79.jpg?v=5",
-      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
       "id": "https://tver.jp/episodes/epcff2tg33",
       "title": "チバテレ - Bybe物語の会いに行くよ！ - バイロマ大忘年会で高級焼肉争奪戦！？",
       "link": "https://tver.jp/episodes/epcff2tg33",
@@ -1155,6 +1188,17 @@
       "fetchedAt": "2026-12-28T23:33:27.188152+09:00",
       "categories": [
         "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6qg7qg79",
+      "title": "日テレ - 発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～ - PART6（21時05分頃～21時50分頃）",
+      "link": "https://tver.jp/episodes/ep6qg7qg79",
+      "pubDate": "2026-12-28T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6qg7qg79.jpg?v=5",
+      "fetchedAt": "2026-12-29T00:03:27.947074+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -26126,298 +26170,6 @@
       "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epb6tmtyc1",
-      "title": "BSフジ - 【韓国ドラマ】天国の階段 - 第5話",
-      "link": "https://tver.jp/episodes/epb6tmtyc1",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb6tmtyc1.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0jj76tex",
-      "title": "BS11 - 中国時代劇「月に咲く花の如く」 - 第45話「真心を捧げて」",
-      "link": "https://tver.jp/episodes/ep0jj76tex",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0jj76tex.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epxs122hdq",
-      "title": "テレビ大阪 - 韓国ドラマ「カーテンコール」 - 第4話",
-      "link": "https://tver.jp/episodes/epxs122hdq",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxs122hdq.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epinygjjcf",
-      "title": "TBS - 滝沢カレン＆和田明日香のフィーリンきっちん - 和田明日香が師匠のニラ醤油で食べる蒸し鶏を作る",
-      "link": "https://tver.jp/episodes/epinygjjcf",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epinygjjcf.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epbc3zhr2z",
-      "title": "テレビ朝日 - 有働由美子の健康案内人！ - 「鍵しめた？」日常行動の物忘れ",
-      "link": "https://tver.jp/episodes/epbc3zhr2z",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbc3zhr2z.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/eptgdnswdx",
-      "title": "テレビ朝日 - くりぃむナンタラ - 「櫻坂インストール」後半戦 プロレスクイズ無双！レジェンド＆現役も圧倒!!",
-      "link": "https://tver.jp/episodes/eptgdnswdx",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptgdnswdx.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epfc5u4999",
-      "title": "TOKYO MX - 中国ドラマ「惜花芷（せきかし）～星が照らす道～」 - 第３７話「潰えた希望」",
-      "link": "https://tver.jp/episodes/epfc5u4999",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfc5u4999.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epevmq997x",
-      "title": "テレビ朝日 - かまいガチ - 山内とエバース町田が“刈り上げバトル”「真の刈り上げは俺やねん！」",
-      "link": "https://tver.jp/episodes/epevmq997x",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epevmq997x.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0s2jhd83",
-      "title": "テレビ朝日 - 見取り図じゃん - 【千鳥ノブ参戦で欲望解放（小声）】森香澄vs福留も「小声なら言える会」豪華1時間SP",
-      "link": "https://tver.jp/episodes/ep0s2jhd83",
-      "pubDate": "",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0s2jhd83.jpg?v=5",
-      "fetchedAt": "2026-12-22T12:03:23.786512+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epxp63yqn3",
-      "title": "フジテレビ - うまレボ！ - 有馬記念実況の倉田アナに名フレーズを提案",
-      "link": "https://tver.jp/episodes/epxp63yqn3",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxp63yqn3.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwl5bqi9k",
-      "title": "BS日テレ - 現役歌王JAPAN - S2　「日本最強男子歌王選抜戦」（２） 緊張？それとも本気モード？",
-      "link": "https://tver.jp/episodes/epwl5bqi9k",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwl5bqi9k.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epw65snoh1z",
-      "title": "日テレ - HUNTER×HUNTER - 第39話　ネガイ×ト×チカイ",
-      "link": "https://tver.jp/episodes/epw65snoh1z",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw65snoh1z.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epw5ipdpkq",
-      "title": "BS日テレ - 現役歌王JAPAN - S2　「日本最強男子歌王選抜戦」（６） 現役歌王JAPAN――栄光の優勝は誰の手に！？",
-      "link": "https://tver.jp/episodes/epw5ipdpkq",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw5ipdpkq.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epw0m1n5et",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第19節ダイジェスト",
-      "link": "https://tver.jp/episodes/epw0m1n5et",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw0m1n5et.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epv0sflmdl",
-      "title": "日テレ - 美味しんぼ - 第26話 新妻の手料理",
-      "link": "https://tver.jp/episodes/epv0sflmdl",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv0sflmdl.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epu68phz1n",
-      "title": "BS日テレ - 現役歌王JAPAN - S2　「日本最強男子歌王選抜戦」（５） セミファイナル―指名バトル―",
-      "link": "https://tver.jp/episodes/epu68phz1n",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu68phz1n.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eptys2u7grs",
-      "title": "日テレ - HUNTER×HUNTER - 第38話　オヤジ×ノ×ヘンジ",
-      "link": "https://tver.jp/episodes/eptys2u7grs",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptys2u7grs.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epq4sbqx64",
-      "title": "BS日テレ - 現役歌王JAPAN - S2　「日本最強男子歌王選抜戦」（３） 仲間はいない。生き残れるのは、たった2人のうち1人だけ！",
-      "link": "https://tver.jp/episodes/epq4sbqx64",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq4sbqx64.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epo6x0zl8e",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第21節ダイジェスト",
-      "link": "https://tver.jp/episodes/epo6x0zl8e",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo6x0zl8e.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epo1eteqtx",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第21節ダイジェスト",
-      "link": "https://tver.jp/episodes/epo1eteqtx",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo1eteqtx.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eply0idit7",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - EAST 第20節ダイジェスト",
-      "link": "https://tver.jp/episodes/eply0idit7",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eply0idit7.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epl9wxtpfc",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第20節ダイジェスト",
-      "link": "https://tver.jp/episodes/epl9wxtpfc",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl9wxtpfc.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjihncv1e",
-      "title": "BS日テレ - 現役歌王JAPAN - S2　「日本最強男子歌王選抜戦」（４） 男たちの涙",
-      "link": "https://tver.jp/episodes/epjihncv1e",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjihncv1e.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epf865q8hw",
-      "title": "BS日テレ - 現役歌王JAPAN - S2　「日本最強男子歌王選抜戦」（１） 衝撃と逆転のサバイバルショー、ついに誕生！",
-      "link": "https://tver.jp/episodes/epf865q8hw",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf865q8hw.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8z5cnzi2",
-      "title": "日テレ - 高円宮杯 JFA U-18サッカープレミアリーグ 2026 ダイジェスト - WEST 第10・13・19節ダイジェスト",
-      "link": "https://tver.jp/episodes/ep8z5cnzi2",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8z5cnzi2.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6zeng5m6",
-      "title": "ABCテレビ - うちの弟どもがすみません - 第24話「成田家の未来」",
-      "link": "https://tver.jp/episodes/ep6zeng5m6",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6zeng5m6.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep57u6a3ip",
-      "title": "日テレ - ザ・ファブル - 第21話　悪党たちのABC",
-      "link": "https://tver.jp/episodes/ep57u6a3ip",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep57u6a3ip.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep4mekrv2y",
-      "title": "日テレ - 中間管理録 トネガワ - Agenda04 『大人』",
-      "link": "https://tver.jp/episodes/ep4mekrv2y",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4mekrv2y.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0v1ya4vs",
-      "title": "日テレ - 中間管理録 トネガワ - Agenda03 『鉄板』",
-      "link": "https://tver.jp/episodes/ep0v1ya4vs",
-      "pubDate": "2026-12-22T12:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0v1ya4vs.jpg?v=5",
-      "fetchedAt": "2026-12-22T15:03:25.547354+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
