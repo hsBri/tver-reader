@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 14:33 JST",
-  "count": 2508,
+  "updatedAt": "2026-12-29 15:03 JST",
+  "count": 2506,
   "items": [
     {
       "id": "https://tver.jp/episodes/eprrmp32yy",
@@ -27018,28 +27018,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0iee7n4e.jpg?v=5",
       "fetchedAt": "2026-12-22T15:03:25.547354+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ept9slbj15",
-      "title": "ABCテレビ - マンデーナイトセレッソ - 新感覚中華BLADEで前半戦振り返り",
-      "link": "https://tver.jp/episodes/ept9slbj15",
-      "pubDate": "2026-12-22T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept9slbj15.jpg?v=5",
-      "fetchedAt": "2026-12-22T17:03:25.874274+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfa4s7jof",
-      "title": "ＢＳテレ東 - 日経モープラFT - 2027年　株式相場10の大胆予測",
-      "link": "https://tver.jp/episodes/epfa4s7jof",
-      "pubDate": "2026-12-22T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfa4s7jof.jpg?v=5",
-      "fetchedAt": "2026-12-22T17:03:25.874274+09:00",
-      "categories": [
-        "news_documentary"
-      ]
     }
   ]
 }
