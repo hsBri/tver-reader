@@ -1,7 +1,106 @@
 {
-  "updatedAt": "2026-12-29 21:03 JST",
-  "count": 2470,
+  "updatedAt": "2026-12-29 21:33 JST",
+  "count": 2478,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep5wauy7ak",
+      "title": "テレ東 - 家、ついて行ってイイですか？ - 4時間SP★大間でマグロ漁＆路上生活のオンナと老人",
+      "link": "https://tver.jp/episodes/ep5wauy7ak",
+      "pubDate": "2026-12-29T21:00:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5wauy7ak.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm8n89zmd",
+      "title": "テレ東 - キテレツキテル！ - 予習復習SP！HYROXに挑戦＆大人気企画「setlog鬼ごっこ」を振り返る！",
+      "link": "https://tver.jp/episodes/epm8n89zmd",
+      "pubDate": "2026-12-29T21:00:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm8n89zmd.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmfazgbej",
+      "title": "テレ東 - ＷＢＳ年末３時間生放送ＳＰ！ 世界を揺るがすマネーの正体に迫る！ - WBS年末3時間生放送SP 世界を揺るがすマネーの正体に迫る！",
+      "link": "https://tver.jp/episodes/epmfazgbej",
+      "pubDate": "2026-12-29T21:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmfazgbej.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg7k7tz0j",
+      "title": "TBS - バナナサンド - 【前編】輝く！ハモリ我慢大賞2026！＆KEY TO LIT全員集合",
+      "link": "https://tver.jp/episodes/epg7k7tz0j",
+      "pubDate": "2026-12-29T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg7k7tz0j.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqjfh55a3",
+      "title": "TBS - バナナサンド - 【中編】輝く！ハモリ我慢大賞2026！年間つられ王者は誰だ3時間SP",
+      "link": "https://tver.jp/episodes/epqjfh55a3",
+      "pubDate": "2026-12-29T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqjfh55a3.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsidqusdz",
+      "title": "TBS - バナナサンド - 【後編】輝く！ハモリ我慢大賞2026！年間つられ王者は誰だ3時間SP",
+      "link": "https://tver.jp/episodes/epsidqusdz",
+      "pubDate": "2026-12-29T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsidqusdz.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epui9td2mt",
+      "title": "テレビ朝日 - お笑い証券取引所 - 2027年ブレイク必至芸人ネタバトル！",
+      "link": "https://tver.jp/episodes/epui9td2mt",
+      "pubDate": "2026-12-29T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epui9td2mt.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf6mflur4",
+      "title": "ＢＳテレ東 - 日経スペシャル　NIKKEI NEWS NEXT × 日経モーニングプラスFT - 緊急生会議！経済羅針盤2027 投資に役立つ2時間スペシャル",
+      "link": "https://tver.jp/episodes/epf6mflur4",
+      "pubDate": "2026-12-29T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf6mflur4.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept409pgtr",
+      "title": "BS11 - 京都浪漫　悠久の物語 - 第208回「寛永時代を彩った天才たちゆかりの寺院」",
+      "link": "https://tver.jp/episodes/ept409pgtr",
+      "pubDate": "2026-12-29T20:53:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept409pgtr.jpg?v=5",
+      "fetchedAt": "2026-12-29T21:33:26.263718+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epkwj8ffqd",
       "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３７話",
@@ -26871,17 +26970,6 @@
       "link": "https://tver.jp/episodes/epzulq3hjp",
       "pubDate": "2026-12-22T21:45:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzulq3hjp.jpg?v=5",
-      "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3nyqhnrr",
-      "title": "TOKYO MX - 野田クリの野望～ゲーム天下統一への道～ - ひろちんVSズズの配信者決闘勃発！？『世界のテーブルゲーム＆遊びコレクション６０＋』",
-      "link": "https://tver.jp/episodes/ep3nyqhnrr",
-      "pubDate": "2026-12-22T21:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3nyqhnrr.jpg?v=5",
       "fetchedAt": "2026-12-22T22:03:26.407406+09:00",
       "categories": [
         "variety"
