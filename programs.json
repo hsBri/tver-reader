@@ -1,7 +1,634 @@
 {
-  "updatedAt": "2026-12-30 00:33 JST",
-  "count": 2371,
+  "updatedAt": "2026-12-30 01:03 JST",
+  "count": 2423,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epgo1p8e0b",
+      "title": "テレ東 - ゴッドタン - 第24回 芸人マジ歌選手権",
+      "link": "https://tver.jp/episodes/epgo1p8e0b",
+      "pubDate": "2026-12-30T00:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgo1p8e0b.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph2rrak04",
+      "title": "テレ玉 - 夜勤明けのキスは突然に - 『夜勤明けのキスは突然に』～一挙放送直前SP～",
+      "link": "https://tver.jp/episodes/eph2rrak04",
+      "pubDate": "2026-12-30T00:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph2rrak04.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyxwi9pbd",
+      "title": "BS朝日 - 猫侍 -ビギニング- - 特別編",
+      "link": "https://tver.jp/episodes/epyxwi9pbd",
+      "pubDate": "2026-12-30T00:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyxwi9pbd.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjp0bpnlu",
+      "title": "テレ玉 - 義理の兄は推し小説家!? 〜小悪魔弟×拗らせチェリー〜 - 『義理の兄は推し小説家!? 』～一挙放送直前SP～",
+      "link": "https://tver.jp/episodes/epjp0bpnlu",
+      "pubDate": "2026-12-30T00:05:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjp0bpnlu.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0txpzy6e",
+      "title": "MBS - 賭ケグルイ - 第6話",
+      "link": "https://tver.jp/episodes/ep0txpzy6e",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0txpzy6e.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep14psb4yu",
+      "title": "フジテレビ - 僕のいた時間 - 第11話 命の選択",
+      "link": "https://tver.jp/episodes/ep14psb4yu",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep14psb4yu.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1hsvdxb0",
+      "title": "フジテレビ - いちばんすきな花 - 第11話 いちばん好きな人",
+      "link": "https://tver.jp/episodes/ep1hsvdxb0",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1hsvdxb0.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep20def5y1",
+      "title": "テレビ朝日 - 奪い愛、真夏 - #7「最終章！場末のスナック決戦」",
+      "link": "https://tver.jp/episodes/ep20def5y1",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep20def5y1.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep22am3whu",
+      "title": "TBS - 下剋上球児 - 第３話 夢の甲子園前に絆が崩壊!?偽教師の決断",
+      "link": "https://tver.jp/episodes/ep22am3whu",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep22am3whu.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2kuagw11",
+      "title": "フジテレビ - ミス・パイロット - 第9話 旅客機操縦までカウントダウンの晴に緊急事態発生・・・",
+      "link": "https://tver.jp/episodes/ep2kuagw11",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2kuagw11.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3b8z3j8m",
+      "title": "MBS - シンデレラ・コンプレックス - 第5話《ドラマ特区》",
+      "link": "https://tver.jp/episodes/ep3b8z3j8m",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3b8z3j8m.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4fd5awmy",
+      "title": "MBS - 高良くんと天城くん - 第５話《ドラマシャワー》",
+      "link": "https://tver.jp/episodes/ep4fd5awmy",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4fd5awmy.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep58uz2jhi",
+      "title": "フジテレビ - ショムニ - 第11話 逆セクハラ総攻撃！！",
+      "link": "https://tver.jp/episodes/ep58uz2jhi",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep58uz2jhi.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5f52joqf",
+      "title": "フジテレビ - ナイト・ドクター - 第11話 突然の解散宣言！彼らが出した最後の答えとは！？",
+      "link": "https://tver.jp/episodes/ep5f52joqf",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5f52joqf.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5hct7ql3",
+      "title": "テレビ朝日 - 奪い愛、真夏 - 最終回「命がけのタイムリープ不倫」",
+      "link": "https://tver.jp/episodes/ep5hct7ql3",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5hct7ql3.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5tf1nxjo",
+      "title": "TBS - 空飛ぶ広報室 - ＃３「覚悟のいる結婚…いつも笑顔でいよう」",
+      "link": "https://tver.jp/episodes/ep5tf1nxjo",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5tf1nxjo.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7jxnuedt",
+      "title": "MBS - 賭ケグルイ - 第5話",
+      "link": "https://tver.jp/episodes/ep7jxnuedt",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7jxnuedt.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7m952hx1",
+      "title": "フジテレビ - 最高の離婚 - 第9話 今度は最高の結婚をしてね！",
+      "link": "https://tver.jp/episodes/ep7m952hx1",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7m952hx1.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8az81h2n",
+      "title": "TBS - ORANGE～1.17 命懸けで闘った消防士の魂の物語～ - ORANGE～1.17 命懸けで闘った消防士の魂の物語～",
+      "link": "https://tver.jp/episodes/ep8az81h2n",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8az81h2n.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8jt8xeqs",
+      "title": "MBS - アポロの歌 - EP.5【手塚治虫原作】止まらない！前代未聞の愛のアプローチ！？《ドラマイズム》",
+      "link": "https://tver.jp/episodes/ep8jt8xeqs",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8jt8xeqs.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9r5x909k",
+      "title": "MBS - ロマンス暴風域 - 第四話《ドラマイズム》",
+      "link": "https://tver.jp/episodes/ep9r5x909k",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9r5x909k.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9t6sidpj",
+      "title": "MBS - 不幸くんはキスするしかない！ - 第６話「不幸くんは告白するしかない！」《ドラマシャワー》",
+      "link": "https://tver.jp/episodes/ep9t6sidpj",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9t6sidpj.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epaeckza6h",
+      "title": "TBS - 妻、小学生になる。 - 第８話「妻、生まれ変わりの真実を知る。」",
+      "link": "https://tver.jp/episodes/epaeckza6h",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaeckza6h.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbd8rpwsa",
+      "title": "フジテレビ - 婚活1000本ノック - 第9話 ついに最後の婚活へ！？運命の人と出逢いは・・・！？",
+      "link": "https://tver.jp/episodes/epbd8rpwsa",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbd8rpwsa.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdx8v3lx0",
+      "title": "フジテレビ - 高校入試 - 第9話",
+      "link": "https://tver.jp/episodes/epdx8v3lx0",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdx8v3lx0.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfd2tk0r0",
+      "title": "TBS - 空飛ぶ広報室 - ＃１「人生どん詰まりの二人…君の涙が私の未来を変えた」",
+      "link": "https://tver.jp/episodes/epfd2tk0r0",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfd2tk0r0.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgsoc4vhq",
+      "title": "テレビ朝日 - アリバイ崩し承ります - 最終回…多すぎる証人のアリバイ",
+      "link": "https://tver.jp/episodes/epgsoc4vhq",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgsoc4vhq.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephn6g8qjc",
+      "title": "MBS - ワンルームエンジェル - ＃4「なみだ」",
+      "link": "https://tver.jp/episodes/ephn6g8qjc",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephn6g8qjc.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiqlmxens",
+      "title": "フジテレビ - 大奥 - 第9話 狙われた命！松平定信の恋と罪",
+      "link": "https://tver.jp/episodes/epiqlmxens",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiqlmxens.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjst21zcx",
+      "title": "テレビ朝日 - 誘拐の日 - 最終話 決戦の日！最後の真実",
+      "link": "https://tver.jp/episodes/epjst21zcx",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjst21zcx.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjuzs4o59",
+      "title": "フジテレビ - 東京ラブストーリー（1991） - 第11話 さよなら",
+      "link": "https://tver.jp/episodes/epjuzs4o59",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjuzs4o59.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl8txpitm",
+      "title": "TBS - グッドワイフ - ＃８ 裏切り者",
+      "link": "https://tver.jp/episodes/epl8txpitm",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl8txpitm.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmpqf1i47",
+      "title": "TBS - 空飛ぶ広報室 - ＃２「浅学非才・馬鹿丸出しの私…でも答えは自分で探す」",
+      "link": "https://tver.jp/episodes/epmpqf1i47",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmpqf1i47.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnbnxhyvn",
+      "title": "TBS - 下剋上球児 - 第１話 弱小野球部が甲子園を目指す３年間の軌跡と裏に隠された秘密",
+      "link": "https://tver.jp/episodes/epnbnxhyvn",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnbnxhyvn.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnvwejp3r",
+      "title": "TBS - この初恋はフィクションです - EP.31",
+      "link": "https://tver.jp/episodes/epnvwejp3r",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnvwejp3r.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epojygkf5j",
+      "title": "フジテレビ - ビブリア古書堂の事件手帖 - 第11話 乱歩が残した間違った暗号文！？",
+      "link": "https://tver.jp/episodes/epojygkf5j",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epojygkf5j.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppew8oxtu",
+      "title": "フジテレビ - 親愛なる僕へ殺意をこめて - 第7話 父親を殺したのは誰だ！？",
+      "link": "https://tver.jp/episodes/eppew8oxtu",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppew8oxtu.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppmb1ian1",
+      "title": "フジテレビ - やんごとなき一族 - 第11話 涙の最終回！夫婦の絆と家族再生の物語",
+      "link": "https://tver.jp/episodes/eppmb1ian1",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppmb1ian1.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqfp46h11",
+      "title": "MBS - 墜落JKと廃人教師 - episode５「焦死」《ドラマ特区》",
+      "link": "https://tver.jp/episodes/epqfp46h11",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqfp46h11.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr68ov32w",
+      "title": "MBS - 墜落JKと廃人教師 - episode６「溺死」《ドラマ特区》",
+      "link": "https://tver.jp/episodes/epr68ov32w",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr68ov32w.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprao8ligb",
+      "title": "フジテレビ - 元彼の遺言状 - 第9話 最強バディ最後の事件へ…篠田の冤罪晴らせる！？港町に隠された悪意",
+      "link": "https://tver.jp/episodes/eprao8ligb",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprao8ligb.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprok1xjnm",
+      "title": "テレビ朝日 - 誘拐の日 - 7話 最終章！真の黒幕が判明",
+      "link": "https://tver.jp/episodes/eprok1xjnm",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprok1xjnm.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epros1ju54",
+      "title": "MBS - 高良くんと天城くん - 第６話《ドラマシャワー》",
+      "link": "https://tver.jp/episodes/epros1ju54",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epros1ju54.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuokml1ef",
+      "title": "TBS - 下剋上球児 - 第２話 隠し続けた秘密を告白する時",
+      "link": "https://tver.jp/episodes/epuokml1ef",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuokml1ef.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv8uk7yw8",
+      "title": "テレビ朝日 - 誘拐の日 - 8話 すべての謎が繋がる─",
+      "link": "https://tver.jp/episodes/epv8uk7yw8",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv8uk7yw8.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvbqohkb6",
+      "title": "テレビ朝日 - アリバイ崩し承ります - ＃6　最終章…凶器のアリバイ",
+      "link": "https://tver.jp/episodes/epvbqohkb6",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvbqohkb6.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw06i7can",
+      "title": "TBS - 空飛ぶ広報室 - ＃４「美女がオッサンになった理由」",
+      "link": "https://tver.jp/episodes/epw06i7can",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw06i7can.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwoovdp6i",
+      "title": "MBS - あなたは私におとされたい - 第５話「惹かれ落ちる夫と妻」《ドラマ特区》",
+      "link": "https://tver.jp/episodes/epwoovdp6i",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwoovdp6i.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx8a1ja9e",
+      "title": "MBS - 不幸くんはキスするしかない！ - 第５話「不幸くんは恋するしかない！」《ドラマシャワー》",
+      "link": "https://tver.jp/episodes/epx8a1ja9e",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx8a1ja9e.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxasthp5o",
+      "title": "MBS - 100日後に別れる僕と彼 - 第4話「壊れていく“理想”」《ドラマイズム》",
+      "link": "https://tver.jp/episodes/epxasthp5o",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxasthp5o.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epztwsxbcw",
+      "title": "フジテレビ - 嘘解きレトリック - 第9話 資産家の孫を名乗る2人の青年！偽物はどっち？",
+      "link": "https://tver.jp/episodes/epztwsxbcw",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epztwsxbcw.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0k0id2l0",
+      "title": "フジテレビ - AI実験バラエティ シンギュラ - あの・浮所らが大喜利▽おヨネのロケをAI生成",
+      "link": "https://tver.jp/episodes/ep0k0id2l0",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0k0id2l0.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcuq092la",
+      "title": "ミヤギテレビ - グルメショッキング - 宗さんセレクトで振り返る！「2026年　総集編」＆追加取材",
+      "link": "https://tver.jp/episodes/epcuq092la",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcuq092la.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoo6llo9z",
+      "title": "TBS - 6SixTONES - 年末3時間SP ダウンタウン浜田が贈る“運試しツアー”",
+      "link": "https://tver.jp/episodes/epoo6llo9z",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoo6llo9z.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppyxz0pqq",
+      "title": "メ〜テレ - ロバート秋山の市民プール万歳 - 秋山考案！“橋本神輿”を担ぎ「年に1度のイカれた祭り」開催！【#12 愛知県刈谷市】",
+      "link": "https://tver.jp/episodes/eppyxz0pqq",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppyxz0pqq.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptw2rkvm6",
+      "title": "BSよしもと - ケンコバ＆くっきー！のヴィンテージ王国 BSよしもとSP - ケンコバ＆くっきー！のヴィンテージ王国 BSよしもとSP",
+      "link": "https://tver.jp/episodes/eptw2rkvm6",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptw2rkvm6.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4yfg2ia4",
+      "title": "フジテレビ - MONDAY FOOTBALL みんなのJ - #141 伸二さんがU-21浦和の練習にガチ参加！",
+      "link": "https://tver.jp/episodes/ep4yfg2ia4",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4yfg2ia4.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epsh8lsj66",
       "title": "TOKYO MX - Battle Spirits [Re] 絶界の空 - CHAPTER:12 THE LONG GOODBYE",
@@ -11,6 +638,17 @@
       "fetchedAt": "2026-12-30T00:03:26.603647+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkboli4ql",
+      "title": "日テレ - X秒後の新世界 - ほろ酔いで帰宅すると自宅で他人が生活!疑うのは自分?相手?大検証",
+      "link": "https://tver.jp/episodes/epkboli4ql",
+      "pubDate": "2026-12-29T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkboli4ql.jpg?v=5",
+      "fetchedAt": "2026-12-30T01:03:49.765532+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -25940,72 +26578,6 @@
       "link": "https://tver.jp/episodes/epovvgzfpp",
       "pubDate": "2026-12-23T01:15:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epovvgzfpp.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eppbrsctek",
-      "title": "テレビ大阪 - さらばのこの本ダレが書いとんねん！ - 【ガクテンソク奥田が熱弁】教科書では教えてくれない鎌倉時代の魅力",
-      "link": "https://tver.jp/episodes/eppbrsctek",
-      "pubDate": "2026-12-23T01:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppbrsctek.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epb57a3e20",
-      "title": "テレ東 - あちこちオードリー - 放送に入りきらなかった秘蔵トークSP！",
-      "link": "https://tver.jp/episodes/epb57a3e20",
-      "pubDate": "2026-12-23T01:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb57a3e20.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epofccolro",
-      "title": "フジテレビ - Aぇ! groupのQ＆Aぇ! - 実験室！サンタ姿で送るクリスマスパーティー（見逃し特典映像付き）",
-      "link": "https://tver.jp/episodes/epofccolro",
-      "pubDate": "2026-12-23T00:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epofccolro.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwaziryzh",
-      "title": "日テレ - 夜の音 -TOKYO MIDNIGHT MUSIC- - MC菊池風磨＆畑芽育の音楽番組！羊文学登場",
-      "link": "https://tver.jp/episodes/epwaziryzh",
-      "pubDate": "2026-12-23T00:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwaziryzh.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eppbd04uyd",
-      "title": "テレビ朝日 - 夫が寝たあとに - SNS総再生数15億回超え！夫が寝たあとに大賞2026",
-      "link": "https://tver.jp/episodes/eppbd04uyd",
-      "pubDate": "2026-12-23T00:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppbd04uyd.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcdz3u75g",
-      "title": "KAB熊本朝日放送 - カラシコンボ - 熊本DE全身ジェスチャー！さや香と絶品グルメをかけて全身表現バトル！",
-      "link": "https://tver.jp/episodes/epcdz3u75g",
-      "pubDate": "2026-12-23T00:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcdz3u75g.jpg?v=5",
       "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
       "categories": [
         "variety"
