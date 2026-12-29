@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-30 07:33 JST",
-  "count": 2410,
+  "updatedAt": "2026-12-30 08:03 JST",
+  "count": 2411,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep2wki004u",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#10",
+      "link": "https://tver.jp/episodes/ep2wki004u",
+      "pubDate": "2026-12-30T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2wki004u.jpg?v=5",
+      "fetchedAt": "2026-12-30T08:03:26.267202+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7uk7vqgh",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【再登場の進化系鈴木伸之！】プロキャディー直伝！≪脱出＆距離も稼ぐ≫バンカー徹底攻略術！≫(#141)",
+      "link": "https://tver.jp/episodes/ep7uk7vqgh",
+      "pubDate": "2026-12-30T07:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7uk7vqgh.jpg?v=5",
+      "fetchedAt": "2026-12-30T08:03:26.267202+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2g7mu1d3",
+      "title": "テレビ大阪 - 武井壮のゴルフバッグ担いでください - 【武井ゴルフ】※イケメン ≪生まれ変わった鈴木伸之再登場！≫フルスイング封印でスコアアップ戦略！※女子ティーチングプロ（#140）",
+      "link": "https://tver.jp/episodes/ep2g7mu1d3",
+      "pubDate": "2026-12-30T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2g7mu1d3.jpg?v=5",
+      "fetchedAt": "2026-12-30T08:03:26.267202+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epu5hxojmq",
       "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第７話",
@@ -26432,28 +26465,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6la7wikw.jpg?v=5",
       "fetchedAt": "2026-12-23T08:03:27.361387+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epnz07cb9b",
-      "title": "フジテレビ - パペットスンスン - 第74話 プレゼント",
-      "link": "https://tver.jp/episodes/epnz07cb9b",
-      "pubDate": "2026-12-23T08:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnz07cb9b.jpg?v=5",
-      "fetchedAt": "2026-12-23T09:33:26.730683+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprauvwx0r",
-      "title": "テレ東 - シナぷしゅ - シナぷしゅ公式26/12/23",
-      "link": "https://tver.jp/episodes/eprauvwx0r",
-      "pubDate": "2026-12-23T07:57:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprauvwx0r.jpg?v=5",
-      "fetchedAt": "2026-12-23T09:33:26.730683+09:00",
-      "categories": [
-        "variety"
-      ]
     }
   ]
 }
