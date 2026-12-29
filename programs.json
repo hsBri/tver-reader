@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-30 01:33 JST",
-  "count": 2422,
+  "updatedAt": "2026-12-30 02:03 JST",
+  "count": 2419,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epibvlen03",
+      "title": "BSよしもと - 第一芸人文芸部～俺の推し本～ - 西加奈子が推し本を語る！又吉直樹との出会いは\"太宰治大喜利\"#73",
+      "link": "https://tver.jp/episodes/epibvlen03",
+      "pubDate": "2026-12-30T01:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epibvlen03.jpg?v=5",
+      "fetchedAt": "2026-12-30T02:03:26.236474+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5otakkws",
+      "title": "日テレ - アタシの婚活週報w - 婚活美女のぶっちゃけトーク&婚活のプロ植草先生が辛口指南",
+      "link": "https://tver.jp/episodes/ep5otakkws",
+      "pubDate": "2026-12-30T01:24:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5otakkws.jpg?v=5",
+      "fetchedAt": "2026-12-30T02:03:26.236474+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc552rsep",
+      "title": "中京テレビ - 太田上田 - 秋の「柿」定期診断　編",
+      "link": "https://tver.jp/episodes/epc552rsep",
+      "pubDate": "2026-12-30T01:24:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc552rsep.jpg?v=5",
+      "fetchedAt": "2026-12-30T02:03:26.236474+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epv7y8c5cx",
       "title": "テレビ大阪 - さらば青春の光の東ブクロとデビュー作 - 【狙うは海外】世界進出プロジェクト「ＳＡＲＡ」始動！",
@@ -26501,72 +26534,6 @@
       "link": "https://tver.jp/episodes/ep8ujpgccr",
       "pubDate": "2026-12-23T02:05:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8ujpgccr.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epoo4y5ytm",
-      "title": "メ〜テレ - ホリナツのカンムリ - 開運ツアー完結編！海外ツアーかけて最後の運試し",
-      "link": "https://tver.jp/episodes/epoo4y5ytm",
-      "pubDate": "2026-12-23T02:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoo4y5ytm.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9wac4id8",
-      "title": "日テレ - BanG Dream! Ave Mujica - #12 Fluctuat nec mergitur.",
-      "link": "https://tver.jp/episodes/ep9wac4id8",
-      "pubDate": "2026-12-23T01:59:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9wac4id8.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvmd6a7g1",
-      "title": "TBS - 冰剣の魔術師が世界を統べるⅡ - 第11話 世界最強の魔術師である少年は 再び戦場へ赴く",
-      "link": "https://tver.jp/episodes/epvmd6a7g1",
-      "pubDate": "2026-12-23T01:58:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvmd6a7g1.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyxawvlv2",
-      "title": "フジテレビ - 次から次へ、好きが溢れ出す。FOD ORIGINAL SHOWCASE 26-27 - 第2回 アクアマン＆君がいちばんしたいこと",
-      "link": "https://tver.jp/episodes/epyxawvlv2",
-      "pubDate": "2026-12-23T01:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyxawvlv2.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epzwvjt9e9",
-      "title": "TBS - 令和に足りないテレビ - 令和に足りないアレコレ大回収スペシャル",
-      "link": "https://tver.jp/episodes/epzwvjt9e9",
-      "pubDate": "2026-12-23T01:53:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzwvjt9e9.jpg?v=5",
-      "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epul6ds9io",
-      "title": "テレビ朝日 - 15th Anniversary テレビ朝日ドリームフェスティバル2026 ダイジェスト - 毎年豪華アーティストが出演する「テレビ朝日ドリームフェスティバル」！全公演完売となった3日間の模様をダイジェストで放送！",
-      "link": "https://tver.jp/episodes/epul6ds9io",
-      "pubDate": "2026-12-23T01:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epul6ds9io.jpg?v=5",
       "fetchedAt": "2026-12-23T02:33:25.750924+09:00",
       "categories": [
         "variety"
