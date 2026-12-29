@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-29 10:33 JST",
-  "count": 2444,
+  "updatedAt": "2026-12-29 11:03 JST",
+  "count": 2449,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep9fo1rpqx",
+      "title": "フジテレビ - OUR ROAD～彼女たちの選択、未来への軌跡～ - 第1回 宮澤夕貴（バスケットボール）・宮部藍梨（バレーボール）・瀬野有希（サッカー）・サラワンジル（陸上）編",
+      "link": "https://tver.jp/episodes/ep9fo1rpqx",
+      "pubDate": "2026-12-29T10:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9fo1rpqx.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:03:26.276134+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptckgj9el",
+      "title": "テレビ朝日 - 有働由美子の健康案内人！ - 暴飲暴食が原因？年末年始のむくみ対策",
+      "link": "https://tver.jp/episodes/eptckgj9el",
+      "pubDate": "2026-12-29T10:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptckgj9el.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:03:26.276134+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7lul1z4v",
+      "title": "カンテレ - かまいたちの机上の空論城SP - 【大バズリ名場面大公開2026】SNSで空前の大バズリ中！かまいたち&渋谷凪咲の関西でしか見られない姿一挙公開",
+      "link": "https://tver.jp/episodes/ep7lul1z4v",
+      "pubDate": "2026-12-29T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7lul1z4v.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:03:26.276134+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkxvytele",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#8",
+      "link": "https://tver.jp/episodes/epkxvytele",
+      "pubDate": "2026-12-29T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkxvytele.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:03:26.276134+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbabj66qa",
+      "title": "TSCテレビせとうち - 真庭速祭２０２６　総集編 - 真庭速祭２０２６　総集編",
+      "link": "https://tver.jp/episodes/epbabj66qa",
+      "pubDate": "2026-12-29T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbabj66qa.jpg?v=5",
+      "fetchedAt": "2026-12-29T11:03:26.276134+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep34w1xghm",
       "title": "フジテレビ - あさまぁ～ず - さまぁ～ずを早朝から強制連行！衝撃体験続々！",
