@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-30 19:33 JST",
+  "updatedAt": "2026-12-30 20:03 JST",
   "count": 2362,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep5loj21ch",
+      "title": "フジテレビ - 前田道路スポーツスペシャル 富士山女子駅伝2026 - レース",
+      "link": "https://tver.jp/episodes/ep5loj21ch",
+      "pubDate": "2026-12-30T19:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5loj21ch.jpg?v=5",
+      "fetchedAt": "2026-12-30T20:03:25.724557+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7mdtp5zq",
+      "title": "TOKYO MX - メルちゃんハッピータイム - せんろは つづくよ どこまでも",
+      "link": "https://tver.jp/episodes/ep7mdtp5zq",
+      "pubDate": "2026-12-30T19:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7mdtp5zq.jpg?v=5",
+      "fetchedAt": "2026-12-30T20:03:25.724557+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2ahm22lw",
+      "title": "BSよしもと - 向井長田のくるま温泉ちゃんねる - 向井長田のくるま温泉ちゃんねる2026 ベストエピソード！ #6",
+      "link": "https://tver.jp/episodes/ep2ahm22lw",
+      "pubDate": "2026-12-30T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2ahm22lw.jpg?v=5",
+      "fetchedAt": "2026-12-30T20:03:25.724557+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfcxu5tk2",
+      "title": "フジテレビ - 【しらべてみたら】Live News イット！特集 - Xmas＆正月・・・コストコで何買う！？",
+      "link": "https://tver.jp/episodes/epfcxu5tk2",
+      "pubDate": "2026-12-30T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfcxu5tk2.jpg?v=5",
+      "fetchedAt": "2026-12-30T20:03:25.724557+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epn6eel92g",
       "title": "BSよしもと - 向井長田のくるま温泉ちゃんねる - 向井長田のくるま温泉ちゃんねる2026 ベストエピソード！ #5",
@@ -25935,50 +25979,6 @@
       "link": "https://tver.jp/episodes/ep36i9x49m",
       "pubDate": "2026-12-23T20:30:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep36i9x49m.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epsg2tlung",
-      "title": "フジテレビ - ぽかぽか - 水曜（2）森香澄＆chayが初タッグで生熱唱",
-      "link": "https://tver.jp/episodes/epsg2tlung",
-      "pubDate": "2026-12-23T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsg2tlung.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epkctnvgqr",
-      "title": "チバテレ - MUSIC BLISS - [Vol.30]ALLY / ピンクスカート / キミトサクハナ / B2takes!",
-      "link": "https://tver.jp/episodes/epkctnvgqr",
-      "pubDate": "2026-12-23T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkctnvgqr.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epiyc62zu5",
-      "title": "フジテレビ - ぽかぽか - 水曜（3）KEVIN×武田創世1位曲をコラボ",
-      "link": "https://tver.jp/episodes/epiyc62zu5",
-      "pubDate": "2026-12-23T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiyc62zu5.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epf98mediu",
-      "title": "TBS - 焼肉の女 綾門寺赤奈 - 主演・小芝風花＆福士蒼汰SPインタビュー！",
-      "link": "https://tver.jp/episodes/epf98mediu",
-      "pubDate": "2026-12-23T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf98mediu.jpg?v=5",
       "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
       "categories": [
         "drama"
