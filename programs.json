@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-31 01:03 JST",
-  "count": 2367,
+  "updatedAt": "2026-12-31 01:33 JST",
+  "count": 2365,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ephgm2diz1",
+      "title": "フジテレビ - THE スリル - 台本無しのガチミッション！結末はゲーム次第",
+      "link": "https://tver.jp/episodes/ephgm2diz1",
+      "pubDate": "2026-12-31T01:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephgm2diz1.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:33:25.776139+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgdcf9yt8",
+      "title": "TBS - 輝く！日本レコード大賞 - 第68回 輝く！日本レコード大賞【後編】",
+      "link": "https://tver.jp/episodes/epgdcf9yt8",
+      "pubDate": "2026-12-31T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgdcf9yt8.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:33:25.776139+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu5f9qdc8",
+      "title": "テレ東 - DAN! DAN! EBiDAN!～新章～ - 紅白エビ合戦！年末1時間スペシャル",
+      "link": "https://tver.jp/episodes/epu5f9qdc8",
+      "pubDate": "2026-12-31T00:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu5f9qdc8.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:33:25.776139+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep902nvo8j",
+      "title": "テレビ大阪 - 阪神×オリックス忘年会　ナマ虎＆ちょいオリコラボSP - 阪神×オリックス忘年会　ナマ虎＆ちょいオリコラボSP",
+      "link": "https://tver.jp/episodes/ep902nvo8j",
+      "pubDate": "2026-12-31T00:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep902nvo8j.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:33:25.776139+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep1vx4l0b1",
       "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #８ 泣いてさらけ出す恋心",
@@ -25971,72 +26015,6 @@
       "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epd8s1gw6e",
-      "title": "テレビ朝日 - かまいガチ - 【ちょうど5kg太るねん】2026年末SP！スシローVS焼き肉きんぐVS餃子の王将で爆食！",
-      "link": "https://tver.jp/episodes/epd8s1gw6e",
-      "pubDate": "2026-12-24T01:33:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd8s1gw6e.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep06gljuwa",
-      "title": "テレビ大阪 - はばたけ！アイドルフェス - 佐藤佳奈も絶賛！はばフェスダンスバトル！",
-      "link": "https://tver.jp/episodes/ep06gljuwa",
-      "pubDate": "2026-12-24T01:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep06gljuwa.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3xnkhrxx",
-      "title": "テレビ朝日 - TAKAHIRO＆ØMIのおたがいプロデュース - 今年は“街ブラロケ”を敢行!!",
-      "link": "https://tver.jp/episodes/ep3xnkhrxx",
-      "pubDate": "2026-12-24T01:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3xnkhrxx.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0lheeeqp",
-      "title": "読売テレビ - 吉田と粗品と - 【２人トーク】１７年前…芸人になる前の粗品と吉田の出会い",
-      "link": "https://tver.jp/episodes/ep0lheeeqp",
-      "pubDate": "2026-12-24T01:29:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0lheeeqp.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epglrkhohv",
-      "title": "BSよしもと - Y-Tube大賞 - Y-Tube大賞#1078",
-      "link": "https://tver.jp/episodes/epglrkhohv",
-      "pubDate": "2026-12-24T01:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epglrkhohv.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep4jky3ako",
-      "title": "テレビ大阪 - NEWSクライシス - 【鹿児島弁のマシンガン解説】世界のウミガメが絶滅の危機に…！",
-      "link": "https://tver.jp/episodes/ep4jky3ako",
-      "pubDate": "2026-12-24T01:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4jky3ako.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
