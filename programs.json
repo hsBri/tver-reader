@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-31 05:33 JST",
-  "count": 2368,
+  "updatedAt": "2026-12-31 06:03 JST",
+  "count": 2369,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep15h9yl98",
+      "title": "テレ東 - 461個のおべんとう - 「地検のＳ」放送記念！井ノ原快彦・主演映画『461個のおべんとう』",
+      "link": "https://tver.jp/episodes/ep15h9yl98",
+      "pubDate": "2026-12-31T05:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep15h9yl98.jpg?v=5",
+      "fetchedAt": "2026-12-31T06:03:26.685566+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfchuwgv9",
+      "title": "BSよしもと - 教科書の外を歩く！ガクテンソク奥田の歴史雑談 - 教科書の外を歩く！ガクテンソク奥田の歴史雑談#3",
+      "link": "https://tver.jp/episodes/epfchuwgv9",
+      "pubDate": "2026-12-31T05:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfchuwgv9.jpg?v=5",
+      "fetchedAt": "2026-12-31T06:03:26.685566+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8ocehwuv",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第８話",
+      "link": "https://tver.jp/episodes/ep8ocehwuv",
+      "pubDate": "2026-12-31T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8ocehwuv.jpg?v=5",
+      "fetchedAt": "2026-12-31T06:03:26.685566+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epcttn39ti",
       "title": "テレビ朝日 - 夫が寝たあとに - サッカー日本代表・上田綺世の妻 由布菜月 ドタバタ出産＆育児SP",
@@ -26026,28 +26059,6 @@
       "fetchedAt": "2026-12-24T06:33:45.378033+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprqplaq0d",
-      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第５７話　二つに一つ",
-      "link": "https://tver.jp/episodes/eprqplaq0d",
-      "pubDate": "2026-12-24T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprqplaq0d.jpg?v=5",
-      "fetchedAt": "2026-12-24T06:33:45.378033+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epya24jbbw",
-      "title": "MBS - 進撃の巨人 Season 3 - 第58話「進撃の巨人」",
-      "link": "https://tver.jp/episodes/epya24jbbw",
-      "pubDate": "2026-12-24T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epya24jbbw.jpg?v=5",
-      "fetchedAt": "2026-12-24T06:33:45.378033+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
