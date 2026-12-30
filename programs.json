@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-30 16:03 JST",
-  "count": 2375,
+  "updatedAt": "2026-12-30 16:33 JST",
+  "count": 2379,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epsztnddem",
+      "title": "日テレ - 坂上忍の勝たせてあげたいTV - 競輪界女王決定戦！ガールズグランプリ2026",
+      "link": "https://tver.jp/episodes/epsztnddem",
+      "pubDate": "2026-12-30T16:05:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsztnddem.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:33:24.844187+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0styznuf",
+      "title": "TOKYO MX - 新五捕物帳 - 第１０話：闇をさく心の叫び",
+      "link": "https://tver.jp/episodes/ep0styznuf",
+      "pubDate": "2026-12-30T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0styznuf.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:33:24.844187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptm8etj0s",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - お宝はお婆ちゃんの愛！？#2",
+      "link": "https://tver.jp/episodes/eptm8etj0s",
+      "pubDate": "2026-12-30T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptm8etj0s.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:33:24.844187+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephi8fgj5q",
+      "title": "BS朝日 - イ・サン - 第63話「世継ぎの擁立」",
+      "link": "https://tver.jp/episodes/ephi8fgj5q",
+      "pubDate": "2026-12-30T15:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephi8fgj5q.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:33:24.844187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epl7qh3vwv",
       "title": "長野放送 - AI時代を生きる～宗教者・研究者から子どもたちへ～ - AI時代を生きる～宗教者・研究者から子どもたちへ～",
