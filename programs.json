@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-30 21:03 JST",
-  "count": 2360,
+  "updatedAt": "2026-12-30 21:33 JST",
+  "count": 2363,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eponc96vbx",
+      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第４０話（最終話）",
+      "link": "https://tver.jp/episodes/eponc96vbx",
+      "pubDate": "2026-12-30T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eponc96vbx.jpg?v=5",
+      "fetchedAt": "2026-12-30T21:33:24.437154+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep24khltqf",
       "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３９話",
@@ -33,6 +44,28 @@
       "fetchedAt": "2026-12-30T21:03:26.868756+09:00",
       "categories": [
         "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3hojo0ue",
+      "title": "テレビ大阪 - 初耳怪談 - 意識不明で見た世界",
+      "link": "https://tver.jp/episodes/ep3hojo0ue",
+      "pubDate": "2026-12-30T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3hojo0ue.jpg?v=5",
+      "fetchedAt": "2026-12-30T21:33:24.437154+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb3vh6rb3",
+      "title": "BSフジ - 華丸大吉が行く！大人もハマる神授業 - 「味と香りの秘密！日本茶にハマる」",
+      "link": "https://tver.jp/episodes/epb3vh6rb3",
+      "pubDate": "2026-12-30T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb3vh6rb3.jpg?v=5",
+      "fetchedAt": "2026-12-30T21:33:24.437154+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -763,7 +796,7 @@
     },
     {
       "id": "https://tver.jp/episodes/epqgx98mce",
-      "title": "カンテレ - かまいたちのクイズ！よしもとキングダム - 生放送で大事件勃発!?たくろう＆豪快キャプテン＆見取り図ら人気芸人総勢82名出演！カンテレが送る関西の年末風物詩",
+      "title": "カンテレ - かまいたちのクイズ！よしもとキングダム - たくろう&豪快キャプテン&見取り図ら人気芸人総勢82名で送る笑いの祭典！怒涛の2時間生放送！カンテレ年末の風物詩",
       "link": "https://tver.jp/episodes/epqgx98mce",
       "pubDate": "2026-12-30T15:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqgx98mce.jpg?v=5",
