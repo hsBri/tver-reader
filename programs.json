@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 14:33 JST",
-  "count": 2369,
+  "updatedAt": "2026-12-30 15:03 JST",
+  "count": 2364,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep3e4l3201",
@@ -26004,61 +26004,6 @@
       "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyzj350zx",
-      "title": "ＢＳテレ東 - 日経モープラFT - AIブームで地球は「水破産」　克服法は",
-      "link": "https://tver.jp/episodes/epyzj350zx",
-      "pubDate": "2026-12-23T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyzj350zx.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epw20orlct",
-      "title": "テレビ朝日 - 徹子の部屋 - 〈竹下景子〉恩師・倉本聰さんへの感謝…家族と愛犬に支えられる日々",
-      "link": "https://tver.jp/episodes/epw20orlct",
-      "pubDate": "2026-12-23T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw20orlct.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ept2cqxsr7",
-      "title": "三重テレビ - いつでも君を待っている - 第3話　よそ者",
-      "link": "https://tver.jp/episodes/ept2cqxsr7",
-      "pubDate": "2026-12-23T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept2cqxsr7.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2lzvsn1t",
-      "title": "テレビ朝日 - クイズ・クイーン - 2026年12月21日放送",
-      "link": "https://tver.jp/episodes/ep2lzvsn1t",
-      "pubDate": "2026-12-23T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2lzvsn1t.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0yw24v66",
-      "title": "BSフジ - プライムニュース - THE論（2）司馬史観、松本清張…日本の歴史と物語の役割とは",
-      "link": "https://tver.jp/episodes/ep0yw24v66",
-      "pubDate": "2026-12-23T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0yw24v66.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
