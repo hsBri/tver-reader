@@ -1,7 +1,216 @@
 {
-  "updatedAt": "2026-12-30 18:33 JST",
-  "count": 2341,
+  "updatedAt": "2026-12-30 19:03 JST",
+  "count": 2363,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epn6eel92g",
+      "title": "BSよしもと - 向井長田のくるま温泉ちゃんねる - 向井長田のくるま温泉ちゃんねる2026 ベストエピソード！ #5",
+      "link": "https://tver.jp/episodes/epn6eel92g",
+      "pubDate": "2026-12-30T18:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epn6eel92g.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppcul62cz",
+      "title": "BS日テレ - 大使館シェフのスペシャリテ - 多彩なベトナム麺料理の世界",
+      "link": "https://tver.jp/episodes/eppcul62cz",
+      "pubDate": "2026-12-30T18:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppcul62cz.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnfcx32y5",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「メンコン 史上最高の私！」 - 第115話",
+      "link": "https://tver.jp/episodes/epnfcx32y5",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnfcx32y5.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnpf6g1cf",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「メンコン 史上最高の私！」 - 第114話",
+      "link": "https://tver.jp/episodes/epnpf6g1cf",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnpf6g1cf.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3tvcy8rj",
+      "title": "ABCテレビ - 八方・今田のよしもと楽屋ニュース2026～ドパガキ上等！笑い過ぎて滅！フレネミーだらけの芸人界SP～ - 後半：小籔激怒「吉本に感謝せぇ！」 スカシ課ポリスがスカシ芸人を一斉摘発で現行犯逮捕！？",
+      "link": "https://tver.jp/episodes/ep3tvcy8rj",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3tvcy8rj.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6urcx9ju",
+      "title": "BSよしもと - 向井長田のくるま温泉ちゃんねる - 向井長田のくるま温泉ちゃんねる2026 ベストエピソード！#4",
+      "link": "https://tver.jp/episodes/ep6urcx9ju",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6urcx9ju.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbkdborrd",
+      "title": "ABCテレビ - 八方・今田のよしもと楽屋ニュース2026～ドパガキ上等！笑い過ぎて滅！フレネミーだらけの芸人界SP～ - 前半：千鳥11年ぶり出演で大脇毛披露！ M-1で人生が狂った人気芸人たちの裏話とは！？",
+      "link": "https://tver.jp/episodes/epbkdborrd",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbkdborrd.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epihxkbf58",
+      "title": "日テレ - 県民スター栄誉賞 - 【PART3】20:23～21:37頃",
+      "link": "https://tver.jp/episodes/epihxkbf58",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epihxkbf58.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epobgfd54v",
+      "title": "日テレ - 県民スター栄誉賞 - 【PART2】18:52～20:23頃",
+      "link": "https://tver.jp/episodes/epobgfd54v",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epobgfd54v.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprb3818k8",
+      "title": "日テレ - 県民スター栄誉賞 - 【PART4】21:37～22:30頃",
+      "link": "https://tver.jp/episodes/eprb3818k8",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprb3818k8.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw89z9ad9",
+      "title": "日テレ - 県民スター栄誉賞 - 【PART1】18:00～18:52頃",
+      "link": "https://tver.jp/episodes/epw89z9ad9",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw89z9ad9.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5u84l7u4",
+      "title": "BS11 - WEEKLYワールドサッカー Supported by U-NEXT ～プレミア・ラリーガ ダイジェスト～ - 最新試合結果ダイジェスト！プレミアリーグ第17節、元フランス代表エマニュエル・プティ独占インタビュー",
+      "link": "https://tver.jp/episodes/ep5u84l7u4",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5u84l7u4.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9f8vvdlv",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 3回戦ハイライト 暁星国際(千葉) vs 秀岳館(熊本)",
+      "link": "https://tver.jp/episodes/ep9f8vvdlv",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9f8vvdlv.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcgakw8vj",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 3回戦ハイライト 柳ヶ浦(大分) vs AICJ(広島)",
+      "link": "https://tver.jp/episodes/epcgakw8vj",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcgakw8vj.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe5mdi4lf",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 3回戦ハイライト 佐久長聖(長野) vs神村学園(鹿児島)",
+      "link": "https://tver.jp/episodes/epe5mdi4lf",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe5mdi4lf.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmvy4ts5h",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 3回戦 涙のロッカールーム",
+      "link": "https://tver.jp/episodes/epmvy4ts5h",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmvy4ts5h.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu4yu6apd",
+      "title": "TBS - 第35回全日本高等学校女子サッカー選手権大会 - 3回戦ハイライト 藤枝順心(静岡) vs 東海大福岡(福岡)",
+      "link": "https://tver.jp/episodes/epu4yu6apd",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu4yu6apd.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0qwya6rm",
+      "title": "フジテレビ - Mr.サンデー - 逮捕から7カ月・・・阿部語る“あの日”の真実とは",
+      "link": "https://tver.jp/episodes/ep0qwya6rm",
+      "pubDate": "2026-12-30T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0qwya6rm.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkp7338hl",
+      "title": "テレ東 - 劇映画　孤独のグルメ - 劇映画 孤独のグルメ",
+      "link": "https://tver.jp/episodes/epkp7338hl",
+      "pubDate": "2026-12-30T17:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkp7338hl.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep2vyu6fqu",
       "title": "東海テレビ - 絶対音感！音階集め旅　街の音ドレミに変えて名曲に - 街中の音だけで名曲は演奏できるか？",
@@ -146,6 +355,94 @@
       ]
     },
     {
+      "id": "https://tver.jp/episodes/ep2twzoyke",
+      "title": "テレ東 - きのう何食べた？ season2 - 第12話（最終回） 「家族の形…ケンジの愛情たっぷり特製弁当」",
+      "link": "https://tver.jp/episodes/ep2twzoyke",
+      "pubDate": "2026-12-30T17:00:13+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2twzoyke.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9sgky5x4",
+      "title": "テレ東 - きのう何食べた？ season2 - 第11話 「航がテニス!?リコッタチーズのパンケーキ」",
+      "link": "https://tver.jp/episodes/ep9sgky5x4",
+      "pubDate": "2026-12-30T17:00:12+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9sgky5x4.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephoep45zs",
+      "title": "テレ東 - きのう何食べた？ season2 - 第10話 「ケンジ家族と遂に対面…鰻のフルコース！」",
+      "link": "https://tver.jp/episodes/ephoep45zs",
+      "pubDate": "2026-12-30T17:00:11+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephoep45zs.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd3kf8urf",
+      "title": "テレ東 - きのう何食べた？ season2 - 第9話 「すれ違う日々…元気づける大好物の油淋鶏」",
+      "link": "https://tver.jp/episodes/epd3kf8urf",
+      "pubDate": "2026-12-30T17:00:10+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd3kf8urf.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb9tb56us",
+      "title": "テレ東 - きのう何食べた？ - 第12話（最終回）",
+      "link": "https://tver.jp/episodes/epb9tb56us",
+      "pubDate": "2026-12-30T17:00:09+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb9tb56us.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3vj51w5x",
+      "title": "テレ東 - きのう何食べた？ - 第11話",
+      "link": "https://tver.jp/episodes/ep3vj51w5x",
+      "pubDate": "2026-12-30T17:00:08+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3vj51w5x.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo2pwbwuc",
+      "title": "テレ東 - きのう何食べた？ - 第10話",
+      "link": "https://tver.jp/episodes/epo2pwbwuc",
+      "pubDate": "2026-12-30T17:00:07+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo2pwbwuc.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcz4qzpkc",
+      "title": "テレ東 - きのう何食べた？ - 第9話",
+      "link": "https://tver.jp/episodes/epcz4qzpkc",
+      "pubDate": "2026-12-30T17:00:06+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcz4qzpkc.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
       "id": "https://tver.jp/episodes/epfbmt1cfs",
       "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 近藤真彦参戦！福井城＆高知城＆巨大古墳から緊急SOS！",
       "link": "https://tver.jp/episodes/epfbmt1cfs",
@@ -231,6 +528,28 @@
       "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epit8cqf7k",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「黄金の私の人生」 - 第49話",
+      "link": "https://tver.jp/episodes/epit8cqf7k",
+      "pubDate": "2026-12-30T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epit8cqf7k.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr82c7cwe",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「黄金の私の人生」 - 第50話",
+      "link": "https://tver.jp/episodes/epr82c7cwe",
+      "pubDate": "2026-12-30T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr82c7cwe.jpg?v=5",
+      "fetchedAt": "2026-12-30T19:03:25.321397+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
@@ -25674,83 +25993,6 @@
       "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epxmok49a7",
-      "title": "新潟テレビ21 - まるどりっ！ＵＰ - ▽「ラーメンの哲人たち」上越市・地魚のうまみを生かした唯一無二の一杯を探求",
-      "link": "https://tver.jp/episodes/epxmok49a7",
-      "pubDate": "2026-12-23T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxmok49a7.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwwceyz5h",
-      "title": "BS日テレ - 深層NEWS - 養老孟司氏が警鐘　AIで“人間が失うモノ”",
-      "link": "https://tver.jp/episodes/epwwceyz5h",
-      "pubDate": "2026-12-23T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwwceyz5h.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ept91qzhai",
-      "title": "TOKYO MX - 世界最高の暗殺者、異世界貴族に転生する - #12　暗殺者の戦い",
-      "link": "https://tver.jp/episodes/ept91qzhai",
-      "pubDate": "2026-12-23T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept91qzhai.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epomflk1hm",
-      "title": "テレ東 - 40までにしたい10のこと - 【予告】「40までにしたい10のこと」映画化記念！新作ドラマ & 見どころ大公開SP 15秒予告映像",
-      "link": "https://tver.jp/episodes/epomflk1hm",
-      "pubDate": "2026-12-23T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epomflk1hm.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfzp1yk5s",
-      "title": "TBS - TBS NEWS DIG Powered by JNN - 「集団暴行に結びつかず」小泉大臣に追及【Nスタ】",
-      "link": "https://tver.jp/episodes/epfzp1yk5s",
-      "pubDate": "2026-12-23T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfzp1yk5s.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfla1k9rp",
-      "title": "TBS - ラヴィット！ - 【12/23 前半】ザ・ジャスト開幕！出るか？賞金100万円",
-      "link": "https://tver.jp/episodes/epfla1k9rp",
-      "pubDate": "2026-12-23T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfla1k9rp.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epedzr4k7u",
-      "title": "TBS - ラヴィット！ - 【12/23 後半】ザ・ジャスト！最強アスリートチーム優勝なるか！？",
-      "link": "https://tver.jp/episodes/epedzr4k7u",
-      "pubDate": "2026-12-23T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epedzr4k7u.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
