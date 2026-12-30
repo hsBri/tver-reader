@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-30 09:04 JST",
-  "count": 2409,
+  "updatedAt": "2026-12-30 09:33 JST",
+  "count": 2414,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep8a4f5n83",
+      "title": "テレビ大阪 - 変態植物倶楽部 - 盆栽デビュー作！ひょうろく第1号が誕生",
+      "link": "https://tver.jp/episodes/ep8a4f5n83",
+      "pubDate": "2026-12-30T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8a4f5n83.jpg?v=5",
+      "fetchedAt": "2026-12-30T09:33:25.679048+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdfmaq135",
+      "title": "フジテレビ - 宮根＆チョコプラの！バカな質問していいですか？ - 一見バカな質問をその道のプロが本気で徹底解説！",
+      "link": "https://tver.jp/episodes/epdfmaq135",
+      "pubDate": "2026-12-30T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdfmaq135.jpg?v=5",
+      "fetchedAt": "2026-12-30T09:33:25.679048+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjlqu17ye",
+      "title": "テレビ大阪 - 変態植物倶楽部 - 超巨大パキプス！樹齢300年の神秘・ハコネコ",
+      "link": "https://tver.jp/episodes/epjlqu17ye",
+      "pubDate": "2026-12-30T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjlqu17ye.jpg?v=5",
+      "fetchedAt": "2026-12-30T09:33:25.679048+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epokru3kof",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#11",
+      "link": "https://tver.jp/episodes/epokru3kof",
+      "pubDate": "2026-12-30T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epokru3kof.jpg?v=5",
+      "fetchedAt": "2026-12-30T09:33:25.679048+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj5iziquw",
+      "title": "TOKYO MX - あたしンち - 第25回　バレンタインデーっ／父、京都のおみやげっ／母、強運っ！？",
+      "link": "https://tver.jp/episodes/epj5iziquw",
+      "pubDate": "2026-12-30T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj5iziquw.jpg?v=5",
+      "fetchedAt": "2026-12-30T09:33:25.679048+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep42708oul",
       "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第10話　ハオチェンの孤独",
