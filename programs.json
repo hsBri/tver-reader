@@ -1,7 +1,216 @@
 {
-  "updatedAt": "2026-12-31 00:36 JST",
-  "count": 2353,
+  "updatedAt": "2026-12-31 01:03 JST",
+  "count": 2367,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep1vx4l0b1",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #８ 泣いてさらけ出す恋心",
+      "link": "https://tver.jp/episodes/ep1vx4l0b1",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1vx4l0b1.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep69yccivg",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #１ 平凡な高校生、一軍男子に捕まる",
+      "link": "https://tver.jp/episodes/ep69yccivg",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep69yccivg.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epchn0dclp",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #４　最終日。一軍男子、決意の告白",
+      "link": "https://tver.jp/episodes/epchn0dclp",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epchn0dclp.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeklaqgw4",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #６　夏の海、想いが溢れる",
+      "link": "https://tver.jp/episodes/epeklaqgw4",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeklaqgw4.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfo6jofxf",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #９ 文化祭、初恋に戸惑う",
+      "link": "https://tver.jp/episodes/epfo6jofxf",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfo6jofxf.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgqkxoqeo",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - 最終回 一生心に残り続けていく日々",
+      "link": "https://tver.jp/episodes/epgqkxoqeo",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgqkxoqeo.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiogfj5gy",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #３　同じベッドで過ごす夜",
+      "link": "https://tver.jp/episodes/epiogfj5gy",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiogfj5gy.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eposrn6xi2",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #２ 波乱！遊園地で追いつめられる",
+      "link": "https://tver.jp/episodes/eposrn6xi2",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eposrn6xi2.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsv1s0his",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #５　学校で見せないで！止まらない嫉妬心",
+      "link": "https://tver.jp/episodes/epsv1s0his",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsv1s0his.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptvsoifq9",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - #７ 気になる子と同じグループになった",
+      "link": "https://tver.jp/episodes/eptvsoifq9",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptvsoifq9.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv4eh65iz",
+      "title": "ABCテレビ - 修学旅行で仲良くないグループに入りました - 映画化決定！ドラマ「修学旅行」まるごと全２０話総集編＆撮影秘話",
+      "link": "https://tver.jp/episodes/epv4eh65iz",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv4eh65iz.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epef3oklvx",
+      "title": "テレビ朝日 - 令和ロマンの娯楽がたり - 「お笑い流行ってない」はなぜ流行ったのか？「2026年に流行ったモノ」の共通点を探そう",
+      "link": "https://tver.jp/episodes/epef3oklvx",
+      "pubDate": "2026-12-31T00:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epef3oklvx.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7fm27arc",
+      "title": "KAB熊本朝日放送 - ニッポンの酒２０２６～今年のアレと、何を飲む？～ - ニッポンの酒２０２６～今年のアレと、何を飲む？～",
+      "link": "https://tver.jp/episodes/ep7fm27arc",
+      "pubDate": "2026-12-31T00:34:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7fm27arc.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprjl5ic6c",
+      "title": "テレ東 - 狼と香辛料 MERCHANT MEETS THE WISE WOLF - 第19幕 見えざる神の手と見えざる狼の心",
+      "link": "https://tver.jp/episodes/eprjl5ic6c",
+      "pubDate": "2026-12-31T00:30:05+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprjl5ic6c.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4kcm4jov",
+      "title": "テレ東 - 狼と香辛料 MERCHANT MEETS THE WISE WOLF - 第18幕 決意の積荷と覚悟の交渉",
+      "link": "https://tver.jp/episodes/ep4kcm4jov",
+      "pubDate": "2026-12-31T00:30:04+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4kcm4jov.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm54s6xn6",
+      "title": "テレ東 - 狼と香辛料 MERCHANT MEETS THE WISE WOLF - 第17幕 行商人の浅知恵と町商人の看板",
+      "link": "https://tver.jp/episodes/epm54s6xn6",
+      "pubDate": "2026-12-31T00:30:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm54s6xn6.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl54ated2",
+      "title": "テレ東 - 狼と香辛料 MERCHANT MEETS THE WISE WOLF - 第16幕 祭りの夜と狂った歯車",
+      "link": "https://tver.jp/episodes/epl54ated2",
+      "pubDate": "2026-12-31T00:30:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl54ated2.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep21ngegdh",
+      "title": "テレ東 - 狼と香辛料 MERCHANT MEETS THE WISE WOLF - 第15幕 鳥の羽と不思議な鉱石",
+      "link": "https://tver.jp/episodes/ep21ngegdh",
+      "pubDate": "2026-12-31T00:30:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep21ngegdh.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4jifp5n6",
+      "title": "テレ東 - 狼と香辛料 MERCHANT MEETS THE WISE WOLF - 第14幕 新しい町と望郷の思い",
+      "link": "https://tver.jp/episodes/ep4jifp5n6",
+      "pubDate": "2026-12-31T00:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4jifp5n6.jpg?v=5",
+      "fetchedAt": "2026-12-31T01:03:26.144703+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epr7nrc5qp",
       "title": "フジテレビ - ドラゴンボール超 ビルス - 第12話 第六宇宙の破壊神",
@@ -25826,61 +26035,6 @@
       "pubDate": "2026-12-24T01:15:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4jky3ako.jpg?v=5",
       "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epr5mwcjol",
-      "title": "テレ東 - 溺愛カレシの作り方 〜セから本命になる女の子の話〜 - 最終回 クズ男、覚悟を決める",
-      "link": "https://tver.jp/episodes/epr5mwcjol",
-      "pubDate": "2026-12-24T01:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr5mwcjol.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epbdg3tl1g",
-      "title": "ＢＳテレ東 - 素っ頓狂な夜 - 笑福亭鶴瓶とリリー・フランキーによる台本なしのフリートーク番組！#27",
-      "link": "https://tver.jp/episodes/epbdg3tl1g",
-      "pubDate": "2026-12-24T00:59:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbdg3tl1g.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epoxzxziwk",
-      "title": "フジテレビ - トークィーンズ - 娘に嫌われたくない…ヒカキンが悩みを初告白！",
-      "link": "https://tver.jp/episodes/epoxzxziwk",
-      "pubDate": "2026-12-24T00:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoxzxziwk.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplmbo2dxs",
-      "title": "中京テレビ - パパベガス - 父親の信頼度が試される⁉世界一無慈悲な“家族カジノ” 第２弾！",
-      "link": "https://tver.jp/episodes/eplmbo2dxs",
-      "pubDate": "2026-12-24T00:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplmbo2dxs.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epqvh0m8ww",
-      "title": "さんいん中央テレビ - かまいたちの掟 - タヒチアンダンスでセクシーダンスを身につけよう！",
-      "link": "https://tver.jp/episodes/epqvh0m8ww",
-      "pubDate": "2026-12-24T00:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqvh0m8ww.jpg?v=5",
-      "fetchedAt": "2026-12-24T01:03:50.584595+09:00",
       "categories": [
         "variety"
       ]
