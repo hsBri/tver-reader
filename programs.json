@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31 03:03 JST",
-  "count": 2366,
+  "updatedAt": "2026-12-31 03:33 JST",
+  "count": 2365,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep5jk3ser5",
@@ -26015,17 +26015,6 @@
       "fetchedAt": "2026-12-24T06:03:26.523253+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epkw3xgfnp",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Wednesday #35",
-      "link": "https://tver.jp/episodes/epkw3xgfnp",
-      "pubDate": "2026-12-24T03:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkw3xgfnp.jpg?v=5",
-      "fetchedAt": "2026-12-24T04:03:26.847933+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
