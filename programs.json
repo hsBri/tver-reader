@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-30 23:03 JST",
-  "count": 2351,
+  "updatedAt": "2026-12-30 23:33 JST",
+  "count": 2349,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epoyvhrz1t",
+      "title": "BSフジ - ゴルフ トリプルマッチ ～世代と性別を超えたガチンコバトル！～ - #112 武藤俊憲×臼井麗香×田島創志（4）",
+      "link": "https://tver.jp/episodes/epoyvhrz1t",
+      "pubDate": "2026-12-30T22:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoyvhrz1t.jpg?v=5",
+      "fetchedAt": "2026-12-30T23:33:24.828140+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eponc96vbx",
       "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第４０話（最終話）",
@@ -25828,39 +25839,6 @@
       "fetchedAt": "2026-12-24T01:03:50.584595+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epbyplce5u",
-      "title": "カンテレ - 小麦とバターと復讐と - 最終話 決断の時！2人の愛の行方は",
-      "link": "https://tver.jp/episodes/epbyplce5u",
-      "pubDate": "2026-12-23T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbyplce5u.jpg?v=5",
-      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2rxcrkhr",
-      "title": "tvk - Appare!かながわ大冒険 ～みんなで目指せ！横浜アリーナ～ - #17 タコベル ノースポート・モール店でアルバイト体験",
-      "link": "https://tver.jp/episodes/ep2rxcrkhr",
-      "pubDate": "2026-12-23T23:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2rxcrkhr.jpg?v=5",
-      "fetchedAt": "2026-12-24T00:03:26.175385+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep4fdgtuh9",
-      "title": "ABCテレビ - マリマリマリーのマリマリうまリー - 「有馬記念の最中に気になる話題ぶっ込むやつ」",
-      "link": "https://tver.jp/episodes/ep4fdgtuh9",
-      "pubDate": "2026-12-23T23:17:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4fdgtuh9.jpg?v=5",
-      "fetchedAt": "2026-12-23T23:33:26.757017+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
