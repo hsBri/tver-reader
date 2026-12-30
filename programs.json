@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 08:33 JST",
-  "count": 2410,
+  "updatedAt": "2026-12-30 09:04 JST",
+  "count": 2409,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep42708oul",
@@ -26452,17 +26452,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqsi69di2.jpg?v=5",
       "fetchedAt": "2026-12-23T09:33:26.730683+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/ep7ycu860p",
-      "title": "BS11 - 報道ライブ インサイドOUT - いまそこにある危機①AIの脅威とリスク“国産”の必要性",
-      "link": "https://tver.jp/episodes/ep7ycu860p",
-      "pubDate": "2026-12-23T09:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7ycu860p.jpg?v=5",
-      "fetchedAt": "2026-12-23T09:33:26.730683+09:00",
-      "categories": [
-        "news_documentary"
-      ]
     }
   ]
 }
