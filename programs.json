@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-31 01:33 JST",
-  "count": 2365,
+  "updatedAt": "2026-12-31 02:03 JST",
+  "count": 2367,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epfkrq69oi",
+      "title": "テレ東 - たべるししゃべるし / 長谷川あかり＆鎮西寿々歌（FRUITS ZIPPER） - 「筋肉っていろんなことを解決してくれるなって最近思う。いつでも筋肉が寄り添ってはくれてるじゃん？筋肉はいるじゃん、そこにいつだって。裏切るとしたら自分からだもんね」なごはん",
+      "link": "https://tver.jp/episodes/epfkrq69oi",
+      "pubDate": "2026-12-31T01:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfkrq69oi.jpg?v=5",
+      "fetchedAt": "2026-12-31T02:03:26.645761+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5zwkom0j",
+      "title": "BSよしもと - 東野山里のインプット - 東野山里のインプット～ココリコ田中からサメをインプットSP～",
+      "link": "https://tver.jp/episodes/ep5zwkom0j",
+      "pubDate": "2026-12-31T01:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5zwkom0j.jpg?v=5",
+      "fetchedAt": "2026-12-31T02:03:26.645761+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu0rplben",
+      "title": "BSよしもと - 軍団山本キャンプ - 軍団山本キャンプ",
+      "link": "https://tver.jp/episodes/epu0rplben",
+      "pubDate": "2026-12-31T01:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu0rplben.jpg?v=5",
+      "fetchedAt": "2026-12-31T02:03:26.645761+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ephgm2diz1",
       "title": "フジテレビ - THE スリル - 台本無しのガチミッション！結末はゲーム次第",
@@ -26004,17 +26037,6 @@
       "fetchedAt": "2026-12-24T02:33:24.913930+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epsdn7387n",
-      "title": "テレビ西日本 - 音音音 Music Chips - ライブ裏側へ初潜入▽チッチ×松隈対談【福岡の思い出の味はもつ鍋風ちゃんぽん】",
-      "link": "https://tver.jp/episodes/epsdn7387n",
-      "pubDate": "2026-12-24T01:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsdn7387n.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:03:26.035464+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
