@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 14:03 JST",
-  "count": 2370,
+  "updatedAt": "2026-12-30 14:33 JST",
+  "count": 2369,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep3e4l3201",
@@ -26059,17 +26059,6 @@
       "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epv57p0z9r",
-      "title": "テレ玉 - 韓国ドラマ　黒の旋律 - 第４話　それぞれの思惑",
-      "link": "https://tver.jp/episodes/epv57p0z9r",
-      "pubDate": "2026-12-23T14:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv57p0z9r.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
