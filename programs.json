@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-31 03:33 JST",
-  "count": 2365,
+  "updatedAt": "2026-12-31 04:03 JST",
+  "count": 2366,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epuk32spmk",
+      "title": "テレビ大阪 - NEWSクライシス - 【2026年のニュースを総ざらい！】あなたが印象残っている出来事は？",
+      "link": "https://tver.jp/episodes/epuk32spmk",
+      "pubDate": "2026-12-31T03:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuk32spmk.jpg?v=5",
+      "fetchedAt": "2026-12-31T04:03:24.643408+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5jk3ser5",
       "title": "テレ東 - 笑ゥせぇるすまん - 第12話 サブスクおじいちゃん",
