@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31 02:03 JST",
-  "count": 2367,
+  "updatedAt": "2026-12-31 02:33 JST",
+  "count": 2362,
   "items": [
     {
       "id": "https://tver.jp/episodes/epfkrq69oi",
@@ -25982,61 +25982,6 @@
       "fetchedAt": "2026-12-24T04:03:26.847933+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2tew2p8d",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Wednesday #34",
-      "link": "https://tver.jp/episodes/ep2tew2p8d",
-      "pubDate": "2026-12-24T02:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2tew2p8d.jpg?v=5",
-      "fetchedAt": "2026-12-24T04:03:26.847933+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgrk0q3ms",
-      "title": "TBS - ふるさとの未来 - 話題の個室型ベビーケアルーム「mamaro」",
-      "link": "https://tver.jp/episodes/epgrk0q3ms",
-      "pubDate": "2026-12-24T02:28:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgrk0q3ms.jpg?v=5",
-      "fetchedAt": "2026-12-24T04:03:26.847933+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epe774o6lb",
-      "title": "日テレ - e推し！いつかはナイスゥ！ - 人気サッカーゲーム&桃鉄!ハロプロ最新アイドルvs芸人",
-      "link": "https://tver.jp/episodes/epe774o6lb",
-      "pubDate": "2026-12-24T02:19:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe774o6lb.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:33:24.913930+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epnp7c7e97",
-      "title": "ABCテレビ - Travis JapanノJUST！シン日本遺産 - 広島県に６つのJUST！＃２０",
-      "link": "https://tver.jp/episodes/epnp7c7e97",
-      "pubDate": "2026-12-24T02:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnp7c7e97.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:33:24.913930+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epx5onrcat",
-      "title": "テレビ朝日 - BooSTAR -スタートアップ応援します- - あのスタートアップ、その先へ～新しい選択肢が、人と地域の未来を変える～",
-      "link": "https://tver.jp/episodes/epx5onrcat",
-      "pubDate": "2026-12-24T02:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx5onrcat.jpg?v=5",
-      "fetchedAt": "2026-12-24T02:33:24.913930+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
