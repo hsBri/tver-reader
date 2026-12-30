@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-30 20:33 JST",
-  "count": 2361,
+  "updatedAt": "2026-12-30 21:03 JST",
+  "count": 2360,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep24khltqf",
+      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３９話",
+      "link": "https://tver.jp/episodes/ep24khltqf",
+      "pubDate": "2026-12-30T20:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep24khltqf.jpg?v=5",
+      "fetchedAt": "2026-12-30T21:03:26.868756+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq7u74dx8",
+      "title": "テレ玉 - テレ玉認定！たまぐるめ - テレ玉認定！たまぐるめ　2026年みんなが選んだ埼玉の名店 年間ランキング",
+      "link": "https://tver.jp/episodes/epq7u74dx8",
+      "pubDate": "2026-12-30T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq7u74dx8.jpg?v=5",
+      "fetchedAt": "2026-12-30T21:03:26.868756+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1uq8tpod",
+      "title": "チバテレ - MUSIC BLISS - [Vol.31]ゴンゾー / 恵中瞳 / ピンクスカート / あかるいあかるいあかりちゃん",
+      "link": "https://tver.jp/episodes/ep1uq8tpod",
+      "pubDate": "2026-12-30T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1uq8tpod.jpg?v=5",
+      "fetchedAt": "2026-12-30T21:03:26.868756+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5loj21ch",
       "title": "フジテレビ - 前田道路スポーツスペシャル 富士山女子駅伝2026 - レース",
@@ -25925,50 +25958,6 @@
       "pubDate": "2026-12-23T21:54:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyyt96gc4.jpg?v=5",
       "fetchedAt": "2026-12-23T23:33:26.757017+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eptb7wzzri",
-      "title": "テレ東 - 世の中お金で見てみよう～火曜ヨルの学べる経済～ - 林先生が【来年どうなるか気になるモノ】6連発SP",
-      "link": "https://tver.jp/episodes/eptb7wzzri",
-      "pubDate": "2026-12-23T21:00:01+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptb7wzzri.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3i202vak",
-      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３６話",
-      "link": "https://tver.jp/episodes/ep3i202vak",
-      "pubDate": "2026-12-23T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3i202vak.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9wotr4l7",
-      "title": "フジテレビ - 世界の何だコレ！？ミステリー - 上野動物園のシャオシャオ・レイレイは今？",
-      "link": "https://tver.jp/episodes/ep9wotr4l7",
-      "pubDate": "2026-12-23T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9wotr4l7.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwukn928e",
-      "title": "フジテレビ - 世界の何だコレ！？ミステリー - 今年、都内の公園に毒キノコが大量発生？",
-      "link": "https://tver.jp/episodes/epwukn928e",
-      "pubDate": "2026-12-23T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwukn928e.jpg?v=5",
-      "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "variety"
       ]
