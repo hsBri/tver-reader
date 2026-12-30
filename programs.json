@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-30 13:33 JST",
-  "count": 2366,
+  "updatedAt": "2026-12-30 14:03 JST",
+  "count": 2370,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep3e4l3201",
+      "title": "フジテレビ - ハンデを買って逃げ切れ！ 逃げまくレース - 最高賞金100万円！人間VS最速マシン",
+      "link": "https://tver.jp/episodes/ep3e4l3201",
+      "pubDate": "2026-12-30T13:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3e4l3201.jpg?v=5",
+      "fetchedAt": "2026-12-30T14:03:44.811524+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoum4kfzw",
+      "title": "日本海テレビ - ニッチェが行く！山陰ゴージャスツアー - ニッチェが行く！山陰ゴージャスツアー",
+      "link": "https://tver.jp/episodes/epoum4kfzw",
+      "pubDate": "2026-12-30T13:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoum4kfzw.jpg?v=5",
+      "fetchedAt": "2026-12-30T14:03:44.811524+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz6cszpp2",
+      "title": "テレ玉 - 中国ドラマ　星河長明 運命の妃と不滅の帝 - 第20話",
+      "link": "https://tver.jp/episodes/epz6cszpp2",
+      "pubDate": "2026-12-30T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz6cszpp2.jpg?v=5",
+      "fetchedAt": "2026-12-30T14:03:44.811524+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep69f6pr55",
+      "title": "メ〜テレ - ウドちゃんの旅してゴメン - ウドちゃんの旅してゴメン　新春スペシャル２０２４",
+      "link": "https://tver.jp/episodes/ep69f6pr55",
+      "pubDate": "2026-12-30T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep69f6pr55.jpg?v=5",
+      "fetchedAt": "2026-12-30T14:03:44.811524+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxafrdpnp",
+      "title": "テレ東 - バス旅Jr. - 小学生が挑む「バス旅」始動！太川も驚愕の“バス旅マニア”が参戦",
+      "link": "https://tver.jp/episodes/epxafrdpnp",
+      "pubDate": "2026-12-30T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxafrdpnp.jpg?v=5",
+      "fetchedAt": "2026-12-30T14:03:44.811524+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4gxf3vgu",
+      "title": "TVQ九州放送 - ぐっ！ジョブ - ゲストに聞く！2026年九州経済5大ニュース",
+      "link": "https://tver.jp/episodes/ep4gxf3vgu",
+      "pubDate": "2026-12-30T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4gxf3vgu.jpg?v=5",
+      "fetchedAt": "2026-12-30T14:03:44.811524+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8nhtfzkq",
+      "title": "BS日テレ - 中国時代劇「如懿伝～紫禁城に散る宿命の王妃～」 - 第３１話　亡霊騒動",
+      "link": "https://tver.jp/episodes/ep8nhtfzkq",
+      "pubDate": "2026-12-30T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8nhtfzkq.jpg?v=5",
+      "fetchedAt": "2026-12-30T14:03:44.811524+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuyua2b6o",
+      "title": "日本海テレビ - One年末SP山陰2026 - One年末SP 山陰2026「もう一度見たい、あのニュース」",
+      "link": "https://tver.jp/episodes/epuyua2b6o",
+      "pubDate": "2026-12-30T12:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuyua2b6o.jpg?v=5",
+      "fetchedAt": "2026-12-30T14:03:44.811524+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epw1w0mvwr",
       "title": "BSよしもと - 営業-1グランプリ - 営業‐1グランプリ2025 上半期スペシャル",
@@ -25982,50 +26070,6 @@
       "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvo3g3ked",
-      "title": "BS日テレ - 韓国時代劇「客主」 - 第１８話",
-      "link": "https://tver.jp/episodes/epvo3g3ked",
-      "pubDate": "2026-12-23T14:02:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvo3g3ked.jpg?v=5",
-      "fetchedAt": "2026-12-23T15:03:43.870906+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epupe07549",
-      "title": "BS11 - 中国時代劇　明蘭～才媛の春～ - 第5話「恋の三角関係」",
-      "link": "https://tver.jp/episodes/epupe07549",
-      "pubDate": "2026-12-23T14:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epupe07549.jpg?v=5",
-      "fetchedAt": "2026-12-23T15:03:43.870906+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep05q6oibi",
-      "title": "TOKYO MX - 韓国ドラマ「薯童謠（ソドンヨ）」 - 第７４話（最終話）「愛を守り抜くため」",
-      "link": "https://tver.jp/episodes/ep05q6oibi",
-      "pubDate": "2026-12-23T14:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep05q6oibi.jpg?v=5",
-      "fetchedAt": "2026-12-23T15:03:43.870906+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epe9bb4htf",
-      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - 師走の味方！簡単ごはん",
-      "link": "https://tver.jp/episodes/epe9bb4htf",
-      "pubDate": "2026-12-23T13:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe9bb4htf.jpg?v=5",
-      "fetchedAt": "2026-12-23T15:03:43.870906+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
