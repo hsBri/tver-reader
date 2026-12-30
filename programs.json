@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 20:03 JST",
-  "count": 2362,
+  "updatedAt": "2026-12-30 20:33 JST",
+  "count": 2361,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep5loj21ch",
@@ -25971,17 +25971,6 @@
       "fetchedAt": "2026-12-23T21:29:27.466710+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep36i9x49m",
-      "title": "TOKYO MX - 韓国ドラマ「よくおごってくれる綺麗なお姉さん」 - 第３５話",
-      "link": "https://tver.jp/episodes/ep36i9x49m",
-      "pubDate": "2026-12-23T20:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep36i9x49m.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
