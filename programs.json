@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-30 11:03 JST",
+  "updatedAt": "2026-12-30 11:33 JST",
   "count": 2410,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep0n18ktdn",
+      "title": "BS11 - 中国時代劇「月に咲く花の如く」 - 第50話「愚かな裏切り」",
+      "link": "https://tver.jp/episodes/ep0n18ktdn",
+      "pubDate": "2026-12-30T11:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0n18ktdn.jpg?v=5",
+      "fetchedAt": "2026-12-30T11:33:25.708814+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epgnw32qis",
       "title": "TOKYO MX - 中国ドラマ「君子盟」 - 第2話",
@@ -26469,17 +26480,6 @@
       "fetchedAt": "2026-12-23T13:03:26.028857+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ephf1ed9fx",
-      "title": "カンテレ - マゼンチュ - 12話 ペアの相性",
-      "link": "https://tver.jp/episodes/ephf1ed9fx",
-      "pubDate": "2026-12-23T11:19:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephf1ed9fx.jpg?v=5",
-      "fetchedAt": "2026-12-23T13:03:26.028857+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
