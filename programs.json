@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 19:03 JST",
-  "count": 2363,
+  "updatedAt": "2026-12-30 19:33 JST",
+  "count": 2362,
   "items": [
     {
       "id": "https://tver.jp/episodes/epn6eel92g",
@@ -25982,17 +25982,6 @@
       "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eperrhr134",
-      "title": "TOKYO MX - メルちゃんハッピータイム - くものうえのクリスマスパーティー",
-      "link": "https://tver.jp/episodes/eperrhr134",
-      "pubDate": "2026-12-23T19:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eperrhr134.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
