@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-30 15:33 JST",
-  "count": 2371,
+  "updatedAt": "2026-12-30 16:03 JST",
+  "count": 2375,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epl7qh3vwv",
+      "title": "長野放送 - AI時代を生きる～宗教者・研究者から子どもたちへ～ - AI時代を生きる～宗教者・研究者から子どもたちへ～",
+      "link": "https://tver.jp/episodes/epl7qh3vwv",
+      "pubDate": "2026-12-30T15:44:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl7qh3vwv.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:03:25.664655+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfw4xtowx",
+      "title": "MBS - せやねん！ - せやねんスペシャル！東京ってどやねん!?東京進出芸人ニュース2026",
+      "link": "https://tver.jp/episodes/epfw4xtowx",
+      "pubDate": "2026-12-30T15:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfw4xtowx.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:03:25.664655+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epumf3atiu",
+      "title": "BS11 - 韓国ドラマ「復讐の化身 ヨン・スジョン」 - 第55話",
+      "link": "https://tver.jp/episodes/epumf3atiu",
+      "pubDate": "2026-12-30T15:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epumf3atiu.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:03:25.664655+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5f2a4pgs",
+      "title": "テレ東 - バカリズムのワンカット紀行選手権 - 編集なし！13分間ワンカットで紹介する紀行番組",
+      "link": "https://tver.jp/episodes/ep5f2a4pgs",
+      "pubDate": "2026-12-30T15:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5f2a4pgs.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:03:25.664655+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eprwq0ip9q",
       "title": "日テレ - 高校サッカー選手権大会 - 1回戦ハイライト",
@@ -11,6 +55,50 @@
       "fetchedAt": "2026-12-30T15:33:26.419351+09:00",
       "categories": [
         "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0106gncq",
+      "title": "三重テレビ - いつでも君を待っている - 第4話　二人三脚",
+      "link": "https://tver.jp/episodes/ep0106gncq",
+      "pubDate": "2026-12-30T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0106gncq.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:03:25.664655+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep22yi0nbo",
+      "title": "BSよしもと - 発信Live ジモトノチカラ！ - 発信Live ジモトノチカラ！ジモチカ中継オブ・ザ・イヤー2026",
+      "link": "https://tver.jp/episodes/ep22yi0nbo",
+      "pubDate": "2026-12-30T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep22yi0nbo.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:03:25.664655+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq2mqzo73",
+      "title": "KKTくまもと県民テレビ - カジサックのじゃないと！ - 帰ってきたカジサックのじゃないと！１年ぶりに特番として復活！",
+      "link": "https://tver.jp/episodes/epq2mqzo73",
+      "pubDate": "2026-12-30T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq2mqzo73.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:03:25.664655+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqgx98mce",
+      "title": "カンテレ - かまいたちのクイズ！よしもとキングダム - 生放送で大事件勃発!?たくろう＆豪快キャプテン＆見取り図ら人気芸人総勢82名出演！カンテレが送る関西の年末風物詩",
+      "link": "https://tver.jp/episodes/epqgx98mce",
+      "pubDate": "2026-12-30T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqgx98mce.jpg?v=5",
+      "fetchedAt": "2026-12-30T16:03:25.664655+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -26037,50 +26125,6 @@
       "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwexmqv67",
-      "title": "テレ東 - ＷＢＳ（ワールドビジネスサテライト） - アメリカで半導体の輸出規制強化法案が成立か…日本企業への影響は?",
-      "link": "https://tver.jp/episodes/epwexmqv67",
-      "pubDate": "2026-12-23T16:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwexmqv67.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ept4xh5x0f",
-      "title": "TOKYO MX - 新五捕物帳 - 第５話：掟の陰に散った女",
-      "link": "https://tver.jp/episodes/ept4xh5x0f",
-      "pubDate": "2026-12-23T16:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept4xh5x0f.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epo2yr7uul",
-      "title": "KBS京都 - RINDO祭　XP!A × 夢喰NEON - RINDO祭　XP!A × 夢喰NEON",
-      "link": "https://tver.jp/episodes/epo2yr7uul",
-      "pubDate": "2026-12-23T16:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo2yr7uul.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep00klitde",
-      "title": "BS朝日 - イ・サン - 第58話「王妃の苦悩と愛」",
-      "link": "https://tver.jp/episodes/ep00klitde",
-      "pubDate": "2026-12-23T15:56:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep00klitde.jpg?v=5",
-      "fetchedAt": "2026-12-23T18:03:26.322603+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
