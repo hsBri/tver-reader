@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-31 06:03 JST",
-  "count": 2369,
+  "updatedAt": "2026-12-31 06:33 JST",
+  "count": 2372,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epqd11r9yv",
+      "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - セパレート　ホテル　変わる帰省　迎える側の本音",
+      "link": "https://tver.jp/episodes/epqd11r9yv",
+      "pubDate": "2026-12-31T06:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqd11r9yv.jpg?v=5",
+      "fetchedAt": "2026-12-31T06:33:35.621177+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi6ocsd44",
+      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第６２話　２つの記憶",
+      "link": "https://tver.jp/episodes/epi6ocsd44",
+      "pubDate": "2026-12-31T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi6ocsd44.jpg?v=5",
+      "fetchedAt": "2026-12-31T06:33:35.621177+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd3q13ehb",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#13",
+      "link": "https://tver.jp/episodes/epd3q13ehb",
+      "pubDate": "2026-12-31T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd3q13ehb.jpg?v=5",
+      "fetchedAt": "2026-12-31T06:33:35.621177+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmgypinqt",
+      "title": "テレビ朝日 - 納言幸のやさぐれ酒場 - 【年末恒例】ぱーてぃーちゃん信子＆きょんちぃと女子会！医者合コンに消防士愛、イケメン俳優に興奮!?",
+      "link": "https://tver.jp/episodes/epmgypinqt",
+      "pubDate": "2026-12-31T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmgypinqt.jpg?v=5",
+      "fetchedAt": "2026-12-31T06:33:35.621177+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph8ckvx6s",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第71話「導く者」",
+      "link": "https://tver.jp/episodes/eph8ckvx6s",
+      "pubDate": "2026-12-31T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph8ckvx6s.jpg?v=5",
+      "fetchedAt": "2026-12-31T06:33:35.621177+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep15h9yl98",
       "title": "テレ東 - 461個のおべんとう - 「地検のＳ」放送記念！井ノ原快彦・主演映画『461個のおべんとう』",
@@ -26035,28 +26090,6 @@
       "pubDate": "2026-12-24T07:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqq9zx9l9.jpg?v=5",
       "fetchedAt": "2026-12-24T07:33:26.117648+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epucrhhu60",
-      "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第３話",
-      "link": "https://tver.jp/episodes/epucrhhu60",
-      "pubDate": "2026-12-24T06:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epucrhhu60.jpg?v=5",
-      "fetchedAt": "2026-12-24T07:33:26.117648+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvjbvvsry",
-      "title": "テレビ朝日 - 【羽鳥パネル】羽鳥慎一モーニングショー - 佐々木麟太郎　マーリンズ驚きの秋季キャンプ　MLB挑戦への道",
-      "link": "https://tver.jp/episodes/epvjbvvsry",
-      "pubDate": "2026-12-24T06:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvjbvvsry.jpg?v=5",
-      "fetchedAt": "2026-12-24T06:33:45.378033+09:00",
       "categories": [
         "news_documentary"
       ]
