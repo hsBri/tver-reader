@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-30 10:03 JST",
-  "count": 2407,
+  "updatedAt": "2026-12-30 10:33 JST",
+  "count": 2411,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epgnw32qis",
+      "title": "TOKYO MX - 中国ドラマ「君子盟」 - 第2話",
+      "link": "https://tver.jp/episodes/epgnw32qis",
+      "pubDate": "2026-12-30T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgnw32qis.jpg?v=5",
+      "fetchedAt": "2026-12-30T10:33:23.665808+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephx4eaz0m",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#12",
+      "link": "https://tver.jp/episodes/ephx4eaz0m",
+      "pubDate": "2026-12-30T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephx4eaz0m.jpg?v=5",
+      "fetchedAt": "2026-12-30T10:33:23.665808+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeubzg93e",
+      "title": "フジテレビ - どの世界にもボスがいる - 焼肉＆舞踏会＆ものまねボス密着でTV初（秘）世界",
+      "link": "https://tver.jp/episodes/epeubzg93e",
+      "pubDate": "2026-12-30T09:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeubzg93e.jpg?v=5",
+      "fetchedAt": "2026-12-30T10:33:23.665808+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep09rqv2uk",
+      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第29話",
+      "link": "https://tver.jp/episodes/ep09rqv2uk",
+      "pubDate": "2026-12-30T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep09rqv2uk.jpg?v=5",
+      "fetchedAt": "2026-12-30T10:33:23.665808+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9iq2e59z",
+      "title": "テレ東 - 地検のS - 【予告】1月15日(金)21時スタート！PR映像",
+      "link": "https://tver.jp/episodes/ep9iq2e59z",
+      "pubDate": "2026-12-30T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9iq2e59z.jpg?v=5",
+      "fetchedAt": "2026-12-30T10:33:23.665808+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo2y5rudm",
+      "title": "テレ玉 - 時代劇シリーズ　必殺橋掛人 - 第５話　六本木の朝顔を探ります",
+      "link": "https://tver.jp/episodes/epo2y5rudm",
+      "pubDate": "2026-12-30T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo2y5rudm.jpg?v=5",
+      "fetchedAt": "2026-12-30T10:33:23.665808+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep8a4f5n83",
       "title": "テレビ大阪 - 変態植物倶楽部 - 盆栽デビュー作！ひょうろく第1号が誕生",
@@ -26423,28 +26489,6 @@
       "pubDate": "",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoqt7u341.jpg?v=5",
       "fetchedAt": "2026-12-23T10:33:25.211061+09:00"
-    },
-    {
-      "id": "https://tver.jp/episodes/epcsdnxeoi",
-      "title": "TBS - 滝沢カレン＆和田明日香のフィーリンきっちん - 和田明日香が手羽元のチキンビリヤニ風を作る",
-      "link": "https://tver.jp/episodes/epcsdnxeoi",
-      "pubDate": "2026-12-23T10:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcsdnxeoi.jpg?v=5",
-      "fetchedAt": "2026-12-23T13:03:26.028857+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9wuf258g",
-      "title": "テレビ朝日 - 有働由美子の健康案内人！ - 「何を買うんだっけ？」家や買い物の物忘れ",
-      "link": "https://tver.jp/episodes/ep9wuf258g",
-      "pubDate": "2026-12-23T10:10:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9wuf258g.jpg?v=5",
-      "fetchedAt": "2026-12-23T10:33:25.211061+09:00",
-      "categories": [
-        "variety"
-      ]
     }
   ]
 }
