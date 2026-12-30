@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-30 18:03 JST",
-  "count": 2326,
+  "updatedAt": "2026-12-30 18:33 JST",
+  "count": 2341,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep2vyu6fqu",
+      "title": "東海テレビ - 絶対音感！音階集め旅　街の音ドレミに変えて名曲に - 街中の音だけで名曲は演奏できるか？",
+      "link": "https://tver.jp/episodes/ep2vyu6fqu",
+      "pubDate": "2026-12-30T17:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2vyu6fqu.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp1r3pby8",
+      "title": "仙台放送 - 仙台市青葉区　かのおが便利軒 - 狩野英孝が可愛がる後輩カナメストーンと仙台旅",
+      "link": "https://tver.jp/episodes/epp1r3pby8",
+      "pubDate": "2026-12-30T17:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp1r3pby8.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqrqh58ub",
+      "title": "さんいん中央テレビ - かまいたちの掟 - かまいたちの掟 2026総集編",
+      "link": "https://tver.jp/episodes/epqrqh58ub",
+      "pubDate": "2026-12-30T17:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqrqh58ub.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epb47dntyw",
       "title": "TBS - 上田晋也のサンデーQ - 『上田晋也のサンデーＱ 年末SP』～2026年徹底総括＆2027大予測！～",
@@ -11,6 +44,72 @@
       "fetchedAt": "2026-12-30T18:03:24.813867+09:00",
       "categories": [
         "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8c4v2gxt",
+      "title": "MBS - aiko＆モモコ - aiko＆モモコ　関西人で○○せんかったら2026年半分損してるで！ツアー",
+      "link": "https://tver.jp/episodes/ep8c4v2gxt",
+      "pubDate": "2026-12-30T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8c4v2gxt.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epaajfldvl",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - お義兄さんの悲惨な一日#3",
+      "link": "https://tver.jp/episodes/epaajfldvl",
+      "pubDate": "2026-12-30T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaajfldvl.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8dx9wnzw",
+      "title": "読売テレビ - 猫と竜 - 第7話「母猫の帰還」",
+      "link": "https://tver.jp/episodes/ep8dx9wnzw",
+      "pubDate": "2026-12-30T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8dx9wnzw.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfyhs54ld",
+      "title": "読売テレビ - 名探偵コナン - 暗闇の中の死角（後編）",
+      "link": "https://tver.jp/episodes/epfyhs54ld",
+      "pubDate": "2026-12-30T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfyhs54ld.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqanj8hen",
+      "title": "読売テレビ - 結界師 - 第48話 崩れゆく城郭",
+      "link": "https://tver.jp/episodes/epqanj8hen",
+      "pubDate": "2026-12-30T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqanj8hen.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epid6nysx9",
+      "title": "テレ東 - シナぷしゅ - みんなの!!シナぷしゅうたがっせん",
+      "link": "https://tver.jp/episodes/epid6nysx9",
+      "pubDate": "2026-12-30T17:00:17+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epid6nysx9.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -47,6 +146,61 @@
       ]
     },
     {
+      "id": "https://tver.jp/episodes/epfbmt1cfs",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 近藤真彦参戦！福井城＆高知城＆巨大古墳から緊急SOS！",
+      "link": "https://tver.jp/episodes/epfbmt1cfs",
+      "pubDate": "2026-12-30T17:00:05+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfbmt1cfs.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm57fh5dx",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 国宝姫路城＆奈良1600年前の古墳から緊急SOS！",
+      "link": "https://tver.jp/episodes/epm57fh5dx",
+      "pubDate": "2026-12-30T17:00:04+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm57fh5dx.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyouisq0j",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - ラオスで珍獣発見！軍艦島テレビ初生物調査",
+      "link": "https://tver.jp/episodes/epyouisq0j",
+      "pubDate": "2026-12-30T17:00:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyouisq0j.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep01mztsi3",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 世界の怪物出た！最凶キングコブラVSハンター加藤",
+      "link": "https://tver.jp/episodes/ep01mztsi3",
+      "pubDate": "2026-12-30T17:00:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep01mztsi3.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmzll4k0u",
+      "title": "テレ東 - 緊急SOS！池の水ぜんぶ抜く大作戦 - 沖縄ヤシガニ＆天然記念物出た！ 鶴見川に巨大ガメ",
+      "link": "https://tver.jp/episodes/epmzll4k0u",
+      "pubDate": "2026-12-30T17:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmzll4k0u.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
       "id": "https://tver.jp/episodes/epssjr09cm",
       "title": "MBS - MBSニュース特集 - 【月２日の特別営業】嚙む・飲み込む力が弱い人と家族が「おいしい」を分かち合える…予約３か月待ちフランス料理店が届ける「幸せのレストラン」原点はシェフが闘病中の父に作ったスープ",
       "link": "https://tver.jp/episodes/epssjr09cm",
@@ -55,6 +209,28 @@
       "fetchedAt": "2026-12-30T18:03:24.813867+09:00",
       "categories": [
         "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep68yeo0dc",
+      "title": "ＢＳテレ東 - 岩井炒飯道～勇気と悠毅の中華旅～ - 【伊勢丹に乗り込むぞ】料理人は絶対やらない！？蟹炒飯×和牛麻婆豆腐の禁断セットが完成！",
+      "link": "https://tver.jp/episodes/ep68yeo0dc",
+      "pubDate": "2026-12-30T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep68yeo0dc.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprqzgz8g3",
+      "title": "日テレ - ヒロミのおせっ買い！ - 鈴木が父に車…！最新家電を爆買い！内田＆島崎と大人の陶器",
+      "link": "https://tver.jp/episodes/eprqzgz8g3",
+      "pubDate": "2026-12-30T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprqzgz8g3.jpg?v=5",
+      "fetchedAt": "2026-12-30T18:33:25.693635+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -25575,17 +25751,6 @@
       "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epk5zoufnw",
-      "title": "テレ東 - 孤独のグルメ Season6 - 第11話 東京都文京区茗荷谷の冷やしタンタン麺と回鍋肉",
-      "link": "https://tver.jp/episodes/epk5zoufnw",
-      "pubDate": "2026-12-23T18:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk5zoufnw.jpg?v=5",
-      "fetchedAt": "2026-12-23T20:33:40.157422+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
