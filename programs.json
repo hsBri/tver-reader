@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-31 02:33 JST",
-  "count": 2362,
+  "updatedAt": "2026-12-31 03:03 JST",
+  "count": 2366,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep5jk3ser5",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第12話 サブスクおじいちゃん",
+      "link": "https://tver.jp/episodes/ep5jk3ser5",
+      "pubDate": "2026-12-31T02:40:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5jk3ser5.jpg?v=5",
+      "fetchedAt": "2026-12-31T03:03:24.661575+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcja2b8oh",
+      "title": "テレ東 - 笑ゥせぇるすまん - 第11話 ホワイト上司",
+      "link": "https://tver.jp/episodes/epcja2b8oh",
+      "pubDate": "2026-12-31T02:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcja2b8oh.jpg?v=5",
+      "fetchedAt": "2026-12-31T03:03:24.661575+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa478th8b",
+      "title": "南海放送 - ラジオ公開ドラマ - 伊達宗城の憂鬱　そしてハレルヤ！",
+      "link": "https://tver.jp/episodes/epa478th8b",
+      "pubDate": "2026-12-31T02:39:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa478th8b.jpg?v=5",
+      "fetchedAt": "2026-12-31T03:03:24.661575+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy6vr11o8",
+      "title": "日テレ - 時計館の殺人 - 第1話",
+      "link": "https://tver.jp/episodes/epy6vr11o8",
+      "pubDate": "2026-12-31T02:04:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy6vr11o8.jpg?v=5",
+      "fetchedAt": "2026-12-31T03:03:24.661575+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epfkrq69oi",
       "title": "テレ東 - たべるししゃべるし / 長谷川あかり＆鎮西寿々歌（FRUITS ZIPPER） - 「筋肉っていろんなことを解決してくれるなって最近思う。いつでも筋肉が寄り添ってはくれてるじゃん？筋肉はいるじゃん、そこにいつだって。裏切るとしたら自分からだもんね」なごはん",
