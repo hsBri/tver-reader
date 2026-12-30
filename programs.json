@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31 07:33 JST",
-  "count": 2371,
+  "updatedAt": "2026-12-31 08:33 JST",
+  "count": 2367,
   "items": [
     {
       "id": "https://tver.jp/episodes/epsia2fa5s",
@@ -26037,50 +26037,6 @@
       "fetchedAt": "2026-12-24T10:03:28.321603+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epkyd42vlg",
-      "title": "TOKYO MX - 魔法のエンジェル スイートミント - 第18話　タクトの探偵大作戦!?",
-      "link": "https://tver.jp/episodes/epkyd42vlg",
-      "pubDate": "2026-12-24T08:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkyd42vlg.jpg?v=5",
-      "fetchedAt": "2026-12-24T09:03:26.317282+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmotyquzl",
-      "title": "西日本放送 - 愛される花 - 第28話 私心",
-      "link": "https://tver.jp/episodes/epmotyquzl",
-      "pubDate": "2026-12-24T08:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmotyquzl.jpg?v=5",
-      "fetchedAt": "2026-12-24T08:33:26.613499+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epsz72kayy",
-      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第６話　初夜の密会",
-      "link": "https://tver.jp/episodes/epsz72kayy",
-      "pubDate": "2026-12-24T08:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsz72kayy.jpg?v=5",
-      "fetchedAt": "2026-12-24T08:33:26.613499+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epi0mthn8r",
-      "title": "テレ東 - シナぷしゅ - シナぷしゅ公式26/12/24",
-      "link": "https://tver.jp/episodes/epi0mthn8r",
-      "pubDate": "2026-12-24T07:57:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi0mthn8r.jpg?v=5",
-      "fetchedAt": "2026-12-24T09:03:26.317282+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
