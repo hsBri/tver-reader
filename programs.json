@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-31 04:03 JST",
-  "count": 2366,
+  "updatedAt": "2026-12-31 04:33 JST",
+  "count": 2368,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epcttn39ti",
+      "title": "テレビ朝日 - 夫が寝たあとに - サッカー日本代表・上田綺世の妻 由布菜月 ドタバタ出産＆育児SP",
+      "link": "https://tver.jp/episodes/epcttn39ti",
+      "pubDate": "2026-12-31T04:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcttn39ti.jpg?v=5",
+      "fetchedAt": "2026-12-31T04:33:23.277412+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd33u8z7n",
+      "title": "テレビ朝日 - 夫が寝たあとに - 女の子ママ藤田ニコルと初だしママ会トーク！ 出産＆育児のリアル大放出SP",
+      "link": "https://tver.jp/episodes/epd33u8z7n",
+      "pubDate": "2026-12-31T04:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd33u8z7n.jpg?v=5",
+      "fetchedAt": "2026-12-31T04:33:23.277412+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epummjqi02w",
+      "title": "テレビ朝日 - 夫が寝たあとに - 元サッカー日本代表内田篤人が3姉妹育児に奮闘！寝かしつけ＆娘心がわからない!!育児はサッカーよりも大変!?",
+      "link": "https://tver.jp/episodes/epummjqi02w",
+      "pubDate": "2026-12-31T04:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epummjqi02w.jpg?v=5",
+      "fetchedAt": "2026-12-31T04:33:23.277412+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxcalabx6",
+      "title": "テレビ朝日 - 夫が寝たあとに - モーニング娘。OG辻希美が参戦 ミキティ＆夏子とママトーク！辻ママの子育てヒストリーを見て予習しようSP",
+      "link": "https://tver.jp/episodes/epxcalabx6",
+      "pubDate": "2026-12-31T04:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxcalabx6.jpg?v=5",
+      "fetchedAt": "2026-12-31T04:33:23.277412+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epuk32spmk",
       "title": "テレビ大阪 - NEWSクライシス - 【2026年のニュースを総ざらい！】あなたが印象残っている出来事は？",
@@ -26004,28 +26048,6 @@
       "fetchedAt": "2026-12-24T06:33:45.378033+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epl1ya5zun",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Wednesday #36",
-      "link": "https://tver.jp/episodes/epl1ya5zun",
-      "pubDate": "2026-12-24T04:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl1ya5zun.jpg?v=5",
-      "fetchedAt": "2026-12-24T05:03:28.034429+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epsx6t8y6t",
-      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第３話",
-      "link": "https://tver.jp/episodes/epsx6t8y6t",
-      "pubDate": "2026-12-24T04:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsx6t8y6t.jpg?v=5",
-      "fetchedAt": "2026-12-24T06:03:26.523253+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
