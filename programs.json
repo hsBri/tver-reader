@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31 18:03 JST",
-  "count": 2350,
+  "updatedAt": "2026-12-31 18:33 JST",
+  "count": 2348,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep6ty0mnrh",
@@ -25828,28 +25828,6 @@
       "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epa3nkxetr",
-      "title": "テレ東 - 孤独のグルメ Season6 - 第12話（最終回） 東京都品川区五反田の揚げトウモロコシと牛ご飯",
-      "link": "https://tver.jp/episodes/epa3nkxetr",
-      "pubDate": "2026-12-24T18:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa3nkxetr.jpg?v=5",
-      "fetchedAt": "2026-12-24T19:34:05.617329+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ept17g9xbm",
-      "title": "テレビ大阪 - 村長さんに聞いてみた！ウチの村は日本一 - 村長さんに聞いてみた！ウチの村は日本一6",
-      "link": "https://tver.jp/episodes/ept17g9xbm",
-      "pubDate": "2026-12-24T18:20:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept17g9xbm.jpg?v=5",
-      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
