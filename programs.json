@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-31 20:03 JST",
-  "count": 2355,
+  "updatedAt": "2026-12-31 20:33 JST",
+  "count": 2356,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epi8t54fq4",
+      "title": "とちぎテレビ - U字工事の旅！発見 - 道の駅石川～福島県・石川町～",
+      "link": "https://tver.jp/episodes/epi8t54fq4",
+      "pubDate": "2026-12-31T19:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi8t54fq4.jpg?v=5",
+      "fetchedAt": "2026-12-31T20:33:25.542707+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep2hmcefo5",
       "title": "フジテレビ - ルパンの娘（シーズン1） - 第5話 女泥棒ドロンジョ対決！仮面の素顔と愛の終わり",
