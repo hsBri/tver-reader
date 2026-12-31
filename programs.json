@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-01 08:03 JST",
-  "count": 2332,
+  "updatedAt": "2027-01-01 08:33 JST",
+  "count": 2333,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epq4j6ccqk",
+      "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第12話　宴に差す影",
+      "link": "https://tver.jp/episodes/epq4j6ccqk",
+      "pubDate": "2027-01-01T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq4j6ccqk.jpg?v=5",
+      "fetchedAt": "2027-01-01T08:33:25.073127+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8dcbyrux",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#21",
+      "link": "https://tver.jp/episodes/ep8dcbyrux",
+      "pubDate": "2027-01-01T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8dcbyrux.jpg?v=5",
+      "fetchedAt": "2027-01-01T08:33:25.073127+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep90mh06em",
       "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#18",
@@ -25641,17 +25663,6 @@
       "fetchedAt": "2026-12-25T09:33:26.428726+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ephf76uicu",
-      "title": "TOKYO MX - クッキングパパ - 第1話　ガハッ！ボクの父ちゃんアゴデカ主任／きくぅ！！うちのばあちゃんスーパーパワー",
-      "link": "https://tver.jp/episodes/ephf76uicu",
-      "pubDate": "2026-12-25T08:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephf76uicu.jpg?v=5",
-      "fetchedAt": "2026-12-25T09:33:26.428726+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
