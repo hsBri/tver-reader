@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-31 14:33 JST",
-  "count": 2369,
+  "updatedAt": "2026-12-31 15:03 JST",
+  "count": 2371,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eprqydheva",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 徳島市立(徳島) VS 静岡学園(静岡)",
+      "link": "https://tver.jp/episodes/eprqydheva",
+      "pubDate": "2026-12-31T14:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprqydheva.jpg?v=5",
+      "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8c1uogfd",
+      "title": "TeNY - 新潟炊きたてバラエティー　おにぎりハウス - オジラーメン大みそかSP 藤井＆須山と視聴者を夢中にしたラーメンTOP７！",
+      "link": "https://tver.jp/episodes/ep8c1uogfd",
+      "pubDate": "2026-12-31T14:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8c1uogfd.jpg?v=5",
+      "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep43368l31",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - ミミズだってロボットだってスパッツ男だって、みんなみんな生きているんだ友達なんだ#6",
+      "link": "https://tver.jp/episodes/ep43368l31",
+      "pubDate": "2026-12-31T14:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep43368l31.jpg?v=5",
+      "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epji0bk6di",
+      "title": "BS日テレ - 韓国時代劇「客主」 - 第２４話",
+      "link": "https://tver.jp/episodes/epji0bk6di",
+      "pubDate": "2026-12-31T14:02:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epji0bk6di.jpg?v=5",
+      "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epme0vtms9",
+      "title": "BS11 - 中国時代劇　明蘭～才媛の春～ - 第11話「秘めた恋心」",
+      "link": "https://tver.jp/episodes/epme0vtms9",
+      "pubDate": "2026-12-31T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epme0vtms9.jpg?v=5",
+      "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyjmc4bjb",
+      "title": "TOKYO MX - 韓国ドラマ「朝鮮心医ユ・セプン」 - 第６話",
+      "link": "https://tver.jp/episodes/epyjmc4bjb",
+      "pubDate": "2026-12-31T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyjmc4bjb.jpg?v=5",
+      "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epujxzxozg",
       "title": "フジテレビ - 密着！中村屋セレクション - 初の親子三人「連獅子」・・・平成中村座の大舞台",
@@ -26015,50 +26081,6 @@
       "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfvvw8na9",
-      "title": "テレビ朝日 - 徹子の部屋 - 〈伊東ゆかり〉来年80歳！演歌の大御所“あの人”と急接近!?",
-      "link": "https://tver.jp/episodes/epfvvw8na9",
-      "pubDate": "2026-12-24T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfvvw8na9.jpg?v=5",
-      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep13jaw4ii",
-      "title": "ＢＳテレ東 - 日経モープラFT - 「宇宙水道局」ってなんだ？　衛星データで問題解決",
-      "link": "https://tver.jp/episodes/ep13jaw4ii",
-      "pubDate": "2026-12-24T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep13jaw4ii.jpg?v=5",
-      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3mnhj7bh",
-      "title": "BSフジ - プライムニュース - 福岡県議会“ドン”蔵内氏が新証言…取材班トップに問う真相",
-      "link": "https://tver.jp/episodes/ep3mnhj7bh",
-      "pubDate": "2026-12-24T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3mnhj7bh.jpg?v=5",
-      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eputj029i8",
-      "title": "テレビ朝日 - あかね噺 第2期 - 【予告】1月9日（土）23時30分よりテレ朝系列ほかにて放送スタート！",
-      "link": "https://tver.jp/episodes/eputj029i8",
-      "pubDate": "2026-12-24T15:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eputj029i8.jpg?v=5",
-      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
