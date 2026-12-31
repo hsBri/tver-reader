@@ -1,7 +1,139 @@
 {
-  "updatedAt": "2027-01-01 02:03 JST",
-  "count": 2260,
+  "updatedAt": "2027-01-01 02:33 JST",
+  "count": 2342,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epxshrdian",
+      "title": "テレ東 - 伊集院光＆佐久間宣行の勝手にテレ東批評 - 正月SP テレ東をめった斬り！怪人 東野幸治 降臨",
+      "link": "https://tver.jp/episodes/epxshrdian",
+      "pubDate": "2027-01-01T02:00:03+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxshrdian.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3t2vf0xp",
+      "title": "テレ東 - 伊集院光＆佐久間宣行の勝手にテレ東批評 - 【配信オリジナル】伊集院と東野 初めての出会い（秘）話",
+      "link": "https://tver.jp/episodes/ep3t2vf0xp",
+      "pubDate": "2027-01-01T02:00:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3t2vf0xp.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsbhx5p39",
+      "title": "テレ東 - 伊集院光＆佐久間宣行の勝手にテレ東批評 - 【配信オリジナル】伊集院が絶賛する芸人は？",
+      "link": "https://tver.jp/episodes/epsbhx5p39",
+      "pubDate": "2027-01-01T02:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsbhx5p39.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3a0vdcke",
+      "title": "フジテレビ - ツッコミ芸人No.1決定戦 ツッコミスター - ＜2＞ツッコミスター年またぎ エキシビション・決勝",
+      "link": "https://tver.jp/episodes/ep3a0vdcke",
+      "pubDate": "2027-01-01T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3a0vdcke.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd728wr1o",
+      "title": "テレ東 - 伊集院光＆佐久間宣行の勝手にテレ東批評 - 【配信オリジナル】東野幸治がしゃべり倒した結果",
+      "link": "https://tver.jp/episodes/epd728wr1o",
+      "pubDate": "2027-01-01T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd728wr1o.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfb3kpara",
+      "title": "日テレ - ぐるぐるナインティナイン - 年越しおもしろ荘!橋本環奈&UTA&ダイアン津田が笑い納め&新年初笑い",
+      "link": "https://tver.jp/episodes/epfb3kpara",
+      "pubDate": "2027-01-01T01:59:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfb3kpara.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl0cq0s7x",
+      "title": "テレビ大阪 - 韓国ドラマ「僕らが季節なら」 - 第2話",
+      "link": "https://tver.jp/episodes/epl0cq0s7x",
+      "pubDate": "2027-01-01T01:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl0cq0s7x.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl14149a8",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - ドッキリすんのかいせんのかい！？#12",
+      "link": "https://tver.jp/episodes/epl14149a8",
+      "pubDate": "2027-01-01T01:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl14149a8.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplg19q7z6",
+      "title": "テレビ大阪 - 韓国ドラマ「僕らが季節なら」 - 第1話",
+      "link": "https://tver.jp/episodes/eplg19q7z6",
+      "pubDate": "2027-01-01T01:23:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplg19q7z6.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqv8at4mf",
+      "title": "TOKYO MX - パンサー尾形の竹馬散歩 - 年越しから竹馬に乗りすぎて乙！江の島SP！",
+      "link": "https://tver.jp/episodes/epqv8at4mf",
+      "pubDate": "2027-01-01T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqv8at4mf.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept63wk6s4",
+      "title": "BS朝日 - ネコいぬワイドショー - ハッピいぬーイにゃ～ 年またぎ4時間SP！",
+      "link": "https://tver.jp/episodes/ept63wk6s4",
+      "pubDate": "2027-01-01T01:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept63wk6s4.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgcne83v0",
+      "title": "フジテレビ - ツッコミ芸人No.1決定戦 ツッコミスター - ＜1＞ツッコミスター年またぎ 予選",
+      "link": "https://tver.jp/episodes/epgcne83v0",
+      "pubDate": "2027-01-01T00:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgcne83v0.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep76nxuf15",
       "title": "テレ玉 - ツジハツ!! - 辻発彦のツジハツ!!総集編！渡辺久信、栗山巧、和田一浩、金子侑司、髙橋朋己、平井克典が登場！",
@@ -11,6 +143,28 @@
       "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
       "categories": [
         "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppvefzbq1",
+      "title": "BSよしもと - 発信Live ジモトノチカラ！ - 発信Live ジモトノチカラ!presentsBRASS ON2026年 輝け!ハーモニーのチカラ!!",
+      "link": "https://tver.jp/episodes/eppvefzbq1",
+      "pubDate": "2027-01-01T00:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppvefzbq1.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvi10kzrt",
+      "title": "BS日テレ - ドランク塚地のふらっと立ち食いそば - ドランク塚地のふらっと立ち食いそば～年越し！バス旅そば巡り～",
+      "link": "https://tver.jp/episodes/epvi10kzrt",
+      "pubDate": "2027-01-01T00:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvi10kzrt.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "variety"
       ]
     },
     {
@@ -957,6 +1111,820 @@
       "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
       "categories": [
         "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0b23qh57",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #6 ついに悪女が計画実行…刑事破滅の危機",
+      "link": "https://tver.jp/episodes/ep0b23qh57",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0b23qh57.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep14hynbxx",
+      "title": "日テレ - 白銀山荘占拠 - 【予告】1月10日放送予定「白銀山荘占拠」PR第2弾・新映像解禁！",
+      "link": "https://tver.jp/episodes/ep14hynbxx",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep14hynbxx.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3kvhyv1p",
+      "title": "カンテレ - 夫に間違いありません - #5 誰かの罪が暴かれる！深まる疑念と守るべき約束",
+      "link": "https://tver.jp/episodes/ep3kvhyv1p",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3kvhyv1p.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3vi74r1e",
+      "title": "KBCテレビ - 福岡恋愛白書 - 福岡恋愛白書21　さよならウエディング",
+      "link": "https://tver.jp/episodes/ep3vi74r1e",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3vi74r1e.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3zx5xja1",
+      "title": "テレビ朝日 - おかしな刑事 - ＃20（2019/6/16放送）",
+      "link": "https://tver.jp/episodes/ep3zx5xja1",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3zx5xja1.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep46wkepje",
+      "title": "カンテレ - モンスター - #2 嘘と選択",
+      "link": "https://tver.jp/episodes/ep46wkepje",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep46wkepje.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4cqtwfbx",
+      "title": "フジテレビ - メイちゃんの執事 - 第7話 「おれがそばにいる」",
+      "link": "https://tver.jp/episodes/ep4cqtwfbx",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4cqtwfbx.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4icjv46c",
+      "title": "読売テレビ - 女帝 - 第８話・女帝への傷跡",
+      "link": "https://tver.jp/episodes/ep4icjv46c",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4icjv46c.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep52rmdd5l",
+      "title": "カンテレ - 夫に間違いありません - #6 記者が掴んだ真相。隠す者と暴く者の駆け引き",
+      "link": "https://tver.jp/episodes/ep52rmdd5l",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep52rmdd5l.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5g7pincr",
+      "title": "フジテレビ - オクラ～迷宮入り事件捜査～ - 第10話 オクラの裏切り者・・・衝撃の最終章へ",
+      "link": "https://tver.jp/episodes/ep5g7pincr",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5g7pincr.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5pj1cy8p",
+      "title": "カンテレ - 夫に間違いありません - #10 家族を守るため犯した罪に救いはあるか",
+      "link": "https://tver.jp/episodes/ep5pj1cy8p",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5pj1cy8p.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep60wnaieh",
+      "title": "TBS - 不適切にもほどがある！ - 第８話 １回しくじったらダメですか？",
+      "link": "https://tver.jp/episodes/ep60wnaieh",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep60wnaieh.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep69ivoo59",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #4 急展開！刑事反撃…完全悪女と熾烈な攻防",
+      "link": "https://tver.jp/episodes/ep69ivoo59",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep69ivoo59.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6jnkvmgd",
+      "title": "テレビ朝日 - Ｍ　愛すべき人がいて - 最終回",
+      "link": "https://tver.jp/episodes/ep6jnkvmgd",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6jnkvmgd.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7evrbc73",
+      "title": "フジテレビ - ラスト・シンデレラ - 第10話 お前はオレが守る",
+      "link": "https://tver.jp/episodes/ep7evrbc73",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7evrbc73.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7ra4rgr5",
+      "title": "カンテレ - モンスター - #5 信じたいもの",
+      "link": "https://tver.jp/episodes/ep7ra4rgr5",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7ra4rgr5.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep903igmrc",
+      "title": "テレビ朝日 - 遺留捜査 （2011） - 第10話",
+      "link": "https://tver.jp/episodes/ep903igmrc",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep903igmrc.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9nk46f23",
+      "title": "カンテレ - モンスター - #8 数字の鎖",
+      "link": "https://tver.jp/episodes/ep9nk46f23",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9nk46f23.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9pwuxpon",
+      "title": "カンテレ - 夫に間違いありません - #11 重ねた罪の先に下す衝撃の決断",
+      "link": "https://tver.jp/episodes/ep9pwuxpon",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9pwuxpon.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epati4ssl8",
+      "title": "読売テレビ - 女帝 - 第４話・宿敵再会",
+      "link": "https://tver.jp/episodes/epati4ssl8",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epati4ssl8.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb2uqtwx4",
+      "title": "テレビ朝日 - おかしな刑事 - ＃26（2022/12/27放送）",
+      "link": "https://tver.jp/episodes/epb2uqtwx4",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb2uqtwx4.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbuh8njmv",
+      "title": "カンテレ - モンスター - #1 悪意の所在",
+      "link": "https://tver.jp/episodes/epbuh8njmv",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbuh8njmv.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbuyedvjj",
+      "title": "テレビ朝日 - 遺留捜査 （2011） - 最終話",
+      "link": "https://tver.jp/episodes/epbuyedvjj",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbuyedvjj.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd14w2vd0",
+      "title": "テレビ朝日 - おかしな刑事 - ＃21（2019/10/20放送）",
+      "link": "https://tver.jp/episodes/epd14w2vd0",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd14w2vd0.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd4rzw121",
+      "title": "カンテレ - モンスター - #7 愛の末路",
+      "link": "https://tver.jp/episodes/epd4rzw121",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd4rzw121.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eperwse43v",
+      "title": "フジテレビ - モトカレマニア - 第7話 仕事か恋か・・・究極の選択！修羅場の宴！",
+      "link": "https://tver.jp/episodes/eperwse43v",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eperwse43v.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfftvrsvo",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #3 衝撃の新展開…美しき殺人鬼次の犠牲者",
+      "link": "https://tver.jp/episodes/epfftvrsvo",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfftvrsvo.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfj7mzsyq",
+      "title": "カンテレ - モンスター - #10 信じた者たちへ",
+      "link": "https://tver.jp/episodes/epfj7mzsyq",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfj7mzsyq.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg3iee9oh",
+      "title": "カンテレ - 夫に間違いありません - #2 夫の生存を知る女。迫る新たな脅威",
+      "link": "https://tver.jp/episodes/epg3iee9oh",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg3iee9oh.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgvdmr3qd",
+      "title": "テレビ朝日 - おかしな刑事 - ＃19（2019/1/13放送）",
+      "link": "https://tver.jp/episodes/epgvdmr3qd",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgvdmr3qd.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgxt8knyy",
+      "title": "カンテレ - モンスター - #6 変わらないもの",
+      "link": "https://tver.jp/episodes/epgxt8knyy",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgxt8knyy.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephd5vo4ze",
+      "title": "テレビ朝日 - 遺留捜査 （2011） - 第9話",
+      "link": "https://tver.jp/episodes/ephd5vo4ze",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephd5vo4ze.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephjshe9wt",
+      "title": "カンテレ - 夫に間違いありません - #3 衝撃のラスト1分！破綻し始めた嘘",
+      "link": "https://tver.jp/episodes/ephjshe9wt",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephjshe9wt.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj0xtbnqh",
+      "title": "読売テレビ - 女帝 - 第９話・堕ちた蝶",
+      "link": "https://tver.jp/episodes/epj0xtbnqh",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj0xtbnqh.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj12qrq3g",
+      "title": "フジテレビ - 離婚弁護士 - 第10話 セクハラされた女",
+      "link": "https://tver.jp/episodes/epj12qrq3g",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj12qrq3g.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj2m5krrs",
+      "title": "テレビ朝日 - おかしな刑事 - ＃27 最終回！大千秋楽スペシャル（2024/1/6放送）",
+      "link": "https://tver.jp/episodes/epj2m5krrs",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj2m5krrs.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj3ol26af",
+      "title": "テレビ朝日 - おかしな刑事 - ＃22京都スペシャル（2020/1/19放送）",
+      "link": "https://tver.jp/episodes/epj3ol26af",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj3ol26af.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjstczrp6",
+      "title": "読売テレビ - 女帝 - 第６話・銀座の洗礼",
+      "link": "https://tver.jp/episodes/epjstczrp6",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjstczrp6.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk2m762px",
+      "title": "テレビ朝日 - おかしな刑事 - ＃23（2020/7/19放送）",
+      "link": "https://tver.jp/episodes/epk2m762px",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk2m762px.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl8jm30ze",
+      "title": "カンテレ - モンスター - #11 求める者たちへ",
+      "link": "https://tver.jp/episodes/epl8jm30ze",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl8jm30ze.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplcb6r5lr",
+      "title": "フジテレビ - ファーストクラス - 第7話 親友との涙の再会！それは地獄のはじまり 今は私を抱きしめて",
+      "link": "https://tver.jp/episodes/eplcb6r5lr",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplcb6r5lr.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eploh7clkp",
+      "title": "TBS - 持続可能な恋ですか？～父と娘の結婚行進曲～ - 第８話 父娘のダブル告白!?私が選ぶ新しい世界",
+      "link": "https://tver.jp/episodes/eploh7clkp",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eploh7clkp.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplvl2op0t",
+      "title": "フジテレビ - 花にけだもの - 第10話 私、恋をしてよかった",
+      "link": "https://tver.jp/episodes/eplvl2op0t",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplvl2op0t.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo26ldgsb",
+      "title": "フジテレビ - 二千年の恋 - 第1話 汝、愛するなかれ",
+      "link": "https://tver.jp/episodes/epo26ldgsb",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo26ldgsb.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epojaotixs",
+      "title": "フジテレビ - 医龍 Team Medical Dragon - 第10話 この命は必ず守る",
+      "link": "https://tver.jp/episodes/epojaotixs",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epojaotixs.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epotg6yaf6",
+      "title": "カンテレ - 夫に間違いありません - #12 家族のために罪を犯した女は聖母か悪女か",
+      "link": "https://tver.jp/episodes/epotg6yaf6",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epotg6yaf6.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epou0rmhkn",
+      "title": "テレビ朝日 - おかしな刑事 - ＃18（2018/10/21放送）",
+      "link": "https://tver.jp/episodes/epou0rmhkn",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epou0rmhkn.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epphvbh9zm",
+      "title": "フジテレビ - 優しい時間 - 第7話 息子",
+      "link": "https://tver.jp/episodes/epphvbh9zm",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epphvbh9zm.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq66w1mi2",
+      "title": "テレビ朝日 - おかしな刑事 - ＃24京都スペシャル2（2020/9/20放送）",
+      "link": "https://tver.jp/episodes/epq66w1mi2",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq66w1mi2.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqa0z4sbo",
+      "title": "カンテレ - 夫に間違いありません - #4 引き返せない罪。下す究極の決断",
+      "link": "https://tver.jp/episodes/epqa0z4sbo",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqa0z4sbo.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqr9xl2md",
+      "title": "テレビ朝日 - おかしな刑事 - ＃25（2020/12/24放送）",
+      "link": "https://tver.jp/episodes/epqr9xl2md",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqr9xl2md.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr61z99az",
+      "title": "TBS - ユニコーンに乗って - ８話 裏切りは罠!?小鳥さんの私生活！",
+      "link": "https://tver.jp/episodes/epr61z99az",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr61z99az.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprxpljlik",
+      "title": "カンテレ - モンスター - #4 空気の行方",
+      "link": "https://tver.jp/episodes/eprxpljlik",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprxpljlik.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsmxvje3m",
+      "title": "カンテレ - 夫に間違いありません - #8 罪と秘密を背負う二人の妻の戦い",
+      "link": "https://tver.jp/episodes/epsmxvje3m",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsmxvje3m.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept5rirptb",
+      "title": "読売テレビ - 女帝 - 第７話・蜜の罠と黒い影",
+      "link": "https://tver.jp/episodes/ept5rirptb",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept5rirptb.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept6fsmnf3",
+      "title": "TBS - ホームワーク - 第９回「結ばれたのに…」",
+      "link": "https://tver.jp/episodes/ept6fsmnf3",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept6fsmnf3.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuedguqdy",
+      "title": "フジテレビ - ライアーゲーム - 第10話 狂乱の展開！！ヨコヤに愕然、怒号の秋山",
+      "link": "https://tver.jp/episodes/epuedguqdy",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuedguqdy.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuffxi6rm",
+      "title": "カンテレ - 夫に間違いありません - #7 遺体取り違えの秘密とあの日の真実",
+      "link": "https://tver.jp/episodes/epuffxi6rm",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuffxi6rm.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epurjka0te",
+      "title": "フジテレビ - JOKER×FACE - 第7話 【検証】出会い系サクラ業者に潜入！",
+      "link": "https://tver.jp/episodes/epurjka0te",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epurjka0te.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvaz5020z",
+      "title": "カンテレ - モンスター - #3 幸せの形",
+      "link": "https://tver.jp/episodes/epvaz5020z",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvaz5020z.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw4gd2vhn",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #9 遂に決着…刑事VS完全悪女震撼の真相",
+      "link": "https://tver.jp/episodes/epw4gd2vhn",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw4gd2vhn.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwlxxazaw",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #2 刑事VS美しき女殺人鬼…暴け黒幕の影",
+      "link": "https://tver.jp/episodes/epwlxxazaw",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwlxxazaw.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwmf639bu",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #8 ついに死闘決着！悪女の終焉…恋人を救え",
+      "link": "https://tver.jp/episodes/epwmf639bu",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwmf639bu.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwwm49e44",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #1 完全悪女が僕の彼女を獲物にした",
+      "link": "https://tver.jp/episodes/epwwm49e44",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwwm49e44.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx86tm0ft",
+      "title": "テレビ朝日 - Ｍ　愛すべき人がいて - 第6話",
+      "link": "https://tver.jp/episodes/epx86tm0ft",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx86tm0ft.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxmj9qwdb",
+      "title": "テレビ朝日 - 遺留捜査 （2011） - 第8話",
+      "link": "https://tver.jp/episodes/epxmj9qwdb",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxmj9qwdb.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxsfgvdsp",
+      "title": "読売テレビ - 女帝 - 第５話・許されざる夜の果て",
+      "link": "https://tver.jp/episodes/epxsfgvdsp",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxsfgvdsp.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxsm7bnvc",
+      "title": "フジテレビ - ギークス～警察署の変人たち～ - 第10話 発砲事件の罪と罰・・・家族の絆",
+      "link": "https://tver.jp/episodes/epxsm7bnvc",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxsm7bnvc.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy90olgm7",
+      "title": "TBS - この初恋はフィクションです - EP.33",
+      "link": "https://tver.jp/episodes/epy90olgm7",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy90olgm7.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyre5abbj",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #7 悪女が恋人に牙をむく…驚愕禁断の過去",
+      "link": "https://tver.jp/episodes/epyre5abbj",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyre5abbj.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz1vsgmai",
+      "title": "カンテレ - サイレーン　刑事×彼女×完全悪女 - #5 悪女の棲家…遂に暴く正体",
+      "link": "https://tver.jp/episodes/epz1vsgmai",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz1vsgmai.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzaso8nzk",
+      "title": "カンテレ - 夫に間違いありません - #1 死んだはずの夫の帰還。狂い始める幸せの歯車",
+      "link": "https://tver.jp/episodes/epzaso8nzk",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzaso8nzk.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzpqr80af",
+      "title": "カンテレ - モンスター - #9 価値の正体",
+      "link": "https://tver.jp/episodes/epzpqr80af",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzpqr80af.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzxfnglee",
+      "title": "カンテレ - 夫に間違いありません - #9 新たな疑惑と秘密",
+      "link": "https://tver.jp/episodes/epzxfnglee",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzxfnglee.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:33:25.564445+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
@@ -24794,72 +25762,6 @@
       "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2dkd24uv",
-      "title": "テレ東 - 魔法少女育成計画restart - 第12話 アンドエトセトラ",
-      "link": "https://tver.jp/episodes/ep2dkd24uv",
-      "pubDate": "2026-12-25T02:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2dkd24uv.jpg?v=5",
-      "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epqrx0lary",
-      "title": "BS12 トゥエルビ - サンタ・カンパニー - サンタ・カンパニー",
-      "link": "https://tver.jp/episodes/epqrx0lary",
-      "pubDate": "2026-12-25T02:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqrx0lary.jpg?v=5",
-      "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1hhk2250",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Thursday #34",
-      "link": "https://tver.jp/episodes/ep1hhk2250",
-      "pubDate": "2026-12-25T02:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1hhk2250.jpg?v=5",
-      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8psnkgkf",
-      "title": "MBS - 極道上司に愛されたら season2 - 第2話「忍び寄る悪意」《ドラマ特区》",
-      "link": "https://tver.jp/episodes/ep8psnkgkf",
-      "pubDate": "2026-12-25T02:29:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8psnkgkf.jpg?v=5",
-      "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5cyi10p4",
-      "title": "TBS - ONE N' ONLYのフルアウトTV - SASUKE初出場でフルアウト完結編",
-      "link": "https://tver.jp/episodes/ep5cyi10p4",
-      "pubDate": "2026-12-25T02:28:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5cyi10p4.jpg?v=5",
-      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epu10isbjo",
-      "title": "南海放送 - もぎたてテレビ - 冬の西条 黄金のカニを求めて",
-      "link": "https://tver.jp/episodes/epu10isbjo",
-      "pubDate": "2026-12-25T02:04:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu10isbjo.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:33:24.664227+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
