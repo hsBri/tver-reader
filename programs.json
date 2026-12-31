@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31 15:03 JST",
+  "updatedAt": "2026-12-31 15:33 JST",
   "count": 2371,
   "items": [
     {
-      "id": "https://tver.jp/episodes/eprqydheva",
-      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 徳島市立(徳島) VS 静岡学園(静岡)",
-      "link": "https://tver.jp/episodes/eprqydheva",
-      "pubDate": "2026-12-31T14:50:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprqydheva.jpg?v=5",
-      "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
+      "id": "https://tver.jp/episodes/epjx7l3f57",
+      "title": "日テレ - 第103回箱根駅伝 - いざ!箱根駅伝 区間エントリー徹底分析SP",
+      "link": "https://tver.jp/episodes/epjx7l3f57",
+      "pubDate": "2026-12-31T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjx7l3f57.jpg?v=5",
+      "fetchedAt": "2026-12-31T15:33:26.856284+09:00",
       "categories": [
         "sports"
       ]
@@ -22,6 +22,17 @@
       "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprqydheva",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 徳島市立(徳島) VS 静岡学園(静岡)",
+      "link": "https://tver.jp/episodes/eprqydheva",
+      "pubDate": "2026-12-31T14:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprqydheva.jpg?v=5",
+      "fetchedAt": "2026-12-31T15:03:26.914259+09:00",
+      "categories": [
+        "sports"
       ]
     },
     {
@@ -26068,17 +26079,6 @@
       "pubDate": "2026-12-24T15:56:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3rl882ed.jpg?v=5",
       "fetchedAt": "2026-12-24T17:33:32.896171+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcdd9a9ey",
-      "title": "BS11 - 韓国ドラマ「復讐の化身 ヨン・スジョン」 - 第51話",
-      "link": "https://tver.jp/episodes/epcdd9a9ey",
-      "pubDate": "2026-12-24T15:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcdd9a9ey.jpg?v=5",
-      "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
       "categories": [
         "drama"
       ]
