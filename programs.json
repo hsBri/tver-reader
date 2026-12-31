@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2027-01-01 05:03 JST",
-  "count": 2335,
+  "updatedAt": "2027-01-01 05:33 JST",
+  "count": 2338,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep26ylqecf",
+      "title": "BS11 - 中国時代劇「蜀紅錦～紡がれる夢～」 - 第1話「兎と虎」",
+      "link": "https://tver.jp/episodes/ep26ylqecf",
+      "pubDate": "2027-01-01T05:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep26ylqecf.jpg?v=5",
+      "fetchedAt": "2027-01-01T05:33:25.890404+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvx74aly5",
+      "title": "フジテレビ - 久保みねヒャダ こじらせナイト - 第313回 久保みねヒャダ明けましてこじらせナイト寿SP",
+      "link": "https://tver.jp/episodes/epvx74aly5",
+      "pubDate": "2027-01-01T05:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvx74aly5.jpg?v=5",
+      "fetchedAt": "2027-01-01T05:33:25.890404+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epz9d7lut0",
+      "title": "BSよしもと - 教科書の外を歩く！ガクテンソク奥田の歴史雑談 - 教科書の外を歩く！ガクテンソク奥田の歴史雑談#4",
+      "link": "https://tver.jp/episodes/epz9d7lut0",
+      "pubDate": "2027-01-01T05:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz9d7lut0.jpg?v=5",
+      "fetchedAt": "2027-01-01T05:33:25.890404+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epbi8zscad",
       "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第９話",
