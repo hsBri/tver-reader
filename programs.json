@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31 19:33 JST",
-  "count": 2360,
+  "updatedAt": "2026-12-31 20:03 JST",
+  "count": 2355,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep2hmcefo5",
@@ -25905,61 +25905,6 @@
       "fetchedAt": "2026-12-24T21:33:26.141317+09:00",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgrk8oxvn",
-      "title": "BSフジ - 旅する地球レストラン！ Traveling The Earth Restaurant - 三重県",
-      "link": "https://tver.jp/episodes/epgrk8oxvn",
-      "pubDate": "2026-12-24T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgrk8oxvn.jpg?v=5",
-      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epz1rf193m",
-      "title": "フジテレビ - ぽかぽか - 木曜（3）でんじろう紙吹雪爆弾に全員ハラハラ",
-      "link": "https://tver.jp/episodes/epz1rf193m",
-      "pubDate": "2026-12-24T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz1rf193m.jpg?v=5",
-      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epz78qwsb7",
-      "title": "フジテレビ - ぽかぽか - 木曜（2）キテレツでんじろう静電気の餌食に？",
-      "link": "https://tver.jp/episodes/epz78qwsb7",
-      "pubDate": "2026-12-24T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz78qwsb7.jpg?v=5",
-      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplhp64nu8",
-      "title": "ＢＳテレ東 - いまからサイエンス - 【痛みコントロール！？】世界初撮影「痛みセンサー」医療に革命！？ 佐々木裕次（東京大学大学院・教授）",
-      "link": "https://tver.jp/episodes/eplhp64nu8",
-      "pubDate": "2026-12-24T20:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplhp64nu8.jpg?v=5",
-      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epi3hiyl77",
-      "title": "TOKYO MX - シルバニアファミリー フレアのカラフル・エブリデイ - ひかりの音楽祭",
-      "link": "https://tver.jp/episodes/epi3hiyl77",
-      "pubDate": "2026-12-24T19:35:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi3hiyl77.jpg?v=5",
-      "fetchedAt": "2026-12-24T21:03:24.311967+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
