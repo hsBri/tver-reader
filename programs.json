@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01 07:03 JST",
-  "count": 2336,
+  "updatedAt": "2027-01-01 07:33 JST",
+  "count": 2337,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep90mh06em",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#18",
+      "link": "https://tver.jp/episodes/ep90mh06em",
+      "pubDate": "2027-01-01T07:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep90mh06em.jpg?v=5",
+      "fetchedAt": "2027-01-01T07:33:23.029975+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epxogbh7pg",
       "title": "BS12 トゥエルビ - 中国ドラマ「寧安如夢 ～宮廷にふたたび舞い降りる愛～」 - 第９話",
