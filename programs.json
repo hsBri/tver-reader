@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 05:33 JST",
-  "count": 2338,
+  "updatedAt": "2027-01-01 06:03 JST",
+  "count": 2336,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep26ylqecf",
@@ -25696,28 +25696,6 @@
       "fetchedAt": "2026-12-25T07:03:30.946814+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfxnvqg7j",
-      "title": "tvk - 龍王＜ヨンワン＞様のご加護 - 第５８話　内部監査",
-      "link": "https://tver.jp/episodes/epfxnvqg7j",
-      "pubDate": "2026-12-25T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfxnvqg7j.jpg?v=5",
-      "fetchedAt": "2026-12-25T07:03:30.946814+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvustkonc",
-      "title": "MBS - 進撃の巨人 Season 3 - 第59話「壁の向こう側」",
-      "link": "https://tver.jp/episodes/epvustkonc",
-      "pubDate": "2026-12-25T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvustkonc.jpg?v=5",
-      "fetchedAt": "2026-12-25T07:03:30.946814+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
