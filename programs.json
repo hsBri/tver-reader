@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 01:03 JST",
-  "count": 2186,
+  "updatedAt": "2027-01-01 01:33 JST",
+  "count": 2181,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep5ydgo6ki",
@@ -23991,61 +23991,6 @@
       "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgukdrju9",
-      "title": "テレビ朝日 - アメトーーク！ - 年末SP直前…①運動神経②アメ大賞③家電芸人",
-      "link": "https://tver.jp/episodes/epgukdrju9",
-      "pubDate": "2026-12-25T01:33:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgukdrju9.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epg3iqve4r",
-      "title": "テレ東 - DAN! DAN! EBiDAN!～新章～ - 聖夜にクリスマスパーリナイ後編",
-      "link": "https://tver.jp/episodes/epg3iqve4r",
-      "pubDate": "2026-12-25T01:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg3iqve4r.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1tf1v2bf",
-      "title": "読売テレビ - 女帝 - 第10話・宿命の血脈",
-      "link": "https://tver.jp/episodes/ep1tf1v2bf",
-      "pubDate": "2026-12-25T01:29:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1tf1v2bf.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epskafmg9x",
-      "title": "日テレ - GOLDEN MIC - AFTER STORY of KAMIA",
-      "link": "https://tver.jp/episodes/epskafmg9x",
-      "pubDate": "2026-12-25T01:29:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epskafmg9x.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplsbr43o7",
-      "title": "BSよしもと - Y-Tube大賞 - Y-Tube大賞#1079",
-      "link": "https://tver.jp/episodes/eplsbr43o7",
-      "pubDate": "2026-12-25T01:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplsbr43o7.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
