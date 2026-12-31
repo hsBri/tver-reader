@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-31 23:03 JST",
-  "count": 2346,
+  "updatedAt": "2026-12-31 23:33 JST",
+  "count": 2347,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epgettp2jn",
+      "title": "フジテレビ - 新しいカギ - 大晦日SP！フジテレビ社屋でガチかくれんぼ！",
+      "link": "https://tver.jp/episodes/epgettp2jn",
+      "pubDate": "2026-12-31T23:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgettp2jn.jpg?v=5",
+      "fetchedAt": "2026-12-31T23:33:25.829679+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdr7ve0vn",
+      "title": "テレ玉 - りーまる社長のセレブ研究室ＤＸ - セレブの頭脳は良い？悪い？水平思考クイズ",
+      "link": "https://tver.jp/episodes/epdr7ve0vn",
+      "pubDate": "2026-12-31T23:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdr7ve0vn.jpg?v=5",
+      "fetchedAt": "2026-12-31T23:33:25.829679+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnyn7y763",
+      "title": "テレ東 - カンブリア宮殿 - ニッポンの手帳が世界を席巻！「ほぼ日」の独自戦略",
+      "link": "https://tver.jp/episodes/epnyn7y763",
+      "pubDate": "2026-12-31T23:06:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnyn7y763.jpg?v=5",
+      "fetchedAt": "2026-12-31T23:33:25.829679+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3zz0wb2r",
+      "title": "BSよしもと - 第一芸人文芸部～俺の推し本～ - 吉本ばなな先生登場！レア回後編#27",
+      "link": "https://tver.jp/episodes/ep3zz0wb2r",
+      "pubDate": "2026-12-31T23:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3zz0wb2r.jpg?v=5",
+      "fetchedAt": "2026-12-31T23:33:25.829679+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqjghwc9p",
+      "title": "BSフジ - 飯島直子の今夜一杯いっちゃう？ - 宮根誠司／東京 千歳烏山編",
+      "link": "https://tver.jp/episodes/epqjghwc9p",
+      "pubDate": "2026-12-31T22:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqjghwc9p.jpg?v=5",
+      "fetchedAt": "2026-12-31T23:33:25.829679+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epmgkbsr1b",
       "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - まごうことなき、孫と息子！？#11",
@@ -25762,50 +25817,6 @@
       "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epnbmpot28",
-      "title": "フジテレビ - くりぃむトーク！超体験！？グランプリ - 嵐のラストステージで浮所が大野から受けた一言",
-      "link": "https://tver.jp/episodes/epnbmpot28",
-      "pubDate": "2026-12-24T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnbmpot28.jpg?v=5",
-      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep7b3xbxrh",
-      "title": "テレビ朝日 - And One - 川崎ブレイブサンダース「気軽に異文化交流」",
-      "link": "https://tver.jp/episodes/ep7b3xbxrh",
-      "pubDate": "2026-12-24T23:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7b3xbxrh.jpg?v=5",
-      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epo1x0201n",
-      "title": "テレ東 - カンブリア宮殿 - アロンアルフアだけじゃない！知られざる化学企業の全貌",
-      "link": "https://tver.jp/episodes/epo1x0201n",
-      "pubDate": "2026-12-24T23:06:01+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo1x0201n.jpg?v=5",
-      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epnitivxvi",
-      "title": "TSCテレビせとうち - おかやまＳＨＩＦＴ　ｐｒｅｓｅｎｔｅｄ　ｂｙ　ＯＬＩＶＥ - 工業化学用品で社会を支える（ナガオ　岡山県岡山市）",
-      "link": "https://tver.jp/episodes/epnitivxvi",
-      "pubDate": "2026-12-24T23:06:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnitivxvi.jpg?v=5",
-      "fetchedAt": "2026-12-25T00:03:24.079754+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
