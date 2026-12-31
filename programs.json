@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01 01:33 JST",
-  "count": 2181,
+  "updatedAt": "2027-01-01 02:03 JST",
+  "count": 2260,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep76nxuf15",
+      "title": "テレ玉 - ツジハツ!! - 辻発彦のツジハツ!!総集編！渡辺久信、栗山巧、和田一浩、金子侑司、髙橋朋己、平井克典が登場！",
+      "link": "https://tver.jp/episodes/ep76nxuf15",
+      "pubDate": "2027-01-01T00:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep76nxuf15.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5ydgo6ki",
       "title": "テレビ朝日 - テレビ千鳥 - ツッコミを休ませたいんじゃ!!",
@@ -66,6 +77,886 @@
       "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep01etxhrb",
+      "title": "テレビ朝日 - あたしンちNEXT - 川島さみしい夏休み",
+      "link": "https://tver.jp/episodes/ep01etxhrb",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep01etxhrb.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep03gbm8g6",
+      "title": "カンテレ - 令和のダラさん - 第五怪 「山守の系譜」",
+      "link": "https://tver.jp/episodes/ep03gbm8g6",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep03gbm8g6.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0j4nq19w",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第8話「ゾン子さがしてます」",
+      "link": "https://tver.jp/episodes/ep0j4nq19w",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0j4nq19w.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep174kl9ik",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第3話 剣山刀樹",
+      "link": "https://tver.jp/episodes/ep174kl9ik",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep174kl9ik.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1mb7us0x",
+      "title": "カンテレ - マリッジトキシン - 第2話 魅力って何？",
+      "link": "https://tver.jp/episodes/ep1mb7us0x",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1mb7us0x.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1s7holk4",
+      "title": "MBS - 呪術廻戦 死滅回游 前編 - 第57話「東京第１結界④」",
+      "link": "https://tver.jp/episodes/ep1s7holk4",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1s7holk4.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1y8dfc0i",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第10話「トライアル・シャチ！」",
+      "link": "https://tver.jp/episodes/ep1y8dfc0i",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1y8dfc0i.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2120xcfl",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第2話 生離死別　[後編]",
+      "link": "https://tver.jp/episodes/ep2120xcfl",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2120xcfl.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3wxdk9t3",
+      "title": "カンテレ - 令和のダラさん - 第十一怪 「禁断の肝試し」",
+      "link": "https://tver.jp/episodes/ep3wxdk9t3",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3wxdk9t3.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep408kx1x4",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第7話「動物園おたすけします」",
+      "link": "https://tver.jp/episodes/ep408kx1x4",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep408kx1x4.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4v2i0mp8",
+      "title": "カンテレ - マリッジトキシン - 第5話 くらどに様",
+      "link": "https://tver.jp/episodes/ep4v2i0mp8",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4v2i0mp8.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep52w3x3de",
+      "title": "カンテレ - 令和のダラさん - 第七怪 「在りし日の紙芝居」",
+      "link": "https://tver.jp/episodes/ep52w3x3de",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep52w3x3de.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5cx5pp8g",
+      "title": "カンテレ - キミと越えて恋になる - episode9",
+      "link": "https://tver.jp/episodes/ep5cx5pp8g",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5cx5pp8g.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5pp4276z",
+      "title": "カンテレ - 令和のダラさん - 第十怪 「二人だけの文化祭」",
+      "link": "https://tver.jp/episodes/ep5pp4276z",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5pp4276z.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5sk2oiw5",
+      "title": "カンテレ - マリッジトキシン - 第12話 心髄",
+      "link": "https://tver.jp/episodes/ep5sk2oiw5",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5sk2oiw5.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep62w2eugr",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第6話 漆身呑炭",
+      "link": "https://tver.jp/episodes/ep62w2eugr",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep62w2eugr.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7e5zdk4t",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第11話 臨命終時",
+      "link": "https://tver.jp/episodes/ep7e5zdk4t",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7e5zdk4t.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7xofqjy5",
+      "title": "カンテレ - 令和のダラさん - 第三怪 「禁足地の掟」",
+      "link": "https://tver.jp/episodes/ep7xofqjy5",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7xofqjy5.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8awov4qz",
+      "title": "テレビ朝日 - あたしンちNEXT - みかん、学生証写真",
+      "link": "https://tver.jp/episodes/ep8awov4qz",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8awov4qz.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep91fzqoaw",
+      "title": "カンテレ - キミと越えて恋になる - episode3",
+      "link": "https://tver.jp/episodes/ep91fzqoaw",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep91fzqoaw.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa9lmnnko",
+      "title": "カンテレ - マリッジトキシン - 第3話 初めての相手",
+      "link": "https://tver.jp/episodes/epa9lmnnko",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa9lmnnko.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epamitsiyp",
+      "title": "MBS - 呪術廻戦 死滅回游 前編 - 第54話「東京第１結界①」",
+      "link": "https://tver.jp/episodes/epamitsiyp",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epamitsiyp.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epansj52xa",
+      "title": "カンテレ - キミと越えて恋になる - episode7",
+      "link": "https://tver.jp/episodes/epansj52xa",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epansj52xa.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbw7tl4dq",
+      "title": "カンテレ - 令和のダラさん - 第四怪 「復活の谷跨斑」",
+      "link": "https://tver.jp/episodes/epbw7tl4dq",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbw7tl4dq.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc9xhsin5",
+      "title": "カンテレ - 令和のダラさん - 第二怪 「初めての学校訪問」",
+      "link": "https://tver.jp/episodes/epc9xhsin5",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc9xhsin5.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcjia2vt6",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第1話 生離死別　[前編]",
+      "link": "https://tver.jp/episodes/epcjia2vt6",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcjia2vt6.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcmtilnae",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第4話 咫尺天涯",
+      "link": "https://tver.jp/episodes/epcmtilnae",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcmtilnae.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epde1dmjdl",
+      "title": "カンテレ - キミと越えて恋になる - episode4",
+      "link": "https://tver.jp/episodes/epde1dmjdl",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epde1dmjdl.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdhsc2y2r",
+      "title": "カンテレ - 令和のダラさん - 第十三怪 「令和のダラさん」",
+      "link": "https://tver.jp/episodes/epdhsc2y2r",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdhsc2y2r.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe6vmdl41",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第9話「東京タワーみつけました」",
+      "link": "https://tver.jp/episodes/epe6vmdl41",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe6vmdl41.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epefxkl2w8",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第6話「動物園おじゃまします」",
+      "link": "https://tver.jp/episodes/epefxkl2w8",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epefxkl2w8.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf6y85jbz",
+      "title": "カンテレ - キミと越えて恋になる - episode2",
+      "link": "https://tver.jp/episodes/epf6y85jbz",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf6y85jbz.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf9j5ntlj",
+      "title": "カンテレ - 令和のダラさん - 第六怪 「幻影の水神様」",
+      "link": "https://tver.jp/episodes/epf9j5ntlj",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf9j5ntlj.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfag65fod",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第8話「窮鼠ネコをかむ」",
+      "link": "https://tver.jp/episodes/epfag65fod",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfag65fod.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfuu3d9oi",
+      "title": "カンテレ - 令和のダラさん - 第十二怪 「年末年始の過ごし方」",
+      "link": "https://tver.jp/episodes/epfuu3d9oi",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfuu3d9oi.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgm27dpcz",
+      "title": "MBS - 呪術廻戦 死滅回游 前編 - 第55話「東京第１結界②」",
+      "link": "https://tver.jp/episodes/epgm27dpcz",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgm27dpcz.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph792gjal",
+      "title": "カンテレ - キミと越えて恋になる - episode6",
+      "link": "https://tver.jp/episodes/eph792gjal",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph792gjal.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephp1akbt5",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第7話 抑強扶弱",
+      "link": "https://tver.jp/episodes/ephp1akbt5",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephp1akbt5.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epht6d7ves",
+      "title": "カンテレ - 令和のダラさん - 第九怪 「学校の七不思議」",
+      "link": "https://tver.jp/episodes/epht6d7ves",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epht6d7ves.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephwwq1b4c",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第3話「写真屋さんさがしてます」",
+      "link": "https://tver.jp/episodes/ephwwq1b4c",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephwwq1b4c.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epig2hs6hs",
+      "title": "カンテレ - マリッジトキシン - 第1話 毒使いの婚活",
+      "link": "https://tver.jp/episodes/epig2hs6hs",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epig2hs6hs.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epijrbmehi",
+      "title": "カンテレ - マリッジトキシン - 第11話 供物",
+      "link": "https://tver.jp/episodes/epijrbmehi",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epijrbmehi.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epijuija2b",
+      "title": "テレビ朝日 - あたしンちNEXT - ユズピのシャーペン",
+      "link": "https://tver.jp/episodes/epijuija2b",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epijuija2b.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiwvs7xi8",
+      "title": "テレビ朝日 - あたしンちNEXT - 岩木くんと映画に行きたい",
+      "link": "https://tver.jp/episodes/epiwvs7xi8",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiwvs7xi8.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epk28buwry",
+      "title": "テレビ朝日 - あたしンちNEXT - 夢の中のトイレ",
+      "link": "https://tver.jp/episodes/epk28buwry",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epk28buwry.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epklucv0uz",
+      "title": "カンテレ - マリッジトキシン - 第13話 センキュな",
+      "link": "https://tver.jp/episodes/epklucv0uz",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epklucv0uz.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplcash4jb",
+      "title": "カンテレ - キミと越えて恋になる - episode8",
+      "link": "https://tver.jp/episodes/eplcash4jb",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplcash4jb.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplkfe3009",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第12話 桜梅桃李",
+      "link": "https://tver.jp/episodes/eplkfe3009",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplkfe3009.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplp1sxp04",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第12話「この世界は美しい!!」",
+      "link": "https://tver.jp/episodes/eplp1sxp04",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplp1sxp04.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplxhfewx1",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第5話「修理屋さんさがしてます」",
+      "link": "https://tver.jp/episodes/eplxhfewx1",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplxhfewx1.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmekr6sft",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第10話「道草たべてます」",
+      "link": "https://tver.jp/episodes/epmekr6sft",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmekr6sft.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epndcd0yxo",
+      "title": "カンテレ - マリッジトキシン - 第6話 私と一緒に",
+      "link": "https://tver.jp/episodes/epndcd0yxo",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epndcd0yxo.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo5aimwug",
+      "title": "カンテレ - マリッジトキシン - 第4話 音使い",
+      "link": "https://tver.jp/episodes/epo5aimwug",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo5aimwug.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epormnhfjl",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第10話 意馬心猿",
+      "link": "https://tver.jp/episodes/epormnhfjl",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epormnhfjl.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppqvh6xgj",
+      "title": "MBS - 呪術廻戦 死滅回游 前編 - 第59話「仙台結界」",
+      "link": "https://tver.jp/episodes/eppqvh6xgj",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppqvh6xgj.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq404srh9",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第4話「病院さがしてます」",
+      "link": "https://tver.jp/episodes/epq404srh9",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq404srh9.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr1npgy7w",
+      "title": "テレビ朝日 - あたしンちNEXT - 父母バタバタ1泊旅行",
+      "link": "https://tver.jp/episodes/epr1npgy7w",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr1npgy7w.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr8dcywh7",
+      "title": "MBS - 呪術廻戦 死滅回游 前編 - 第56話「東京第１結界③」",
+      "link": "https://tver.jp/episodes/epr8dcywh7",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr8dcywh7.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprvnb9uht",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第9話 修己治人",
+      "link": "https://tver.jp/episodes/eprvnb9uht",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprvnb9uht.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsagiine2",
+      "title": "カンテレ - 令和のダラさん - 第一怪 「忌み地の屋跨斑」",
+      "link": "https://tver.jp/episodes/epsagiine2",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsagiine2.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epshnho4tl",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第9話「虎兄さんの猛特訓」",
+      "link": "https://tver.jp/episodes/epshnho4tl",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epshnho4tl.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsmj39yiq",
+      "title": "テレビ朝日 - あたしンちNEXT - 父、ねむいドライブ",
+      "link": "https://tver.jp/episodes/epsmj39yiq",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsmj39yiq.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptbsni015",
+      "title": "カンテレ - マリッジトキシン - 第9話 どうぶつ王国(キングダム)",
+      "link": "https://tver.jp/episodes/eptbsni015",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptbsni015.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epte0epr8r",
+      "title": "テレビ朝日 - 仮面ライダーマイス - 第7話「怒れる羊の鉄槌」",
+      "link": "https://tver.jp/episodes/epte0epr8r",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epte0epr8r.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptijlhcia",
+      "title": "カンテレ - キミと越えて恋になる - episode5",
+      "link": "https://tver.jp/episodes/eptijlhcia",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptijlhcia.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptk1y16za",
+      "title": "カンテレ - マリッジトキシン - 第8話 殺し屋狩り",
+      "link": "https://tver.jp/episodes/eptk1y16za",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptk1y16za.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu7v45sik",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第8話 多岐亡羊",
+      "link": "https://tver.jp/episodes/epu7v45sik",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu7v45sik.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epudwynadu",
+      "title": "カンテレ - ゴーストコンサート : missing Songs - 第5話 冬夏青青",
+      "link": "https://tver.jp/episodes/epudwynadu",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epudwynadu.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvkbq4awr",
+      "title": "テレビ朝日 - あたしンちNEXT - みかん、手作りハンバーグ",
+      "link": "https://tver.jp/episodes/epvkbq4awr",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvkbq4awr.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvrkrx3br",
+      "title": "カンテレ - マリッジトキシン - 第7話 蟲使いの結婚式",
+      "link": "https://tver.jp/episodes/epvrkrx3br",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvrkrx3br.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw94oryqw",
+      "title": "カンテレ - マリッジトキシン - 第10話 役立たず",
+      "link": "https://tver.jp/episodes/epw94oryqw",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw94oryqw.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwblwxskr",
+      "title": "テレビ朝日 - あたしンちNEXT - ユズひとりでメロン",
+      "link": "https://tver.jp/episodes/epwblwxskr",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwblwxskr.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epweu7mqtv",
+      "title": "MBS - 呪術廻戦 死滅回游 前編 - 第58話「東京第１結界⑤」",
+      "link": "https://tver.jp/episodes/epweu7mqtv",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epweu7mqtv.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxpaqnbas",
+      "title": "カンテレ - キミと越えて恋になる - episode12",
+      "link": "https://tver.jp/episodes/epxpaqnbas",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxpaqnbas.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxqdr909r",
+      "title": "テレビ朝日 - あたしンちNEXT - 母、ジョギング",
+      "link": "https://tver.jp/episodes/epxqdr909r",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxqdr909r.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyc6nq8fn",
+      "title": "カンテレ - キミと越えて恋になる - episode10",
+      "link": "https://tver.jp/episodes/epyc6nq8fn",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyc6nq8fn.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyd3ajx3e",
+      "title": "カンテレ - キミと越えて恋になる - episode11",
+      "link": "https://tver.jp/episodes/epyd3ajx3e",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyd3ajx3e.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epykrjmi9p",
+      "title": "カンテレ - キミと越えて恋になる - episode1",
+      "link": "https://tver.jp/episodes/epykrjmi9p",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epykrjmi9p.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzo33n30r",
+      "title": "カンテレ - 令和のダラさん - 第八怪 「奮闘のおろち」",
+      "link": "https://tver.jp/episodes/epzo33n30r",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzo33n30r.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzwsqy1kh",
+      "title": "テレビ朝日 - #ゾンビさがしてます - 第2話「仲間さがしてます」",
+      "link": "https://tver.jp/episodes/epzwsqy1kh",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzwsqy1kh.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "anime"
       ]
     },
     {
@@ -198,6 +1089,17 @@
       "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
       "categories": [
         "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3syrryvl",
+      "title": "テレ東 - 孤独のグルメ 大晦日スペシャル - 孤独のグルメ2026大晦日スペシャル 大晦日拝命10周年、邪馬台国からタイ国へ",
+      "link": "https://tver.jp/episodes/ep3syrryvl",
+      "pubDate": "2026-12-31T23:30:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3syrryvl.jpg?v=5",
+      "fetchedAt": "2027-01-01T02:03:22.869440+09:00",
+      "categories": [
+        "drama"
       ]
     },
     {
@@ -23958,39 +24860,6 @@
       "fetchedAt": "2026-12-25T02:33:24.664227+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1kiurotz",
-      "title": "TOKYO MX - 一杯だけ、付き合って - 第四話「黄昏に注ぐ、決意の一杯」",
-      "link": "https://tver.jp/episodes/ep1kiurotz",
-      "pubDate": "2026-12-25T02:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1kiurotz.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:33:24.664227+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6dpx6jst",
-      "title": "テレビ朝日 - 貸した魔力は【リボ払い】で強制徴収 - 第12話【信頼】",
-      "link": "https://tver.jp/episodes/ep6dpx6jst",
-      "pubDate": "2026-12-25T02:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6dpx6jst.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:33:24.664227+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprrk8amwh",
-      "title": "TOKYO MX - 一杯だけ、付き合って - 第三話「爽やかな一杯、伊豆にて薫る」",
-      "link": "https://tver.jp/episodes/eprrk8amwh",
-      "pubDate": "2026-12-25T01:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprrk8amwh.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
