@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 03:03 JST",
-  "count": 2342,
+  "updatedAt": "2027-01-01 03:33 JST",
+  "count": 2339,
   "items": [
     {
       "id": "https://tver.jp/episodes/epde44ld20",
@@ -25729,39 +25729,6 @@
       "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmku5ji5i",
-      "title": "テレビ朝日 - 探偵はＢＡＲにいる３ - 探偵はＢＡＲにいる３",
-      "link": "https://tver.jp/episodes/epmku5ji5i",
-      "pubDate": "2026-12-25T03:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmku5ji5i.jpg?v=5",
-      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmvgd4f1u",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Thursday #35",
-      "link": "https://tver.jp/episodes/epmvgd4f1u",
-      "pubDate": "2026-12-25T03:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmvgd4f1u.jpg?v=5",
-      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epz6nooizt",
-      "title": "フジテレビ - アニメダマ - 第10回 レジェンド声優＆アニメSP！声優・関智一＆東野幸治が初共演！IMP.横原悠毅も大興奮",
-      "link": "https://tver.jp/episodes/epz6nooizt",
-      "pubDate": "2026-12-25T03:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz6nooizt.jpg?v=5",
-      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
