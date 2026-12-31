@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-31 10:03 JST",
-  "count": 2370,
+  "updatedAt": "2026-12-31 10:33 JST",
+  "count": 2372,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epclje5uu9",
+      "title": "TOKYO MX - 中国ドラマ「君子盟」 - 第3話",
+      "link": "https://tver.jp/episodes/epclje5uu9",
+      "pubDate": "2026-12-31T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epclje5uu9.jpg?v=5",
+      "fetchedAt": "2026-12-31T10:33:41.350445+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2t4vktpu",
+      "title": "カンテレ - 関西駅伝No.1決定戦！関西ジュニア代表選考会 - Aぇ! 正門＆小島も熱狂！万博決戦",
+      "link": "https://tver.jp/episodes/ep2t4vktpu",
+      "pubDate": "2026-12-31T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2t4vktpu.jpg?v=5",
+      "fetchedAt": "2026-12-31T10:33:41.350445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epirn0iwo1",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#16",
+      "link": "https://tver.jp/episodes/epirn0iwo1",
+      "pubDate": "2026-12-31T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epirn0iwo1.jpg?v=5",
+      "fetchedAt": "2026-12-31T10:33:41.350445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epljgfoz5b",
+      "title": "カンテレ - 麒麟川島　夢ウダ馬なし2026 - 偉業達成！今村聖奈騎手も参戦SP",
+      "link": "https://tver.jp/episodes/epljgfoz5b",
+      "pubDate": "2026-12-31T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epljgfoz5b.jpg?v=5",
+      "fetchedAt": "2026-12-31T10:33:41.350445+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmu6vs1u3",
+      "title": "愛媛朝日テレビ - あふれる地元愛！えひめの祭り2026 - あふれる地元愛！えひめの祭り2026",
+      "link": "https://tver.jp/episodes/epmu6vs1u3",
+      "pubDate": "2026-12-31T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmu6vs1u3.jpg?v=5",
+      "fetchedAt": "2026-12-31T10:33:41.350445+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epwtvd2xgy",
       "title": "テレ玉 - 時代劇シリーズ　必殺橋掛人 - 第６話　本所の七不思議を探ります",
@@ -26037,39 +26092,6 @@
       "fetchedAt": "2026-12-24T11:33:26.922252+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9b94zj3r",
-      "title": "テレビ大阪 - 韓国ドラマ「カーテンコール」 - 第6話",
-      "link": "https://tver.jp/episodes/ep9b94zj3r",
-      "pubDate": "2026-12-24T10:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9b94zj3r.jpg?v=5",
-      "fetchedAt": "2026-12-24T11:33:26.922252+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epkiybre6t",
-      "title": "TBS - 滝沢カレン＆和田明日香のフィーリンきっちん - 和田明日香がささみとアジのなめろうを使って手巻き寿司パーティーをする",
-      "link": "https://tver.jp/episodes/epkiybre6t",
-      "pubDate": "2026-12-24T10:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkiybre6t.jpg?v=5",
-      "fetchedAt": "2026-12-24T11:33:26.922252+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8kzzhd8v",
-      "title": "テレビ朝日 - 有働由美子の健康案内人！ - 「薬飲んだ？」約束や予定の物忘れ",
-      "link": "https://tver.jp/episodes/ep8kzzhd8v",
-      "pubDate": "2026-12-24T10:10:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8kzzhd8v.jpg?v=5",
-      "fetchedAt": "2026-12-24T11:03:25.120506+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
