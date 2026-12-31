@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-01 02:33 JST",
+  "updatedAt": "2027-01-01 03:03 JST",
   "count": 2342,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epde44ld20",
+      "title": "フジテレビ - ネタパレ - DOMOTO爆笑 バイきんぐ・タイム・エバース",
+      "link": "https://tver.jp/episodes/epde44ld20",
+      "pubDate": "2027-01-01T02:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epde44ld20.jpg?v=5",
+      "fetchedAt": "2027-01-01T03:03:26.218984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppoqatm2d",
+      "title": "フジテレビ - ネタパレ - 総勢32組日本一早いお笑い賞レース！優勝は？",
+      "link": "https://tver.jp/episodes/eppoqatm2d",
+      "pubDate": "2027-01-01T02:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppoqatm2d.jpg?v=5",
+      "fetchedAt": "2027-01-01T03:03:26.218984+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epxshrdian",
       "title": "テレ東 - 伊集院光＆佐久間宣行の勝手にテレ東批評 - 正月SP テレ東をめった斬り！怪人 東野幸治 降臨",
@@ -25740,28 +25762,6 @@
       "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6v7beat4",
-      "title": "MBS - ワンフォーオール・オールフォーマーダー - 第4話「隠し金庫と、浮かび上がる“X”」《ドラマフィル》",
-      "link": "https://tver.jp/episodes/ep6v7beat4",
-      "pubDate": "2026-12-25T02:59:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6v7beat4.jpg?v=5",
-      "fetchedAt": "2026-12-25T04:03:42.286164+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epm3raacmh",
-      "title": "テレ東 - Creators' Anthem〜明明と南が誓う　その夢に舞台を〜 - 「クリエイターズアンセム in 大阪」開幕！カラフルスクリーム、Qu♡Aly、スキトオルアオ…13組のアイドルのライブに熱狂。Idol Valentine Fes 2027に選ばれるグループは？",
-      "link": "https://tver.jp/episodes/epm3raacmh",
-      "pubDate": "2026-12-25T02:35:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm3raacmh.jpg?v=5",
-      "fetchedAt": "2026-12-25T03:03:24.276755+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
