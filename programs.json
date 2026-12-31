@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-31 09:03 JST",
-  "count": 2367,
+  "updatedAt": "2026-12-31 09:33 JST",
+  "count": 2372,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epwtvd2xgy",
+      "title": "テレ玉 - 時代劇シリーズ　必殺橋掛人 - 第６話　本所の七不思議を探ります",
+      "link": "https://tver.jp/episodes/epwtvd2xgy",
+      "pubDate": "2026-12-31T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwtvd2xgy.jpg?v=5",
+      "fetchedAt": "2026-12-31T09:33:25.934935+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epx2ys7ug8",
+      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第30話",
+      "link": "https://tver.jp/episodes/epx2ys7ug8",
+      "pubDate": "2026-12-31T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx2ys7ug8.jpg?v=5",
+      "fetchedAt": "2026-12-31T09:33:25.934935+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo7t7abe4",
+      "title": "BSよしもと - 第一芸人文芸部～俺の推し本～ - 吉本ばなな先生登場！レア回前編#26",
+      "link": "https://tver.jp/episodes/epo7t7abe4",
+      "pubDate": "2026-12-31T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo7t7abe4.jpg?v=5",
+      "fetchedAt": "2026-12-31T09:33:25.934935+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyv3oglmv",
+      "title": "サンテレビ - セカンドショット！〜未来へのページprologue～ - #13 ゴルフフォトグラファー・宮本卓ヒストリー前編",
+      "link": "https://tver.jp/episodes/epyv3oglmv",
+      "pubDate": "2026-12-31T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyv3oglmv.jpg?v=5",
+      "fetchedAt": "2026-12-31T09:33:25.934935+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl590fiju",
+      "title": "テレビ朝日 - ドラえもん - 大みそかだよ！ドラえもん 1時間スペシャル「おばあちゃんのおもいで」「出入口チョーク」「メルヘンランド入場券」",
+      "link": "https://tver.jp/episodes/epl590fiju",
+      "pubDate": "2026-12-31T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl590fiju.jpg?v=5",
+      "fetchedAt": "2026-12-31T09:33:25.934935+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5jx6qplt",
       "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#15",
