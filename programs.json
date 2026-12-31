@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31 17:03 JST",
-  "count": 2335,
+  "updatedAt": "2026-12-31 17:33 JST",
+  "count": 2334,
   "items": [
     {
       "id": "https://tver.jp/episodes/epgolpfyut",
@@ -25674,17 +25674,6 @@
       "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgi8jyf9e",
-      "title": "TOKYO MX - ミステリアス・ニッポン - クリスマスの起源は？超古代遺跡・神社との奇妙な共通点！",
-      "link": "https://tver.jp/episodes/epgi8jyf9e",
-      "pubDate": "2026-12-24T17:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgi8jyf9e.jpg?v=5",
-      "fetchedAt": "2026-12-24T18:33:24.446096+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
