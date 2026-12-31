@@ -1,7 +1,216 @@
 {
-  "updatedAt": "2027-01-01 00:03 JST",
-  "count": 2176,
+  "updatedAt": "2027-01-01 00:33 JST",
+  "count": 2191,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep5ydgo6ki",
+      "title": "テレビ朝日 - テレビ千鳥 - ツッコミを休ませたいんじゃ!!",
+      "link": "https://tver.jp/episodes/ep5ydgo6ki",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5ydgo6ki.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6ykhvl0jb",
+      "title": "テレビ朝日 - テレビ千鳥 - 大谷生観戦!!LAに行きたいんじゃ!! 大悟の夢が実現",
+      "link": "https://tver.jp/episodes/ep6ykhvl0jb",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6ykhvl0jb.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa4j76rhl",
+      "title": "テレビ朝日 - テレビ千鳥 - 最新｢1 周だけバイキング 2026｣川島・バカリ・松田元太・熊プロ",
+      "link": "https://tver.jp/episodes/epa4j76rhl",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa4j76rhl.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprcaumahd",
+      "title": "テレビ朝日 - テレビ千鳥 - ウドさんを呼び出したいんじゃ!!",
+      "link": "https://tver.jp/episodes/eprcaumahd",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprcaumahd.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps0xwcvvo",
+      "title": "フジテレビ - スパイストラベラー - 第88話 「道、拓く」",
+      "link": "https://tver.jp/episodes/eps0xwcvvo",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps0xwcvvo.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptzf49vk1",
+      "title": "テレビ朝日 - テレビ千鳥 - 冬服を買いたいんじゃ!!",
+      "link": "https://tver.jp/episodes/eptzf49vk1",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptzf49vk1.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep04eznccn",
+      "title": "日テレ - 年末大富豪バトル - 【前編】トランプゲーム「大富豪」王者決定戦!賞金500万円は誰の手に?",
+      "link": "https://tver.jp/episodes/ep04eznccn",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep04eznccn.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4wp3qivf",
+      "title": "TBS - 大晦日オールスター体育祭 - ⑧壁押しバトル！パワーウォール★夢の異種格闘技戦！",
+      "link": "https://tver.jp/episodes/ep4wp3qivf",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4wp3qivf.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7x4h2lkm",
+      "title": "TBS - 大晦日オールスター体育祭 - ①バスケ企画9HOOPS★八村塁が超難関㊙競技に挑戦！",
+      "link": "https://tver.jp/episodes/ep7x4h2lkm",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7x4h2lkm.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8fd6ihkb",
+      "title": "TBS - 大晦日オールスター体育祭 - ③SASUKE★大晦日特別ステージ爆誕！",
+      "link": "https://tver.jp/episodes/ep8fd6ihkb",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8fd6ihkb.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcvn04lu9",
+      "title": "TBS - 大晦日オールスター体育祭 - ②感謝祭名物★プレッシャーアーチェリー！",
+      "link": "https://tver.jp/episodes/epcvn04lu9",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcvn04lu9.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfnq99jjw",
+      "title": "TBS - 大晦日オールスター体育祭 - ⑦幅3cmの平均台を渡り切れ★アルティメットバランス！",
+      "link": "https://tver.jp/episodes/epfnq99jjw",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfnq99jjw.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephp3qcdvz",
+      "title": "TBS - 大晦日オールスター体育祭 - ④跳躍力No.1決定戦★モンスターボックス！",
+      "link": "https://tver.jp/episodes/ephp3qcdvz",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephp3qcdvz.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkd519x2y",
+      "title": "日テレ - 年末大富豪バトル - 【後編】トランプゲーム「大富豪」王者決定戦!賞金500万円は誰の手に?",
+      "link": "https://tver.jp/episodes/epkd519x2y",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkd519x2y.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkuf9wos3",
+      "title": "TBS - 大晦日オールスター体育祭 - ⑤赤坂五丁目ガチマラソン★レジェンドVSアジア金VS芸能人！",
+      "link": "https://tver.jp/episodes/epkuf9wos3",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkuf9wos3.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu6iuyhgn",
+      "title": "TBS - 大晦日オールスター体育祭 - ⑩優勝賞金300万は誰？総合成績発表★",
+      "link": "https://tver.jp/episodes/epu6iuyhgn",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu6iuyhgn.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvmiaq4ht",
+      "title": "TBS - 大晦日オールスター体育祭 - ⑥12年振りに復活★キックターゲット！",
+      "link": "https://tver.jp/episodes/epvmiaq4ht",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvmiaq4ht.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw5bwo3jk",
+      "title": "TBS - 大晦日オールスター体育祭 - ⑨新競技★うんてい最速バトル＆ゴルフチャレンジ！",
+      "link": "https://tver.jp/episodes/epw5bwo3jk",
+      "pubDate": "2026-12-31T23:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw5bwo3jk.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3do5dfzn",
+      "title": "ＢＳテレ東 - 飯尾和樹のずん喫茶 - 大みそかSP～松岡茉優と行く！東京＆京都の名店で喫茶納め",
+      "link": "https://tver.jp/episodes/ep3do5dfzn",
+      "pubDate": "2026-12-31T23:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3do5dfzn.jpg?v=5",
+      "fetchedAt": "2027-01-01T00:33:26.467531+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epgettp2jn",
       "title": "フジテレビ - 新しいカギ - 大晦日SP！フジテレビ社屋でガチかくれんぼ！",
@@ -23889,50 +24098,6 @@
       "link": "https://tver.jp/episodes/epfcik22vp",
       "pubDate": "2026-12-25T00:45:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfcik22vp.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwvnyv2az",
-      "title": "テレ東 - 赤灯えれじい - 最終話 サトシとチーコ、またたく",
-      "link": "https://tver.jp/episodes/epwvnyv2az",
-      "pubDate": "2026-12-25T00:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwvnyv2az.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epo5i3rbze",
-      "title": "日テレ - 桃源暗鬼 ～日光・華厳の滝編～ - #12 準備運動は終わり",
-      "link": "https://tver.jp/episodes/epo5i3rbze",
-      "pubDate": "2026-12-25T00:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo5i3rbze.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eph5e5ya3n",
-      "title": "フジテレビ - フレンチ オン アイス～聖夜のLevel4～ - 第4話 もう少しだけ頑張ってみる",
-      "link": "https://tver.jp/episodes/eph5e5ya3n",
-      "pubDate": "2026-12-25T00:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph5e5ya3n.jpg?v=5",
-      "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep7ni502i4",
-      "title": "ABCテレビ - 千鳥ナイト（ノブ・ツッコミサーキット） - 日本屈指のツッコミ芸人たちが集結！千鳥ノブ、フット後藤、ずん飯尾、錦鯉渡辺ら実力派ツッコミがボケの難所に挑む！",
-      "link": "https://tver.jp/episodes/ep7ni502i4",
-      "pubDate": "2026-12-25T00:17:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7ni502i4.jpg?v=5",
       "fetchedAt": "2026-12-25T02:03:41.238103+09:00",
       "categories": [
         "variety"
