@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01 04:33 JST",
+  "updatedAt": "2027-01-01 05:03 JST",
   "count": 2335,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epbi8zscad",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第９話",
+      "link": "https://tver.jp/episodes/epbi8zscad",
+      "pubDate": "2027-01-01T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbi8zscad.jpg?v=5",
+      "fetchedAt": "2027-01-01T05:03:23.000574+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epde44ld20",
       "title": "フジテレビ - ネタパレ - DOMOTO爆笑 バイきんぐ・タイム・エバース",
@@ -25674,17 +25685,6 @@
       "fetchedAt": "2026-12-25T07:03:30.946814+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmzt0ekzi",
-      "title": "フジテレビ - 明石家サンタの史上最大のクリスマスプレゼントショー2026 - 幸運だったSPゲストや豪華プレゼントが続々！",
-      "link": "https://tver.jp/episodes/epmzt0ekzi",
-      "pubDate": "2026-12-25T04:50:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmzt0ekzi.jpg?v=5",
-      "fetchedAt": "2026-12-25T05:03:30.416579+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
