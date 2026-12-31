@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-31 11:03 JST",
+  "updatedAt": "2026-12-31 11:33 JST",
   "count": 2370,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep4ci92846",
+      "title": "日テレ - 一茂×かまいたち ゲンバ - 【part1】大晦日SP!開運のゲンバ 詰め込みツアー!",
+      "link": "https://tver.jp/episodes/ep4ci92846",
+      "pubDate": "2026-12-31T11:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4ci92846.jpg?v=5",
+      "fetchedAt": "2026-12-31T11:33:26.989049+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbp6az0y2",
+      "title": "日テレ - 一茂×かまいたち ゲンバ - 【part2】大晦日SP!ゲンバ名場面 かるた対決",
+      "link": "https://tver.jp/episodes/epbp6az0y2",
+      "pubDate": "2026-12-31T11:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbp6az0y2.jpg?v=5",
+      "fetchedAt": "2026-12-31T11:33:26.989049+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epclje5uu9",
       "title": "TOKYO MX - 中国ドラマ「君子盟」 - 第3話",
@@ -26048,28 +26070,6 @@
       "fetchedAt": "2026-12-24T13:03:26.365350+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epei3aktji",
-      "title": "日テレ - スミ☆オシ ～Entertainment SHOW～ - 映画「SUKIYAKI 上を向いて歩こう」押し",
-      "link": "https://tver.jp/episodes/epei3aktji",
-      "pubDate": "2026-12-24T11:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epei3aktji.jpg?v=5",
-      "fetchedAt": "2026-12-24T13:03:26.365350+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epao0vyhbi",
-      "title": "テレ玉 - 韓国ドラマ　ザ・ロード：１の悲劇 - 第１５話",
-      "link": "https://tver.jp/episodes/epao0vyhbi",
-      "pubDate": "2026-12-24T11:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epao0vyhbi.jpg?v=5",
-      "fetchedAt": "2026-12-24T13:03:26.365350+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
