@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-31 13:33 JST",
-  "count": 2368,
+  "updatedAt": "2026-12-31 14:03 JST",
+  "count": 2369,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epujxzxozg",
+      "title": "フジテレビ - 密着！中村屋セレクション - 初の親子三人「連獅子」・・・平成中村座の大舞台",
+      "link": "https://tver.jp/episodes/epujxzxozg",
+      "pubDate": "2026-12-31T13:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epujxzxozg.jpg?v=5",
+      "fetchedAt": "2026-12-31T14:03:40.388195+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkh7j88ll",
+      "title": "テレ玉 - 中国ドラマ　星河長明 運命の妃と不滅の帝 - 第21話",
+      "link": "https://tver.jp/episodes/epkh7j88ll",
+      "pubDate": "2026-12-31T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkh7j88ll.jpg?v=5",
+      "fetchedAt": "2026-12-31T14:03:40.388195+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqx0t2liz",
+      "title": "BS日テレ - 中国時代劇「如懿伝～紫禁城に散る宿命の王妃～」 - 第３２話　身代わり",
+      "link": "https://tver.jp/episodes/epqx0t2liz",
+      "pubDate": "2026-12-31T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqx0t2liz.jpg?v=5",
+      "fetchedAt": "2026-12-31T14:03:40.388195+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2hcq9knf",
+      "title": "TBS - クイズ☆正解は一年後 2026 - 1年前に収録した「2026年予想クイズ」を答え合わせ",
+      "link": "https://tver.jp/episodes/ep2hcq9knf",
+      "pubDate": "2026-12-31T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2hcq9knf.jpg?v=5",
+      "fetchedAt": "2026-12-31T14:03:40.388195+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5z1l8bgc",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - 演歌を書いてもろてもええんかい？#5",
+      "link": "https://tver.jp/episodes/ep5z1l8bgc",
+      "pubDate": "2026-12-31T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5z1l8bgc.jpg?v=5",
+      "fetchedAt": "2026-12-31T14:03:40.388195+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epcslqzp5k",
       "title": "テレ玉 - エネクルカップ2026　～県内309チームの頂点を目指せ～ - エネクルカップ2026　～県内309チームの頂点を目指せ～",
@@ -26004,50 +26059,6 @@
       "fetchedAt": "2026-12-24T16:33:25.684329+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epe9l9pqt6",
-      "title": "BS日テレ - 韓国時代劇「客主」 - 第１９話",
-      "link": "https://tver.jp/episodes/epe9l9pqt6",
-      "pubDate": "2026-12-24T14:02:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe9l9pqt6.jpg?v=5",
-      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjldlvso3",
-      "title": "TOKYO MX - 韓国ドラマ「朝鮮心医ユ・セプン」 - 第１話",
-      "link": "https://tver.jp/episodes/epjldlvso3",
-      "pubDate": "2026-12-24T14:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjldlvso3.jpg?v=5",
-      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epojc45ucu",
-      "title": "BS11 - 中国時代劇　明蘭～才媛の春～ - 第6話「恩人の帰還」",
-      "link": "https://tver.jp/episodes/epojc45ucu",
-      "pubDate": "2026-12-24T14:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epojc45ucu.jpg?v=5",
-      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3ofniph6",
-      "title": "ABCテレビ - DAIGOも台所～きょうの献立 何にする？～ - 簡単でちょっとおしゃれなおつまみ",
-      "link": "https://tver.jp/episodes/ep3ofniph6",
-      "pubDate": "2026-12-24T13:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3ofniph6.jpg?v=5",
-      "fetchedAt": "2026-12-24T14:33:24.281573+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
