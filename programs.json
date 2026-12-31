@@ -1,7 +1,205 @@
 {
-  "updatedAt": "2026-12-31 16:03 JST",
-  "count": 2359,
+  "updatedAt": "2026-12-31 16:33 JST",
+  "count": 2377,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep24flkn54",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 2回戦 米子北(鳥取) VS 帝京(東京A)",
+      "link": "https://tver.jp/episodes/ep24flkn54",
+      "pubDate": "2026-12-31T16:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep24flkn54.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5vofvxi6",
+      "title": "KKTくまもと県民テレビ - くりぃむしちゅーの熊本どぎゃん!? - くりぃむしちゅーの熊本どぎゃん⁉年末SP！２０２６年の名場面＆爆笑総決算",
+      "link": "https://tver.jp/episodes/ep5vofvxi6",
+      "pubDate": "2026-12-31T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5vofvxi6.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8pxie7zl",
+      "title": "CBCテレビ - ゴイゴイ THE ワール怒大賞 2026 - スペイン＆フランス＆フィリピンの怒った話",
+      "link": "https://tver.jp/episodes/ep8pxie7zl",
+      "pubDate": "2026-12-31T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8pxie7zl.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi2sd3q68",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - すち子の、神対応のススメ#7",
+      "link": "https://tver.jp/episodes/epi2sd3q68",
+      "pubDate": "2026-12-31T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi2sd3q68.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxu74kqii",
+      "title": "ＡＢＳ秋田放送 - 生駒里奈のDEEPな世界に、浸ってみた - 生駒里奈のDEEPな世界に、浸ってみた　年末SP",
+      "link": "https://tver.jp/episodes/epxu74kqii",
+      "pubDate": "2026-12-31T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxu74kqii.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep60cmm2z8",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 如水館(広島) VS 尚志(福島)",
+      "link": "https://tver.jp/episodes/ep60cmm2z8",
+      "pubDate": "2026-12-31T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep60cmm2z8.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8bg1f5xa",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 2回戦 高川学園(山口) VS 流通経済大柏(千葉)",
+      "link": "https://tver.jp/episodes/ep8bg1f5xa",
+      "pubDate": "2026-12-31T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8bg1f5xa.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epr881i0zu",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 高川学園(山口) VS 流通経済大柏(千葉)",
+      "link": "https://tver.jp/episodes/epr881i0zu",
+      "pubDate": "2026-12-31T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr881i0zu.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu11nkt9w",
+      "title": "日テレ - 坂上忍の勝たせてあげたいTV - 最強決定戦！KEIRINグランプリ2026",
+      "link": "https://tver.jp/episodes/epu11nkt9w",
+      "pubDate": "2026-12-31T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu11nkt9w.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep51wo4yuu",
+      "title": "BS朝日 - イ・サン - 第64話「権力の光と影」",
+      "link": "https://tver.jp/episodes/ep51wo4yuu",
+      "pubDate": "2026-12-31T15:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep51wo4yuu.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephbyo5t1h",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 2回戦 日章学園 (宮崎) VS 帝京長岡(新潟)",
+      "link": "https://tver.jp/episodes/ephbyo5t1h",
+      "pubDate": "2026-12-31T15:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephbyo5t1h.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epijfon7zt",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 2回戦 徳島市立(徳島) VS 静岡学園(静岡)",
+      "link": "https://tver.jp/episodes/epijfon7zt",
+      "pubDate": "2026-12-31T15:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epijfon7zt.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa2vysyo1",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 日大藤沢(神奈川) VS 明桜(秋田)",
+      "link": "https://tver.jp/episodes/epa2vysyo1",
+      "pubDate": "2026-12-31T15:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa2vysyo1.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephvg39cxc",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 帝京大可児 (岐阜) VS 大津(熊本)",
+      "link": "https://tver.jp/episodes/ephvg39cxc",
+      "pubDate": "2026-12-31T15:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephvg39cxc.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoxpbxei3",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 日章学園 (宮崎) VS 帝京長岡(新潟)",
+      "link": "https://tver.jp/episodes/epoxpbxei3",
+      "pubDate": "2026-12-31T15:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoxpbxei3.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eputs8idlz",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 2回戦 米子北(鳥取) VS 帝京(東京A)",
+      "link": "https://tver.jp/episodes/eputs8idlz",
+      "pubDate": "2026-12-31T15:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eputs8idlz.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa2aadp0j",
+      "title": "BS11 - 韓国ドラマ「復讐の化身 ヨン・スジョン」 - 第56話",
+      "link": "https://tver.jp/episodes/epa2aadp0j",
+      "pubDate": "2026-12-31T15:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa2aadp0j.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnbdfby4n",
+      "title": "MBS - KOBELCOスポーツスペシャル 花園魂！第106回全国高校ラグビー大会ハイライト - 12/30放送分",
+      "link": "https://tver.jp/episodes/epnbdfby4n",
+      "pubDate": "2026-12-31T15:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnbdfby4n.jpg?v=5",
+      "fetchedAt": "2026-12-31T16:33:26.328607+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epjx7l3f57",
       "title": "日テレ - 第103回箱根駅伝 - いざ!箱根駅伝 区間エントリー徹底分析SP",
