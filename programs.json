@@ -1,7 +1,370 @@
 {
-  "updatedAt": "2026-12-31 12:03 JST",
-  "count": 2338,
+  "updatedAt": "2026-12-31 12:33 JST",
+  "count": 2371,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep184iu79f",
+      "title": "読売テレビ - オクトー ～感情捜査官 心野朱梨～Season2 - #10【最終章へ！】明かされる真実",
+      "link": "https://tver.jp/episodes/ep184iu79f",
+      "pubDate": "2026-12-31T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep184iu79f.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvi6vp2ey",
+      "title": "読売テレビ - 秘密諜報員 エリカ - Mission 10",
+      "link": "https://tver.jp/episodes/epvi6vp2ey",
+      "pubDate": "2026-12-31T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvi6vp2ey.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epijbdj805",
+      "title": "テレ東 - 8月31日のロングサマー - 【予告】8月31日の“超超超ロングティザー！”",
+      "link": "https://tver.jp/episodes/epijbdj805",
+      "pubDate": "2026-12-31T12:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epijbdj805.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep23rlspne",
+      "title": "TBS - 西園寺さんは家事をしない - 第５話 この恋心を駆逐せよ！上書き彼氏大作戦！",
+      "link": "https://tver.jp/episodes/ep23rlspne",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep23rlspne.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep916e03pp",
+      "title": "TBS - 空飛ぶ広報室 - ＃５「過去との再会・初めての告白」",
+      "link": "https://tver.jp/episodes/ep916e03pp",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep916e03pp.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfydqw46r",
+      "title": "日テレ - 今日から俺は！！ - 第8話",
+      "link": "https://tver.jp/episodes/epfydqw46r",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfydqw46r.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkcbr58jw",
+      "title": "日テレ - きょうは会社休みます。 - 第8話",
+      "link": "https://tver.jp/episodes/epkcbr58jw",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkcbr58jw.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epktew8cwq",
+      "title": "日テレ - 妖怪人間ベム - 第3話",
+      "link": "https://tver.jp/episodes/epktew8cwq",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epktew8cwq.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplr3gghp9",
+      "title": "TBS - 流星ワゴン - 第４話「夫の愛で妻を救え！妻の秘密？笑いと涙の家族愛!!」",
+      "link": "https://tver.jp/episodes/eplr3gghp9",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplr3gghp9.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epma4ip20y",
+      "title": "TOKYO MX - 中国ドラマ「長風渡〜あなたと綴る、運命の縁～」 - 第22話「山賊にさらわれて」",
+      "link": "https://tver.jp/episodes/epma4ip20y",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epma4ip20y.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eposzuqerb",
+      "title": "日テレ - 放送局占拠 - 第8話 速報 武蔵刑事と青鬼、共闘。犯行メンバー『座敷童』判明か",
+      "link": "https://tver.jp/episodes/eposzuqerb",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eposzuqerb.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppml3yq5b",
+      "title": "日テレ - そして、誰もいなくなった - 第3話",
+      "link": "https://tver.jp/episodes/eppml3yq5b",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppml3yq5b.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprflgb0pw",
+      "title": "日テレ - セラピーゲーム - エピソード5",
+      "link": "https://tver.jp/episodes/eprflgb0pw",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprflgb0pw.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprx0jtr4j",
+      "title": "日テレ - 放送局占拠 - 第9話 速報 放送局内、突入作戦始まる。人質の緊急記者会見 開催",
+      "link": "https://tver.jp/episodes/eprx0jtr4j",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprx0jtr4j.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv0aw84f1",
+      "title": "日テレ - 怪盗 山猫 - #3",
+      "link": "https://tver.jp/episodes/epv0aw84f1",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv0aw84f1.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwlkov78g",
+      "title": "TBS - 愛の劇場 最終シリーズ 大好き！五つ子 - 第15回 伝わる言葉",
+      "link": "https://tver.jp/episodes/epwlkov78g",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwlkov78g.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwtc0h3ax",
+      "title": "日テレ - 放送局占拠 - 第10話(最終回) 速報 放送局占拠事件、終幕。戦いの果て、残るのは「光」か「闇」か。",
+      "link": "https://tver.jp/episodes/epwtc0h3ax",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwtc0h3ax.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzfkzb0vh",
+      "title": "TBS - 下剋上球児 - 第４話 夏に１勝！涙の公式戦がついに開幕…！",
+      "link": "https://tver.jp/episodes/epzfkzb0vh",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzfkzb0vh.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbbj5ozdu",
+      "title": "tbc - ウォッチン！スペシャル　ラーメン王子GP２０２６ - 宮城県内のラーメン店を視聴者投票をもとにランキング！",
+      "link": "https://tver.jp/episodes/epbbj5ozdu",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbbj5ozdu.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptm4oo7e8",
+      "title": "MBC南日本放送 - てゲてゲ的大人のお仕事体験 第2弾 2026年末SP - てゲてゲ的大人のお仕事体験 第2弾 2026年末SP",
+      "link": "https://tver.jp/episodes/eptm4oo7e8",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptm4oo7e8.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epw25x97ja",
+      "title": "HBC - 小泉孝太郎ノーカット30分自腹で北海道を買う！ - 小泉孝太郎、エスコンF豪華ホテルに宿泊したい",
+      "link": "https://tver.jp/episodes/epw25x97ja",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw25x97ja.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep78we12dl",
+      "title": "日テレ - HUNTER×HUNTER - 第56話　サイアイ×ト×サイアク",
+      "link": "https://tver.jp/episodes/ep78we12dl",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep78we12dl.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7m019utm",
+      "title": "日テレ - 美味しんぼ - 第35話 香港味勝負 前編",
+      "link": "https://tver.jp/episodes/ep7m019utm",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7m019utm.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8gwa8mei",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第21話 心血",
+      "link": "https://tver.jp/episodes/ep8gwa8mei",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8gwa8mei.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epahcjol2y",
+      "title": "TOKYO MX - コボちゃん - 第31話　梅雨前線イロイロあり／汚れたってドロ遊び",
+      "link": "https://tver.jp/episodes/epahcjol2y",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epahcjol2y.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeyk17i87",
+      "title": "日テレ - 中間管理録 トネガワ - Agenda09 『カツ』",
+      "link": "https://tver.jp/episodes/epeyk17i87",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeyk17i87.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkdfgrug5",
+      "title": "テレ東 - ブラッククローバー 2nd Season - 第13話（ページ183）『最終宣言』",
+      "link": "https://tver.jp/episodes/epkdfgrug5",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkdfgrug5.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epva8tt7j3",
+      "title": "日テレ - 中間管理録 トネガワ - Agenda10 『リハ』",
+      "link": "https://tver.jp/episodes/epva8tt7j3",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epva8tt7j3.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvp2pzdk7",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第19話 限界",
+      "link": "https://tver.jp/episodes/epvp2pzdk7",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvp2pzdk7.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvw7q26ux",
+      "title": "日テレ - HUNTER×HUNTER - 第57話　センテ×ト×オキテ",
+      "link": "https://tver.jp/episodes/epvw7q26ux",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvw7q26ux.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwu86znxi",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第20話 鬼神",
+      "link": "https://tver.jp/episodes/epwu86znxi",
+      "pubDate": "2026-12-31T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwu86znxi.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcj4utszf",
+      "title": "STV札幌テレビ放送 - 推しバレ！2026推し納めスペシャル - 推しバレ！2026推し納めスペシャル～北海道イエロースターズ",
+      "link": "https://tver.jp/episodes/epcj4utszf",
+      "pubDate": "2026-12-31T11:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcj4utszf.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdoh9iszh",
+      "title": "中京テレビ - あさドレ♪ - あさドレ♪３姉妹とっておき名古屋土産！喜ぶ顔が浮かぶ一品、見つけました　＃４",
+      "link": "https://tver.jp/episodes/epdoh9iszh",
+      "pubDate": "2026-12-31T11:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdoh9iszh.jpg?v=5",
+      "fetchedAt": "2026-12-31T12:33:26.483731+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep83xnqytk",
       "title": "テレビ新広島 - 釣りごろつられごろ - 2026年末総集編 ～今年の海、あの日の海 50年目突入スペシャル～",
