@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2027-01-02 06:03 JST",
-  "count": 1984,
+  "updatedAt": "2027-01-02 06:33 JST",
+  "count": 1988,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epauwo6mvt",
+      "title": "TBS - バナナマンの早起きせっかくグルメ!! - 特別編「THE TIME,」コラボ太鼓判SP",
+      "link": "https://tver.jp/episodes/epauwo6mvt",
+      "pubDate": "2027-01-02T06:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epauwo6mvt.jpg?v=5",
+      "fetchedAt": "2027-01-02T06:33:22.500993+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7masco8j",
+      "title": "日テレ - うたおや - 【予告】1月13日(水)22時スタート！第1話60秒PR",
+      "link": "https://tver.jp/episodes/ep7masco8j",
+      "pubDate": "2027-01-02T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7masco8j.jpg?v=5",
+      "fetchedAt": "2027-01-02T06:33:22.500993+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkvp13u2a",
+      "title": "日テレ - うたおや - 【予告】1月13日(水)22時スタート！第1話30秒PR",
+      "link": "https://tver.jp/episodes/epkvp13u2a",
+      "pubDate": "2027-01-02T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkvp13u2a.jpg?v=5",
+      "fetchedAt": "2027-01-02T06:33:22.500993+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epohn4ber5",
+      "title": "MBS - 「進撃の巨人」 The Final Season - 第73話「暴悪」",
+      "link": "https://tver.jp/episodes/epohn4ber5",
+      "pubDate": "2027-01-02T06:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epohn4ber5.jpg?v=5",
+      "fetchedAt": "2027-01-02T06:33:22.500993+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epy12xrsbt",
       "title": "MBS - つながる～enn - File088・「漢方と養生」シリーズ①賢者、漢方を語る",
