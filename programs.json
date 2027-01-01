@@ -1,7 +1,337 @@
 {
-  "updatedAt": "2027-01-01 18:03 JST",
-  "count": 2124,
+  "updatedAt": "2027-01-01 18:33 JST",
+  "count": 2153,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep3eaweul4",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国縁起がいい！グルメ　関西編",
+      "link": "https://tver.jp/episodes/ep3eaweul4",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3eaweul4.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epquf569s1",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国縁起がいい！グルメ　中国四国編",
+      "link": "https://tver.jp/episodes/epquf569s1",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epquf569s1.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu2sqmw2f",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国縁起がいい！グルメ　東北編",
+      "link": "https://tver.jp/episodes/epu2sqmw2f",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu2sqmw2f.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epujss1r4f",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国縁起がいい！グルメ　九州・沖縄編",
+      "link": "https://tver.jp/episodes/epujss1r4f",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epujss1r4f.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv9mymp4t",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国縁起がいい！グルメ　北海道編",
+      "link": "https://tver.jp/episodes/epv9mymp4t",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv9mymp4t.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwucy8o54",
+      "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国縁起がいい！グルメ　中部編～2027年は招福万来⁉中部地方の開運グルメ",
+      "link": "https://tver.jp/episodes/epwucy8o54",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwucy8o54.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcd4j4h3u",
+      "title": "サンテレビ - 格闘TvR - #33 2026年総集編",
+      "link": "https://tver.jp/episodes/epcd4j4h3u",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcd4j4h3u.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwqfjtxds",
+      "title": "サンテレビ - いいね！テニス - 2026年12月放送分",
+      "link": "https://tver.jp/episodes/epwqfjtxds",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwqfjtxds.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6bdqj7k6",
+      "title": "ABCテレビ - newsおかえり - 【徹底取材】家も金も、身寄りもいない…行き場なき出所者たち　「僕らが諦めたら終わり」再犯防ぐ“支援活動に密着【ウラドリ】",
+      "link": "https://tver.jp/episodes/ep6bdqj7k6",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6bdqj7k6.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8ni9mmjl",
+      "title": "ABCテレビ - newsおかえり - 【関西見聞録】世代を超えお菓子の山に夢中！ 東大阪の「セルフのフルセ」5000種類以上が激安価格",
+      "link": "https://tver.jp/episodes/ep8ni9mmjl",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8ni9mmjl.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdbkqac34",
+      "title": "ABCテレビ - newsおかえり - 【実録！人情食堂】66歳店主がワンオペで絶品洋食　大阪・玉造の「トロイカ＆リビエラ」 睡眠時間わずか40分で早朝まで仕込み",
+      "link": "https://tver.jp/episodes/epdbkqac34",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdbkqac34.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgi160nvd",
+      "title": "ABCテレビ - newsおかえり - 【豪華クルーズで南国へ】黒豚・うなぎに海ぶどう！グルメてんこ盛りの鹿児島自販機スペシャル【ナニコレ？珍自販機】",
+      "link": "https://tver.jp/episodes/epgi160nvd",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgi160nvd.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi49k0i8k",
+      "title": "テレビ大阪 - TVOやさしいニュース特集 - 【父に捧げる世界一】脳梗塞で倒れた父に恩返しを…高校相撲界の「怪物」18歳が宿命のライバルに挑む",
+      "link": "https://tver.jp/episodes/epi49k0i8k",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi49k0i8k.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi8h4ezy4",
+      "title": "MBS - 住人十色～家の数だけある 家族のカタチ～ - 「大阪から３時間半でハワイ以上の楽園！島移住で古民家リノベ」",
+      "link": "https://tver.jp/episodes/epi8h4ezy4",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi8h4ezy4.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc4ethxhn",
+      "title": "テレ東 - ダイヤのA actⅡ -Second Season- - #25 ダイヤのA",
+      "link": "https://tver.jp/episodes/epc4ethxhn",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc4ethxhn.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eph3fqe73u",
+      "title": "テレビ朝日 - あたしンちNEXT - 初詣・みんなの願い",
+      "link": "https://tver.jp/episodes/eph3fqe73u",
+      "pubDate": "2027-01-01T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph3fqe73u.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep696oesra",
+      "title": "テレ玉 - 人と、木桶と、おしょうゆと - 人と、木桶と、おしょうゆと",
+      "link": "https://tver.jp/episodes/ep696oesra",
+      "pubDate": "2027-01-01T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep696oesra.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa2muzxr6",
+      "title": "MBS - 夜桜さんちの大作戦 - 作戦51「夜桜さんちの大作戦」",
+      "link": "https://tver.jp/episodes/epa2muzxr6",
+      "pubDate": "2027-01-01T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa2muzxr6.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1rikgfhk",
+      "title": "読売テレビ - 名探偵コナン - 呪いの仮面は冷たく笑う",
+      "link": "https://tver.jp/episodes/ep1rikgfhk",
+      "pubDate": "2027-01-01T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1rikgfhk.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdt6ldzg9",
+      "title": "読売テレビ - 猫と竜 - 第8話「城下町の生活＆黒猫と冒険王子」",
+      "link": "https://tver.jp/episodes/epdt6ldzg9",
+      "pubDate": "2027-01-01T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdt6ldzg9.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp5mfh4ab",
+      "title": "読売テレビ - 結界師 - 第50話 最終決戦！",
+      "link": "https://tver.jp/episodes/epp5mfh4ab",
+      "pubDate": "2027-01-01T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp5mfh4ab.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0lbil4zu",
+      "title": "テレ東 - ガイアの夜明け - 「多国籍の街」で生きる！",
+      "link": "https://tver.jp/episodes/ep0lbil4zu",
+      "pubDate": "2027-01-01T17:00:02+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0lbil4zu.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4qkg595z",
+      "title": "テレ東 - ガイアの夜明け - “ガチ中華”で日中をつなぐ！【ガイア もう一つのエピソード】",
+      "link": "https://tver.jp/episodes/ep4qkg595z",
+      "pubDate": "2027-01-01T17:00:01+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4qkg595z.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdoub17mv",
+      "title": "BS12 トゥエルビ - 中国ドラマ「大奉打更人－正義の銅鑼と王朝の闇－」 - 【＃20】魔物の正体",
+      "link": "https://tver.jp/episodes/epdoub17mv",
+      "pubDate": "2027-01-01T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdoub17mv.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmd2ycqnd",
+      "title": "BS12 トゥエルビ - 中国ドラマ「大奉打更人－正義の銅鑼と王朝の闇－」 - 【＃19】郡主の行方",
+      "link": "https://tver.jp/episodes/epmd2ycqnd",
+      "pubDate": "2027-01-01T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmd2ycqnd.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9bvhocu9",
+      "title": "とちぎテレビ - カミナリのチャリ旅！ - 栃木県足利市の旅！後編",
+      "link": "https://tver.jp/episodes/ep9bvhocu9",
+      "pubDate": "2027-01-01T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9bvhocu9.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephyrz4eik",
+      "title": "フジテレビ - 新春！爆笑ヒットパレード2027 - 新春！爆笑ヒットパレード2027 Part8",
+      "link": "https://tver.jp/episodes/ephyrz4eik",
+      "pubDate": "2027-01-01T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephyrz4eik.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epir0ywkrj",
+      "title": "TBS - M!LKの爆裂ミッション - 【未公開映像付き】元日SP",
+      "link": "https://tver.jp/episodes/epir0ywkrj",
+      "pubDate": "2027-01-01T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epir0ywkrj.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi2ypqzvn",
+      "title": "テレ玉 - テレ玉NEWS CHOICE - 女性初の剣道八段へ 県警 村山千夏警部補",
+      "link": "https://tver.jp/episodes/epi2ypqzvn",
+      "pubDate": "2027-01-01T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi2ypqzvn.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9uyv2kfd",
+      "title": "チバテレ - チバジン ~what a beautiful life~ - 千葉県白井市出身の歌手 新浜レオンさんのルーツに迫る",
+      "link": "https://tver.jp/episodes/ep9uyv2kfd",
+      "pubDate": "2027-01-01T16:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9uyv2kfd.jpg?v=5",
+      "fetchedAt": "2027-01-01T18:33:21.139983+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eptnyitxzy",
       "title": "フジテレビ - 爆買い☆スター恩返し - チョコプラ長田、故郷・京都市で爆買い恩返し！",
@@ -23353,17 +23683,6 @@
       "fetchedAt": "2026-12-25T20:03:36.894472+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epnvhwbcsd",
-      "title": "TOKYO MX - 湯ったり温泉バラエティ 原田龍二の日本全国！湯一無二 supported by 山本漢方製薬 - 【湯一無二】個人の別荘に湧く神の湯 ～奇跡の足元湧出温泉～",
-      "link": "https://tver.jp/episodes/epnvhwbcsd",
-      "pubDate": "2026-12-25T18:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnvhwbcsd.jpg?v=5",
-      "fetchedAt": "2026-12-25T19:03:26.512503+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
