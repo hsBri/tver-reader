@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 07:03 JST",
-  "count": 1987,
+  "updatedAt": "2027-01-02 07:33 JST",
+  "count": 1986,
   "items": [
     {
       "id": "https://tver.jp/episodes/epauwo6mvt",
@@ -21846,17 +21846,6 @@
       "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epr4e5umj3",
-      "title": "テレビ大阪 - 韓国ドラマ「悪魔判事」 - 第25話",
-      "link": "https://tver.jp/episodes/epr4e5umj3",
-      "pubDate": "2026-12-26T07:20:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epr4e5umj3.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
