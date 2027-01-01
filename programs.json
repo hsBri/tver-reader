@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2027-01-01 09:03 JST",
-  "count": 2329,
+  "updatedAt": "2027-01-01 09:33 JST",
+  "count": 2333,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep8pxslvtl",
+      "title": "BSフジ - 【韓国ドラマ】美しき日々 - 第31話",
+      "link": "https://tver.jp/episodes/ep8pxslvtl",
+      "pubDate": "2027-01-01T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8pxslvtl.jpg?v=5",
+      "fetchedAt": "2027-01-01T09:33:20.133704+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfqdsglts",
+      "title": "BSよしもと - タカトシ＆ライオンの！新ゴルフやろうぜ！ - タカトシ＆ライオンの！新ゴルフやろうぜ！#22",
+      "link": "https://tver.jp/episodes/epfqdsglts",
+      "pubDate": "2027-01-01T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfqdsglts.jpg?v=5",
+      "fetchedAt": "2027-01-01T09:33:20.133704+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8a42904y",
+      "title": "日テレ - シューイチ - 元日スタディー！トラジャと一緒に参拝方法を学ぶ【Travis JapanのスタディーJAPAN】",
+      "link": "https://tver.jp/episodes/ep8a42904y",
+      "pubDate": "2027-01-01T08:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8a42904y.jpg?v=5",
+      "fetchedAt": "2027-01-01T09:33:20.133704+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcyeupjuw",
+      "title": "日テレ - らぶいーず - #74「あけましておめでとう」",
+      "link": "https://tver.jp/episodes/epcyeupjuw",
+      "pubDate": "2027-01-01T08:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcyeupjuw.jpg?v=5",
+      "fetchedAt": "2027-01-01T09:33:20.133704+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epq4j6ccqk",
       "title": "BS12 トゥエルビ - 中国ドラマ「私の完璧な結婚」 - 第12話　宴に差す影",
