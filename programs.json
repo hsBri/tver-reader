@@ -1,7 +1,84 @@
 {
-  "updatedAt": "2027-01-01 22:03 JST",
-  "count": 2140,
+  "updatedAt": "2027-01-01 22:33 JST",
+  "count": 2146,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ephhibxhgq",
+      "title": "テレ東 - ガイアの夜明け - “ドンキ”の野望！激安スーパーの真実",
+      "link": "https://tver.jp/episodes/ephhibxhgq",
+      "pubDate": "2027-01-01T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephhibxhgq.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:33:20.966532+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq0xci2n1",
+      "title": "BSフジ - 木梨目線！憲ｓｕｎのＨＡＷＡＩＩ - 木梨目線！憲ｓｕｎのＨＡＷＡＩＩ １８",
+      "link": "https://tver.jp/episodes/epq0xci2n1",
+      "pubDate": "2027-01-01T21:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq0xci2n1.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:33:20.966532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep3qt75i47",
+      "title": "BS11 - 松本清張シリーズ - 状況曲線",
+      "link": "https://tver.jp/episodes/ep3qt75i47",
+      "pubDate": "2027-01-01T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3qt75i47.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:33:20.966532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi1j8kvar",
+      "title": "BS11 - 松本清張シリーズ - 鬼畜",
+      "link": "https://tver.jp/episodes/epi1j8kvar",
+      "pubDate": "2027-01-01T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi1j8kvar.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:33:20.966532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkzrccqyn",
+      "title": "BS11 - 松本清張シリーズ - やさしい地方",
+      "link": "https://tver.jp/episodes/epkzrccqyn",
+      "pubDate": "2027-01-01T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkzrccqyn.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:33:20.966532+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdkpfncvt",
+      "title": "BS朝日 - 人生、歌がある - お正月！ 3時間スペシャル　第1夜",
+      "link": "https://tver.jp/episodes/epdkpfncvt",
+      "pubDate": "2027-01-01T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdkpfncvt.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:33:20.966532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epinrnko72",
+      "title": "BS日テレ - わが家の最寄りは秘境駅 - お正月2時間スペシャル",
+      "link": "https://tver.jp/episodes/epinrnko72",
+      "pubDate": "2027-01-01T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epinrnko72.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:33:20.966532+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eptzlihwu5",
       "title": "テレ東 - 出没！アド街ック天国 - 【東海道新幹線】謹賀新年“夢の超特急＆沿線の街”徹底紹介！",
@@ -23529,17 +23606,6 @@
       "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5dmb9u9j",
-      "title": "tvk - KICK OFF F・Marinos - F・マリノス×ベイスターズ 夢の競演！",
-      "link": "https://tver.jp/episodes/ep5dmb9u9j",
-      "pubDate": "2026-12-25T22:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5dmb9u9j.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
