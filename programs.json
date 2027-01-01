@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 04:03 JST",
-  "count": 1994,
+  "updatedAt": "2027-01-02 04:33 JST",
+  "count": 1992,
   "items": [
     {
       "id": "https://tver.jp/episodes/epqnw4bmy7",
@@ -21912,28 +21912,6 @@
       "fetchedAt": "2026-12-26T07:33:26.327063+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eph49rcpdm",
-      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第５話",
-      "link": "https://tver.jp/episodes/eph49rcpdm",
-      "pubDate": "2026-12-26T04:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph49rcpdm.jpg?v=5",
-      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyqgaf79d",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Friday#36",
-      "link": "https://tver.jp/episodes/epyqgaf79d",
-      "pubDate": "2026-12-26T04:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyqgaf79d.jpg?v=5",
-      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
