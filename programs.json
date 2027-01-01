@@ -1,7 +1,590 @@
 {
-  "updatedAt": "2027-01-01 13:03 JST",
-  "count": 2218,
+  "updatedAt": "2027-01-01 13:33 JST",
+  "count": 2269,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epofvnnls7",
+      "title": "OHK 岡山放送 - 金バク！ - 2027新春SP 豪華お年玉大連発！！",
+      "link": "https://tver.jp/episodes/epofvnnls7",
+      "pubDate": "2027-01-01T13:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epofvnnls7.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9dconx3m",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第32話",
+      "link": "https://tver.jp/episodes/ep9dconx3m",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9dconx3m.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdzgto452",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第28話",
+      "link": "https://tver.jp/episodes/epdzgto452",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdzgto452.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epe7vxp5vm",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第36話（最終話）",
+      "link": "https://tver.jp/episodes/epe7vxp5vm",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe7vxp5vm.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjhm3faqd",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第29話",
+      "link": "https://tver.jp/episodes/epjhm3faqd",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjhm3faqd.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplsblu0rn",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第34話",
+      "link": "https://tver.jp/episodes/eplsblu0rn",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplsblu0rn.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epnfeolsds",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第35話",
+      "link": "https://tver.jp/episodes/epnfeolsds",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epnfeolsds.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp4w6vqo5",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第30話",
+      "link": "https://tver.jp/episodes/epp4w6vqo5",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp4w6vqo5.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptjqo2kym",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第31話",
+      "link": "https://tver.jp/episodes/eptjqo2kym",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptjqo2kym.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epts9mdyi5",
+      "title": "BS12 トゥエルビ - 中国ドラマ「劉皇后の仰せのままに」 - 第33話",
+      "link": "https://tver.jp/episodes/epts9mdyi5",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epts9mdyi5.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epv3bhn3fl",
+      "title": "BS日テレ - 中国時代劇「如懿伝～紫禁城に散る宿命の王妃～」 - 第３３話　末期（まつご）の報復",
+      "link": "https://tver.jp/episodes/epv3bhn3fl",
+      "pubDate": "2027-01-01T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv3bhn3fl.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptlrg16hd",
+      "title": "BSよしもと - ニューヨーク屋敷のゴルフ交友録 - ニューヨーク屋敷のゴルフ交友録#1",
+      "link": "https://tver.jp/episodes/eptlrg16hd",
+      "pubDate": "2027-01-01T12:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptlrg16hd.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6aa57z7o",
+      "title": "読売テレビ - 子宮恋愛 - #4 孤独と疑惑",
+      "link": "https://tver.jp/episodes/ep6aa57z7o",
+      "pubDate": "2027-01-01T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6aa57z7o.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxk7whrz4",
+      "title": "読売テレビ - シークレット同盟 - #11 秘密の全貌…血に濡れた “共犯関係”",
+      "link": "https://tver.jp/episodes/epxk7whrz4",
+      "pubDate": "2027-01-01T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxk7whrz4.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzsccpdvb",
+      "title": "読売テレビ - 勝利の法廷式 - CASE10【約束】終幕！最後の依頼人の未来を照らせ！",
+      "link": "https://tver.jp/episodes/epzsccpdvb",
+      "pubDate": "2027-01-01T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzsccpdvb.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep017kn6bd",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #28　パパ、ハグされる／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/ep017kn6bd",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep017kn6bd.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0gzhksda",
+      "title": "TBS - ペテロの葬列 - 最終話「最後に罪を犯すのは誰？」",
+      "link": "https://tver.jp/episodes/ep0gzhksda",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0gzhksda.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0re7r2x3",
+      "title": "TBS - 中学聖日記 - 最終話 突きつけられた究極の選択！ふたりが最後に選ぶ未来",
+      "link": "https://tver.jp/episodes/ep0re7r2x3",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0re7r2x3.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep261192tk",
+      "title": "日テレ - 妖怪人間ベム - 第4話",
+      "link": "https://tver.jp/episodes/ep261192tk",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep261192tk.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2rsr2hmn",
+      "title": "日テレ - 斉藤さん2 - 第9話",
+      "link": "https://tver.jp/episodes/ep2rsr2hmn",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2rsr2hmn.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2stdyq7e",
+      "title": "TBS - 愛の劇場 最終シリーズ 大好き！五つ子 - 第16回 大切なひと",
+      "link": "https://tver.jp/episodes/ep2stdyq7e",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2stdyq7e.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep557rq8u3",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #30　パパの決断／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/ep557rq8u3",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep557rq8u3.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep79qppxzt",
+      "title": "TBS - 病室で念仏を唱えないでください - 最終話 救わない勇気は僕にはない",
+      "link": "https://tver.jp/episodes/ep79qppxzt",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep79qppxzt.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7wb0cxyz",
+      "title": "日テレ - そして、誰もいなくなった - 第4話",
+      "link": "https://tver.jp/episodes/ep7wb0cxyz",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7wb0cxyz.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epanduwsi2",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #27　なっちゃんの家出／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/epanduwsi2",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epanduwsi2.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epct2fdjxj6",
+      "title": "日テレ - 怪盗 山猫 - #4",
+      "link": "https://tver.jp/episodes/epct2fdjxj6",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epct2fdjxj6.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgey5wwk8",
+      "title": "TBS - 悪党たちは千里を走る - 最終回 悪党たちよ子供を救え!!",
+      "link": "https://tver.jp/episodes/epgey5wwk8",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgey5wwk8.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgopri23t",
+      "title": "日テレ - 斉藤さん2 - 第8話",
+      "link": "https://tver.jp/episodes/epgopri23t",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgopri23t.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephkkgrsnhu",
+      "title": "日テレ - たったひとつの恋 - 第2話",
+      "link": "https://tver.jp/episodes/ephkkgrsnhu",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephkkgrsnhu.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephl77ms9x",
+      "title": "日テレ - 斉藤さん2 - 第10話(最終話)",
+      "link": "https://tver.jp/episodes/ephl77ms9x",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephl77ms9x.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi4q66zjr",
+      "title": "TBS - 夜行観覧車 - 第７話 事件の夜夫が見たモノ…狂った母２人",
+      "link": "https://tver.jp/episodes/epi4q66zjr",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi4q66zjr.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epic2i5qdp",
+      "title": "TBS - 重版出来！ - 最終話 私は忘れない！心が震える瞬間を…",
+      "link": "https://tver.jp/episodes/epic2i5qdp",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epic2i5qdp.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqs94rd5v",
+      "title": "TBS - 中学聖日記 - 第10話 想い合うのは罪…!?立ちはだかる母たち",
+      "link": "https://tver.jp/episodes/epqs94rd5v",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqs94rd5v.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps42muc8l",
+      "title": "TBS - 19番目のカルテ - ５話 心はどこにある",
+      "link": "https://tver.jp/episodes/eps42muc8l",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps42muc8l.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epu2q9ec8h",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #26　残されたお弁当 /「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/epu2q9ec8h",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu2q9ec8h.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxr1qrf4o",
+      "title": "TBS - ペテロの葬列 - 第10話「真性の嘘つきー魔性の女の正体！最後の秘密！」",
+      "link": "https://tver.jp/episodes/epxr1qrf4o",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxr1qrf4o.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyegd10ju",
+      "title": "日テレ - ZIP!朝ドラマ「パパとなっちゃんのお弁当」 - #29　なっちゃんの涙／「藤木さんと作ろう！お弁当ワンポイントアドバイス」",
+      "link": "https://tver.jp/episodes/epyegd10ju",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyegd10ju.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5cxb1e5l",
+      "title": "BS-TBS - 町中華で飲ろうぜ - 大晦日に忘年会3時間SP　後編",
+      "link": "https://tver.jp/episodes/ep5cxb1e5l",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5cxb1e5l.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep80gval7f",
+      "title": "中京テレビ - オードリーさん、ぜひ会ってほしい人がいるんです。 - ＃396　天才ピアニストの新尻芸／再び生きる目的を失った",
+      "link": "https://tver.jp/episodes/ep80gval7f",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep80gval7f.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfblgbo8b",
+      "title": "TBS - CDTV ライブ! ライブ! - 【Part.3】年越しSP2026→2027★新春ダンスメドレー★新春KAWAIIメドレー★踊ってみた",
+      "link": "https://tver.jp/episodes/epfblgbo8b",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfblgbo8b.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfqo89a4z",
+      "title": "TBS - CDTV ライブ! ライブ! - 【Part.4】年越しSP2026→2027★新春ノンストップフェス",
+      "link": "https://tver.jp/episodes/epfqo89a4z",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfqo89a4z.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfyqgzhib",
+      "title": "TBS - CDTV ライブ! ライブ! - 【Part.2】年越しSP2026→2027★紅白出演アーティスト続々登場！★新年2027回餅つきチャレンジ",
+      "link": "https://tver.jp/episodes/epfyqgzhib",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfyqgzhib.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg8cw5m7p",
+      "title": "BS-TBS - ヒロシのぼっちキャンプ Season14 - 年またぎキャンプ＋「秘密のキャンプ場編」",
+      "link": "https://tver.jp/episodes/epg8cw5m7p",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg8cw5m7p.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgm2z458q",
+      "title": "BS-TBS - ヒロシのぼっちキャンプ Season14 - 年またぎキャンプ＋「アメリカ・ポートランド編」",
+      "link": "https://tver.jp/episodes/epgm2z458q",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgm2z458q.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epko5hvw4u",
+      "title": "HBC - 小泉孝太郎ノーカット30分自腹で北海道を買う！ - 小泉孝太郎、おいしいベーコンエッグを作りたい",
+      "link": "https://tver.jp/episodes/epko5hvw4u",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epko5hvw4u.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm31i5jt9",
+      "title": "TBS - CDTV ライブ! ライブ! - 【Part.1】年越しSP2026→2027★年忘れヒットソングメドレー★2027新春ヒットソングメドレー",
+      "link": "https://tver.jp/episodes/epm31i5jt9",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm31i5jt9.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzik1ybhn",
+      "title": "BS-TBS - 町中華で飲ろうぜ - 大晦日に忘年会3時間SP　前編",
+      "link": "https://tver.jp/episodes/epzik1ybhn",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzik1ybhn.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf6grlncd",
+      "title": "HBC - みらいシードHOKKAIDO2026ジュニアクリエイター発掘！ - ジュニアクリエイターたちの発想に注目！",
+      "link": "https://tver.jp/episodes/epf6grlncd",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf6grlncd.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5th1v0wn",
+      "title": "日テレ - 闘牌伝説アカギ 闇に舞い降りた天才 - 第12話 偶機の魔法",
+      "link": "https://tver.jp/episodes/ep5th1v0wn",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5th1v0wn.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj37s2ow6",
+      "title": "日テレ - 美味しんぼ - 第36話 香港味勝負 後編",
+      "link": "https://tver.jp/episodes/epj37s2ow6",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj37s2ow6.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkdotp2u9",
+      "title": "日テレ - HUNTER×HUNTER - 第59話　セリ×ト×アセリ",
+      "link": "https://tver.jp/episodes/epkdotp2u9",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkdotp2u9.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epoayhlcj0",
+      "title": "日テレ - 闘牌伝説アカギ 闇に舞い降りた天才 - 第11話 絶望への布石",
+      "link": "https://tver.jp/episodes/epoayhlcj0",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoayhlcj0.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxpifbs4s",
+      "title": "日テレ - HUNTER×HUNTER - 第58話　ヒキギワ×ノ×ヒキガネ",
+      "link": "https://tver.jp/episodes/epxpifbs4s",
+      "pubDate": "2027-01-01T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxpifbs4s.jpg?v=5",
+      "fetchedAt": "2027-01-01T13:33:36.714664+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epupn95rmx",
       "title": "BS10 - 新春SP！ご褒美宿と極上グルメ～行列ができる「温泉宿」の舞台裏～ - 新春SP！ご褒美温泉と極上グルメ 〜行列ができる「温泉宿」の舞台裏〜",
@@ -24376,28 +24959,6 @@
       "fetchedAt": "2026-12-25T14:03:23.346358+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprrl2yvhk",
-      "title": "チバテレ - 追撃者～逆局～ - 第22話　特技",
-      "link": "https://tver.jp/episodes/eprrl2yvhk",
-      "pubDate": "2026-12-25T13:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprrl2yvhk.jpg?v=5",
-      "fetchedAt": "2026-12-25T14:03:23.346358+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epy4a3uder",
-      "title": "テレ玉 - 中国ドラマ　星河長明 運命の妃と不滅の帝 - 第18話",
-      "link": "https://tver.jp/episodes/epy4a3uder",
-      "pubDate": "2026-12-25T13:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy4a3uder.jpg?v=5",
-      "fetchedAt": "2026-12-25T14:03:23.346358+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
