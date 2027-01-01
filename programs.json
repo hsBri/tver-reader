@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2027-01-02 02:03 JST",
-  "count": 2002,
+  "updatedAt": "2027-01-02 02:33 JST",
+  "count": 2000,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep1pinglxc",
+      "title": "フジテレビ - 突然ですが占ってもいいですか？ - 唐田＆知英の衝撃宿命！今年行くべき開運神社！",
+      "link": "https://tver.jp/episodes/ep1pinglxc",
+      "pubDate": "2027-01-02T02:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1pinglxc.jpg?v=5",
+      "fetchedAt": "2027-01-02T02:33:36.835768+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxv1hlib6",
+      "title": "フジテレビ - 突然ですが占ってもいいですか？ - ワンエン衝撃素顔！今年行くべき開運スポット！",
+      "link": "https://tver.jp/episodes/epxv1hlib6",
+      "pubDate": "2027-01-02T02:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxv1hlib6.jpg?v=5",
+      "fetchedAt": "2027-01-02T02:33:36.835768+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjyb2jin4",
+      "title": "BSフジ - For JAPAN〜日本を経営せよ〜 - 2027年 日本は何を変えるべきか？",
+      "link": "https://tver.jp/episodes/epjyb2jin4",
+      "pubDate": "2027-01-02T02:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjyb2jin4.jpg?v=5",
+      "fetchedAt": "2027-01-02T02:33:36.835768+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep5vmg6yza",
       "title": "BSよしもと - 第一芸人文芸部～俺の推し本～ - ガクテンソク奥田が絶賛！眠れないほど面白い歴史本#94",
@@ -21967,61 +22000,6 @@
       "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epy2ncxv0b",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Friday#34",
-      "link": "https://tver.jp/episodes/epy2ncxv0b",
-      "pubDate": "2026-12-26T02:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy2ncxv0b.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3zz3vxfq",
-      "title": "BS12 トゥエルビ - サンタ・カンパニー - サンタ・カンパニー ～真夏のメリークリスマス～",
-      "link": "https://tver.jp/episodes/ep3zz3vxfq",
-      "pubDate": "2026-12-26T02:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3zz3vxfq.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyx61e6w9",
-      "title": "TVQ九州放送 - 病みつき＃らぶしっく - #9　【マナー対決】名刺・上座・靴の脱ぎ方で常識人No.1決定！",
-      "link": "https://tver.jp/episodes/epyx61e6w9",
-      "pubDate": "2026-12-26T02:28:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyx61e6w9.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epf2ug84f6",
-      "title": "日テレ - バズリズム02 - 芸能人も踊ってみたダンスアワード2026",
-      "link": "https://tver.jp/episodes/epf2ug84f6",
-      "pubDate": "2026-12-26T02:14:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf2ug84f6.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwdqw8d7a",
-      "title": "中京テレビ - オードリーさん、ぜひ会ってほしい人がいるんです。 - オドぜひ年末SP2026　気づけばもう15年だよ！同窓会SP",
-      "link": "https://tver.jp/episodes/epwdqw8d7a",
-      "pubDate": "2026-12-26T02:04:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwdqw8d7a.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
