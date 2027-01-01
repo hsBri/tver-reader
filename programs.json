@@ -1,7 +1,150 @@
 {
-  "updatedAt": "2027-01-01 16:33 JST",
-  "count": 2231,
+  "updatedAt": "2027-01-01 17:03 JST",
+  "count": 2208,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eptnyitxzy",
+      "title": "フジテレビ - 爆買い☆スター恩返し - チョコプラ長田、故郷・京都市で爆買い恩返し！",
+      "link": "https://tver.jp/episodes/eptnyitxzy",
+      "pubDate": "2027-01-01T16:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptnyitxzy.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7msvr2c4",
+      "title": "BSよしもと - 岡村隆史の花の駐在さん 東京へ行く - 岡村隆史の花の駐在さん 東京へ行く",
+      "link": "https://tver.jp/episodes/ep7msvr2c4",
+      "pubDate": "2027-01-01T16:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7msvr2c4.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcrynw2na",
+      "title": "フジテレビ - 新春！爆笑ヒットパレード2027 - 新春！爆笑ヒットパレード2027 Part7",
+      "link": "https://tver.jp/episodes/epcrynw2na",
+      "pubDate": "2027-01-01T16:17:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcrynw2na.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0io2td4b",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第５９話",
+      "link": "https://tver.jp/episodes/ep0io2td4b",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0io2td4b.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9g9k9a51",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第６１話",
+      "link": "https://tver.jp/episodes/ep9g9k9a51",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9g9k9a51.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephy6rnutx",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第６０話",
+      "link": "https://tver.jp/episodes/ephy6rnutx",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephy6rnutx.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi5oqka82",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第５７話",
+      "link": "https://tver.jp/episodes/epi5oqka82",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi5oqka82.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsq9usvav",
+      "title": "BS日テレ - 韓国ドラマ　一途なタンポポちゃん - 第５８話",
+      "link": "https://tver.jp/episodes/epsq9usvav",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsq9usvav.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4av45ex9",
+      "title": "読売テレビ - 上沼×サンドの最幸運グランプリ2027 - #２「干支から占う対人運」",
+      "link": "https://tver.jp/episodes/ep4av45ex9",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4av45ex9.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeajlcus9",
+      "title": "読売テレビ - 上沼×サンドの最幸運グランプリ2027 - #１「星座から占う健康運」",
+      "link": "https://tver.jp/episodes/epeajlcus9",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeajlcus9.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjvaxgnap",
+      "title": "読売テレビ - 上沼×サンドの最幸運グランプリ2027 - #３「生まれた日から占う金運」",
+      "link": "https://tver.jp/episodes/epjvaxgnap",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjvaxgnap.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epphp5uhqy",
+      "title": "TOKYO MX - 志らく・伯山の言いたい放だい元日SP - 志らく・伯山の言いたい放だい元日SP▼志らく「松本人志落語挑戦」を語る▼伯山「立川の亭号を渡してよかった？」▼2027年注目芸人にKOC優勝サルゴリラ・浪曲師玉川太福登場",
+      "link": "https://tver.jp/episodes/epphp5uhqy",
+      "pubDate": "2027-01-01T16:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epphp5uhqy.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfk2bw4pl",
+      "title": "BS朝日 - イ・サン - 第65話「悲しき暗殺者」",
+      "link": "https://tver.jp/episodes/epfk2bw4pl",
+      "pubDate": "2027-01-01T15:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfk2bw4pl.jpg?v=5",
+      "fetchedAt": "2027-01-01T17:03:23.746065+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep2ywmpvww",
       "title": "TBS - ジェシー＆樹のJ3 - 黒木瞳と新年山頂餅つき＆ジェシーとコンビ結成！？漫才披露",
@@ -24145,402 +24288,6 @@
       "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epdg9r4caq",
-      "title": "読売テレビ - 結界師 - 第43話 暗雲の再来",
-      "link": "https://tver.jp/episodes/epdg9r4caq",
-      "pubDate": "2026-12-25T17:01:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdg9r4caq.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmwouvio2",
-      "title": "読売テレビ - 名探偵コナン - 奇術愛好家殺人事件（事件篇）",
-      "link": "https://tver.jp/episodes/epmwouvio2",
-      "pubDate": "2026-12-25T17:01:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmwouvio2.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epzygee4k8",
-      "title": "ＢＳテレ東 - 和田明日香とゆる宅飲み - ワカコ酒から武田梨奈参戦！あぶり鯛と梅のにゅうめん",
-      "link": "https://tver.jp/episodes/epzygee4k8",
-      "pubDate": "2026-12-25T17:00:27+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzygee4k8.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6y9b505b",
-      "title": "ＢＳテレ東 - ワカコ酒 Season9 - 第8夜 留萌の夜を一人呑み",
-      "link": "https://tver.jp/episodes/ep6y9b505b",
-      "pubDate": "2026-12-25T17:00:26+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6y9b505b.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1g8xr0ok",
-      "title": "ＢＳテレ東 - ワカコ酒 Season9 - 第7夜 増毛町の海鮮を満喫",
-      "link": "https://tver.jp/episodes/ep1g8xr0ok",
-      "pubDate": "2026-12-25T17:00:25+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1g8xr0ok.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2d3mvlnf",
-      "title": "ＢＳテレ東 - ワカコ酒 Season9 - 第6夜 バーで絶品グラタン",
-      "link": "https://tver.jp/episodes/ep2d3mvlnf",
-      "pubDate": "2026-12-25T17:00:24+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2d3mvlnf.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epdif63na2",
-      "title": "ＢＳテレ東 - ワカコ酒 Season9 - 第5夜 待望のサムギョプサル",
-      "link": "https://tver.jp/episodes/epdif63na2",
-      "pubDate": "2026-12-25T17:00:23+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdif63na2.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep4vmwhmx8",
-      "title": "ＢＳテレ東 - ワカコ酒 Season8 - 第12夜（最終回） 「白焼きのご褒美」",
-      "link": "https://tver.jp/episodes/ep4vmwhmx8",
-      "pubDate": "2026-12-25T17:00:22+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4vmwhmx8.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epz07qg3dg",
-      "title": "ＢＳテレ東 - ワカコ酒 Season8 - 第11夜 「アジアごはんと酒」",
-      "link": "https://tver.jp/episodes/epz07qg3dg",
-      "pubDate": "2026-12-25T17:00:21+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epz07qg3dg.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epssb1z0b9",
-      "title": "ＢＳテレ東 - ワカコ酒 Season8 - 第10夜 「老舗洋食と母の愛」",
-      "link": "https://tver.jp/episodes/epssb1z0b9",
-      "pubDate": "2026-12-25T17:00:20+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epssb1z0b9.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep455a8v4y",
-      "title": "ＢＳテレ東 - ワカコ酒 Season8 - 第9夜 「初めての町鮨」",
-      "link": "https://tver.jp/episodes/ep455a8v4y",
-      "pubDate": "2026-12-25T17:00:19+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep455a8v4y.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epxfhgrs6k",
-      "title": "テレ東 - シナントロープ - 最終話 「あの人は…とんでもないです」",
-      "link": "https://tver.jp/episodes/epxfhgrs6k",
-      "pubDate": "2026-12-25T17:00:18+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxfhgrs6k.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epts3lbpvh",
-      "title": "テレ東 - シナントロープ - #11 最終章突入──「残念なおしらせがある」",
-      "link": "https://tver.jp/episodes/epts3lbpvh",
-      "pubDate": "2026-12-25T17:00:17+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epts3lbpvh.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ephkihg01n",
-      "title": "テレ東 - シナントロープ - #10 全てが繋がっていく──「忘れたくなかったんだ」",
-      "link": "https://tver.jp/episodes/ephkihg01n",
-      "pubDate": "2026-12-25T17:00:16+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephkihg01n.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfd9zgtyr",
-      "title": "テレ東 - シナントロープ - #9 恋か、それとも──「反逆の狼煙をあげろ」",
-      "link": "https://tver.jp/episodes/epfd9zgtyr",
-      "pubDate": "2026-12-25T17:00:15+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfd9zgtyr.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epkvm6kbcs",
-      "title": "テレ東 - 昼のセント酒 - 第十二湯（最終回） 浅草 蛇骨湯からの天ぷら盛り合わせ",
-      "link": "https://tver.jp/episodes/epkvm6kbcs",
-      "pubDate": "2026-12-25T17:00:14+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkvm6kbcs.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1zvu9vs7",
-      "title": "テレ東 - 昼のセント酒 - 第十一湯 高円寺 小杉湯からの焼肉",
-      "link": "https://tver.jp/episodes/ep1zvu9vs7",
-      "pubDate": "2026-12-25T17:00:13+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1zvu9vs7.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epukqqfd09",
-      "title": "テレ東 - 昼のセント酒 - 第十湯 用賀 藤の湯からの穴子白焼き",
-      "link": "https://tver.jp/episodes/epukqqfd09",
-      "pubDate": "2026-12-25T17:00:12+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epukqqfd09.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep54s231ce",
-      "title": "テレ東 - 昼のセント酒 - 第九湯 静岡県沼津市 吉田温泉からの生桜えび生しらす丼",
-      "link": "https://tver.jp/episodes/ep54s231ce",
-      "pubDate": "2026-12-25T17:00:11+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep54s231ce.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epepfp5wb0",
-      "title": "テレ東 - ギルガメッシュFIGHT - 第1話",
-      "link": "https://tver.jp/episodes/epepfp5wb0",
-      "pubDate": "2026-12-25T17:00:10+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epepfp5wb0.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epdv08ksnt",
-      "title": "テレ東 - ギルガメッシュFIGHT - 第2話",
-      "link": "https://tver.jp/episodes/epdv08ksnt",
-      "pubDate": "2026-12-25T17:00:09+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdv08ksnt.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epzzqo2hws",
-      "title": "テレ東 - ギルガメッシュFIGHT - 第3話",
-      "link": "https://tver.jp/episodes/epzzqo2hws",
-      "pubDate": "2026-12-25T17:00:08+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzzqo2hws.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3xjut8yl",
-      "title": "テレ東 - ギルガメッシュFIGHT - 第4話",
-      "link": "https://tver.jp/episodes/ep3xjut8yl",
-      "pubDate": "2026-12-25T17:00:07+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3xjut8yl.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epzmnimnnv",
-      "title": "テレ東 - ギルガメッシュFIGHT - 第5話",
-      "link": "https://tver.jp/episodes/epzmnimnnv",
-      "pubDate": "2026-12-25T17:00:06+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzmnimnnv.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epsvdrxrdi",
-      "title": "テレ東 - ガイアの夜明け - 【“外国人労働者”と向き合う】妻と2人の娘のために涙の決断",
-      "link": "https://tver.jp/episodes/epsvdrxrdi",
-      "pubDate": "2026-12-25T17:00:05+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsvdrxrdi.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5v5oxiit",
-      "title": "テレ東 - ガイアの夜明け - “エリートビザの闇”…外国人労働者「偽装技人国」【ガイア もう一つのエピソード】",
-      "link": "https://tver.jp/episodes/ep5v5oxiit",
-      "pubDate": "2026-12-25T17:00:04+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5v5oxiit.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyix9yfo4",
-      "title": "テレ東 - ガイアの夜明け - 定年は必要ですか？",
-      "link": "https://tver.jp/episodes/epyix9yfo4",
-      "pubDate": "2026-12-25T17:00:03+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyix9yfo4.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcnh3qdsf",
-      "title": "テレ東 - ガイアの夜明け - YKKの決断！定年廃止の真実【ガイア もう一つのエピソード】",
-      "link": "https://tver.jp/episodes/epcnh3qdsf",
-      "pubDate": "2026-12-25T17:00:02+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcnh3qdsf.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epypxt7p25",
-      "title": "テレ東 - ガイアの夜明け - “60歳以上限定”がモノづくりを救う！【ガイア もう一つのエピソード】",
-      "link": "https://tver.jp/episodes/epypxt7p25",
-      "pubDate": "2026-12-25T17:00:01+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epypxt7p25.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2nhvzizv",
-      "title": "BSフジ - 恋の花が咲きました～2人はパトロール中～（放送版） - 第18話",
-      "link": "https://tver.jp/episodes/ep2nhvzizv",
-      "pubDate": "2026-12-25T17:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2nhvzizv.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3jfhwnss",
-      "title": "BS12 トゥエルビ - 中国ドラマ「大奉打更人－正義の銅鑼と王朝の闇－」 - 【＃17】湖底に潜む謎",
-      "link": "https://tver.jp/episodes/ep3jfhwnss",
-      "pubDate": "2026-12-25T17:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3jfhwnss.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epzehdkq5b",
-      "title": "BS12 トゥエルビ - 中国ドラマ「大奉打更人－正義の銅鑼と王朝の闇－」 - 【＃18】新たな糸口",
-      "link": "https://tver.jp/episodes/epzehdkq5b",
-      "pubDate": "2026-12-25T17:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzehdkq5b.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep99ztup51",
-      "title": "とちぎテレビ - カミナリのチャリ旅！ - 栃木県足利市の旅！前編",
-      "link": "https://tver.jp/episodes/ep99ztup51",
-      "pubDate": "2026-12-25T17:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep99ztup51.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epm5sn4hxq",
-      "title": "テレ東 - おはスタ - ハナコのバトルTHE論パワーアニポケ特別編！＆豪華ふろく登場",
-      "link": "https://tver.jp/episodes/epm5sn4hxq",
-      "pubDate": "2026-12-25T17:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm5sn4hxq.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epot6ice4p",
-      "title": "長崎国際テレビ - ロング崎のよル～じげ - ふぉ〜ゆ〜と天国地獄ツアー!!続編",
-      "link": "https://tver.jp/episodes/epot6ice4p",
-      "pubDate": "2026-12-25T17:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epot6ice4p.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epi8vdvaly",
-      "title": "日テレ - オードリーのNFL倶楽部 - 世界最高峰プロスポーツ「NFL」。オードリーの若林、春日が魅力を徹底的に紹介。新人アナウンサー・髙橋優菜とともにアメフトの魅力をお届けします！",
-      "link": "https://tver.jp/episodes/epi8vdvaly",
-      "pubDate": "2026-12-25T17:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi8vdvaly.jpg?v=5",
-      "fetchedAt": "2026-12-25T18:03:27.372940+09:00",
-      "categories": [
-        "sports"
       ]
     }
   ]
