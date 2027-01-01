@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01 12:03 JST",
-  "count": 2228,
+  "updatedAt": "2027-01-01 12:33 JST",
+  "count": 2229,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epupn95rmx",
+      "title": "BS10 - 新春SP！ご褒美宿と極上グルメ～行列ができる「温泉宿」の舞台裏～ - 新春SP！ご褒美温泉と極上グルメ 〜行列ができる「温泉宿」の舞台裏〜",
+      "link": "https://tver.jp/episodes/epupn95rmx",
+      "pubDate": "2027-01-01T11:56:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epupn95rmx.jpg?v=5",
+      "fetchedAt": "2027-01-01T12:33:23.511319+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep9boiveyl",
       "title": "日テレ - 上田と女が吠える夜 - 笑う女には福来る！2027年新春！最強開運SP【パート２】",
