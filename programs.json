@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 09:33 JST",
-  "count": 2333,
+  "updatedAt": "2027-01-01 10:03 JST",
+  "count": 2330,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep8pxslvtl",
@@ -25630,39 +25630,6 @@
       "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epc5mopaze",
-      "title": "テレ東 - 真空レンズ - M-1グランプリ2026最速振り返り!!実際どうだった？MC本音トークSP",
-      "link": "https://tver.jp/episodes/epc5mopaze",
-      "pubDate": "2026-12-25T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc5mopaze.jpg?v=5",
-      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epedoxkxky",
-      "title": "ぐんテレ - ＧＯ！ＧＯ！グリーンウイングス - ヴィクトリーナ姫路戦振り返り",
-      "link": "https://tver.jp/episodes/epedoxkxky",
-      "pubDate": "2026-12-25T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epedoxkxky.jpg?v=5",
-      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epkhkdwc53",
-      "title": "テレ玉 - 地球★熱帯紀行 - #８ 北マリアナ諸島ダイビング ディープブルーの世界にようこそ",
-      "link": "https://tver.jp/episodes/epkhkdwc53",
-      "pubDate": "2026-12-25T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkhkdwc53.jpg?v=5",
-      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
