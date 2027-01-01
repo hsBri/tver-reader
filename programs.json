@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-02 02:33 JST",
-  "count": 2000,
+  "updatedAt": "2027-01-02 03:03 JST",
+  "count": 1998,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep518izzmr",
+      "title": "読売テレビ - 漫才Lovers - 漫才ラバーズ☆人気芸人のバイト時代㊙エピソード！ブラマヨ驚愕令和バイト",
+      "link": "https://tver.jp/episodes/ep518izzmr",
+      "pubDate": "2027-01-02T02:50:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep518izzmr.jpg?v=5",
+      "fetchedAt": "2027-01-02T03:03:20.399581+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep1pinglxc",
       "title": "フジテレビ - 突然ですが占ってもいいですか？ - 唐田＆知英の衝撃宿命！今年行くべき開運神社！",
@@ -21967,39 +21978,6 @@
       "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmfgl2fzp",
-      "title": "KBCテレビ - 地域×筋肉　マッスル注入中 - ＃９　福岡県筑後市・市町村対抗！福岡駅伝",
-      "link": "https://tver.jp/episodes/epmfgl2fzp",
-      "pubDate": "2026-12-26T02:58:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmfgl2fzp.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1by4emdi",
-      "title": "テレビ大阪 - それでも俺は、妻としたい - 第1話「頼み方がわからない…」",
-      "link": "https://tver.jp/episodes/ep1by4emdi",
-      "pubDate": "2026-12-26T02:40:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1by4emdi.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epaibrbtel",
-      "title": "MBS - 茉莉花官吏伝 - TVアニメ『茉莉花官吏伝』放送直前！魅力深掘りスペシャル",
-      "link": "https://tver.jp/episodes/epaibrbtel",
-      "pubDate": "2026-12-26T02:38:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epaibrbtel.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
