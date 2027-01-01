@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2027-01-01 19:03 JST",
-  "count": 2147,
+  "updatedAt": "2027-01-01 19:33 JST",
+  "count": 2146,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epargpdot1",
+      "title": "TBS - ニューイヤー駅伝2027 - ニューイヤー駅伝 ハイライト",
+      "link": "https://tver.jp/episodes/epargpdot1",
+      "pubDate": "2027-01-01T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epargpdot1.jpg?v=5",
+      "fetchedAt": "2027-01-01T19:33:20.262127+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2osaueva",
+      "title": "TOKYO MX - 東京の島酒を求めて～黒潮の島々、造り手たちの物語～ - 東京の島酒を求めて～黒潮の島々、造り手たちの物語～",
+      "link": "https://tver.jp/episodes/ep2osaueva",
+      "pubDate": "2027-01-01T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2osaueva.jpg?v=5",
+      "fetchedAt": "2027-01-01T19:33:20.262127+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj2p1d5xr",
+      "title": "BSよしもと - ナインティナイン岡村隆史の花の駐在さん第２回東京公演 - ナインティナイン岡村隆史の花の駐在さん",
+      "link": "https://tver.jp/episodes/epj2p1d5xr",
+      "pubDate": "2027-01-01T19:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj2p1d5xr.jpg?v=5",
+      "fetchedAt": "2027-01-01T19:33:20.262127+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep3eaweul4",
       "title": "全国ローカルTV局 - ニッポン\"街ネタ\"集めました。 - 全国縁起がいい！グルメ　関西編",
@@ -23571,50 +23604,6 @@
       "pubDate": "2026-12-25T20:00:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyqiuolwz.jpg?v=5",
       "fetchedAt": "2026-12-25T20:33:23.693661+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep09tste44",
-      "title": "ぐんテレ - ダイアンのガチで！ごめんやす - 2026年TVer再生回数ランキング",
-      "link": "https://tver.jp/episodes/ep09tste44",
-      "pubDate": "2026-12-25T19:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep09tste44.jpg?v=5",
-      "fetchedAt": "2026-12-25T20:03:36.894472+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep09zbrio9",
-      "title": "ぐんテレ - ダイアンのガチで！ごめんやす - そろそろ道の駅デートを実現して！",
-      "link": "https://tver.jp/episodes/ep09zbrio9",
-      "pubDate": "2026-12-25T19:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep09zbrio9.jpg?v=5",
-      "fetchedAt": "2026-12-25T20:03:36.894472+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgk1vzn70",
-      "title": "ぐんテレ - ダイアンのガチで！ごめんやす - 料理の食べにくさを検証して！",
-      "link": "https://tver.jp/episodes/epgk1vzn70",
-      "pubDate": "2026-12-25T19:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgk1vzn70.jpg?v=5",
-      "fetchedAt": "2026-12-25T20:03:36.894472+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epijzap22w",
-      "title": "ぐんテレ - ダイアンのガチで！ごめんやす - 昭和すぎるドライブインに行ってみて！",
-      "link": "https://tver.jp/episodes/epijzap22w",
-      "pubDate": "2026-12-25T19:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epijzap22w.jpg?v=5",
-      "fetchedAt": "2026-12-25T20:03:36.894472+09:00",
       "categories": [
         "variety"
       ]
