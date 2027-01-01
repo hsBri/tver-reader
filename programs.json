@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-01 22:33 JST",
-  "count": 2146,
+  "updatedAt": "2027-01-01 23:03 JST",
+  "count": 2140,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eprzmqvrz3",
+      "title": "tvk - KICK OFF F・Marinos - 遠野×オナイウ×諏訪間 元日SP新春焼き肉座談会！ 絶品肉を懸けた真剣勝負＆本音トーク",
+      "link": "https://tver.jp/episodes/eprzmqvrz3",
+      "pubDate": "2027-01-01T22:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprzmqvrz3.jpg?v=5",
+      "fetchedAt": "2027-01-01T23:03:22.463399+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2xkv6amv",
+      "title": "テレ玉 - ツジハツ!! - 新春特番！元埼玉西武監督の辻さんが街ブラ！！今回は所沢を巡ります！",
+      "link": "https://tver.jp/episodes/ep2xkv6amv",
+      "pubDate": "2027-01-01T22:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2xkv6amv.jpg?v=5",
+      "fetchedAt": "2027-01-01T23:03:22.463399+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ephhibxhgq",
       "title": "テレ東 - ガイアの夜明け - “ドンキ”の野望！激安スーパーの真実",
@@ -23515,94 +23537,6 @@
       "link": "https://tver.jp/episodes/epigu0loxz",
       "pubDate": "2026-12-25T23:04:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epigu0loxz.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eppqq05u24",
-      "title": "TOKYO MX - 溺愛　～ 実は、最強ヒーロー ～ - 第9話",
-      "link": "https://tver.jp/episodes/eppqq05u24",
-      "pubDate": "2026-12-25T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppqq05u24.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5s58gdre",
-      "title": "メ〜テレ - 秋山の楽しすぎる約30分 - 【松たか子さん扮する秋山】日本の幸せ家庭のX’masパーティーを窓から覗く",
-      "link": "https://tver.jp/episodes/ep5s58gdre",
-      "pubDate": "2026-12-25T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5s58gdre.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep9py7bky4",
-      "title": "フジテレビ - 週末はウマでしょ！ - 12月27日（日）GI有馬記念",
-      "link": "https://tver.jp/episodes/ep9py7bky4",
-      "pubDate": "2026-12-25T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9py7bky4.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgs36lsuo",
-      "title": "テレ東 - 風景の足跡 - 和歌山県和歌山市　葵庭園篇",
-      "link": "https://tver.jp/episodes/epgs36lsuo",
-      "pubDate": "2026-12-25T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgs36lsuo.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epf8awgwnc",
-      "title": "TOKYO MX - ≠ＭＥ 櫻井ももの 夢カラセッション♪ - #12 【ゲスト】芹澤優",
-      "link": "https://tver.jp/episodes/epf8awgwnc",
-      "pubDate": "2026-12-25T23:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf8awgwnc.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1847fmc5",
-      "title": "BSフジ - 日本一ふつうで美味しい植野食堂 - 第519回 はしご酒〈孤独のグルメ原作者・久住昌之〉",
-      "link": "https://tver.jp/episodes/ep1847fmc5",
-      "pubDate": "2026-12-25T22:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1847fmc5.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgsuj1yxb",
-      "title": "BS日テレ - ゴルフサバイバル男 - １２月の戦い　第４週",
-      "link": "https://tver.jp/episodes/epgsuj1yxb",
-      "pubDate": "2026-12-25T22:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgsuj1yxb.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjt8hbsur",
-      "title": "フジテレビ - タイムレスマン - 店長が教えたくない！超貴重完売グルメマン",
-      "link": "https://tver.jp/episodes/epjt8hbsur",
-      "pubDate": "2026-12-25T22:52:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjt8hbsur.jpg?v=5",
       "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
       "categories": [
         "variety"
