@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 23:03 JST",
-  "count": 2140,
+  "updatedAt": "2027-01-01 23:33 JST",
+  "count": 2135,
   "items": [
     {
       "id": "https://tver.jp/episodes/eprzmqvrz3",
@@ -23483,61 +23483,6 @@
       "pubDate": "2026-12-25T23:40:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprq6f8wcn.jpg?v=5",
       "fetchedAt": "2026-12-26T00:33:41.533273+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epprvu5imp",
-      "title": "BSよしもと - 第一芸人文芸部～俺の推し本～ - LLR福田、キャプテン翼と量子力学を熱く語る！#123",
-      "link": "https://tver.jp/episodes/epprvu5imp",
-      "pubDate": "2026-12-25T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epprvu5imp.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:33:41.533273+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epqectdl2w",
-      "title": "フジテレビ - 全力！脱力タイムズ - アインシュタイン稲田／影山優佳",
-      "link": "https://tver.jp/episodes/epqectdl2w",
-      "pubDate": "2026-12-25T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqectdl2w.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:33:41.533273+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvhtio562",
-      "title": "tvk - カタマリ - 今回のお客さんは小林柊矢【木のカタマリ＆金のカタマリ】",
-      "link": "https://tver.jp/episodes/epvhtio562",
-      "pubDate": "2026-12-25T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvhtio562.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:33:41.533273+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epi1gbuanw",
-      "title": "テレビ朝日 - 気づきの扉 - 沼本憲明",
-      "link": "https://tver.jp/episodes/epi1gbuanw",
-      "pubDate": "2026-12-25T23:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi1gbuanw.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epigu0loxz",
-      "title": "TBS - トーキング千鳥 - クリスマスなのに大反省会SP★",
-      "link": "https://tver.jp/episodes/epigu0loxz",
-      "pubDate": "2026-12-25T23:04:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epigu0loxz.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
       "categories": [
         "variety"
       ]
