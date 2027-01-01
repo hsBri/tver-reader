@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 03:33 JST",
-  "count": 1996,
+  "updatedAt": "2027-01-02 04:03 JST",
+  "count": 1994,
   "items": [
     {
       "id": "https://tver.jp/episodes/epqnw4bmy7",
@@ -21934,28 +21934,6 @@
       "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epp88rza54",
-      "title": "テレビ朝日 - Merry VIBY Christmas ～スペシャルクリスマスステージ～ - 2026年12月25日放送",
-      "link": "https://tver.jp/episodes/epp88rza54",
-      "pubDate": "2026-12-26T03:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp88rza54.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyojgtl4d",
-      "title": "テレビ大阪 - それでも俺は、妻としたい - 第3話「夫婦間の合意」",
-      "link": "https://tver.jp/episodes/epyojgtl4d",
-      "pubDate": "2026-12-26T03:40:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyojgtl4d.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
