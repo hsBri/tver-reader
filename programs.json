@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 08:03 JST",
-  "count": 1981,
+  "updatedAt": "2027-01-02 08:33 JST",
+  "count": 1979,
   "items": [
     {
       "id": "https://tver.jp/episodes/epebedjzzk",
@@ -21769,28 +21769,6 @@
       "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ephsy7phe2",
-      "title": "TOKYO MX - 霜降り明星せいやのスーパーキングTV - スタジオでモルック大会！",
-      "link": "https://tver.jp/episodes/ephsy7phe2",
-      "pubDate": "2026-12-26T08:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephsy7phe2.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epl8aft4nc",
-      "title": "ぐんテレ - ピコラネ - Episode60 かんな星にいた恐竜のヒミツを探ろう！",
-      "link": "https://tver.jp/episodes/epl8aft4nc",
-      "pubDate": "2026-12-26T08:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl8aft4nc.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:33:25.723548+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
