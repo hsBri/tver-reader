@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 05:03 JST",
-  "count": 1993,
+  "updatedAt": "2027-01-02 05:33 JST",
+  "count": 1991,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep60qzen00",
@@ -21901,28 +21901,6 @@
       "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epknbxawj5",
-      "title": "フジテレビ - ぼのぼの - 第544話 アライグマくんはビックリしない",
-      "link": "https://tver.jp/episodes/epknbxawj5",
-      "pubDate": "2026-12-26T05:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epknbxawj5.jpg?v=5",
-      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epldsnijza",
-      "title": "MBS - つながる～enn - File087・「がん専門の精神科医」シリーズ⑤生きる意味を探す◆人生は一度きり、自分が望む方向へ",
-      "link": "https://tver.jp/episodes/epldsnijza",
-      "pubDate": "2026-12-26T05:20:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epldsnijza.jpg?v=5",
-      "fetchedAt": "2026-12-26T07:33:26.327063+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
