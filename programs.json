@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-02 04:33 JST",
-  "count": 1992,
+  "updatedAt": "2027-01-02 05:03 JST",
+  "count": 1993,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep60qzen00",
+      "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第１０話",
+      "link": "https://tver.jp/episodes/ep60qzen00",
+      "pubDate": "2027-01-02T04:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep60qzen00.jpg?v=5",
+      "fetchedAt": "2027-01-02T05:03:21.078263+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epqnw4bmy7",
       "title": "日テレ - 時計館の殺人 - 第2話",
