@@ -1,7 +1,150 @@
 {
-  "updatedAt": "2027-01-01 21:03 JST",
-  "count": 2131,
+  "updatedAt": "2027-01-01 21:33 JST",
+  "count": 2142,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epex7o5dns",
+      "title": "TBS - バナナサンド - 元日SP★豪華俳優が対抗戦",
+      "link": "https://tver.jp/episodes/epex7o5dns",
+      "pubDate": "2027-01-01T21:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epex7o5dns.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epklzz18mu",
+      "title": "TBS - バナナサンド - 元日SP★M!LK全員集合＆人気芸人24人あたまおしりゲーム 後半戦",
+      "link": "https://tver.jp/episodes/epklzz18mu",
+      "pubDate": "2027-01-01T21:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epklzz18mu.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmj3fg7d2",
+      "title": "TBS - バナナサンド - 元日SP★M!LK全員集合＆人気芸人24人あたまおしりゲーム 前半戦",
+      "link": "https://tver.jp/episodes/epmj3fg7d2",
+      "pubDate": "2027-01-01T21:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmj3fg7d2.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprzsoes4v",
+      "title": "TBS - バナナサンド - 元日SP★Adoハモリ我慢",
+      "link": "https://tver.jp/episodes/eprzsoes4v",
+      "pubDate": "2027-01-01T21:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprzsoes4v.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0vsr59dd",
+      "title": "ABCテレビ - 芸能人格付けチェック！2027お正月スペシャル - チェック５「合唱」＆チェック６「すき焼き」",
+      "link": "https://tver.jp/episodes/ep0vsr59dd",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0vsr59dd.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1dxd282t",
+      "title": "ABCテレビ - 芸能人格付けチェック！2027お正月スペシャル - 今年は超豪華7組がチェックを受ける　GACKTのパートナーは誰！？",
+      "link": "https://tver.jp/episodes/ep1dxd282t",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1dxd282t.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2hskxbd1",
+      "title": "日テレ - アメリカ横断ウルトラクイズ - アメリカ横断ウルトラクイズ 第一夜　国内予選・フランス編",
+      "link": "https://tver.jp/episodes/ep2hskxbd1",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2hskxbd1.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2xgqv4cq",
+      "title": "BSよしもと - 東野ぶらぶらチーキーズ - 東野ぶらぶらチーキーズ 移住するならこんなまちSP",
+      "link": "https://tver.jp/episodes/ep2xgqv4cq",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2xgqv4cq.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5tz38ju3",
+      "title": "日テレ - アメリカ横断ウルトラクイズ - アメリカ横断ウルトラクイズ 第一夜　フランス・スペイン編",
+      "link": "https://tver.jp/episodes/ep5tz38ju3",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5tz38ju3.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6jxeol4a",
+      "title": "ABCテレビ - 芸能人格付けチェック！2027お正月スペシャル - チェック3「ダンス」＆4「ミシュラン」",
+      "link": "https://tver.jp/episodes/ep6jxeol4a",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6jxeol4a.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epswybb3xg",
+      "title": "日テレ - アメリカ横断ウルトラクイズ - 国内一次予選 ダイジェスト",
+      "link": "https://tver.jp/episodes/epswybb3xg",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epswybb3xg.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eputcvwjv7",
+      "title": "ABCテレビ - 芸能人格付けチェック！2027お正月スペシャル - TVer限定！浜田&ヒロドの格付けチェック　司会の浜田雅功＆アシスタントのヒロド歩美アナウンサーが、収録前に６つのチェックに挑戦！",
+      "link": "https://tver.jp/episodes/eputcvwjv7",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eputcvwjv7.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epy0q3oxws",
+      "title": "ABCテレビ - 芸能人格付けチェック！2027お正月スペシャル - チェック1「ワイン」＆2「弦楽オーケストラ」",
+      "link": "https://tver.jp/episodes/epy0q3oxws",
+      "pubDate": "2027-01-01T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy0q3oxws.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:33:21.141241+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epavezbsci",
       "title": "テレビ大阪 - 初耳怪談 - 知られざる「死後の世界」",
@@ -23417,28 +23560,6 @@
       "pubDate": "2026-12-25T21:54:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgaf0d6k6.jpg?v=5",
       "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep7vqpck2g",
-      "title": "TBS - 巷のウワサ大検証！それって実際どうなの会 - 年末気になる！体重のウワサ大検証",
-      "link": "https://tver.jp/episodes/ep7vqpck2g",
-      "pubDate": "2026-12-25T21:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7vqpck2g.jpg?v=5",
-      "fetchedAt": "2026-12-25T22:03:26.472175+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epvjxge44d",
-      "title": "読売テレビ - 目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい - Chapter12 二度あることは三度ある",
-      "link": "https://tver.jp/episodes/epvjxge44d",
-      "pubDate": "2026-12-25T21:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvjxge44d.jpg?v=5",
-      "fetchedAt": "2026-12-25T22:03:26.472175+09:00",
       "categories": [
         "anime"
       ]
