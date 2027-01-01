@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-02 05:33 JST",
-  "count": 1991,
+  "updatedAt": "2027-01-02 06:03 JST",
+  "count": 1984,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epy12xrsbt",
+      "title": "MBS - つながる～enn - File088・「漢方と養生」シリーズ①賢者、漢方を語る",
+      "link": "https://tver.jp/episodes/epy12xrsbt",
+      "pubDate": "2027-01-02T05:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy12xrsbt.jpg?v=5",
+      "fetchedAt": "2027-01-02T06:03:21.012075+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyhe4clng",
+      "title": "BSよしもと - 教科書の外を歩く！ガクテンソク奥田の歴史雑談 - 教科書の外を歩く！ガクテンソク奥田の歴史雑談 #5",
+      "link": "https://tver.jp/episodes/epyhe4clng",
+      "pubDate": "2027-01-02T05:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyhe4clng.jpg?v=5",
+      "fetchedAt": "2027-01-02T06:03:21.012075+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep60qzen00",
       "title": "BS12 トゥエルビ - 中国ドラマ「顔心記～シェイプ・オブ・ラブ～」 - 第１０話",
@@ -21802,105 +21824,6 @@
       "fetchedAt": "2026-12-26T07:33:26.327063+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epigjf9uie",
-      "title": "日テレ - 白銀山荘占拠 - 【予告】1月10日放送予定「白銀山荘占拠」PR第一弾・本編映像初解禁！",
-      "link": "https://tver.jp/episodes/epigjf9uie",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epigjf9uie.jpg?v=5",
-      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8n3j1k80",
-      "title": "テレビ朝日 - オーイシマサヨシ×鈴木愛理の【でしょでしょ!!】 - ハロプロファン西山宏太朗が大興奮！オーイシマサヨシ×鈴木愛理のでしょラジ!!",
-      "link": "https://tver.jp/episodes/ep8n3j1k80",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8n3j1k80.jpg?v=5",
-      "fetchedAt": "2026-12-26T07:03:27.600876+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep71hqxubt",
-      "title": "MBS - 「進撃の巨人」 The Final Season - 第62話「希望の扉」",
-      "link": "https://tver.jp/episodes/ep71hqxubt",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep71hqxubt.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep7y4w2za6",
-      "title": "MBS - 「進撃の巨人」 The Final Season - 第64話「宣戦布告」",
-      "link": "https://tver.jp/episodes/ep7y4w2za6",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7y4w2za6.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcv1ylw1e",
-      "title": "MBS - 「進撃の巨人」 The Final Season - 第63話「手から手へ」",
-      "link": "https://tver.jp/episodes/epcv1ylw1e",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcv1ylw1e.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjj65ss66",
-      "title": "MBS - 「進撃の巨人」 The Final Season - 第60話「海の向こう側」",
-      "link": "https://tver.jp/episodes/epjj65ss66",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjj65ss66.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epno70db5s",
-      "title": "MBS - 「進撃の巨人」 The Final Season - 第65話「戦鎚の巨人」",
-      "link": "https://tver.jp/episodes/epno70db5s",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epno70db5s.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epoir0eguo",
-      "title": "MBS - 「進撃の巨人」 The Final Season - 第61話「闇夜の列車」",
-      "link": "https://tver.jp/episodes/epoir0eguo",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoir0eguo.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprunvgxlq",
-      "title": "MBS - 「進撃の巨人」 The Final Season - 第66話「強襲」",
-      "link": "https://tver.jp/episodes/eprunvgxlq",
-      "pubDate": "2026-12-26T06:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprunvgxlq.jpg?v=5",
-      "fetchedAt": "2026-12-26T08:03:37.690141+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
