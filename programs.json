@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-01 10:33 JST",
-  "count": 2328,
+  "updatedAt": "2027-01-01 11:03 JST",
+  "count": 2329,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epsoxyumhh",
+      "title": "BSよしもと - BSよしもとpresents 吉本新喜劇 - 「アキ助のクリスマスになりすます？」#39",
+      "link": "https://tver.jp/episodes/epsoxyumhh",
+      "pubDate": "2027-01-01T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsoxyumhh.jpg?v=5",
+      "fetchedAt": "2027-01-01T11:03:40.653963+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epuswlw02l",
+      "title": "TOKYO MX - アンコール！都響 - ＃特番『新春クラシック 都響MorningConcert ～ 一年の幕開けを都響とともに ～』マーラー：交響曲第８番 変ホ長調《千人の交響曲》",
+      "link": "https://tver.jp/episodes/epuswlw02l",
+      "pubDate": "2027-01-01T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epuswlw02l.jpg?v=5",
+      "fetchedAt": "2027-01-01T11:03:40.653963+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epf8amku6t",
       "title": "テレ玉 - 富士山頂 - 富士山頂",
@@ -25597,17 +25619,6 @@
       "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epl67p4trq",
-      "title": "BSフジ - 【韓国ドラマ】天国の階段 - 第8話",
-      "link": "https://tver.jp/episodes/epl67p4trq",
-      "pubDate": "2026-12-25T11:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl67p4trq.jpg?v=5",
-      "fetchedAt": "2026-12-25T11:33:25.748184+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
