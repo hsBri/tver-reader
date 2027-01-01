@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-02 03:03 JST",
-  "count": 1998,
+  "updatedAt": "2027-01-02 03:33 JST",
+  "count": 1996,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epqnw4bmy7",
+      "title": "日テレ - 時計館の殺人 - 第2話",
+      "link": "https://tver.jp/episodes/epqnw4bmy7",
+      "pubDate": "2027-01-02T02:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqnw4bmy7.jpg?v=5",
+      "fetchedAt": "2027-01-02T03:33:20.597516+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep518izzmr",
       "title": "読売テレビ - 漫才Lovers - 漫才ラバーズ☆人気芸人のバイト時代㊙エピソード！ブラマヨ驚愕令和バイト",
@@ -21942,39 +21953,6 @@
       "link": "https://tver.jp/episodes/epyojgtl4d",
       "pubDate": "2026-12-26T03:40:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyojgtl4d.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5i1pkgqb",
-      "title": "BSよしもと - Y-Tube大賞 - OmOセレクション Y-tube大賞 Friday#35",
-      "link": "https://tver.jp/episodes/ep5i1pkgqb",
-      "pubDate": "2026-12-26T03:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5i1pkgqb.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epy6o6jhh6",
-      "title": "フジテレビ - 寺門ジモンの取材拒否の店 - ▼銀座寿司の最高峰 ▼リベンジ焼肉",
-      "link": "https://tver.jp/episodes/epy6o6jhh6",
-      "pubDate": "2026-12-26T03:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy6o6jhh6.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epbkee54w8",
-      "title": "テレビ大阪 - それでも俺は、妻としたい - 第2話「新たなる戦法」",
-      "link": "https://tver.jp/episodes/epbkee54w8",
-      "pubDate": "2026-12-26T03:10:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbkee54w8.jpg?v=5",
       "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
       "categories": [
         "drama"
