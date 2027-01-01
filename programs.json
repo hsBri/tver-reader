@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2027-01-02 01:33 JST",
-  "count": 2005,
+  "updatedAt": "2027-01-02 02:03 JST",
+  "count": 2002,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep5vmg6yza",
+      "title": "BSよしもと - 第一芸人文芸部～俺の推し本～ - ガクテンソク奥田が絶賛！眠れないほど面白い歴史本#94",
+      "link": "https://tver.jp/episodes/ep5vmg6yza",
+      "pubDate": "2027-01-02T01:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5vmg6yza.jpg?v=5",
+      "fetchedAt": "2027-01-02T02:03:22.166275+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgz3amy5v",
+      "title": "テレ東 - 小峠地蔵とお狐風磨 - 【未公開付き】アラフィフ芸人の心の叫びが大爆発【新春SP】",
+      "link": "https://tver.jp/episodes/epgz3amy5v",
+      "pubDate": "2027-01-02T01:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgz3amy5v.jpg?v=5",
+      "fetchedAt": "2027-01-02T02:03:22.166275+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf905inna",
+      "title": "テレビ朝日 - 奇祭有吉 - 血まみれ毒いなり神楽ほか",
+      "link": "https://tver.jp/episodes/epf905inna",
+      "pubDate": "2027-01-02T01:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf905inna.jpg?v=5",
+      "fetchedAt": "2027-01-02T02:03:22.166275+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxrvfit4n",
+      "title": "日テレ - 高校サッカー選手権大会 - 2回戦ハイライト",
+      "link": "https://tver.jp/episodes/epxrvfit4n",
+      "pubDate": "2027-01-02T01:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxrvfit4n.jpg?v=5",
+      "fetchedAt": "2027-01-02T02:03:22.166275+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep9w9joi4k",
       "title": "MBS - aiko＆モモコ - aiko＆モモコ　関西人やったら2027年こそ絶対に半分損したくない！ツアー",
@@ -21976,83 +22020,6 @@
       "pubDate": "2026-12-26T02:04:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwdqw8d7a.jpg?v=5",
       "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep52s4806h",
-      "title": "テレビ朝日 - とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト - 全てのアイドルファンへ贈る、とびっきりの『ギフト』を地上波でもダイジェストでお届けいたします！",
-      "link": "https://tver.jp/episodes/ep52s4806h",
-      "pubDate": "2026-12-26T02:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep52s4806h.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep6ucotzqp",
-      "title": "BSフジ - For JAPAN〜日本を経営せよ〜 - 医療は平等であるべきか？",
-      "link": "https://tver.jp/episodes/ep6ucotzqp",
-      "pubDate": "2026-12-26T02:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6ucotzqp.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0j61c00p",
-      "title": "テレ東 - 40までにしたい10のこと - 「40までにしたい10のこと」映画化記念！新作ドラマ＆見どころ大公開SP",
-      "link": "https://tver.jp/episodes/ep0j61c00p",
-      "pubDate": "2026-12-26T01:53:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0j61c00p.jpg?v=5",
-      "fetchedAt": "2026-12-26T04:33:25.981816+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfe4i9rwz",
-      "title": "フジテレビ - ルパンの娘（シーズン1） - 第3話 泥棒の嫁VS鑑識の姑バトル！！秘宝を巡る争奪戦！！",
-      "link": "https://tver.jp/episodes/epfe4i9rwz",
-      "pubDate": "2026-12-26T01:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfe4i9rwz.jpg?v=5",
-      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep677jla13",
-      "title": "カンテレ - 千原ジュニアの座王 - 精鋭16名集結！年末1時間SP【M-1ファイナリスト】しんみ永田が初参戦【M-1敗者復活組】ダブルヒガシ大東&大王&キュウぴろ【THE SECOND王者】トット桑原",
-      "link": "https://tver.jp/episodes/ep677jla13",
-      "pubDate": "2026-12-26T01:45:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep677jla13.jpg?v=5",
-      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eph16nvt1s",
-      "title": "テレビ大阪 - よゐこ有野 この街、攻略しとく？ - 十三をぶーらぶら！～ファミマの新作スイーツ＆話題の屋台グルメを攻略の巻～",
-      "link": "https://tver.jp/episodes/eph16nvt1s",
-      "pubDate": "2026-12-26T01:40:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph16nvt1s.jpg?v=5",
-      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0wgqzpek",
-      "title": "テレビ朝日 - 61人大集合！熱狂ジュニア - 東西ジュニア61人が集結！真剣勝負から豪華パフォーマンスまで見どころ満載の1時間！",
-      "link": "https://tver.jp/episodes/ep0wgqzpek",
-      "pubDate": "2026-12-26T01:37:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0wgqzpek.jpg?v=5",
-      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
       "categories": [
         "variety"
       ]
