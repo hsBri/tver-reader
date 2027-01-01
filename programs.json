@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2027-01-01 20:33 JST",
-  "count": 2134,
+  "updatedAt": "2027-01-01 21:03 JST",
+  "count": 2131,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epavezbsci",
+      "title": "テレビ大阪 - 初耳怪談 - 知られざる「死後の世界」",
+      "link": "https://tver.jp/episodes/epavezbsci",
+      "pubDate": "2027-01-01T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epavezbsci.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:03:21.392104+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdfb3cnsw",
+      "title": "BSよしもと - 第一芸人文芸部～俺の推し本～ - ドンデコルテ渡辺銀次が絶賛する\"19世紀の動物図鑑\"#81",
+      "link": "https://tver.jp/episodes/epdfb3cnsw",
+      "pubDate": "2027-01-01T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdfb3cnsw.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:03:21.392104+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdxphhk4m",
+      "title": "テレ東 - seju放課後じゃーなる - 【2027年開運占い】星座×血液型で2027年の開運ランキングを発表！金運・恋愛運などなど…sejuで2027年最も運勢が良いのは誰だ！？",
+      "link": "https://tver.jp/episodes/epdxphhk4m",
+      "pubDate": "2027-01-01T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdxphhk4m.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:03:21.392104+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsn6n8ma8",
+      "title": "とちぎテレビ - 日本理化インダストリーズ presents MONTHLY TOCHIGI CITY - 栃木シティ吉田選手と小西選手が登場！",
+      "link": "https://tver.jp/episodes/epsn6n8ma8",
+      "pubDate": "2027-01-01T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsn6n8ma8.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:03:21.392104+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprgt17egj",
+      "title": "BSフジ - 中村勘九郎 中村七之助 中村鶴松 華の新春KABUKI 2027 - ～歌舞伎四百年の七大発明！栄華と波乱の花道スペシャル～",
+      "link": "https://tver.jp/episodes/eprgt17egj",
+      "pubDate": "2027-01-01T19:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprgt17egj.jpg?v=5",
+      "fetchedAt": "2027-01-01T21:03:21.392104+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epargpdot1",
       "title": "TBS - ニューイヤー駅伝2027 - ニューイヤー駅伝 ハイライト",
@@ -23386,94 +23441,6 @@
       "fetchedAt": "2026-12-25T22:03:26.472175+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2vzib2hs",
-      "title": "三重テレビ - ボイメン☆パーク - ＃229「ふるさと納税ツアーin三重県鈴鹿市」",
-      "link": "https://tver.jp/episodes/ep2vzib2hs",
-      "pubDate": "2026-12-25T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2vzib2hs.jpg?v=5",
-      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep7y5yoc4k",
-      "title": "日テレ - ぐるぐるナインティナイン - 【前編】ゴチ最終戦クビは最大3人!!倉科・白石・増田がクビ!?コスプレ紅白歌合戦",
-      "link": "https://tver.jp/episodes/ep7y5yoc4k",
-      "pubDate": "2026-12-25T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7y5yoc4k.jpg?v=5",
-      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8dsn00fd",
-      "title": "テレビ朝日 - 相葉ヒロミのお困りですカー？ - 【相葉誕生日SP】15年立入禁止の水上庭園を大復活",
-      "link": "https://tver.jp/episodes/ep8dsn00fd",
-      "pubDate": "2026-12-25T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8dsn00fd.jpg?v=5",
-      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ephmvsccz7",
-      "title": "テレビ朝日 - マツコ＆有吉 かりそめ天国 - マツコが愛してやまない車 施設の美味い食堂",
-      "link": "https://tver.jp/episodes/ephmvsccz7",
-      "pubDate": "2026-12-25T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephmvsccz7.jpg?v=5",
-      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epj9qkz56a",
-      "title": "日テレ - ぐるぐるナインティナイン - 【後編】ゴチ最終戦クビは最大3人!!倉科・白石・増田がクビ!?コスプレ紅白歌合戦",
-      "link": "https://tver.jp/episodes/epj9qkz56a",
-      "pubDate": "2026-12-25T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj9qkz56a.jpg?v=5",
-      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epl691i8g0",
-      "title": "テレ玉 - オレアル　年末スペシャル2026 - オレアル　年末スペシャル2026",
-      "link": "https://tver.jp/episodes/epl691i8g0",
-      "pubDate": "2026-12-25T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl691i8g0.jpg?v=5",
-      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epcf1nn65i",
-      "title": "BS11 - 松本清張シリーズ - 指",
-      "link": "https://tver.jp/episodes/epcf1nn65i",
-      "pubDate": "2026-12-25T20:58:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcf1nn65i.jpg?v=5",
-      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epd0q3b7n4",
-      "title": "日テレ - 沸騰ワード10 - 伝説の家政婦志麻さん コストコの人気食材を大アレンジ！に、岡田准一＆清野菜名＆吉沢亮感動",
-      "link": "https://tver.jp/episodes/epd0q3b7n4",
-      "pubDate": "2026-12-25T20:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd0q3b7n4.jpg?v=5",
-      "fetchedAt": "2026-12-25T21:33:23.730192+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
