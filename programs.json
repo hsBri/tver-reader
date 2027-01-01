@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2027-01-01 21:33 JST",
-  "count": 2142,
+  "updatedAt": "2027-01-01 22:03 JST",
+  "count": 2140,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eptzlihwu5",
+      "title": "テレ東 - 出没！アド街ック天国 - 【東海道新幹線】謹賀新年“夢の超特急＆沿線の街”徹底紹介！",
+      "link": "https://tver.jp/episodes/eptzlihwu5",
+      "pubDate": "2027-01-01T21:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptzlihwu5.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:03:20.672573+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4cs8qc2r",
+      "title": "フジテレビ - クイズ＄ミリオネア - 新庄剛志23年ぶり襲来！杉咲花が魅せる！？",
+      "link": "https://tver.jp/episodes/ep4cs8qc2r",
+      "pubDate": "2027-01-01T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4cs8qc2r.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:03:20.672573+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4mkgf1u8",
+      "title": "フジテレビ - クイズ＄ミリオネア - 天才・成田参戦！いとうあさこクイズの実力は？",
+      "link": "https://tver.jp/episodes/ep4mkgf1u8",
+      "pubDate": "2027-01-01T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4mkgf1u8.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:03:20.672573+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgcg54m7s",
+      "title": "フジテレビ - クイズ＄ミリオネア - M!LK塩﨑太智大興奮！松岡茉優クイズに挑戦",
+      "link": "https://tver.jp/episodes/epgcg54m7s",
+      "pubDate": "2027-01-01T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgcg54m7s.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:03:20.672573+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl0h1wax2",
+      "title": "フジテレビ - クイズ＄ミリオネア - 指原莉乃≠MEと挑む！オリラジ中田がリベンジ",
+      "link": "https://tver.jp/episodes/epl0h1wax2",
+      "pubDate": "2027-01-01T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl0h1wax2.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:03:20.672573+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5s3mik2u",
+      "title": "読売テレビ - 目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい - Chapter13 決着",
+      "link": "https://tver.jp/episodes/ep5s3mik2u",
+      "pubDate": "2027-01-01T21:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5s3mik2u.jpg?v=5",
+      "fetchedAt": "2027-01-01T22:03:20.672573+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epex7o5dns",
       "title": "TBS - バナナサンド - 元日SP★豪華俳優が対抗戦",
@@ -23474,94 +23540,6 @@
       "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep0q4odw9d",
-      "title": "TOKYO MX - VIVA! TOKYO MINA - お酒に合う絶品「TOKYO土産」を振り返る！ミーナ&垣花（後編）",
-      "link": "https://tver.jp/episodes/ep0q4odw9d",
-      "pubDate": "2026-12-25T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0q4odw9d.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epczbw3tpk",
-      "title": "BS12 トゥエルビ - ザ・カセットテープ・ミュージック - 第10回カセットテープ大賞",
-      "link": "https://tver.jp/episodes/epczbw3tpk",
-      "pubDate": "2026-12-25T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epczbw3tpk.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfns6y5yk",
-      "title": "BS日テレ - ゴルフサバイバル - ２０２６年１２月の陣　第４週",
-      "link": "https://tver.jp/episodes/epfns6y5yk",
-      "pubDate": "2026-12-25T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfns6y5yk.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprb9811a4",
-      "title": "テレ東 - ガイアの夜明け - 【群馬“温泉”ウォーズ】町の魅力をどうつくる？",
-      "link": "https://tver.jp/episodes/eprb9811a4",
-      "pubDate": "2026-12-25T22:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprb9811a4.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eparwjy5ic",
-      "title": "BSフジ - 原田泰造の歴史伝 - 日本の政治を動かした稀代の女性～北条政子と日野富子～",
-      "link": "https://tver.jp/episodes/eparwjy5ic",
-      "pubDate": "2026-12-25T21:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eparwjy5ic.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprbgx1kis",
-      "title": "BS10 - BS10 パネルクイズ アタック25 - 年間チャンピオン大会",
-      "link": "https://tver.jp/episodes/eprbgx1kis",
-      "pubDate": "2026-12-25T21:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprbgx1kis.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprimf802l",
-      "title": "テレ東 - 所さんの学校では教えてくれないそこんトコロ！ - 開かずの金庫からお宝ドバドバ史上最高額！クリスマス3HSP",
-      "link": "https://tver.jp/episodes/eprimf802l",
-      "pubDate": "2026-12-25T21:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprimf802l.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgaf0d6k6",
-      "title": "TOKYO MX - 蒼き伝承 ウェルシュ&シェダー - アニメ『蒼き伝承 - Welsh & Shedar』放送完結記念特番 カゲトーク",
-      "link": "https://tver.jp/episodes/epgaf0d6k6",
-      "pubDate": "2026-12-25T21:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgaf0d6k6.jpg?v=5",
-      "fetchedAt": "2026-12-26T00:03:27.973456+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
