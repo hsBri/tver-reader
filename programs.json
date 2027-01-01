@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2027-01-02 01:03 JST",
+  "updatedAt": "2027-01-02 01:33 JST",
   "count": 2005,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep9w9joi4k",
+      "title": "MBS - aiko＆モモコ - aiko＆モモコ　関西人やったら2027年こそ絶対に半分損したくない！ツアー",
+      "link": "https://tver.jp/episodes/ep9w9joi4k",
+      "pubDate": "2027-01-02T01:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9w9joi4k.jpg?v=5",
+      "fetchedAt": "2027-01-02T01:33:21.691016+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdhcqvcy6",
+      "title": "TBS - GRAND3〜芸人最強オリジナルトリオ決定戦〜 - 芸人最強オリジナルトリオ決定戦",
+      "link": "https://tver.jp/episodes/epdhcqvcy6",
+      "pubDate": "2027-01-02T01:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdhcqvcy6.jpg?v=5",
+      "fetchedAt": "2027-01-02T01:33:21.691016+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epws32qnjh",
+      "title": "BSフジ - Ms.OOJA - 15周年のAnthem＜賛歌＞～新しい景色に響く歌声～",
+      "link": "https://tver.jp/episodes/epws32qnjh",
+      "pubDate": "2027-01-02T00:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epws32qnjh.jpg?v=5",
+      "fetchedAt": "2027-01-02T01:33:21.691016+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkivq3sr1",
+      "title": "サンテレビ - 天才ピアニスト・フースーヤ・ジョックロックのワチャラチャ忍忍 - 2027年もノリノリ！新春リズム忍忍SP",
+      "link": "https://tver.jp/episodes/epkivq3sr1",
+      "pubDate": "2027-01-02T00:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkivq3sr1.jpg?v=5",
+      "fetchedAt": "2027-01-02T01:33:21.691016+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplydry05y",
+      "title": "中京テレビ - TEAM vs TIME - １００人で１時間 ｖｓ １人で１００時間、勝つのはどっち？",
+      "link": "https://tver.jp/episodes/eplydry05y",
+      "pubDate": "2027-01-02T00:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplydry05y.jpg?v=5",
+      "fetchedAt": "2027-01-02T01:33:21.691016+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epdy6hn0fx",
       "title": "ＢＳテレ東 - 和田明日香とゆる宅飲み - 和田明日香とゆる宅飲み　新年会スペシャル【前編】",
@@ -21997,61 +22052,6 @@
       "link": "https://tver.jp/episodes/ep0wgqzpek",
       "pubDate": "2026-12-26T01:37:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0wgqzpek.jpg?v=5",
-      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epv3z2rt29",
-      "title": "TBS - アリタチャンピオン² - くりぃむ有田主催のネタ番組▼番組初の女性芸人バトル",
-      "link": "https://tver.jp/episodes/epv3z2rt29",
-      "pubDate": "2026-12-26T01:28:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv3z2rt29.jpg?v=5",
-      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epjb4pan4l",
-      "title": "BSよしもと - Y-Tube大賞 - Y-Tube大賞#1080",
-      "link": "https://tver.jp/episodes/epjb4pan4l",
-      "pubDate": "2026-12-26T01:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjb4pan4l.jpg?v=5",
-      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep4hgv1w0z",
-      "title": "読売テレビ - 音道楽√ - 松村北斗なにわ男子FANTASTICS！名シーン一挙大公開",
-      "link": "https://tver.jp/episodes/ep4hgv1w0z",
-      "pubDate": "2026-12-26T01:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4hgv1w0z.jpg?v=5",
-      "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epy6xaglut",
-      "title": "テレビ熊本 - ＮＥＳ－ＦＥＳ． - 八代復興祈願公開収録「さるこうよ」を熱唱！マンウィズ・GPP も",
-      "link": "https://tver.jp/episodes/epy6xaglut",
-      "pubDate": "2026-12-26T01:14:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy6xaglut.jpg?v=5",
-      "fetchedAt": "2026-12-26T01:33:23.828116+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep14nkodam",
-      "title": "日テレ - 恋の怪答学級 - 恋愛リアリティーショー×学園ホラー 閉じ込められた女子を男子が救出",
-      "link": "https://tver.jp/episodes/ep14nkodam",
-      "pubDate": "2026-12-26T01:09:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep14nkodam.jpg?v=5",
       "fetchedAt": "2026-12-26T02:03:25.985811+09:00",
       "categories": [
         "variety"
