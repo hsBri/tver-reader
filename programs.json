@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-02 08:33 JST",
-  "count": 1979,
+  "updatedAt": "2027-01-02 09:03 JST",
+  "count": 1977,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep8t4uztv8",
+      "title": "TOKYO MX - 霜降り明星せいやのスーパーキングTV - 番組初の30分拡大SP！お正月を探そう！せいや究極の新春芸披露！？",
+      "link": "https://tver.jp/episodes/ep8t4uztv8",
+      "pubDate": "2027-01-02T08:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8t4uztv8.jpg?v=5",
+      "fetchedAt": "2027-01-02T09:03:20.316871+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep64i8jvda",
+      "title": "BSフジ - ガチャムク - 第435回 2027年あけましておめでとう！",
+      "link": "https://tver.jp/episodes/ep64i8jvda",
+      "pubDate": "2027-01-02T08:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep64i8jvda.jpg?v=5",
+      "fetchedAt": "2027-01-02T09:03:20.316871+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epebedjzzk",
       "title": "フジテレビ - はやく起きた朝は・・・ - はやく起きた朝は…2027新春スペシャル",
@@ -21725,50 +21747,6 @@
       "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3rxhew4a",
-      "title": "三重テレビ - 新・ええじゃないか - ＃193　お宝再発見の旅",
-      "link": "https://tver.jp/episodes/ep3rxhew4a",
-      "pubDate": "2026-12-26T09:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3rxhew4a.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5k6j81tw",
-      "title": "BS11 - 報道ライブ インサイドOUT - いまそこにある危機４　日本のミライ変えるかフィジカルAIの可能性",
-      "link": "https://tver.jp/episodes/ep5k6j81tw",
-      "pubDate": "2026-12-26T09:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5k6j81tw.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epq6uz8urn",
-      "title": "TSCテレビせとうち - しまじろうのわお！ - ふしぎどうの　おおそうじ",
-      "link": "https://tver.jp/episodes/epq6uz8urn",
-      "pubDate": "2026-12-26T09:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq6uz8urn.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep332gsygg",
-      "title": "STV札幌テレビ放送 - ＳＴＶどさんこドキュメント - ＳＴＶどさんこドキュメント「消えるメス～“外科医がいない”危機」",
-      "link": "https://tver.jp/episodes/ep332gsygg",
-      "pubDate": "2026-12-26T08:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep332gsygg.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
