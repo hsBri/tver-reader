@@ -1,7 +1,117 @@
 {
-  "updatedAt": "2027-01-02 17:33 JST",
-  "count": 1962,
+  "updatedAt": "2027-01-02 18:03 JST",
+  "count": 1964,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epa1f2yf1x",
+      "title": "日テレ - 第103回箱根駅伝 - 【2027年 往路まとめ】早稲田大19年ぶり14回目の往路優勝！",
+      "link": "https://tver.jp/episodes/epa1f2yf1x",
+      "pubDate": "2027-01-02T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa1f2yf1x.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq7lq79f8",
+      "title": "日テレ - 第103回箱根駅伝 - 【2027年 5区まとめ】大逆転！早稲田大 19年ぶり往路優勝",
+      "link": "https://tver.jp/episodes/epq7lq79f8",
+      "pubDate": "2027-01-02T17:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq7lq79f8.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfdczfzyi",
+      "title": "テレ玉 - しまねこ日和～瀬戸内・青島のねこたち～ - しまねこ日和～瀬戸内・青島のねこたち～",
+      "link": "https://tver.jp/episodes/epfdczfzyi",
+      "pubDate": "2027-01-02T17:15:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfdczfzyi.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep47so1kjf",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 3回戦 AIE国際(兵庫) VS 金光大阪(大阪)",
+      "link": "https://tver.jp/episodes/ep47so1kjf",
+      "pubDate": "2027-01-02T17:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep47so1kjf.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epae6m2l3a",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 3回戦 米子北(鳥取) VS 鹿島学園(茨城)",
+      "link": "https://tver.jp/episodes/epae6m2l3a",
+      "pubDate": "2027-01-02T17:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epae6m2l3a.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep79pyhzym",
+      "title": "読売テレビ - 結界師 - 第51話 良守と火黒",
+      "link": "https://tver.jp/episodes/ep79pyhzym",
+      "pubDate": "2027-01-02T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep79pyhzym.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyezvrrlk",
+      "title": "読売テレビ - 名探偵コナン - 迷宮への入口　巨大神像の怒り",
+      "link": "https://tver.jp/episodes/epyezvrrlk",
+      "pubDate": "2027-01-02T17:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyezvrrlk.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep6q8zg6mt",
+      "title": "日テレ - 第103回箱根駅伝 - 【13時30分頃(5区)】往路2位 中央大フィニッシュ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/ep6q8zg6mt",
+      "pubDate": "2027-01-02T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6q8zg6mt.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppa638ycq",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 3回戦 長崎総大附(長崎) VS 流通経済大柏(千葉)",
+      "link": "https://tver.jp/episodes/eppa638ycq",
+      "pubDate": "2027-01-02T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppa638ycq.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvffm5rvh",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 3回戦 神村学園(鹿児島) VS 明桜(秋田)",
+      "link": "https://tver.jp/episodes/epvffm5rvh",
+      "pubDate": "2027-01-02T17:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvffm5rvh.jpg?v=5",
+      "fetchedAt": "2027-01-02T18:03:19.851740+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epgdb3241c",
       "title": "MBS - アナタもこっち側!? 2027年の価値観トーク - 正月帰省！結婚！コスパ！本音炸裂",
@@ -21494,94 +21604,6 @@
       "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epoarveuuc",
-      "title": "MBS - そんなに言うなら抱いてやる - 【予告】沢村玲＆鬼倉龍大　同一人物と知らずに恋に落ちる！すれ違いラブコメディ　OP主題歌60秒ver",
-      "link": "https://tver.jp/episodes/epoarveuuc",
-      "pubDate": "2026-12-26T18:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoarveuuc.jpg?v=5",
-      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8uvc0680",
-      "title": "TOKYO MX - 70号室の住人 - #87 今夜はPerfumeを語りたい！ 3人が選んだFavorites！ ゲスト：栗原類、ありぼぼ(ヤバイTシャツ屋さん)",
-      "link": "https://tver.jp/episodes/ep8uvc0680",
-      "pubDate": "2026-12-26T18:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8uvc0680.jpg?v=5",
-      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplkwxmia1",
-      "title": "テレビ朝日 - 熱冬！高校バスケ デイリーハイライト～SoftBank ウインターカップ2026～ - 大会第3日",
-      "link": "https://tver.jp/episodes/eplkwxmia1",
-      "pubDate": "2026-12-26T18:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplkwxmia1.jpg?v=5",
-      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eprkkf3k0v",
-      "title": "テレビ大阪 - THEフィッシング - 北海道の大物に挑む！津軽海峡サーフゲーム",
-      "link": "https://tver.jp/episodes/eprkkf3k0v",
-      "pubDate": "2026-12-26T18:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprkkf3k0v.jpg?v=5",
-      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epye77era0",
-      "title": "テレビ朝日 - ワールドプロレスリング - 新日本プロレスタッグのリーグ戦 優勝者決定！",
-      "link": "https://tver.jp/episodes/epye77era0",
-      "pubDate": "2026-12-26T18:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epye77era0.jpg?v=5",
-      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8lqthzlf",
-      "title": "テレビ大阪 - ドキュメンタリー７ - ピアノ奏でる移動スーパー　～夫婦で届ける小さな幸せ～",
-      "link": "https://tver.jp/episodes/ep8lqthzlf",
-      "pubDate": "2026-12-26T18:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8lqthzlf.jpg?v=5",
-      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwrduyn7r",
-      "title": "読売テレビ - テッパン朝ライブ じゅーっと！ - T.N.T手越＆kyohey　かつみ♥と学ぶ！ハンドメイドの世界【後編】",
-      "link": "https://tver.jp/episodes/epwrduyn7r",
-      "pubDate": "2026-12-26T18:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwrduyn7r.jpg?v=5",
-      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epqnrqcc5x",
-      "title": "読売テレビ - 朱色の仮面 - 第12話「秤聯隊」",
-      "link": "https://tver.jp/episodes/epqnrqcc5x",
-      "pubDate": "2026-12-26T18:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqnrqcc5x.jpg?v=5",
-      "fetchedAt": "2026-12-26T18:33:23.731553+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
