@@ -1,7 +1,183 @@
 {
-  "updatedAt": "2027-01-02 14:03 JST",
-  "count": 1980,
+  "updatedAt": "2027-01-02 14:33 JST",
+  "count": 1994,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep6xmivg29",
+      "title": "日テレ - 第103回箱根駅伝 - 【13時3分頃(5区)】國學院大 青山学院を抜いて3位へ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/ep6xmivg29",
+      "pubDate": "2027-01-02T14:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep6xmivg29.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl7g8dx9g",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時54分頃(5区)】國學院大5位浮上【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epl7g8dx9g",
+      "pubDate": "2027-01-02T14:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl7g8dx9g.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep041r4qor",
+      "title": "フジテレビ - 北の国から'87初恋 - 北の国から'87 初恋（副音声オーディオコメンタリー版）",
+      "link": "https://tver.jp/episodes/ep041r4qor",
+      "pubDate": "2027-01-02T14:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep041r4qor.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7o8vr7bo",
+      "title": "フジテレビ - 北の国から'87初恋 - 北の国から'87 初恋（地上波版）",
+      "link": "https://tver.jp/episodes/ep7o8vr7bo",
+      "pubDate": "2027-01-02T14:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7o8vr7bo.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcxbjui52",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時28分頃(5区)】早稲田大 3位へ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epcxbjui52",
+      "pubDate": "2027-01-02T14:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcxbjui52.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eponk6ll76",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時43分頃(5区)】大平台定点 2位早稲田大から5位まで【切り抜き動画】",
+      "link": "https://tver.jp/episodes/eponk6ll76",
+      "pubDate": "2027-01-02T14:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eponk6ll76.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvc4o8r9g",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時49分頃(5区)】宮ノ下 2位 早稲田大・工藤【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epvc4o8r9g",
+      "pubDate": "2027-01-02T14:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvc4o8r9g.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzvbhkez3",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時40分頃(5区)】早稲田大・工藤 2位へ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epzvbhkez3",
+      "pubDate": "2027-01-02T14:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzvbhkez3.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfykoca59",
+      "title": "MBS - KOBELCOスポーツスペシャル 花園魂！第106回全国高校ラグビー大会ハイライト - 1/1放送分",
+      "link": "https://tver.jp/episodes/epfykoca59",
+      "pubDate": "2027-01-02T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfykoca59.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ept3zbpw5q",
+      "title": "日テレ - 第103回箱根駅伝 - 【2027年 4区まとめ】中央大が3年連続トップで襷リレー",
+      "link": "https://tver.jp/episodes/ept3zbpw5q",
+      "pubDate": "2027-01-02T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ept3zbpw5q.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkxdd0sur",
+      "title": "TOKYO MX - バジリスク～甲賀忍法帖～ - 第１３殺 胡蝶乱舞",
+      "link": "https://tver.jp/episodes/epkxdd0sur",
+      "pubDate": "2027-01-02T14:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkxdd0sur.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep955ug9a2",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時18分頃(4区)】小田原中継所襷リレー 2〜4位【切り抜き動画】",
+      "link": "https://tver.jp/episodes/ep955ug9a2",
+      "pubDate": "2027-01-02T13:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep955ug9a2.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfegol5tb",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時16分頃(4区)】青山学院2位へ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epfegol5tb",
+      "pubDate": "2027-01-02T13:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfegol5tb.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epi2hk5dx7",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時32分頃(4区)】小田原中継所 関東学連 襷つながらず【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epi2hk5dx7",
+      "pubDate": "2027-01-02T13:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi2hk5dx7.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjlbz72di",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時17分頃(4区)】襷リレー 1位中央大【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epjlbz72di",
+      "pubDate": "2027-01-02T13:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjlbz72di.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwcjp90su",
+      "title": "TOKYO MX - 魔法のプリンセス ミンキーモモ - 第14話　ゴールはいただき激走レーサー",
+      "link": "https://tver.jp/episodes/epwcjp90su",
+      "pubDate": "2027-01-02T13:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwcjp90su.jpg?v=5",
+      "fetchedAt": "2027-01-02T14:33:39.788885+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epam8wjwn5",
       "title": "日テレ - 第103回箱根駅伝 - 【定点カメラ】第103回箱根駅伝　４区・酒匂橋（15.4km）",
@@ -21756,28 +21932,6 @@
       "pubDate": "2026-12-26T14:55:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvltogjd6.jpg?v=5",
       "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epdgpzp5pr",
-      "title": "カンテレ - モモコのOH！ソレ！み～よ！ - 波岡一喜が語る！沢尻、キムタク、井筒監督",
-      "link": "https://tver.jp/episodes/epdgpzp5pr",
-      "pubDate": "2026-12-26T14:28:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdgpzp5pr.jpg?v=5",
-      "fetchedAt": "2026-12-26T15:33:24.932671+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3mne14pn",
-      "title": "テレ東 - テレ東系 旅の日～ローカル路線バス乗り継ぎの旅９時間SP～ - 【第一夜】ローカル路線バス乗り継ぎの旅！総勢15名で挑む550キロSP",
-      "link": "https://tver.jp/episodes/ep3mne14pn",
-      "pubDate": "2026-12-26T14:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3mne14pn.jpg?v=5",
-      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
       "categories": [
         "variety"
       ]
