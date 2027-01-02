@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-02 20:33 JST",
+  "updatedAt": "2027-01-02 21:03 JST",
   "count": 1964,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eprxznpwra",
+      "title": "J:COM BS - 日本遺産 - 和装文化の足元を支え続ける足袋蔵のまち行田",
+      "link": "https://tver.jp/episodes/eprxznpwra",
+      "pubDate": "2027-01-02T20:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprxznpwra.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:03:21.441676+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8spm02ry",
+      "title": "BS11 - 偉人・素顔の履歴書 - 第29回「織田家に生涯尽くした鬼家老・柴田勝家」",
+      "link": "https://tver.jp/episodes/ep8spm02ry",
+      "pubDate": "2027-01-02T20:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8spm02ry.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:03:21.441676+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep4elu8ip4",
       "title": "テレ玉 - 鉄腕アトム - 悪魔の蜂の巻",
@@ -21579,28 +21601,6 @@
       "link": "https://tver.jp/episodes/epzro3lnqm",
       "pubDate": "2026-12-26T21:30:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzro3lnqm.jpg?v=5",
-      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8wm7ihhg",
-      "title": "BS10 - ユニコーンロード2026～国内予選編～ - ユニコーンロード2026・後編～世界大会編～",
-      "link": "https://tver.jp/episodes/ep8wm7ihhg",
-      "pubDate": "2026-12-26T21:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8wm7ihhg.jpg?v=5",
-      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epdja9rofz",
-      "title": "BS日テレ - 磯田道史の歴史をゆく - 天下人の名城 特別公開2時間SP",
-      "link": "https://tver.jp/episodes/epdja9rofz",
-      "pubDate": "2026-12-26T20:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdja9rofz.jpg?v=5",
       "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
       "categories": [
         "variety"
