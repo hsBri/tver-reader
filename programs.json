@@ -1,7 +1,282 @@
 {
-  "updatedAt": "2027-01-02 12:03 JST",
-  "count": 1923,
+  "updatedAt": "2027-01-02 12:33 JST",
+  "count": 1948,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epoxf471hf",
+      "title": "TBS - それSnow Manにやらせて下さい - 【2日午後5時〜フレンドパーク新春SP！Snow Man vs 柳楽優弥率いる豪華俳優vsMC芸人…優勝するのは！？】▼「BTS VとJung Kookが参戦！完コピダンスバトルin韓国」特別再編集版",
+      "link": "https://tver.jp/episodes/epoxf471hf",
+      "pubDate": "2027-01-02T12:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epoxf471hf.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzpqb6nto",
+      "title": "日テレ - 第103回箱根駅伝 - 【定点カメラ】第103回箱根駅伝　３区・茅ヶ崎（14.4km）",
+      "link": "https://tver.jp/episodes/epzpqb6nto",
+      "pubDate": "2027-01-02T12:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzpqb6nto.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epha6hm5wp",
+      "title": "読売テレビ - FOGDOG - 最終回「No Rain,No Rainbow」",
+      "link": "https://tver.jp/episodes/epha6hm5wp",
+      "pubDate": "2027-01-02T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epha6hm5wp.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epm7zz3w40",
+      "title": "読売テレビ - 秘密諜報員 エリカ - Mission 11",
+      "link": "https://tver.jp/episodes/epm7zz3w40",
+      "pubDate": "2027-01-02T12:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epm7zz3w40.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5zap68nv",
+      "title": "日テレ - ボク、運命の人です。 - #09",
+      "link": "https://tver.jp/episodes/ep5zap68nv",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5zap68nv.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa3m287uj",
+      "title": "日テレ - ボク、運命の人です。 - #10(最終話)",
+      "link": "https://tver.jp/episodes/epa3m287uj",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa3m287uj.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf6mnr5p4",
+      "title": "TBS - VIVANT - 第十九話 運命の奪還作戦開始襲いかかる悪の刃！！友の為に命を燃やせ",
+      "link": "https://tver.jp/episodes/epf6mnr5p4",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf6mnr5p4.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjoqwvoxk",
+      "title": "日テレ - 先に生まれただけの僕 - 第10話(最終話)",
+      "link": "https://tver.jp/episodes/epjoqwvoxk",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjoqwvoxk.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epobq6glyf",
+      "title": "TBS - VIVANT - 第八話 真実への序章…父と二人の息子の宿命",
+      "link": "https://tver.jp/episodes/epobq6glyf",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epobq6glyf.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxh3dlxph",
+      "title": "TBS - VIVANT - 第二十話 愛しき仲間との再会 決死の奪還決着へ！",
+      "link": "https://tver.jp/episodes/epxh3dlxph",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxh3dlxph.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzsbs6v5x",
+      "title": "TBS - VIVANT - 第十八話 前半戦・最終回！！失われた愛が蘇る!?最強の勇者たち集結",
+      "link": "https://tver.jp/episodes/epzsbs6v5x",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzsbs6v5x.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2edrgcy0",
+      "title": "テレビ朝日 - アイ＝ラブ！げーみんぐ ～〇〇さんがオンラインになりました～ - 「日本事故物件監視協会」でアイ＝ラブ！げーみんぐ!!",
+      "link": "https://tver.jp/episodes/ep2edrgcy0",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2edrgcy0.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5mbn7osq",
+      "title": "テレビ朝日 - アイ＝ラブ！げーみんぐ ～〇〇さんがオンラインになりました～ - 「QとQ2 物理エディション」で、アイ＝ラブ！げーみんぐ!!",
+      "link": "https://tver.jp/episodes/ep5mbn7osq",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5mbn7osq.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep756twrh5",
+      "title": "BS-TBS - 吉田類の酒場放浪記 - 元日SP　世界が注目！長崎市&五島列島の旅",
+      "link": "https://tver.jp/episodes/ep756twrh5",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep756twrh5.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epeffcmxgp",
+      "title": "BS-TBS - 新春！人生初の〇〇やってみた！ - 激走！富士山一周＆激闘！東京湾マグロ釣りに挑戦SP",
+      "link": "https://tver.jp/episodes/epeffcmxgp",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeffcmxgp.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa27shpye",
+      "title": "BS-TBS - ラーメンを食べる。 - １万杯食べた店主が作る「塩らあめん」×高岡早紀",
+      "link": "https://tver.jp/episodes/epa27shpye",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa27shpye.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epf1v3ahar",
+      "title": "BS-TBS - ラーメンを食べる。 - 手打ち麺の魔力！白河ラーメン×矢吹奈子",
+      "link": "https://tver.jp/episodes/epf1v3ahar",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf1v3ahar.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epqynxh8ii",
+      "title": "CBCテレビ - 伊勢の神宮　式年遷宮への祈り - 【伊勢神宮】式年遷宮へ始動！舞台裏に密着",
+      "link": "https://tver.jp/episodes/epqynxh8ii",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqynxh8ii.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep2o2ttw3g",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第23話 邪道",
+      "link": "https://tver.jp/episodes/ep2o2ttw3g",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2o2ttw3g.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa16i0b6x",
+      "title": "日テレ - HUNTER×HUNTER - 第60話　キマリ×ト×ハジマリ",
+      "link": "https://tver.jp/episodes/epa16i0b6x",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa16i0b6x.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epesglqsp1",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第24話 条件",
+      "link": "https://tver.jp/episodes/epesglqsp1",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epesglqsp1.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epfpkbtwdx",
+      "title": "日テレ - HUNTER×HUNTER - 第61話　カンユウ×ト×シンユウ",
+      "link": "https://tver.jp/episodes/epfpkbtwdx",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfpkbtwdx.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl9427w3k",
+      "title": "MBS - 「東京リベンジャーズ」 三天戦争編 - 第63話「The picaresque」「Let you down」「One foot in the grave」",
+      "link": "https://tver.jp/episodes/epl9427w3k",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl9427w3k.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq72kzzz5",
+      "title": "日テレ - 逆境無頼カイジ Ultimate Survivor - 第22話 執行",
+      "link": "https://tver.jp/episodes/epq72kzzz5",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq72kzzz5.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsjfe1k41",
+      "title": "日テレ - 美味しんぼ - 第37話 黄身と白身",
+      "link": "https://tver.jp/episodes/epsjfe1k41",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsjfe1k41.jpg?v=5",
+      "fetchedAt": "2027-01-02T12:33:29.433187+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep289y23fr",
       "title": "フジテレビ - 有吉くんの正直さんぽ - 有吉くんの正直さんぽ新春SP in富山＜氷見・高岡の絶品冬グルメを満喫！＞",
