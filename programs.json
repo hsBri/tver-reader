@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2027-01-02 15:03 JST",
-  "count": 1986,
+  "updatedAt": "2027-01-02 15:33 JST",
+  "count": 1990,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eppcrfa44m",
+      "title": "日テレ - 第103回箱根駅伝 - 【定点カメラ】第103回箱根駅伝　５区・芦之湯（16.0km）",
+      "link": "https://tver.jp/episodes/eppcrfa44m",
+      "pubDate": "2027-01-02T15:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppcrfa44m.jpg?v=5",
+      "fetchedAt": "2027-01-02T15:33:20.196572+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprez1jkg9",
+      "title": "日テレ - 第103回箱根駅伝 - 【13時31分頃(5区)】往路フィニッシュ 3位・國學院大 4位・順天堂大 5位・青山学院【切り抜き動画】",
+      "link": "https://tver.jp/episodes/eprez1jkg9",
+      "pubDate": "2027-01-02T15:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprez1jkg9.jpg?v=5",
+      "fetchedAt": "2027-01-02T15:33:20.196572+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epllknea18",
+      "title": "MBS - 痛快！明石家電視台 - 2027正月SP「女性芸人大集合！新春めでたい報告会スペシャル」",
+      "link": "https://tver.jp/episodes/epllknea18",
+      "pubDate": "2027-01-02T15:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epllknea18.jpg?v=5",
+      "fetchedAt": "2027-01-02T15:33:20.196572+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eps19lanqw",
+      "title": "民間放送43社 - 【ダイジェスト】高校サッカー選手権大会　全国大会 - 3回戦 帝京長岡(新潟) VS 佐賀東(佐賀)",
+      "link": "https://tver.jp/episodes/eps19lanqw",
+      "pubDate": "2027-01-02T14:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eps19lanqw.jpg?v=5",
+      "fetchedAt": "2027-01-02T15:33:20.196572+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0a1w4dcb",
+      "title": "日テレ - 第103回箱根駅伝 - 【13時29分頃(5区)】往路優勝 早稲田大【切り抜き動画】",
+      "link": "https://tver.jp/episodes/ep0a1w4dcb",
+      "pubDate": "2027-01-02T14:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0a1w4dcb.jpg?v=5",
+      "fetchedAt": "2027-01-02T15:33:20.196572+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsacfdsd4",
+      "title": "日テレ - 第103回箱根駅伝 - 【13時14分頃(5区)】早稲田大 1位へ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epsacfdsd4",
+      "pubDate": "2027-01-02T14:40:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsacfdsd4.jpg?v=5",
+      "fetchedAt": "2027-01-02T15:33:20.196572+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep6xmivg29",
       "title": "日テレ - 第103回箱根駅伝 - 【13時3分頃(5区)】國學院大 青山学院を抜いて3位へ【切り抜き動画】",
@@ -21824,28 +21890,6 @@
       "fetchedAt": "2026-12-26T17:03:24.624288+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep37gyz1hk",
-      "title": "BS12 トゥエルビ - 韓国ドラマ「監査します」 - 第8話",
-      "link": "https://tver.jp/episodes/ep37gyz1hk",
-      "pubDate": "2026-12-26T15:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep37gyz1hk.jpg?v=5",
-      "fetchedAt": "2026-12-26T17:33:27.299179+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epemtbqioi",
-      "title": "BS12 トゥエルビ - 韓国ドラマ「監査します」 - 第9話",
-      "link": "https://tver.jp/episodes/epemtbqioi",
-      "pubDate": "2026-12-26T15:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epemtbqioi.jpg?v=5",
-      "fetchedAt": "2026-12-26T17:33:27.299179+09:00",
-      "categories": [
-        "drama"
       ]
     }
   ]
