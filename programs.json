@@ -1,7 +1,370 @@
 {
-  "updatedAt": "2027-01-02 13:03 JST",
-  "count": 1951,
+  "updatedAt": "2027-01-02 13:33 JST",
+  "count": 1982,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epam8wjwn5",
+      "title": "日テレ - 第103回箱根駅伝 - 【定点カメラ】第103回箱根駅伝　４区・酒匂橋（15.4km）",
+      "link": "https://tver.jp/episodes/epam8wjwn5",
+      "pubDate": "2027-01-02T13:20:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epam8wjwn5.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1fjo7z25",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第50話】診療拒否",
+      "link": "https://tver.jp/episodes/ep1fjo7z25",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1fjo7z25.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep222mo68r",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第42話】不審死",
+      "link": "https://tver.jp/episodes/ep222mo68r",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep222mo68r.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep23ybyez0",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第57話】赦免",
+      "link": "https://tver.jp/episodes/ep23ybyez0",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep23ybyez0.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5h0nc25x",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第68話】流罪",
+      "link": "https://tver.jp/episodes/ep5h0nc25x",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5h0nc25x.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5waxl4q7",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第51話】夜伽",
+      "link": "https://tver.jp/episodes/ep5waxl4q7",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5waxl4q7.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep73e0ow7i",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第59話】奇怪な治療法",
+      "link": "https://tver.jp/episodes/ep73e0ow7i",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep73e0ow7i.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep8kj1znzr",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第47話】宮中に戯言なし",
+      "link": "https://tver.jp/episodes/ep8kj1znzr",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8kj1znzr.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epa1krlu26",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第60話】戦乱の予感",
+      "link": "https://tver.jp/episodes/epa1krlu26",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa1krlu26.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb5fwq4y6",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第55話】償いの方法",
+      "link": "https://tver.jp/episodes/epb5fwq4y6",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb5fwq4y6.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbul61l0o",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第52話】追いかけてきた過去",
+      "link": "https://tver.jp/episodes/epbul61l0o",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbul61l0o.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epcq2ilaup",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第56話】尋問",
+      "link": "https://tver.jp/episodes/epcq2ilaup",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epcq2ilaup.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epctdztn6a",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第45話】口眼咼斜",
+      "link": "https://tver.jp/episodes/epctdztn6a",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epctdztn6a.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdya8kfgh",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第61話】避難",
+      "link": "https://tver.jp/episodes/epdya8kfgh",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdya8kfgh.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgc6s76o4",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第62話】犠牲",
+      "link": "https://tver.jp/episodes/epgc6s76o4",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgc6s76o4.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgcgenttx",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第65話】涙の告白",
+      "link": "https://tver.jp/episodes/epgcgenttx",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgcgenttx.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ephy39xept",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第41話】和解",
+      "link": "https://tver.jp/episodes/ephy39xept",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephy39xept.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epkwc7zep9",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第63話】平壌城の戦い",
+      "link": "https://tver.jp/episodes/epkwc7zep9",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkwc7zep9.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl4pf4rzc",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第66話】板挟み",
+      "link": "https://tver.jp/episodes/epl4pf4rzc",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl4pf4rzc.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplkewxk7s",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第53話】疫病発生",
+      "link": "https://tver.jp/episodes/eplkewxk7s",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplkewxk7s.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmhork3qn",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第49話】左遷",
+      "link": "https://tver.jp/episodes/epmhork3qn",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmhork3qn.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epo4al2kp1",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第48話】逆転劇",
+      "link": "https://tver.jp/episodes/epo4al2kp1",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epo4al2kp1.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptelot88j",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第64話】起死回生",
+      "link": "https://tver.jp/episodes/eptelot88j",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptelot88j.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epts6buzex",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第43話】おとり捜査",
+      "link": "https://tver.jp/episodes/epts6buzex",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epts6buzex.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eputqslyan",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【最終話】病人のもとへ",
+      "link": "https://tver.jp/episodes/eputqslyan",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eputqslyan.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwb1mvwwy",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第54話】特効薬",
+      "link": "https://tver.jp/episodes/epwb1mvwwy",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwb1mvwwy.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwejwgyqt",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第58話】因果応報",
+      "link": "https://tver.jp/episodes/epwejwgyqt",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwejwgyqt.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyoyj1ufm",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第67話】伝位教書",
+      "link": "https://tver.jp/episodes/epyoyj1ufm",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyoyj1ufm.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyu298to8",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第44話】無念の思い",
+      "link": "https://tver.jp/episodes/epyu298to8",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyu298to8.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyuzwha2a",
+      "title": "BS12 トゥエルビ - 韓国ドラマ「ホジュン～宮廷医官への道～」 - 【第46話】わがままな患者",
+      "link": "https://tver.jp/episodes/epyuzwha2a",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyuzwha2a.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9x5zmx4d",
+      "title": "日テレ - 第103回箱根駅伝 - 【12時5分頃(4区)】青山学院 3位へ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/ep9x5zmx4d",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9x5zmx4d.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgh0vuedq",
+      "title": "日テレ - 第103回箱根駅伝 - 【11時37分頃(4区)】國學院大 7位集団先頭へ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epgh0vuedq",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgh0vuedq.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsdv7tbnh",
+      "title": "日テレ - 第103回箱根駅伝 - 【11時31分頃(4区)】早稲田大 2位へ【切り抜き動画】",
+      "link": "https://tver.jp/episodes/epsdv7tbnh",
+      "pubDate": "2027-01-02T13:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsdv7tbnh.jpg?v=5",
+      "fetchedAt": "2027-01-02T13:33:21.668679+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epz0gcyxl7",
       "title": "日テレ - 第103回箱根駅伝 - 【2027年 3区まとめ】中央大 本間選手が3年連続3区区間賞",
@@ -21439,28 +21802,6 @@
       "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epe1tu9ozh",
-      "title": "フジテレビ - タカトシ温水の路線バスで！ - 傑作選 三崎まぐろ×甘トロ深谷ねぎ",
-      "link": "https://tver.jp/episodes/epe1tu9ozh",
-      "pubDate": "2026-12-26T13:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe1tu9ozh.jpg?v=5",
-      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmb2l9ek0",
-      "title": "BSよしもと - 花王名人劇場 - 花王名人劇場#57",
-      "link": "https://tver.jp/episodes/epmb2l9ek0",
-      "pubDate": "2026-12-26T13:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmb2l9ek0.jpg?v=5",
-      "fetchedAt": "2026-12-26T14:33:25.129626+09:00",
-      "categories": [
-        "other"
       ]
     }
   ]
