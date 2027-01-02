@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2027-01-02 16:03 JST",
+  "updatedAt": "2027-01-02 16:33 JST",
   "count": 1988,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epqjkmhxuh",
+      "title": "青森朝日放送 - 王林の産地直送☆日本最高！！ - 漁協直売所で発見！激安！お魚詰め放題！ガンダム巨大オブジェを作り続ける床屋さん！ヴァンラーレ八戸ホームスタジアムでPK対決！勝者は!?",
+      "link": "https://tver.jp/episodes/epqjkmhxuh",
+      "pubDate": "2027-01-02T15:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqjkmhxuh.jpg?v=5",
+      "fetchedAt": "2027-01-02T16:33:22.090430+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4gynqzaw",
+      "title": "富山テレビ放送 - ダイブツのイマダ！ - メイドイン富山で日本を笑顔にしちゃうぞSP",
+      "link": "https://tver.jp/episodes/ep4gynqzaw",
+      "pubDate": "2027-01-02T15:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4gynqzaw.jpg?v=5",
+      "fetchedAt": "2027-01-02T16:33:22.090430+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epj383duw6",
+      "title": "福井テレビ - 日本全国 福むすび - 日本全国福むすび 2027正月スペシャル ウメェ～もんでおメェ～でとう",
+      "link": "https://tver.jp/episodes/epj383duw6",
+      "pubDate": "2027-01-02T15:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epj383duw6.jpg?v=5",
+      "fetchedAt": "2027-01-02T16:33:22.090430+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eposor8l3x",
+      "title": "東海テレビ - 新春スペシャル 藤井聡太とかまいたち２０２７ - こんな藤井聡太竜王・名人、見たことない!?",
+      "link": "https://tver.jp/episodes/eposor8l3x",
+      "pubDate": "2027-01-02T15:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eposor8l3x.jpg?v=5",
+      "fetchedAt": "2027-01-02T16:33:22.090430+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eplmsvu318",
+      "title": "長野放送 - 特報！ビジナガ - ビジナガ【長野県のスゴい会社】知られざる技術と仕事の裏側！ますだおかだが秘密に迫る",
+      "link": "https://tver.jp/episodes/eplmsvu318",
+      "pubDate": "2027-01-02T15:24:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplmsvu318.jpg?v=5",
+      "fetchedAt": "2027-01-02T16:33:22.090430+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eppcrfa44m",
       "title": "日テレ - 第103回箱根駅伝 - 【定点カメラ】第103回箱根駅伝　５区・芦之湯（16.0km）",
@@ -21813,61 +21868,6 @@
       "fetchedAt": "2026-12-26T17:33:27.299179+09:00",
       "categories": [
         "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfqy13nsn",
-      "title": "BSよしもと - 桂文枝の全国の首長さんに逢いたい！ - 桂文枝の全国の首長さんに逢いたい！#168",
-      "link": "https://tver.jp/episodes/epfqy13nsn",
-      "pubDate": "2026-12-26T16:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfqy13nsn.jpg?v=5",
-      "fetchedAt": "2026-12-26T17:33:27.299179+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epipgrq7b5",
-      "title": "フジテレビ - クイズ！行った人しかわからない - 前半：体育会VSインテリ賞金争奪クイズバトル（未公開映像付き）",
-      "link": "https://tver.jp/episodes/epipgrq7b5",
-      "pubDate": "2026-12-26T16:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epipgrq7b5.jpg?v=5",
-      "fetchedAt": "2026-12-26T17:33:27.299179+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyp5peo9p",
-      "title": "フジテレビ - クイズ！行った人しかわからない - 後半：体育会VSインテリ賞金争奪クイズバトル",
-      "link": "https://tver.jp/episodes/epyp5peo9p",
-      "pubDate": "2026-12-26T16:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyp5peo9p.jpg?v=5",
-      "fetchedAt": "2026-12-26T17:33:27.299179+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epc37t0dsb",
-      "title": "テレビ朝日 - しろたん - 第13話『幻のダンク』",
-      "link": "https://tver.jp/episodes/epc37t0dsb",
-      "pubDate": "2026-12-26T16:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc37t0dsb.jpg?v=5",
-      "fetchedAt": "2026-12-26T17:33:27.299179+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ephthp7rht",
-      "title": "BSよしもと - 西川きよしのコツコツ大冒険！ - 西川きよしのコツコツ大冒険！#165",
-      "link": "https://tver.jp/episodes/ephthp7rht",
-      "pubDate": "2026-12-26T16:15:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephthp7rht.jpg?v=5",
-      "fetchedAt": "2026-12-26T17:03:24.624288+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
