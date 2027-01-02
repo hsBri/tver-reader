@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 11:03 JST",
-  "count": 1978,
+  "updatedAt": "2027-01-02 11:33 JST",
+  "count": 1969,
   "items": [
     {
       "id": "https://tver.jp/episodes/eph2rgghbm",
@@ -21656,105 +21656,6 @@
       "link": "https://tver.jp/episodes/ep1ou90kdx",
       "pubDate": "2026-12-26T11:50:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1ou90kdx.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epa6a9z6u8",
-      "title": "読売テレビ - トクそうCOMPANY - 【出演：内藤剛志】初心者にもおススメ！独自技術を採用！コンタクトレンズの秘密をトクそうせよ！",
-      "link": "https://tver.jp/episodes/epa6a9z6u8",
-      "pubDate": "2026-12-26T11:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epa6a9z6u8.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epgvngf9f2",
-      "title": "メ〜テレ - おぎやはぎのハピキャン ～1Day Trip～ - 冬の長良川鉄道旅 1Day Trip 第2話",
-      "link": "https://tver.jp/episodes/epgvngf9f2",
-      "pubDate": "2026-12-26T11:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgvngf9f2.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eped3dikaf",
-      "title": "中京テレビ - でんじろう先生のはぴエネ！ - エアダスター大爆発！",
-      "link": "https://tver.jp/episodes/eped3dikaf",
-      "pubDate": "2026-12-26T11:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eped3dikaf.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epy764l881",
-      "title": "日テレ - 天才！！カンパニー - お口、クチュクチュ。モンダミンがやさしい使用感でお口ケア！",
-      "link": "https://tver.jp/episodes/epy764l881",
-      "pubDate": "2026-12-26T11:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy764l881.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5smoghon",
-      "title": "TOKYO MX - パンプキン・シザーズ - Episode：21　木偶と偶像",
-      "link": "https://tver.jp/episodes/ep5smoghon",
-      "pubDate": "2026-12-26T11:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5smoghon.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epfst8z6w6",
-      "title": "日テレ - オー！マイゴッド！私だけの神様、教えます - 温度を操る寿司の神&武豊行きつけの京都の肉割烹",
-      "link": "https://tver.jp/episodes/epfst8z6w6",
-      "pubDate": "2026-12-26T11:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epfst8z6w6.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epi7hnl2t5",
-      "title": "FBS福岡放送 - 九州報道SP 武田真一のニュースの現場2026 - 九州報道SP 武田真一のニュースの現場2026",
-      "link": "https://tver.jp/episodes/epi7hnl2t5",
-      "pubDate": "2026-12-26T11:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epi7hnl2t5.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5km5qh56",
-      "title": "南海放送 - 今治市政広報特別番組 - IMABARI FUTURE CRUISE",
-      "link": "https://tver.jp/episodes/ep5km5qh56",
-      "pubDate": "2026-12-26T11:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5km5qh56.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epu8t6ibdv",
-      "title": "カンテレ - 土曜日もよ～いドン！ - 83歳日本一のバーテンダーが守る思い出の店＆夫の心を救った妻のピアノ",
-      "link": "https://tver.jp/episodes/epu8t6ibdv",
-      "pubDate": "2026-12-26T11:20:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu8t6ibdv.jpg?v=5",
       "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
       "categories": [
         "variety"
