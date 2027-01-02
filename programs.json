@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2027-01-02 22:03 JST",
-  "count": 1956,
+  "updatedAt": "2027-01-02 22:33 JST",
+  "count": 1963,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep3y4v6ue5",
+      "title": "テレ東 - 出川哲朗の充電させてもらえませんか？ - 新春4時間SP【1都3県・神奈川⇒群馬】",
+      "link": "https://tver.jp/episodes/ep3y4v6ue5",
+      "pubDate": "2027-01-02T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3y4v6ue5.jpg?v=5",
+      "fetchedAt": "2027-01-02T22:33:20.589916+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7dnhmytq",
+      "title": "フジテレビ - 爆笑レッドカーペット - （3）笑う門には満点大笑いSP",
+      "link": "https://tver.jp/episodes/ep7dnhmytq",
+      "pubDate": "2027-01-02T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7dnhmytq.jpg?v=5",
+      "fetchedAt": "2027-01-02T22:33:20.589916+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epjmje4hkx",
+      "title": "フジテレビ - 爆笑レッドカーペット - （2）笑う門には満点大笑いSP",
+      "link": "https://tver.jp/episodes/epjmje4hkx",
+      "pubDate": "2027-01-02T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjmje4hkx.jpg?v=5",
+      "fetchedAt": "2027-01-02T22:33:20.589916+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epon9jkpj3",
+      "title": "フジテレビ - 爆笑レッドカーペット - （1）笑う門には満点大笑いSP",
+      "link": "https://tver.jp/episodes/epon9jkpj3",
+      "pubDate": "2027-01-02T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epon9jkpj3.jpg?v=5",
+      "fetchedAt": "2027-01-02T22:33:20.589916+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvo7w58tn",
+      "title": "BS11 - 世界遺産「紀伊山地の霊場と参詣道」　南こうせつ祈りのうた～霊場高野山から熊野の聖域へ～ - 世界遺産「紀伊山地の霊場と参詣道」　南こうせつ祈りのうた～霊場高野山から熊野の聖域へ～",
+      "link": "https://tver.jp/episodes/epvo7w58tn",
+      "pubDate": "2027-01-02T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvo7w58tn.jpg?v=5",
+      "fetchedAt": "2027-01-02T22:33:20.589916+09:00",
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epatsv28wy",
+      "title": "BS11 - 転生した大聖女は、聖女であることをひた隠す - 第13話『暁の大聖女』",
+      "link": "https://tver.jp/episodes/epatsv28wy",
+      "pubDate": "2027-01-02T22:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epatsv28wy.jpg?v=5",
+      "fetchedAt": "2027-01-02T22:33:20.589916+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epp88dqbwg",
+      "title": "BSフジ - サロン・ド・くにこ - ビートたけしが来店で貴重な2Sが実現！山田邦子との2人喋り",
+      "link": "https://tver.jp/episodes/epp88dqbwg",
+      "pubDate": "2027-01-02T21:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epp88dqbwg.jpg?v=5",
+      "fetchedAt": "2027-01-02T22:33:20.589916+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1kyjvtim",
+      "title": "BS朝日 - 人生、歌がある - お正月！ 3時間スペシャル　第2夜",
+      "link": "https://tver.jp/episodes/ep1kyjvtim",
+      "pubDate": "2027-01-02T21:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1kyjvtim.jpg?v=5",
+      "fetchedAt": "2027-01-02T22:33:20.589916+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep3jzidrp8",
       "title": "中京テレビ - フットンダ王決定戦2027 - 決勝ブロック",
@@ -21503,17 +21591,6 @@
       "pubDate": "2026-12-26T22:54:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwi92eb6a.jpg?v=5",
       "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eppx2313nz",
-      "title": "テレ東 - テレ東系 旅の日～ローカル路線バス乗り継ぎの旅９時間SP～ - 【第二夜】ローカル路線バス乗り継ぎの旅！難関・豪雪の北陸挑戦SP",
-      "link": "https://tver.jp/episodes/eppx2313nz",
-      "pubDate": "2026-12-26T22:10:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppx2313nz.jpg?v=5",
-      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
       "categories": [
         "variety"
       ]
