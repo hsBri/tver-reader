@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2027-01-02 10:03 JST",
-  "count": 1973,
+  "updatedAt": "2027-01-02 10:33 JST",
+  "count": 1972,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/epjbldw255",
+      "title": "MBS - 土曜のあさはほめるちゃん - ＃138「関西のいま気になるエリアのええところ“ほめるポイント＝ほめポ”を見つけながら、ぶらりするほっこりトークがたっぷりのほめぶら番組！今回は、お正月スペシャル！“大阪・谷町九丁目”をぶらり！」",
+      "link": "https://tver.jp/episodes/epjbldw255",
+      "pubDate": "2027-01-02T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epjbldw255.jpg?v=5",
+      "fetchedAt": "2027-01-02T10:33:25.781696+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epd3n67hp5",
+      "title": "日テレ - 第103回箱根駅伝 - 【定点カメラ】第103回箱根駅伝　1区・蒲田（15.4km）",
+      "link": "https://tver.jp/episodes/epd3n67hp5",
+      "pubDate": "2027-01-02T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd3n67hp5.jpg?v=5",
+      "fetchedAt": "2027-01-02T10:33:25.781696+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epg7esybyq",
+      "title": "日テレ - 第103回箱根駅伝 - 【8時0分頃(1区)】スロースタート",
+      "link": "https://tver.jp/episodes/epg7esybyq",
+      "pubDate": "2027-01-02T10:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epg7esybyq.jpg?v=5",
+      "fetchedAt": "2027-01-02T10:33:25.781696+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep1bjpida6",
       "title": "MBS - サタプラ - 【後編】見逃した方必見！2026年下半期に試した26テーマの１位だけを紹介！「下半期サタデミー賞」商品総数307商品の中から本当に良かったNo.1も発表！（＃597）",
@@ -21659,50 +21692,6 @@
       "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epiqpi7o97",
-      "title": "日テレ - ぶらり途中下車の旅 - 【前半】年末！京都3時間スペシャル",
-      "link": "https://tver.jp/episodes/epiqpi7o97",
-      "pubDate": "2026-12-26T10:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiqpi7o97.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epu8y3fwnj",
-      "title": "日テレ - ぶらり途中下車の旅 - 【後半】年末！京都3時間スペシャル",
-      "link": "https://tver.jp/episodes/epu8y3fwnj",
-      "pubDate": "2026-12-26T10:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epu8y3fwnj.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplsx3t8tb",
-      "title": "カンテレ - 土曜はナニする！？日帰りぷらっとりっぷ - 竹中直人&永尾柚乃 年の差60歳旅！大人の階段上る体験",
-      "link": "https://tver.jp/episodes/eplsx3t8tb",
-      "pubDate": "2026-12-26T10:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplsx3t8tb.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epqo5ey08c",
-      "title": "カンテレ - パンの赤ちゃん - 26 なわとび ／ いいな",
-      "link": "https://tver.jp/episodes/epqo5ey08c",
-      "pubDate": "2026-12-26T10:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epqo5ey08c.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
