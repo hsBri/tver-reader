@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2027-01-02 09:33 JST",
-  "count": 1972,
+  "updatedAt": "2027-01-02 10:03 JST",
+  "count": 1973,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep1bjpida6",
+      "title": "MBS - サタプラ - 【後編】見逃した方必見！2026年下半期に試した26テーマの１位だけを紹介！「下半期サタデミー賞」商品総数307商品の中から本当に良かったNo.1も発表！（＃597）",
+      "link": "https://tver.jp/episodes/ep1bjpida6",
+      "pubDate": "2027-01-02T09:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1bjpida6.jpg?v=5",
+      "fetchedAt": "2027-01-02T10:03:20.546105+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epq2a70nqe",
+      "title": "MBS - サタプラ - 【前編】見逃した方必見！2026年下半期に試した26テーマの１位だけを紹介！「下半期サタデミー賞」商品総数307商品の中から本当に良かったNo.1も発表！（＃597）",
+      "link": "https://tver.jp/episodes/epq2a70nqe",
+      "pubDate": "2027-01-02T09:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq2a70nqe.jpg?v=5",
+      "fetchedAt": "2027-01-02T10:03:20.546105+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep1xkjoky6",
+      "title": "フジテレビ - 北の国から'84夏 - 北の国から'84 夏（副音声オーディオコメンタリー版）",
+      "link": "https://tver.jp/episodes/ep1xkjoky6",
+      "pubDate": "2027-01-02T09:05:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1xkjoky6.jpg?v=5",
+      "fetchedAt": "2027-01-02T10:03:20.546105+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epc3ialphz",
+      "title": "フジテレビ - 北の国から'84夏 - 北の国から'84 夏（地上波版）",
+      "link": "https://tver.jp/episodes/epc3ialphz",
+      "pubDate": "2027-01-02T09:05:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epc3ialphz.jpg?v=5",
+      "fetchedAt": "2027-01-02T10:03:20.546105+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep0st7gjeb",
+      "title": "三重テレビ - 新・ええじゃないか - ＃194　天からの恵みを感じる旅",
+      "link": "https://tver.jp/episodes/ep0st7gjeb",
+      "pubDate": "2027-01-02T09:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep0st7gjeb.jpg?v=5",
+      "fetchedAt": "2027-01-02T10:03:20.546105+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep8t4uztv8",
       "title": "TOKYO MX - 霜降り明星せいやのスーパーキングTV - 番組初の30分拡大SP！お正月を探そう！せいや究極の新春芸披露！？",
@@ -21648,50 +21703,6 @@
       "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epw7ej4uly",
-      "title": "テレビ朝日 - 僕と彼女の49日 - 【1話予告】『僕と彼女の49日』＜60秒PR＞1月9日土曜23時スタート ！",
-      "link": "https://tver.jp/episodes/epw7ej4uly",
-      "pubDate": "2026-12-26T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epw7ej4uly.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep1ypy1ap9",
-      "title": "MBS - MIRAI JAM - #52「知って得する！2027年注目急上昇スタートアップ大予測SP」",
-      "link": "https://tver.jp/episodes/ep1ypy1ap9",
-      "pubDate": "2026-12-26T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep1ypy1ap9.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epv6vi6o4p",
-      "title": "MBS - 土曜のあさはほめるちゃん - ＃137「関西のいま気になるエリアのええところ“ほめるポイント=ほめポ”を見つけながら、ぶらりするほめぶら番組！今回は“大阪天満宮周辺”をぶらり！」",
-      "link": "https://tver.jp/episodes/epv6vi6o4p",
-      "pubDate": "2026-12-26T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epv6vi6o4p.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epf3439fwj",
-      "title": "ＢＳテレ東 - THE名門校 日本全国すごい学校名鑑 - 芝浦工業大学附属中学高等学校",
-      "link": "https://tver.jp/episodes/epf3439fwj",
-      "pubDate": "2026-12-26T10:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epf3439fwj.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
