@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2027-01-02 21:03 JST",
-  "count": 1964,
+  "updatedAt": "2027-01-02 21:33 JST",
+  "count": 1971,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep3jzidrp8",
+      "title": "中京テレビ - フットンダ王決定戦2027 - 決勝ブロック",
+      "link": "https://tver.jp/episodes/ep3jzidrp8",
+      "pubDate": "2027-01-02T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3jzidrp8.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:33:37.586339+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9h95i63z",
+      "title": "日テレ - アメリカ横断ウルトラクイズ - アメリカ横断ウルトラクイズ 第二夜 アメリカ最終決戦編",
+      "link": "https://tver.jp/episodes/ep9h95i63z",
+      "pubDate": "2027-01-02T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9h95i63z.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:33:37.586339+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprddtbfnx",
+      "title": "中京テレビ - フットンダ王決定戦2027 - D～Fブロック",
+      "link": "https://tver.jp/episodes/eprddtbfnx",
+      "pubDate": "2027-01-02T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprddtbfnx.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:33:37.586339+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epri4dv7ji",
+      "title": "TBS - それSnow Manにやらせて下さい - それスノフレンドパーク新春4時間SP！柳楽優弥率いる超豪華俳優陣＆人気MC芸人軍団と大激突！",
+      "link": "https://tver.jp/episodes/epri4dv7ji",
+      "pubDate": "2027-01-02T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epri4dv7ji.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:33:37.586339+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptg0u52a2",
+      "title": "テレ東 - 新春！幻の優勝ネタ祭り - 豪快キャプテン・ちゃんぴおんず…賞レース芸人21組集結",
+      "link": "https://tver.jp/episodes/eptg0u52a2",
+      "pubDate": "2027-01-02T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptg0u52a2.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:33:37.586339+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epyw6g0zhd",
+      "title": "中京テレビ - フットンダ王決定戦2027 - A～Cブロック",
+      "link": "https://tver.jp/episodes/epyw6g0zhd",
+      "pubDate": "2027-01-02T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyw6g0zhd.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:33:37.586339+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epzbztvme0",
+      "title": "日テレ - アメリカ横断ウルトラクイズ - アメリカ横断ウルトラクイズ 第二夜 スペイン・モロッコ・アメリカ編",
+      "link": "https://tver.jp/episodes/epzbztvme0",
+      "pubDate": "2027-01-02T21:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzbztvme0.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:33:37.586339+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epej2xhg1k",
+      "title": "テレ玉 - ユニコ - ユニコ",
+      "link": "https://tver.jp/episodes/epej2xhg1k",
+      "pubDate": "2027-01-02T20:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epej2xhg1k.jpg?v=5",
+      "fetchedAt": "2027-01-02T21:33:37.586339+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/eprxznpwra",
       "title": "J:COM BS - 日本遺産 - 和装文化の足元を支え続ける足袋蔵のまち行田",
@@ -21590,17 +21678,6 @@
       "link": "https://tver.jp/episodes/epkav1aket",
       "pubDate": "2026-12-26T21:54:00+09:00",
       "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epkav1aket.jpg?v=5",
-      "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epzro3lnqm",
-      "title": "BSよしもと - 向井長田のくるま温泉ちゃんねる - 向井長田のくるま温泉ちゃんねる #91",
-      "link": "https://tver.jp/episodes/epzro3lnqm",
-      "pubDate": "2026-12-26T21:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epzro3lnqm.jpg?v=5",
       "fetchedAt": "2026-12-26T22:33:29.627223+09:00",
       "categories": [
         "variety"
