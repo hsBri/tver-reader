@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 09:03 JST",
-  "count": 1977,
+  "updatedAt": "2027-01-02 09:33 JST",
+  "count": 1972,
   "items": [
     {
       "id": "https://tver.jp/episodes/ep8t4uztv8",
@@ -21692,61 +21692,6 @@
       "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
       "categories": [
         "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epq5gl070o",
-      "title": "ＢＳテレ東 - 一柳良雄が問う 日本の未来 - 総集編 AIと共存する",
-      "link": "https://tver.jp/episodes/epq5gl070o",
-      "pubDate": "2026-12-26T09:30:01+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq5gl070o.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep40cvvz3y",
-      "title": "BSフジ - パンサー尾形のどんぶり旅～ニッポンのうまい！にサンキュー～ - 2026年ベストどんぶり＆年末年始に行きたい神社仏閣",
-      "link": "https://tver.jp/episodes/ep40cvvz3y",
-      "pubDate": "2026-12-26T09:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep40cvvz3y.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epe6sc99k9",
-      "title": "テレ東 - ウルトラマンテオ - 特別総集編 またまた超時空からこんにちは",
-      "link": "https://tver.jp/episodes/epe6sc99k9",
-      "pubDate": "2026-12-26T09:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epe6sc99k9.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epeup513ih",
-      "title": "TBS - アニメ「リラックマ」（Rilakkuma） - #38",
-      "link": "https://tver.jp/episodes/epeup513ih",
-      "pubDate": "2026-12-26T09:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeup513ih.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eplyzztz51",
-      "title": "MBS - サタプラ - 観光客数が過去最高！伝統が現代風に進化するシン金沢！絶品金沢テイクアウトグルメ試してランキング！豪華グルメをかけ金沢の定番スポットインプットクイズ！（＃596）",
-      "link": "https://tver.jp/episodes/eplyzztz51",
-      "pubDate": "2026-12-26T09:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eplyzztz51.jpg?v=5",
-      "fetchedAt": "2026-12-26T10:03:24.609078+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
