@@ -1,7 +1,106 @@
 {
-  "updatedAt": "2027-01-02 10:33 JST",
-  "count": 1972,
+  "updatedAt": "2027-01-02 11:03 JST",
+  "count": 1978,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eph2rgghbm",
+      "title": "日テレ - 第103回箱根駅伝 - 【定点カメラ】第103回箱根駅伝　２区・権太坂（15.3km）",
+      "link": "https://tver.jp/episodes/eph2rgghbm",
+      "pubDate": "2027-01-02T10:45:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eph2rgghbm.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmwu8hezo",
+      "title": "日テレ - 第103回箱根駅伝 - 【9時4分頃(1区)】1区→2区　襷リレー",
+      "link": "https://tver.jp/episodes/epmwu8hezo",
+      "pubDate": "2027-01-02T10:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmwu8hezo.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eprnkviwnv",
+      "title": "日テレ - 第103回箱根駅伝 - 【8時58分頃(1区)】青山学院2位へ",
+      "link": "https://tver.jp/episodes/eprnkviwnv",
+      "pubDate": "2027-01-02T10:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eprnkviwnv.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwk4ttlps",
+      "title": "日テレ - 第103回箱根駅伝 - 【9時0分頃(1区)】中央大トップに",
+      "link": "https://tver.jp/episodes/epwk4ttlps",
+      "pubDate": "2027-01-02T10:35:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwk4ttlps.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9lrrnxsx",
+      "title": "日テレ - 第103回箱根駅伝 - 【8時36分頃(1区)】青山学院 集団から遅れる",
+      "link": "https://tver.jp/episodes/ep9lrrnxsx",
+      "pubDate": "2027-01-02T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9lrrnxsx.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep9ui6f9al",
+      "title": "日テレ - 第103回箱根駅伝 - 【8時54分頃(1区)】早稲田大トップに",
+      "link": "https://tver.jp/episodes/ep9ui6f9al",
+      "pubDate": "2027-01-02T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep9ui6f9al.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epiz964004",
+      "title": "日テレ - 第103回箱根駅伝 - 【8時24分頃(1区)】青山学院遅れる　東海大転倒　東洋大トップへ",
+      "link": "https://tver.jp/episodes/epiz964004",
+      "pubDate": "2027-01-02T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epiz964004.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epl8fw8eii",
+      "title": "日テレ - 第103回箱根駅伝 - 【8時4分頃(1区)】東京農大トップへ",
+      "link": "https://tver.jp/episodes/epl8fw8eii",
+      "pubDate": "2027-01-02T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epl8fw8eii.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsyryn8y0",
+      "title": "日テレ - 第103回箱根駅伝 - 【8時29分頃(1区)】関東学連トップへ",
+      "link": "https://tver.jp/episodes/epsyryn8y0",
+      "pubDate": "2027-01-02T10:30:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsyryn8y0.jpg?v=5",
+      "fetchedAt": "2027-01-02T11:03:19.867112+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epjbldw255",
       "title": "MBS - 土曜のあさはほめるちゃん - ＃138「関西のいま気になるエリアのええところ“ほめるポイント＝ほめポ”を見つけながら、ぶらりするほっこりトークがたっぷりのほめぶら番組！今回は、お正月スペシャル！“大阪・谷町九丁目”をぶらり！」",
@@ -21659,39 +21758,6 @@
       "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/eptpmkdx3i",
-      "title": "テレビ熊本 - 七人の侍（おじさん）だけ。 - １２月恒例企画「ゴルフ対決」完結編！最後の最後にまさかのミラクルが！？",
-      "link": "https://tver.jp/episodes/eptpmkdx3i",
-      "pubDate": "2026-12-26T10:58:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptpmkdx3i.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep2tqjax7o",
-      "title": "BS11 - ヴェラ～信念の女警部～ シーズン13 - 第5話「２つの致命傷（前編）」",
-      "link": "https://tver.jp/episodes/ep2tqjax7o",
-      "pubDate": "2026-12-26T10:55:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep2tqjax7o.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep736h7zmr",
-      "title": "テレビ静岡 - ＴＨＥ　ＬＥＡＤＥＲＳ　～未来を創るモノづくり企業～ - ２０２６冬　特別篇",
-      "link": "https://tver.jp/episodes/ep736h7zmr",
-      "pubDate": "2026-12-26T10:50:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep736h7zmr.jpg?v=5",
-      "fetchedAt": "2026-12-26T12:03:24.904840+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
