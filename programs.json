@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-02 23:03 JST",
-  "count": 1954,
+  "updatedAt": "2027-01-02 23:33 JST",
+  "count": 1950,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/eptf3w9uvu",
+      "title": "TOKYO MX - 笑ゥせぇるすまん - ガラス越しの愛",
+      "link": "https://tver.jp/episodes/eptf3w9uvu",
+      "pubDate": "2027-01-02T23:10:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptf3w9uvu.jpg?v=5",
+      "fetchedAt": "2027-01-02T23:33:22.639172+09:00",
+      "categories": [
+        "anime"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epmzx5xbo1",
+      "title": "BS日テレ - 坂井真紀の開運台湾！　心と体を整える大人旅 - 坂井真紀の開運台湾！　心と体を整える大人旅",
+      "link": "https://tver.jp/episodes/epmzx5xbo1",
+      "pubDate": "2027-01-02T22:54:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmzx5xbo1.jpg?v=5",
+      "fetchedAt": "2027-01-02T23:33:22.639172+09:00",
+      "categories": [
+        "other"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/ep3y4v6ue5",
       "title": "テレ東 - 出川哲朗の充電させてもらえませんか？ - 新春4時間SP【1都3県・神奈川⇒群馬】",
@@ -21428,72 +21450,6 @@
       "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
       "categories": [
         "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epeurppoqb",
-      "title": "ABCテレビ - 爆踊！アバンギャルディ 昭和歌謡の宴 - アバンギャルディの冠番組が年末特番として帰ってきた！今回は、昭和を代表するトップアイドル・南野陽子をゲストに招き、豪華に２曲もダンスコラボ！",
-      "link": "https://tver.jp/episodes/epeurppoqb",
-      "pubDate": "2026-12-26T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epeurppoqb.jpg?v=5",
-      "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep5yt02g01",
-      "title": "日テレ - Google Pixel presents ANOTHER SKY - ゲスト：森香澄／米サンフランシスコ",
-      "link": "https://tver.jp/episodes/ep5yt02g01",
-      "pubDate": "2026-12-26T23:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5yt02g01.jpg?v=5",
-      "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
-      "categories": [
-        "news_documentary"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epx9hmc36j",
-      "title": "新潟テレビ21 - ミノルクリスSHOW！ ＃音楽でいっぱい - 【ゲスト】Negicco",
-      "link": "https://tver.jp/episodes/epx9hmc36j",
-      "pubDate": "2026-12-26T23:25:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epx9hmc36j.jpg?v=5",
-      "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ephl1u2a11",
-      "title": "テレ東 - ～絶対届く、金メダル。～卓球PROJECT2028 - #30キテレツ猪狩サンタが卓球選手にクリスマスプレゼント",
-      "link": "https://tver.jp/episodes/ephl1u2a11",
-      "pubDate": "2026-12-26T23:24:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ephl1u2a11.jpg?v=5",
-      "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep21oq732b",
-      "title": "テレ東 - ＷＥＥＫＬＹ　ＰＩＮＧ　ＰＯＮＧ　ＮＥＷＳ - ポンポンが卓球中継の裏側に迫る！",
-      "link": "https://tver.jp/episodes/ep21oq732b",
-      "pubDate": "2026-12-26T23:20:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep21oq732b.jpg?v=5",
-      "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
-      "categories": [
-        "sports"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epwo6w0mjz",
-      "title": "TOKYO MX - 笑ゥせぇるすまん - 家族あわせ",
-      "link": "https://tver.jp/episodes/epwo6w0mjz",
-      "pubDate": "2026-12-26T23:10:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwo6w0mjz.jpg?v=5",
-      "fetchedAt": "2026-12-27T01:03:24.761979+09:00",
-      "categories": [
-        "anime"
       ]
     }
   ]
