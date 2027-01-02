@@ -1,7 +1,183 @@
 {
-  "updatedAt": "2027-01-02 18:33 JST",
-  "count": 1962,
+  "updatedAt": "2027-01-02 19:03 JST",
+  "count": 1966,
   "items": [
+    {
+      "id": "https://tver.jp/episodes/ep4ngicsho",
+      "title": "カンテレ - さんまのまんま 新春SP - 【パート1】豪華俳優奇跡のコラボ！岡田&太賀のムチャぶりでさんまと佐藤浩市が熱唱?!",
+      "link": "https://tver.jp/episodes/ep4ngicsho",
+      "pubDate": "2027-01-02T18:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4ngicsho.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwyxgjh0m",
+      "title": "カンテレ - さんまのまんま 新春SP - 【パート2】車いすテニス小田凱人登場！ダイアン津田とゴイゴイスー",
+      "link": "https://tver.jp/episodes/epwyxgjh0m",
+      "pubDate": "2027-01-02T18:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwyxgjh0m.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epxc0cfpjd",
+      "title": "カンテレ - さんまのまんま 新春SP - 【パート3】杉咲＆土屋登場でイコラブ佐々木、歓喜の涙！",
+      "link": "https://tver.jp/episodes/epxc0cfpjd",
+      "pubDate": "2027-01-02T18:25:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxc0cfpjd.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epb94ftv58",
+      "title": "読売テレビ - 復讐相手がすでに不幸のどん底なんですが！ - 【スマホ用】#9「悪魔のような女」POV：アイ",
+      "link": "https://tver.jp/episodes/epb94ftv58",
+      "pubDate": "2027-01-02T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epb94ftv58.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eptfvyamfs",
+      "title": "読売テレビ - 復讐相手がすでに不幸のどん底なんですが！ - #9「悪魔のような女」POV：アイ",
+      "link": "https://tver.jp/episodes/eptfvyamfs",
+      "pubDate": "2027-01-02T18:01:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eptfvyamfs.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep7ley1otw",
+      "title": "テレビ朝日 - サンドウィッチマン＆芦田愛菜の博士ちゃん - 負の世界遺産 アウシュビッツ",
+      "link": "https://tver.jp/episodes/ep7ley1otw",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep7ley1otw.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epbi8mk140",
+      "title": "テレビ朝日 - サンドウィッチマン＆芦田愛菜の博士ちゃん - 綾瀬はるか初参戦！日本が世界に誇る【スゴ技工場】大潜入SP！",
+      "link": "https://tver.jp/episodes/epbi8mk140",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epbi8mk140.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epdtnlkoos",
+      "title": "テレビ朝日 - サンドウィッチマン＆芦田愛菜の博士ちゃん - 憧れの観光大国スイス！世界遺産SP",
+      "link": "https://tver.jp/episodes/epdtnlkoos",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epdtnlkoos.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epgjpxvkbm",
+      "title": "テレビ朝日 - サンドウィッチマン＆芦田愛菜の博士ちゃん - 長澤まさみ参戦！昭和レトロ自販機の旅＆博士ちゃんのお宝大調査SP！",
+      "link": "https://tver.jp/episodes/epgjpxvkbm",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epgjpxvkbm.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epsm8sed63",
+      "title": "テレビ朝日 - サンドウィッチマン＆芦田愛菜の博士ちゃん - “美しき要塞都市” 世界遺産 ドゥブロヴニクSP",
+      "link": "https://tver.jp/episodes/epsm8sed63",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsm8sed63.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "variety"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep4j3h3rtg",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 3回戦 米子北(鳥取) VS 鹿島学園(茨城)",
+      "link": "https://tver.jp/episodes/ep4j3h3rtg",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep4j3h3rtg.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep5i258tst",
+      "title": "BS日テレ - ゴルフの翼 NEXT AGE - 「有村智恵塾」１日入門　ラウンドレッスン後編",
+      "link": "https://tver.jp/episodes/ep5i258tst",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep5i258tst.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/eppznfymn3",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 3回戦 長崎総大附(長崎) VS 流通経済大柏(千葉)",
+      "link": "https://tver.jp/episodes/eppznfymn3",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/eppznfymn3.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epvpewfibl",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 3回戦 神村学園(鹿児島) VS 明桜(秋田)",
+      "link": "https://tver.jp/episodes/epvpewfibl",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epvpewfibl.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/epwvzmvh67",
+      "title": "民間放送43社 - 【フルマッチ】高校サッカー選手権大会　全国大会 - 3回戦 AIE国際(兵庫) VS 金光大阪(大阪)",
+      "link": "https://tver.jp/episodes/epwvzmvh67",
+      "pubDate": "2027-01-02T18:00:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epwvzmvh67.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "id": "https://tver.jp/episodes/ep959aaj1c",
+      "title": "テレビ愛知 - 激撮！自衛隊密着24時 - 思わず息のむ衝撃映像2026　90分版",
+      "link": "https://tver.jp/episodes/ep959aaj1c",
+      "pubDate": "2027-01-02T17:55:00+09:00",
+      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep959aaj1c.jpg?v=5",
+      "fetchedAt": "2027-01-02T19:03:41.335107+09:00",
+      "categories": [
+        "news_documentary"
+      ]
+    },
     {
       "id": "https://tver.jp/episodes/epa1f2yf1x",
       "title": "日テレ - 第103回箱根駅伝 - 【2027年 往路まとめ】早稲田大19年ぶり14回目の往路優勝！",
@@ -21450,138 +21626,6 @@
       "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep3wiz5in0",
-      "title": "カンテレ - フットマップ - フジモン＆くっきー！と広島・呉【中編】",
-      "link": "https://tver.jp/episodes/ep3wiz5in0",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep3wiz5in0.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8h2sy1j3",
-      "title": "TBS - 王様のブランチ - ブランチBOOK大賞2026『ファイア・ドーム』",
-      "link": "https://tver.jp/episodes/ep8h2sy1j3",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8h2sy1j3.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8mug7gdx",
-      "title": "TBS - 王様のブランチ - 買い物の達人「小森隼＆森香澄」",
-      "link": "https://tver.jp/episodes/ep8mug7gdx",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8mug7gdx.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/ep8sespgeh",
-      "title": "長野放送 - 土曜はこれダネッ！ - 出会いに感謝！77市町村めぐり喬木村・泰阜村・宮田村　プレイバック",
-      "link": "https://tver.jp/episodes/ep8sespgeh",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/ep8sespgeh.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epd5kii9pe",
-      "title": "仙台放送 - 仙台市青葉区　かのおが便利軒 - 奇跡連発！リガーレ仙台と全力バレーボール完結編",
-      "link": "https://tver.jp/episodes/epd5kii9pe",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epd5kii9pe.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epghc1kvb5",
-      "title": "BS12 トゥエルビ - シャイニングタイム-週末 大人の趣味時間- - 【#14 アーチェリー】",
-      "link": "https://tver.jp/episodes/epghc1kvb5",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epghc1kvb5.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epixdmxfvr",
-      "title": "テレビ西日本 - うどんMAPサタデー - 福岡のうどんを食べ尽くす！2026年ラスト一杯！！ 出汁に浸して味わう！揚げたてちくわうどん",
-      "link": "https://tver.jp/episodes/epixdmxfvr",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epixdmxfvr.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epmkmdbpfe",
-      "title": "TBS - 王様のブランチ - トレンド部「冬休みにガチで行きたい！おでかけスポット4」",
-      "link": "https://tver.jp/episodes/epmkmdbpfe",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epmkmdbpfe.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epsn99idg5",
-      "title": "STSサガテレビ - どぶろっくの一物 - 第246話 年末1時間グルメスペシャル",
-      "link": "https://tver.jp/episodes/epsn99idg5",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epsn99idg5.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epum3z8s3y",
-      "title": "テレビ愛媛 - さらば青春の光の青春ジャック！！ - 恋バナ、進学などイマドキ女子高生のお悩みにさらばがガチアドバイス！",
-      "link": "https://tver.jp/episodes/epum3z8s3y",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epum3z8s3y.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epq9rrx9jz",
-      "title": "テレ玉 - 鉄腕アトム - 白熱人間の巻",
-      "link": "https://tver.jp/episodes/epq9rrx9jz",
-      "pubDate": "2026-12-26T19:00:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epq9rrx9jz.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epyqxh9g93",
-      "title": "BS朝日 - 銀のマルシェpresents　人生のワンステップ ～さぁ一歩踏み出そう～ - 番組初の公開収録！ゲスト・羽田美智子",
-      "link": "https://tver.jp/episodes/epyqxh9g93",
-      "pubDate": "2026-12-26T18:54:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epyqxh9g93.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "variety"
       ]
     }
   ]
