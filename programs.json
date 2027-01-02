@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 18:03 JST",
-  "count": 1964,
+  "updatedAt": "2027-01-02 18:33 JST",
+  "count": 1962,
   "items": [
     {
       "id": "https://tver.jp/episodes/epa1f2yf1x",
@@ -21582,28 +21582,6 @@
       "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
       "categories": [
         "variety"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epy7s0t4au",
-      "title": "読売テレビ - 名探偵コナン - #1225「三十一島の殺人（解決）」",
-      "link": "https://tver.jp/episodes/epy7s0t4au",
-      "pubDate": "2026-12-26T18:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epy7s0t4au.jpg?v=5",
-      "fetchedAt": "2026-12-26T19:33:25.994887+09:00",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "https://tver.jp/episodes/epxp497r51",
-      "title": "テレ東 - 知られざるガリバー～エクセレントカンパニーファイル～ - 全国浄水場の「ろ過砂」約8割担う！砂の超精密選別と独自の水処理装置で水インフラ守る 日本原料",
-      "link": "https://tver.jp/episodes/epxp497r51",
-      "pubDate": "2026-12-26T18:30:00+09:00",
-      "thumbnail": "https://statics.tver.jp/images/content/thumbnail/episode/small/epxp497r51.jpg?v=5",
-      "fetchedAt": "2026-12-26T20:03:26.331596+09:00",
-      "categories": [
-        "news_documentary"
       ]
     }
   ]
